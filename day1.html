@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tag 1 (19. April 1912) – Titanic Inquiry Archive</title>
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    /* Sprachwechsler */
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: #09111e;
+      border-color: var(--gold);
+    }
+
+    /* Navigation zurück */
+    .back-link {
+      display: inline-block;
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Kopfbereich */
+    header {
+      text-align: center;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Zeugen-Karten */
+    .witness-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    details.witness-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    details.witness-card[open] {
+      border-color: var(--gold-dim);
+    }
+
+    summary {
+      list-style: none;
+      padding: 18px 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .witness-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      color: var(--text-main);
+    }
+
+    .witness-role {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+
+    .toggle-icon {
+      color: var(--gold);
+      font-size: 1.2rem;
+      font-weight: bold;
+      transition: transform 0.2s ease;
+    }
+
+    details[open] .toggle-icon {
+      transform: rotate(45deg);
+    }
+
+    .transcript-body {
+      padding: 0 20px 22px;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      color: var(--text-main);
+      font-size: 0.96rem;
+    }
+
+    .transcript-body p {
+      margin-bottom: 14px;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Sprachauswahl -->
+    <div class="lang-bar">
+      <button class="lang-btn active" onclick="setLang('de')">DE</button>
+      <button class="lang-btn" onclick="setLang('it')">IT</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" onclick="setLang('fr')">FR</button>
+      <button class="lang-btn" onclick="setLang('es')">ES</button>
+    </div>
+
+    <!-- Zurück zur Übersicht -->
+    <a href="index.html" class="back-link" id="back-link">← Zurück zur Übersicht</a>
+
+    <!-- Kopfbereich -->
+    <header>
+      <div class="eyebrow" id="eyebrow">US-Senatsuntersuchung · Waldorf-Astoria, New York</div>
+      <h1 id="page-title">Tag 1 – Freitag, 19. April 1912</h1>
+      <p class="subtitle" id="page-subtitle">
+        Erster Verhandlungstag vor dem Unterausschuss des US-Senats unter Vorsitz von Senator William Alden Smith.
+      </p>
+    </header>
+
+    <!-- Zeugenliste -->
+    <div class="witness-list">
+
+      <!-- Zeuge 1: J. Bruce Ismay -->
+      <details class="witness-card" open>
+        <summary>
+          <div>
+            <span class="witness-name">1. J. Bruce Ismay</span>
+            <span class="witness-role" data-role="ismay">Geschäftsführender Direktor, White Star Line</span>
+          </div>
+          <span class="toggle-icon">+</span>
+        </summary>
+        <div class="transcript-body">
+          <div class="lang-content active" data-lang="de">
+            <p><span class="speaker">Senator Smith:</span> Hier folgt das vollständige deutsche Protokoll der Aussage von J. Bruce Ismay.</p>
+          </div>
+          <div class="lang-content" data-lang="it">
+            <p><span class="speaker">Senatore Smith:</span> Qui segue il verbale completo in italiano della testimonianza di J. Bruce Ismay.</p>
+          </div>
+          <div class="lang-content" data-lang="en">
+            <p><span class="speaker">Senator Smith:</span> Full English transcript of J. Bruce Ismay's testimony goes here.</p>
+          </div>
+          <div class="lang-content" data-lang="fr">
+            <p><span class="speaker">Sénateur Smith :</span> Ici figure la transcription complète en français du témoignage de J. Bruce Ismay.</p>
+          </div>
+          <div class="lang-content" data-lang="es">
+            <p><span class="speaker">Senador Smith:</span> Aquí figura la transcripción completa en español del testimonio de J. Bruce Ismay.</p>
+          </div>
+        </div>
+      </details>
+
+      <!-- Zeuge 2: Arthur H. Rostron -->
+      <details class="witness-card">
+        <summary>
+          <div>
+            <span class="witness-name">2. Arthur H. Rostron</span>
+            <span class="witness-role" data-role="rostron">Kapitän der RMS Carpathia</span>
+          </div>
+          <span class="toggle-icon">+</span>
+        </summary>
+        <div class="transcript-body">
+          <div class="lang-content active" data-lang="de">
+            <p>Protokoll der Aussage von Kapitän Arthur H. Rostron (in Vorbereitung).</p>
+          </div>
+          <div class="lang-content" data-lang="it">
+            <p>Verbale della testimonianza del Capitano Arthur H. Rostron (in preparazione).</p>
+          </div>
+          <div class="lang-content" data-lang="en">
+            <p>Transcript of Captain Arthur H. Rostron's testimony (coming soon).</p>
+          </div>
+          <div class="lang-content" data-lang="fr">
+            <p>Transcription du témoignage du capitaine Arthur H. Rostron (en préparation).</p>
+          </div>
+          <div class="lang-content" data-lang="es">
+            <p>Transcripción del testimonio del capitán Arthur H. Rostron (en preparación).</p>
+          </div>
+        </div>
+      </details>
+
+      <!-- Zeuge 3: Guglielmo Marconi -->
+      <details class="witness-card">
+        <summary>
+          <div>
+            <span class="witness-name">3. Guglielmo Marconi</span>
+            <span class="witness-role" data-role="marconi">Vorsitzender der Marconi Wireless Telegraph Company</span>
+          </div>
+          <span class="toggle-icon">+</span>
+        </summary>
+        <div class="transcript-body">
+          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
+          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
+          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
+          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
+          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
+        </div>
+      </details>
+
+      <!-- Zeuge 4: Charles H. Lightoller -->
+      <details class="witness-card">
+        <summary>
+          <div>
+            <span class="witness-name">4. Charles H. Lightoller</span>
+            <span class="witness-role" data-role="lightoller">Zweiter Offizier der RMS Titanic</span>
+          </div>
+          <span class="toggle-icon">+</span>
+        </summary>
+        <div class="transcript-body">
+          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
+          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
+          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
+          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
+          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
+        </div>
+      </details>
+
+      <!-- Zeuge 5: Harold T. Cottam -->
+      <details class="witness-card">
+        <summary>
+          <div>
+            <span class="witness-name">5. Harold T. Cottam</span>
+            <span class="witness-role" data-role="cottam">Funker der RMS Carpathia</span>
+          </div>
+          <span class="toggle-icon">+</span>
+        </summary>
+        <div class="transcript-body">
+          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
+          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
+          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
+          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
+          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
+        </div>
+      </details>
+
+      <!-- Zeuge 6: Alfred Crawford -->
+      <details class="witness-card">
+        <summary>
+          <div>
+            <span class="witness-name">6. Alfred Crawford</span>
+            <span class="witness-role" data-role="crawford">Steward der 1. Klasse, RMS Titanic</span>
+          </div>
+          <span class="toggle-icon">+</span>
+        </summary>
+        <div class="transcript-body">
+          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
+          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
+          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
+          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
+          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
+        </div>
+      </details>
+
+    </div>
+
+    <footer>
+      Titanic Inquiry Archive · Historische Quelle: US Senate Inquiry (1912)
+    </footer>
+  </div>
+
+  <script>
+    const uiText = {
+      de: {
+        back: "← Zurück zur Übersicht",
+        eyebrow: "US-Senatsuntersuchung · Waldorf-Astoria, New York",
+        title: "Tag 1 – Freitag, 19. April 1912",
+        subtitle: "Erster Verhandlungstag vor dem Unterausschuss des US-Senats unter Vorsitz von Senator William Alden Smith.",
+        roles: {
+          ismay: "Geschäftsführender Direktor, White Star Line",
+          rostron: "Kapitän der RMS Carpathia",
+          marconi: "Vorsitzender der Marconi Wireless Telegraph Company",
+          lightoller: "Zweiter Offizier der RMS Titanic",
+          cottam: "Funker der RMS Carpathia",
+          crawford: "Steward der 1. Klasse, RMS Titanic"
+        }
+      },
+      it: {
+        back: "← Torna alla panoramica",
+        eyebrow: "Inchiesta del Senato USA · Waldorf-Astoria, New York",
+        title: "Giorno 1 – Venerdì 19 aprile 1912",
+        subtitle: "Prima giornata di udienze davanti alla sottocommissione del Senato degli Stati Uniti presieduta dal senatore William Alden Smith.",
+        roles: {
+          ismay: "Direttore generale, White Star Line",
+          rostron: "Capitano della RMS Carpathia",
+          marconi: "Presidente della Marconi Wireless Telegraph Company",
+          lightoller: "Secondo Ufficiale della RMS Titanic",
+          cottam: "Marconista della RMS Carpathia",
+          crawford: "Steward di 1ª classe, RMS Titanic"
+        }
+      },
+      en: {
+        back: "← Back to overview",
+        eyebrow: "US Senate Inquiry · Waldorf-Astoria, New York",
+        title: "Day 1 – Friday, April 19, 1912",
+        subtitle: "First day of hearings before the Subcommittee of the US Senate chaired by Senator William Alden Smith.",
+        roles: {
+          ismay: "Managing Director, White Star Line",
+          rostron: "Captain of the RMS Carpathia",
+          marconi: "Chairman, Marconi Wireless Telegraph Company",
+          lightoller: "Second Officer, RMS Titanic",
+          cottam: "Wireless Operator, RMS Carpathia",
+          crawford: "First Class Bedroom Steward, RMS Titanic"
+        }
+      },
+      fr: {
+        back: "← Retour à l'aperçu",
+        eyebrow: "Enquête du Sénat américain · Waldorf-Astoria, New York",
+        title: "Jour 1 – Vendredi 19 avril 1912",
+        subtitle: "Première journée d'audiences devant la sous-commission du Sénat américain présidée par le sénateur William Alden Smith.",
+        roles: {
+          ismay: "Directeur général, White Star Line",
+          rostron: "Commandant du RMS Carpathia",
+          marconi: "Président de la Marconi Wireless Telegraph Company",
+          lightoller: "Deuxième officier du RMS Titanic",
+          cottam: "Opérateur radio du RMS Carpathia",
+          crawford: "Steward de 1re classe, RMS Titanic"
+        }
+      },
+      es: {
+        back: "← Volver al resumen",
+        eyebrow: "Investigación del Senado de EE. UU. · Waldorf-Astoria, Nueva York",
+        title: "Día 1 – Viernes, 19 de abril de 1912",
+        subtitle: "Primer día de audiencias ante el subcomité del Senado de EE. UU. presidido por el senador William Alden Smith.",
+        roles: {
+          ismay: "Director general, White Star Line",
+          rostron: "Capitán del RMS Carpathia",
+          marconi: "Presidente de la Marconi Wireless Telegraph Company",
+          lightoller: "Segundo oficial del RMS Titanic",
+          cottam: "Operador de radio del RMS Carpathia",
+          crawford: "Camarero de 1.ª clase, RMS Titanic"
+        }
+      }
+    };
+
+    function setLang(lang) {
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+
+      const t = uiText[lang];
+      document.getElementById('back-link').textContent = t.back;
+      document.getElementById('eyebrow').textContent = t.eyebrow;
+      document.getElementById('page-title').textContent = t.title;
+      document.getElementById('page-subtitle').textContent = t.subtitle;
+
+      document.querySelectorAll('[data-role]').forEach(el => {
+        el.textContent = t.roles[el.dataset.role];
+      });
+
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+    }
+  </script>
+</body>
+</html>
