@@ -499,24 +499,262 @@
           </div>
           <span class="toggle-icon">+</span>
         </summary>
-        <div class="transcript-body">
-          <div class="lang-content active" data-lang="de">
-            <p>Protokoll der Aussage von Kapitän Arthur H. Rostron (in Vorbereitung).</p>
-          </div>
-          <div class="lang-content" data-lang="it">
-            <p>Verbale della testimonianza del Capitano Arthur H. Rostron (in preparazione).</p>
-          </div>
-          <div class="lang-content" data-lang="en">
-            <p>Transcript of Captain Arthur H. Rostron's testimony (coming soon).</p>
-          </div>
-          <div class="lang-content" data-lang="fr">
-            <p>Transcription du témoignage du capitaine Arthur H. Rostron (en préparation).</p>
-          </div>
-          <div class="lang-content" data-lang="es">
-            <p>Transcripción del testimonio del capitán Arthur H. Rostron (en preparación).</p>
-          </div>
+        <!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kapitän Arthur H. Rostron – Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chapter p {
+      margin-bottom: 14px;
+    }
+
+    .chapter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header>
+      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+      <h1>Kapitän Arthur H. Rostron</h1>
+      <div class="subtitle">
+        <span class="lang-content active" data-lang="de">Kapitän der RMS <em>Carpathia</em> (Cunard Line)</span>
+        <span class="lang-content" data-lang="it">Comandante del RMS <em>Carpathia</em> (Cunard Line)</span>
+        <span class="lang-content" data-lang="en">Captain of the RMS <em>Carpathia</em> (Cunard Line)</span>
+        <span class="lang-content" data-lang="fr">Commandant du RMS <em>Carpathia</em> (Cunard Line)</span>
+        <span class="lang-content" data-lang="es">Capitán del RMS <em>Carpathia</em> (Cunard Line)</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- KAPITEL 1 -->
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Kapitel 1: Vereidigung, der Notruf der <em>Titanic</em> und die sofortige Kursänderung</h2>
+          <p><em>(Freitag, 19. April 1912 – Nachmittagssitzung im Waldorf-Astoria Hotel, New York. Kapitän Arthur Henry Rostron wird als zweiter Zeuge vereidigt.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Kapitän Rostron, bitte nennen Sie dem Ausschuss Ihren vollständigen Namen, Ihren Beruf und welches Schiff Sie befehligen.</p>
+          <p><span class="speaker">Kapitän Rostron:</span> Arthur Henry Rostron. Ich bin Kapitän der RMS <em>Carpathia</em> der Cunard Line. Wir befanden uns auf der Fahrt von New York nach Gibraltar und ins Mittelmeer.</p>
+          <p><span class="speaker">Senator Smith:</span> Wann und wie erhielten Sie die erste Nachricht von der Notlage der <em>Titanic</em>?</p>
+          <p><span class="speaker">Kapitän Rostron:</span> Um 00:35 Uhr am Montagmorgen, den 15. April, stürmten der Erste Offizier und unser Funker Harold Cottam in meine Kabine. Der Funker meldete mir, er habe soeben einen dringenden Notruf der <em>Titanic</em> empfangen: „Kommt sofort. Wir haben einen Eisberg gerammt. Es ist ein CQD, alter Freund.“</p>
+          <p><span class="speaker">Senator Smith:</span> Was war Ihre allererste Reaktion auf diese Meldung?</p>
+          <p><span class="speaker">Kapitän Rostron:</span> Ich befahl sofort, das Schiff zu wenden, noch während ich mich anzog. Dann fragte ich den Funker: „Sind Sie absolut sicher, dass es die <em>Titanic</em> ist und dass es ein Notruf ist?“ Als er dies bestätigte, ließ ich die genaue Position prüfen: Die <em>Titanic</em> lag etwa 58 Seemeilen (ca. 107 km) entfernt.</p>
+          <p><span class="speaker">Senator Smith:</span> Welche Befehle gaben Sie für die Fahrt durch die Nacht?</p>
+          <p><span class="speaker">Kapitän Rostron:</span> Ich rief den Chefingenieur herbei und wies ihn an, eine zusätzliche Schicht Heizer einzusetzen und jedes verfügbare Quäntchen Dampf herauszuholen. Wir schalteten sogar die Heizung und die Warmwasserversorgung für die Passagiere ab, um maximale Leistung zu erreichen. Obwohl die <em>Carpathia</em> normalerweise nur 14 Knoten (ca. 26 km/h) läuft, erreichten wir in dieser Nacht rund 17 bis 17,5 Knoten (ca. 31,5 bis 32,4 km/h).</p>
         </div>
-      </details>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Capitolo 1: Giuramento, la richiesta di soccorso del <em>Titanic</em> e l'immediato cambio di rotta</h2>
+          <p><em>(Venerdì 19 aprile 1912 – Seduta pomeridiana all'Hotel Waldorf-Astoria, New York. Il capitano Arthur Henry Rostron presta giuramento come secondo testimone.)</em></p>
+          <p><span class="speaker">Senatore Smith:</span> Capitano Rostron, voglia dichiarare alla commissione il suo nome completo, la sua professione e quale nave comanda.</p>
+          <p><span class="speaker">Capitano Rostron:</span> Arthur Henry Rostron. Sono il comandante del RMS <em>Carpathia</em> della Cunard Line. Eravamo in navigazione da New York verso Gibilterra e il Mediterraneo.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quando e come ricevette la prima notizia della situazione di pericolo del <em>Titanic</em>?</p>
+          <p><span class="speaker">Capitano Rostron:</span> Alle 00:35 di lunedì mattina, 15 aprile, il primo ufficiale e il nostro marconista Harold Cottam irruppero nella mia cabina. Il marconista mi riferì di aver appena ricevuto un urgente segnale di soccorso dal <em>Titanic</em>: «Venite subito. Abbiamo colpito un iceberg. È un CQD, vecchio amico.»</p>
+          <p><span class="speaker">Senatore Smith:</span> Quale fu la sua primissima reazione a quel messaggio?</p>
+          <p><span class="speaker">Capitano Rostron:</span> Ordinai immediatamente di invertire la rotta, mentre mi stavo ancora vestendo. Poi chiesi al marconista: «È assolutamente sicuro che sia il <em>Titanic</em> e che sia una richiesta di soccorso?» Quando confermò, feci verificare la posizione esatta: il <em>Titanic</em> si trovava a circa 58 miglia nautiche (circa 107 km) di distanza.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quali ordini impartì per la navigazione nella notte?</p>
+          <p><span class="speaker">Capitano Rostron:</span> Convocai il capo macchinista e gli ordinai di chiamare un turno supplementare di fuochisti e di ottenere fino all'ultima briciola di vapore possibile. Spegnemmo persino il riscaldamento e l'acqua calda per i passeggeri per ottenere la massima potenza. Sebbene il <em>Carpathia</em> viaggi normalmente a 14 nodi (circa 26 km/h), quella notte raggiungemmo circa 17–17,5 nodi (circa 31,5–32,4 km/h).</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Chapter 1: Swearing-In, the <em>Titanic</em>'s Distress Call, and Immediate Course Change</h2>
+          <p><em>(Friday, April 19, 1912 – Afternoon session at the Waldorf-Astoria Hotel, New York. Captain Arthur Henry Rostron is sworn in as the second witness.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Captain Rostron, please state to the committee your full name, occupation, and the ship you command.</p>
+          <p><span class="speaker">Captain Rostron:</span> Arthur Henry Rostron. I am Captain of the Cunard Line steamer RMS <em>Carpathia</em>. We were bound from New York to Gibraltar and the Mediterranean.</p>
+          <p><span class="speaker">Senator Smith:</span> When and how did you receive the first word of the <em>Titanic</em>'s distress?</p>
+          <p><span class="speaker">Captain Rostron:</span> At 12:35 a.m. on Monday morning, April 15, the First Officer and our wireless operator, Harold Cottam, rushed into my cabin. The operator reported that he had just received an urgent distress call from the <em>Titanic</em>: "Come at once. We have struck a berg. It's a CQD, old man."</p>
+          <p><span class="speaker">Senator Smith:</span> What was your very first action upon hearing this?</p>
+          <p><span class="speaker">Captain Rostron:</span> I immediately gave the order to turn the ship around while I was still dressing. Then I asked the operator, "Are you absolutely certain it is the <em>Titanic</em> and that it is a distress call?" When he confirmed it, I had the exact position checked: the <em>Titanic</em> was about 58 nautical miles (approx. 107 km) away.</p>
+          <p><span class="speaker">Senator Smith:</span> What orders did you give for the run through the night?</p>
+          <p><span class="speaker">Captain Rostron:</span> I sent for the Chief Engineer and instructed him to put on another watch of stokers and make every ounce of steam possible. We even shut off the heating and hot water to the passenger cabins to gain maximum power. Although the <em>Carpathia</em> normally makes 14 knots (approx. 26 km/h), that night we pushed her to about 17 to 17.5 knots (approx. 31.5 to 32.4 km/h).</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Chapitre 1 : Serment, l'appel de détresse du <em>Titanic</em> et le changement de cap immédiat</h2>
+          <p><em>(Vendredi 19 avril 1912 – Séance de l'après-midi à l'hôtel Waldorf-Astoria, New York. Le commandant Arthur Henry Rostron prête serment en tant que deuxième témoin.)</em></p>
+          <p><span class="speaker">Sénateur Smith :</span> Commandant Rostron, veuillez décliner à la commission votre nom complet, votre profession et le navire que vous commandez.</p>
+          <p><span class="speaker">Commandant Rostron :</span> Arthur Henry Rostron. Je suis le commandant du RMS <em>Carpathia</em> de la Cunard Line. Nous faisions route de New York vers Gibraltar et la Méditerranée.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quand et comment avez-vous reçu la première nouvelle de la détresse du <em>Titanic</em> ?</p>
+          <p><span class="speaker">Commandant Rostron :</span> À 0 h 35 le lundi matin 15 avril, le premier officier et notre opérateur T.S.F. Harold Cottam ont fait irruption dans ma cabine. L'opérateur m'a annoncé qu'il venait de recevoir un appel de détresse urgent du <em>Titanic</em> : « Venez immédiatement. Nous avons heurté un iceberg. C'est un CQD, mon vieux. »</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quelle a été votre toute première réaction ?</p>
+          <p><span class="speaker">Commandant Rostron :</span> J'ai immédiatement donné l'ordre de faire demi-tour tout en m'habillant. Puis j'ai demandé à l'opérateur : « Êtes-vous absolument certain qu'il s'agit du <em>Titanic</em> et d'un appel de détresse ? » Lorsqu'il l'a confirmé, j'ai fait vérifier la position exacte : le <em>Titanic</em> se trouvait à environ 58 milles nautiques (env. 107 km).</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quels ordres avez-vous donnés pour la traversée nocturne ?</p>
+          <p><span class="speaker">Commandant Rostron :</span> J'ai fait appeler le chef mécanicien et lui ai ordonné de mobiliser une équipe supplémentaire de chauffeurs pour produire le maximum de vapeur possible. Nous avons même coupé le chauffage et l'eau chaude des passagers pour gagner toute la puissance disponible. Bien que le <em>Carpathia</em> file normalement 14 nœuds (env. 26 km/h), nous avons atteint cette nuit-là environ 17 à 17,5 nœuds (env. 31,5 à 32,4 km/h).</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Capítulo 1: Juramento, la llamada de auxilio del <em>Titanic</em> y el cambio inmediato de rumbo</h2>
+          <p><em>(Viernes 19 de abril de 1912 – Sesión de tarde en el Hotel Waldorf-Astoria, Nueva York. El capitán Arthur Henry Rostron presta juramento como segundo testigo.)</em></p>
+          <p><span class="speaker">Senador Smith:</span> Capitán Rostron, por favor indique al comité su nombre completo, ocupación y el barco que comanda.</p>
+          <p><span class="speaker">Capitán Rostron:</span> Arthur Henry Rostron. Soy capitán del RMS <em>Carpathia</em> de la Cunard Line. Navegábamos desde Nueva York rumbo a Gibraltar y el Mediterráneo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuándo y cómo recibió la primera noticia de la emergencia del <em>Titanic</em>?</p>
+          <p><span class="speaker">Capitán Rostron:</span> A las 00:35 de la madrugada del lunes 15 de abril, el primer oficial y nuestro operador de radio Harold Cottam entraron apresuradamente en mi camarote. El operador me informó de que acababa de recibir una llamada urgente de auxilio del <em>Titanic</em>: «Vengan de inmediato. Hemos chocado contra un iceberg. Es un CQD, viejo amigo.»</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál fue su primera reacción al escuchar eso?</p>
+          <p><span class="speaker">Capitán Rostron:</span> Ordené inmediatamente dar la vuelta al barco mientras aún me vestía. Luego pregunté al operador: «¿Está absolutamente seguro de que es el <em>Titanic</em> y de que es una llamada de auxilio?» Cuando lo confirmó, hice comprobar la posición exacta: el <em>Titanic</em> estaba a unas 58 millas náuticas (aprox. 107 km) de distancia.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué órdenes dio para la travesía durante la noche?</p>
+          <p><span class="speaker">Capitán Rostron:</span> Mandé llamar al jefe de máquinas y le ordené poner un turno adicional de fogoneros para obtener hasta la última gota de vapor posible. Incluso cortamos la calefacción y el agua caliente de los pasajeros para lograr la máxima potencia. Aunque el <em>Carpathia</em> navega normalmente a 14 nudos (aprox. 26 km/h), aquella noche alcanzamos entre 17 y 17,5 nudos (aprox. 31,5 a 32,4 km/h).</p>
+        </div>
+      </section>
+
+      <!-- NÄCHSTES KAPITEL HIER EINFÜGEN -->
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
+
 
       <!-- Zeuge 3: Guglielmo Marconi -->
       <details class="witness-card">
