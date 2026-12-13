@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfred Crawford – Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chapter p {
+      margin-bottom: 14px;
+    }
+
+    .chapter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header>
+      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+      <h1>Alfred Crawford</h1>
+      <div class="subtitle">
+        <span class="lang-content active" data-lang="de">Kabinensteward der Ersten Klasse an Bord der RMS Titanic</span>
+        <span class="lang-content" data-lang="it">Steward di cabina di Prima Classe a bordo del RMS Titanic</span>
+        <span class="lang-content" data-lang="en">First Class Bedroom Steward Aboard the RMS Titanic</span>
+        <span class="lang-content" data-lang="fr">Steward de cabine de Première Classe à bord du RMS Titanic</span>
+        <span class="lang-content" data-lang="es">Camarero de camarote de Primera Clase a bordo del RMS Titanic</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- KAPITEL 1 -->
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Kapitel 1: Die Kollision und das Wecken der Passagiere</h2>
+          <p><em>(Freitag, 19. April 1912 – Spätnachmittagssitzung im Waldorf-Astoria Hotel, New York. Alfred Crawford wird als sechster und letzter Zeuge des ersten Verhandlungstages vereidigt.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Mr. Crawford, welche Aufgabe hatten Sie an Bord der <em>Titanic</em>, und was geschah nach dem Zusammenstoß?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich war Kabinensteward. Als ich den Stoß spürte, begab ich mich sofort zu den Kabinen meiner Passagiere, weckte sie, half ihnen beim Anlegen der Rettungswesten und wies ihnen den Weg hinauf zum Bootsdeck.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Capitolo 1: La collisione e il risveglio dei passeggeri</h2>
+          <p><em>(Venerdì 19 aprile 1912 – Seduta del tardo pomeriggio all'Hotel Waldorf-Astoria, New York. Alfred Crawford presta giuramento come sesto e ultimo testimone del primo giorno.)</em></p>
+          <p><span class="speaker">Senatore Smith:</span> Signor Crawford, quale mansione svolgeva a bordo del <em>Titanic</em> e cosa accadde dopo la collisione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ero steward di cabina. Quando avvertii l'urto, mi recai subito alle cabine dei miei passeggeri, li svegliai, li aiutai a indossare i giubbotti di salvataggio e li guidai verso il ponte lance.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Chapter 1: The Collision and Waking the Passengers</h2>
+          <p><em>(Friday, April 19, 1912 – Late afternoon session at the Waldorf-Astoria Hotel, New York. Alfred Crawford is sworn in as the sixth and final witness of Day 1.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Mr. Crawford, what were your duties aboard the <em>Titanic</em>, and what happened after the collision?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I was a bedroom steward. When I felt the impact, I went immediately to my passengers' staterooms, woke them, helped them put on their life belts, and directed them up to the boat deck.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Chapitre 1 : La collision et le réveil des passagers</h2>
+          <p><em>(Vendredi 19 avril 1912 – Séance de fin d'après-midi à l'hôtel Waldorf-Astoria, New York. Alfred Crawford prête serment en tant que sixième et dernier témoin du premier jour.)</em></p>
+          <p><span class="speaker">Sénateur Smith :</span> Monsieur Crawford, quelles étaient vos fonctions à bord du <em>Titanic</em> et que s'est-il passé après la collision ?</p>
+          <p><span class="speaker">M. Crawford :</span> J'étais steward de cabine. Lorsque j'ai ressenti le choc, je me suis immédiatement rendu aux cabines de mes passagers, je les ai réveillés, aidés à enfiler leurs gilets de sauvetage et dirigés vers le pont des embarcations.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Capítulo 1: La colisión y el despertar de los pasajeros</h2>
+          <p><em>(Viernes 19 de abril de 1912 – Sesión de última hora de la tarde en el Hotel Waldorf-Astoria, Nueva York. Alfred Crawford presta juramento como sexto y último testigo del primer día.)</em></p>
+          <p><span class="speaker">Senador Smith:</span> Señor Crawford, ¿cuáles eran sus funciones a bordo del <em>Titanic</em> y qué ocurrió tras la colisión?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Era camarero de camarote. Al sentir el impacto, acudí de inmediato a los camarotes de mis pasajeros, los desperté, les ayudé a ponerse los chalecos salvavidas y los guié hasta la cubierta de botes.</p>
+        </div>
+      </section>
+
+      <!-- KAPITEL 2 -->
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Kapitel 2: Rettungsboot Nr. 8 und Rettung durch die <em>Carpathia</em></h2>
+          <p><span class="speaker">Senator Smith:</span> In welchem Rettungsboot verließen Sie die <em>Titanic</em>, und wie viele Personen befanden sich darin?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich wurde auf der Backbordseite als Ruderer in Rettungsboot Nr. 8 befohlen. Wir waren schätzungsweise 28 bis 30 Personen – überwiegend Frauen – und das Boot hätte noch deutlich mehr aufnehmen können. Einige Frauen halfen die ganze Nacht über beim Rudern und Steuern, bis uns die <em>Carpathia</em> am Morgen aufnahm.</p>
+          <p><em>(Vorläufige Zusammenfassung der Kernpunkte – vollständiges 1:1-Originalprotokoll folgt. Ende des 1. Verhandlungstages, 19. April 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Capitolo 2: La scialuppa n. 8 e il salvataggio da parte del <em>Carpathia</em></h2>
+          <p><span class="speaker">Senatore Smith:</span> Su quale scialuppa lasciò il <em>Titanic</em> e quante persone vi erano a bordo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ricevetti l'ordine di salire come rematore sulla scialuppa n. 8 sul lato di sinistra. Eravamo circa 28–30 persone, per lo più donne, e la lancia avrebbe potuto accoglierne molte di più. Alcune donne aiutarono a remare e a tenere il timone per tutta la notte, finché il <em>Carpathia</em> non ci raccolse al mattino.</p>
+          <p><em>(Sintesi provvisoria dei punti principali – il verbale originale integrale 1:1 seguirà. Fine del 1° giorno di udienza, 19 aprile 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Chapter 2: Lifeboat No. 8 and Rescue by the <em>Carpathia</em></h2>
+          <p><span class="speaker">Senator Smith:</span> In which lifeboat did you leave the <em>Titanic</em>, and how many people were on board?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I was ordered into Lifeboat No. 8 on the port side to help row. There were roughly 28 to 30 of us—mostly women—and the boat could easily have held many more. Several women helped row and steer throughout the night until the <em>Carpathia</em> picked us up in the morning.</p>
+          <p><em>(Preliminary summary of key points – full verbatim transcript to follow. End of Day 1, April 19, 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Chapitre 2 : Le canot n° 8 et le sauvetage par le <em>Carpathia</em></h2>
+          <p><span class="speaker">Sénateur Smith :</span> Dans quel canot de sauvetage avez-vous quitté le <em>Titanic</em> et combien de personnes s'y trouvaient ?</p>
+          <p><span class="speaker">M. Crawford :</span> J'ai reçu l'ordre d'embarquer comme rameur dans le canot n° 8 à bâbord. Nous étions environ 28 à 30 personnes, principalement des femmes, et le canot aurait pu en contenir bien davantage. Plusieurs femmes ont aidé à ramer et à barrer toute la nuit jusqu'à ce que le <em>Carpathia</em> nous recueille au matin.</p>
+          <p><em>(Résumé provisoire des points clés – la transcription intégrale mot à mot suivra. Fin du 1er jour d'audience, 19 avril 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Capítulo 2: El bote salvavidas n.º 8 y el rescate por el <em>Carpathia</em></h2>
+          <p><span class="speaker">Senador Smith:</span> ¿En qué bote salvavidas abandonó el <em>Titanic</em> y cuántas personas iban a bordo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Recibí la orden de subir como remero al bote salvavidas n.º 8 en el lado de babor. Éramos unas 28 o 30 personas, en su mayoría mujeres, y el bote habría podido albergar a muchas más. Varias mujeres ayudaron a remar y llevar el timón durante toda la noche hasta que el <em>Carpathia</em> nos recogió por la mañana.</p>
+          <p><em>(Resumen provisional de los puntos clave – la transcripción íntegra palabra por palabra seguirá. Fin del 1.er día de audiencia, 19 de abril de 1912.)</em></p>
+        </div>
+      </section>
+
+      <!-- NÄCHSTES KAPITEL HIER EINFÜGEN -->
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
