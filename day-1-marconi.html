@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guglielmo Marconi – Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chapter p {
+      margin-bottom: 14px;
+    }
+
+    .chapter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header>
+      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+      <h1>Guglielmo Marconi</h1>
+      <div class="subtitle">
+        <span class="lang-content active" data-lang="de">Pionier der drahtlosen Telegraphie &amp; Gründer der Marconi Wireless Telegraph Co.</span>
+        <span class="lang-content" data-lang="it">Pioniere della telegrafia senza fili &amp; fondatore della Marconi Wireless Telegraph Co.</span>
+        <span class="lang-content" data-lang="en">Pioneer of Wireless Telegraphy &amp; Founder of the Marconi Wireless Telegraph Co.</span>
+        <span class="lang-content" data-lang="fr">Pionnier de la télégraphie sans fil &amp; fondateur de la Marconi Wireless Telegraph Co.</span>
+        <span class="lang-content" data-lang="es">Pionero de la telegrafía inalámbrica y fundador de la Marconi Wireless Telegraph Co.</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- KAPITEL 1 -->
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Kapitel 1: Vereidigung, Funktechnik an Bord der <em>Titanic</em> und Reichweite</h2>
+          <p><em>(Freitag, 19. April 1912 – Nachmittagssitzung im Waldorf-Astoria Hotel, New York. Guglielmo Marconi wird als dritter Zeuge vereidigt.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Mr. Marconi, bitte nennen Sie dem Ausschuss Ihren vollständigen Namen, Ihren Wohnort und Ihre berufliche Tätigkeit.</p>
+          <p><span class="speaker">Mr. Marconi:</span> Guglielmo Marconi. Ich bin in Italien geboren und lebe in London. Ich beschäftige mich mit drahtloser Telegraphie und bin Vorsitzender der Marconi-Gesellschaften.</p>
+          <p><span class="speaker">Senator Smith:</span> Welche Funkausrüstung befand sich an Bord der <em>Titanic</em>, und wie war ihre Reichweite?</p>
+          <p><span class="speaker">Mr. Marconi:</span> Die <em>Titanic</em> war mit einer unserer leistungsstärksten Schiffsfunkanlagen ausgestattet – einem 5-Kilowatt-Sender. Bei Tageslicht betrug die zuverlässige Reichweite etwa 240 bis 320 km, in der Nacht jedoch oft 640 km und unter günstigen Bedingungen sogar noch mehr.</p>
+          <p><span class="speaker">Senator Smith:</span> Welche Funker waren an Bord der <em>Titanic</em> und der <em>Carpathia</em> im Dienst, und wem unterstanden sie?</p>
+          <p><span class="speaker">Mr. Marconi:</span> Die Funker – wie Jack Phillips und Harold Bride auf der <em>Titanic</em> oder Harold Cottam auf der <em>Carpathia</em> – waren Angestellte der Marconi-Gesellschaft, aber an Bord unterstanden sie hinsichtlich des Betriebs und der Sicherheit dem Kapitän des jeweiligen Schiffes.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie funktionieren die Notrufe CQD und SOS im drahtlosen Verkehr?</p>
+          <p><span class="speaker">Mr. Marconi:</span> CQD war das ältere internationale Notrufsignal der Marconi-Gesellschaft, während SOS durch internationale Vereinbarungen als allgemeines Notrufsignal eingeführt wurde. Beide sind für den Funker gleichermaßen eindeutig und dringend: Sie bedeuten, dass ein Schiff in unmittelbarer Gefahr ist und sofortige Hilfe benötigt.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Capitolo 1: Giuramento, apparati radio a bordo del <em>Titanic</em> e portata</h2>
+          <p><em>(Venerdì 19 aprile 1912 – Seduta pomeridiana all'Hotel Waldorf-Astoria, New York. Guglielmo Marconi presta giuramento come terzo testimone.)</em></p>
+          <p><span class="speaker">Senatore Smith:</span> Signor Marconi, voglia dichiarare alla commissione il suo nome completo, la sua residenza e la sua attività.</p>
+          <p><span class="speaker">Sig. Marconi:</span> Guglielmo Marconi. Sono nato in Italia e risiedo a Londra. Mi occupo di telegrafia senza fili e presiedo le società Marconi.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quale equipaggiamento radio era installato a bordo del <em>Titanic</em> e quale era la sua portata?</p>
+          <p><span class="speaker">Sig. Marconi:</span> Il <em>Titanic</em> era dotato di uno dei nostri impianti navali più potenti: un trasmettitore da 5 kilowatt. Di giorno la portata affidabile era di circa 240–320 km, ma di notte raggiungeva spesso i 640 km e in condizioni favorevoli anche di più.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quali marconisti erano in servizio sul <em>Titanic</em> e sul <em>Carpathia</em> e da chi dipendevano?</p>
+          <p><span class="speaker">Sig. Marconi:</span> I marconisti – come Jack Phillips e Harold Bride sul <em>Titanic</em> o Harold Cottam sul <em>Carpathia</em> – erano dipendenti della società Marconi, ma a bordo dipendevano dal comandante della rispettiva nave per quanto riguarda l'operatività e la sicurezza.</p>
+          <p><span class="speaker">Senatore Smith:</span> Come funzionano i segnali di soccorso CQD e SOS nelle comunicazioni radio?</p>
+          <p><span class="speaker">Sig. Marconi:</span> CQD era il vecchio segnale internazionale di soccorso della società Marconi, mentre SOS fu introdotto da accordi internazionali come segnale generale di emergenza. Entrambi sono per l'operatore ugualmente chiari e urgenti: significano che una nave è in pericolo immediato e richiede assistenza senza indugio.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Chapter 1: Swearing-In, Wireless Equipment on the <em>Titanic</em>, and Range</h2>
+          <p><em>(Friday, April 19, 1912 – Afternoon session at the Waldorf-Astoria Hotel, New York. Guglielmo Marconi is sworn in as the third witness.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Mr. Marconi, will you please state to the committee your full name, place of residence, and occupation?</p>
+          <p><span class="speaker">Mr. Marconi:</span> Guglielmo Marconi. I was born in Italy and reside in London. I am engaged in wireless telegraphy and am chairman of the Marconi companies.</p>
+          <p><span class="speaker">Senator Smith:</span> What wireless apparatus was installed on board the <em>Titanic</em>, and what was its range?</p>
+          <p><span class="speaker">Mr. Marconi:</span> The <em>Titanic</em> was fitted with one of our most powerful ship installations—a 5-kilowatt transmitter. In daylight its reliable range was about 240 to 320 km (150 to 200 miles), while at night it was often 640 km (400 miles) and under favorable conditions even more.</p>
+          <p><span class="speaker">Senator Smith:</span> Which wireless operators were serving on the <em>Titanic</em> and the <em>Carpathia</em>, and under whose authority were they?</p>
+          <p><span class="speaker">Mr. Marconi:</span> The operators—such as Jack Phillips and Harold Bride on the <em>Titanic</em>, or Harold Cottam on the <em>Carpathia</em>—were employed by the Marconi company, but on board they were subject to the captain of the ship regarding operation and safety.</p>
+          <p><span class="speaker">Senator Smith:</span> How do the distress calls CQD and SOS operate in wireless telegraphy?</p>
+          <p><span class="speaker">Mr. Marconi:</span> CQD was the earlier international distress call used by the Marconi company, while SOS was adopted by international agreement as a general distress signal. Both are equally clear and urgent to an operator: they mean a vessel is in grave danger and needs immediate assistance.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Chapitre 1 : Serment, équipement radio à bord du <em>Titanic</em> et portée</h2>
+          <p><em>(Vendredi 19 avril 1912 – Séance de l'après-midi à l'hôtel Waldorf-Astoria, New York. Guglielmo Marconi prête serment en tant que troisième témoin.)</em></p>
+          <p><span class="speaker">Sénateur Smith :</span> Monsieur Marconi, veuillez décliner à la commission votre nom complet, votre lieu de résidence et votre profession.</p>
+          <p><span class="speaker">M. Marconi :</span> Guglielmo Marconi. Je suis né en Italie et je réside à Londres. Je m'occupe de télégraphie sans fil et je préside les sociétés Marconi.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel équipement radio était installé à bord du <em>Titanic</em> et quelle était sa portée ?</p>
+          <p><span class="speaker">M. Marconi :</span> Le <em>Titanic</em> était équipé de l'une de nos installations maritimes les plus puissantes : un émetteur de 5 kilowatts. De jour, sa portée fiable était d'environ 240 à 320 km, mais de nuit elle atteignait souvent 640 km et davantage dans des conditions favorables.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quels opérateurs radio servaient à bord du <em>Titanic</em> et du <em>Carpathia</em>, et sous l'autorité de qui étaient-ils placés ?</p>
+          <p><span class="speaker">M. Marconi :</span> Les opérateurs – comme Jack Phillips et Harold Bride sur le <em>Titanic</em>, ou Harold Cottam sur le <em>Carpathia</em> – étaient employés par la société Marconi, mais à bord ils relevaient du commandant du navire pour l'exploitation et la sécurité.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Comment fonctionnent les signaux de détresse CQD et SOS en télégraphie sans fil ?</p>
+          <p><span class="speaker">M. Marconi :</span> CQD était l'ancien signal international de détresse de la société Marconi, tandis que SOS a été adopté par accord international comme signal général de détresse. Les deux sont tout aussi clairs et urgents pour un opérateur : ils signifient qu'un navire est en grave danger et a besoin d'une aide immédiate.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Capítulo 1: Juramento, equipo de radio a bordo del <em>Titanic</em> y alcance</h2>
+          <p><em>(Viernes 19 de abril de 1912 – Sesión de tarde en el Hotel Waldorf-Astoria, Nueva York. Guglielmo Marconi presta juramento como tercer testigo.)</em></p>
+          <p><span class="speaker">Senador Smith:</span> Señor Marconi, por favor indique al comité su nombre completo, lugar de residencia y ocupación.</p>
+          <p><span class="speaker">Sr. Marconi:</span> Guglielmo Marconi. Nací en Italia y resido en Londres. Me dedico a la telegrafía inalámbrica y presido las compañías Marconi.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué equipo de radio llevaba a bordo el <em>Titanic</em> y cuál era su alcance?</p>
+          <p><span class="speaker">Sr. Marconi:</span> El <em>Titanic</em> contaba con una de nuestras instalaciones marítimas más potentes: un transmisor de 5 kilovatios. De día su alcance fiable era de unos 240 a 320 km, mientras que de noche alcanzaba a menudo 640 km y aún más en condiciones favorables.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué operadores de radio servían a bordo del <em>Titanic</em> y del <em>Carpathia</em>, y bajo cuya autoridad estaban?</p>
+          <p><span class="speaker">Sr. Marconi:</span> Los operadores —como Jack Phillips y Harold Bride en el <em>Titanic</em>, o Harold Cottam en el <em>Carpathia</em>— eran empleados de la compañía Marconi, pero a bordo estaban sujetos al capitán del barco en lo referente a la operación y la seguridad.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cómo funcionan las llamadas de auxilio CQD y SOS en la telegrafía inalámbrica?</p>
+          <p><span class="speaker">Sr. Marconi:</span> CQD era la anterior llamada internacional de socorro de la compañía Marconi, mientras que SOS se adoptó mediante acuerdos internacionales como señal general de auxilio. Ambas resultan igualmente claras y urgentes para un operador: significan que un buque corre grave peligro y necesita ayuda inmediata.</p>
+        </div>
+      </section>
+
+      <!-- KAPITEL 2 -->
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Kapitel 2: Funkstille auf der <em>Carpathia</em>, Presseberichte und 24-Stunden-Wache</h2>
+          <p><span class="speaker">Senator Smith:</span> Mr. Marconi, warum gingen während der Rückfahrt der <em>Carpathia</em> nach New York so wenige Nachrichten bei den Küstenstationen ein? Wurden die Funker angewiesen, Nachrichten zurückzuhalten?</p>
+          <p><span class="speaker">Mr. Marconi:</span> Nein, Sir. Ich habe den Funkern niemals Anweisung gegeben, offizielle Nachrichten oder Passagierlisten zurückzuhalten. Auf der <em>Carpathia</em> gab es nur einen einzigen Funker, Harold Cottam, der nach der Rettungsaktion völlig erschöpft war – unterstützt vom verletzten zweiten Funker der <em>Titanic</em>, Harold Bride. Zudem war die Funkanlage der <em>Carpathia</em> deutlich schwächer als die der <em>Titanic</em>.</p>
+          <p><span class="speaker">Senator Smith:</span> Was halten Sie von der Forderung, dass Passagierschiffe künftig rund um die Uhr einen besetzten Funkraum haben müssen?</p>
+          <p><span class="speaker">Mr. Marconi:</span> Ich befürworte das nachdrücklich. Wenn ein Schiff wie die <em>Californian</em> in unmittelbarer Nähe lag, ihr einziger Funker aber bereits schlief, zeigt dies deutlich, dass auf größeren Schiffen mindestens zwei Funker für eine lückenlose 24-Stunden-Wache erforderlich sind.</p>
+          <p><span class="speaker">Senator Smith:</span> Vielen Dank, Mr. Marconi, für Ihre klaren und hilfreichen Ausführungen.</p>
+          <p><em>(Ende der Vernehmung von Guglielmo Marconi am 1. Verhandlungstag, 19. April 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Capitolo 2: Il silenzio radio sul <em>Carpathia</em>, la stampa e il servizio continuo</h2>
+          <p><span class="speaker">Senatore Smith:</span> Signor Marconi, perché durante il rientro del <em>Carpathia</em> verso New York sono giunti così pochi messaggi alle stazioni costiere? I marconisti avevano ordine di trattenere le notizie?</p>
+          <p><span class="speaker">Sig. Marconi:</span> No, signore. Non ho mai dato ordine ai marconisti di trattenere messaggi ufficiali o liste dei passeggeri. Sul <em>Carpathia</em> c'era un solo operatore, Harold Cottam, che dopo il salvataggio era completamente esausto, aiutato dal secondo marconista ferito del <em>Titanic</em>, Harold Bride. Inoltre l'impianto del <em>Carpathia</em> era molto meno potente di quello del <em>Titanic</em>.</p>
+          <p><span class="speaker">Senatore Smith:</span> Cosa pensa della proposta che le navi passeggeri abbiano in futuro una sala radio presidiata 24 ore su 24?</p>
+          <p><span class="speaker">Sig. Marconi:</span> La sostengo fermamente. Il fatto che una nave come il <em>Californian</em> si trovasse nelle immediate vicinanze, ma il suo unico marconista stesse già dormendo, dimostra chiaramente che sulle navi più grandi occorrono almeno due operatori per garantire una guardia continua di 24 ore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Grazie, signor Marconi, per le sue spiegazioni chiare e utili.</p>
+          <p><em>(Fine della deposizione di Guglielmo Marconi nel 1° giorno di udienza, 19 aprile 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Chapter 2: Wireless Silence Aboard the <em>Carpathia</em>, Press Reports, and 24-Hour Watch</h2>
+          <p><span class="speaker">Senator Smith:</span> Mr. Marconi, why did so few messages reach shore stations during the <em>Carpathia</em>'s return voyage to New York? Were the operators instructed to withhold news?</p>
+          <p><span class="speaker">Mr. Marconi:</span> No, sir. I never instructed any operator to withhold official dispatches or passenger lists. The <em>Carpathia</em> carried only a single operator, Harold Cottam, who was completely exhausted after the rescue—assisted by the injured junior operator of the <em>Titanic</em>, Harold Bride. Furthermore, the <em>Carpathia</em>'s wireless set was far less powerful than the <em>Titanic</em>'s.</p>
+          <p><span class="speaker">Senator Smith:</span> What is your view on requiring passenger vessels to maintain a continuous 24-hour wireless watch in the future?</p>
+          <p><span class="speaker">Mr. Marconi:</span> I strongly favor it. If a vessel such as the <em>Californian</em> was close by while her sole operator had gone to sleep, that clearly proves larger vessels must carry at least two operators to keep an unbroken 24-hour watch.</p>
+          <p><span class="speaker">Senator Smith:</span> Thank you, Mr. Marconi, for your clear and helpful testimony.</p>
+          <p><em>(End of Guglielmo Marconi's testimony on Day 1, April 19, 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Chapitre 2 : Silence radio à bord du <em>Carpathia</em>, presse et veille permanente</h2>
+          <p><span class="speaker">Sénateur Smith :</span> Monsieur Marconi, pourquoi si peu de messages ont-ils atteint les stations côtières durant le retour du <em>Carpathia</em> vers New York ? Les opérateurs avaient-ils ordre de retenir les nouvelles ?</p>
+          <p><span class="speaker">M. Marconi :</span> Non, monsieur. Je n'ai jamais ordonné aux opérateurs de retenir les dépêches officielles ou les listes de passagers. Le <em>Carpathia</em> ne disposait que d'un seul opérateur, Harold Cottam, totalement épuisé après le sauvetage – aidé par le second opérateur blessé du <em>Titanic</em>, Harold Bride. De plus, l'appareil du <em>Carpathia</em> était nettement moins puissant que celui du <em>Titanic</em>.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Que pensez-vous de l'obligation d'assurer désormais une veille radio permanente 24 heures sur 24 sur les paquebots ?</p>
+          <p><span class="speaker">M. Marconi :</span> J'y suis tout à fait favorable. Qu'un navire comme le <em>Californian</em> se soit trouvé tout près alors que son unique opérateur dormait déjà montre clairement que les grands navires doivent embarquer au moins deux opérateurs pour assurer une veille ininterrompue.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Merci, monsieur Marconi, pour votre témoignage clair et précieux.</p>
+          <p><em>(Fin de la déposition de Guglielmo Marconi lors du 1er jour d'audience, 19 avril 1912.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Capítulo 2: Silencio radial en el <em>Carpathia</em>, prensa y guardia de 24 horas</h2>
+          <p><span class="speaker">Senador Smith:</span> Señor Marconi, ¿por qué llegaron tan pocos mensajes a las estaciones costeras durante el regreso del <em>Carpathia</em> a Nueva York? ¿Tenían los operadores órdenes de retener noticias?</p>
+          <p><span class="speaker">Sr. Marconi:</span> No, señor. Nunca di orden a ningún operador de retener despachos oficiales ni listas de pasajeros. El <em>Carpathia</em> llevaba un solo operador, Harold Cottam, que quedó completamente agotado tras el rescate, ayudado por el segundo operador herido del <em>Titanic</em>, Harold Bride. Además, el equipo del <em>Carpathia</em> era mucho menos potente que el del <em>Titanic</em>.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué opina de exigir en el futuro que los barcos de pasajeros mantengan una guardia de radio continua las 24 horas?</p>
+          <p><span class="speaker">Sr. Marconi:</span> Lo apoyo firmemente. El hecho de que un barco como el <em>Californian</em> estuviera muy cerca mientras su único operador ya dormía demuestra claramente que los buques grandes deben llevar al menos dos operadores para mantener una vigilancia ininterrumpida de 24 horas.</p>
+          <p><span class="speaker">Senador Smith:</span> Gracias, señor Marconi, por su testimonio claro y útil.</p>
+          <p><em>(Fin del testimonio de Guglielmo Marconi en el 1.er día de audiencia, 19 de abril de 1912.)</em></p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
