@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tag 1 (19. April 1912) – Titanic Inquiry Archive</title>
+  <title>Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
   <style>
     :root {
       --bg-deep: #09111e;
@@ -26,7 +26,7 @@
       background-color: var(--bg-deep);
       color: var(--text-main);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
+      line-height: 1.7;
       padding: 20px 16px 60px;
     }
 
@@ -35,335 +35,147 @@
       margin: 0 auto;
     }
 
-    /* Sprachwechsler */
-    .lang-bar {
+    .top-bar {
       display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 24px;
+      justify-content: space-between;
+      align-items: center;
       flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      padding: 6px 14px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg-card);
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .back-link:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
     }
 
     .lang-btn {
-      background: transparent;
+      background: var(--bg-card);
       color: var(--text-muted);
       border: 1px solid var(--border);
-      padding: 6px 12px;
       border-radius: 6px;
+      padding: 6px 11px;
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: all 0.2s;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--gold);
+      color: var(--text-main);
     }
 
     .lang-btn.active {
       background: var(--gold);
-      color: #09111e;
+      color: var(--bg-deep);
       border-color: var(--gold);
     }
 
-    /* Navigation zurück */
-    .back-link {
-      display: inline-block;
-      color: var(--gold);
-      text-decoration: none;
-      font-size: 0.9rem;
-      margin-bottom: 20px;
-    }
-
-    .back-link:hover {
-      text-decoration: underline;
-    }
-
-    /* Kopfbereich */
     header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 26px 24px;
+      margin-bottom: 28px;
       text-align: center;
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 32px;
     }
 
-    .eyebrow {
+    .day-label {
       color: var(--gold);
-      font-size: 0.8rem;
-      letter-spacing: 2px;
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       margin-bottom: 8px;
     }
 
     h1 {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 2rem;
-      font-weight: 400;
+      font-size: 1.9rem;
+      font-weight: 500;
+      color: var(--text-main);
       margin-bottom: 10px;
     }
 
     .subtitle {
       color: var(--text-muted);
-      font-size: 0.95rem;
+      font-size: 0.98rem;
+      max-width: 640px;
+      margin: 0 auto;
     }
 
-    /* Zeugen-Karten */
     .witness-list {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
-    details.witness-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      transition: border-color 0.2s ease;
-    }
-
-    details.witness-card[open] {
-      border-color: var(--gold-dim);
-    }
-
-    summary {
-      list-style: none;
-      padding: 18px 20px;
-      cursor: pointer;
+    .witness-card {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      text-decoration: none;
+      color: inherit;
+      transition: background-color 0.2s, border-color 0.2s, transform 0.15s;
     }
 
-    summary::-webkit-details-marker {
-      display: none;
+    .witness-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--gold);
+      transform: translateY(-1px);
     }
 
     .witness-name {
+      display: block;
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1.2rem;
       color: var(--text-main);
+      margin-bottom: 4px;
     }
 
     .witness-role {
       display: block;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 0.85rem;
-      color: var(--gold);
-      margin-top: 2px;
+      color: var(--text-muted);
+      font-size: 0.92rem;
     }
 
-    .toggle-icon {
+    .arrow-icon {
       color: var(--gold);
-      font-size: 1.2rem;
+      font-size: 1.3rem;
       font-weight: bold;
-      transition: transform 0.2s ease;
-    }
-
-    details[open] .toggle-icon {
-      transform: rotate(45deg);
-    }
-
-    .transcript-body {
-      padding: 0 20px 22px;
-      border-top: 1px solid var(--border);
-      padding-top: 18px;
-      color: var(--text-main);
-      font-size: 0.96rem;
-    }
-
-    .transcript-body p {
-      margin-bottom: 14px;
-    }
-
-    .speaker {
-      color: var(--gold);
-      font-weight: 600;
-    }
-
-    .lang-content {
-      display: none;
-    }
-
-    .lang-content.active {
-      display: block;
+      flex-shrink: 0;
     }
 
     footer {
-      text-align: center;
-      margin-top: 48px;
+      margin-top: 42px;
       padding-top: 20px;
       border-top: 1px solid var(--border);
+      text-align: center;
       color: var(--text-muted);
-      font-size: 0.82rem;
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-
-    <!-- Sprachauswahl -->
-    <div class="lang-bar">
-      <button class="lang-btn active" onclick="setLang('de')">DE</button>
-      <button class="lang-btn" onclick="setLang('it')">IT</button>
-      <button class="lang-btn" onclick="setLang('en')">EN</button>
-      <button class="lang-btn" onclick="setLang('fr')">FR</button>
-      <button class="lang-btn" onclick="setLang('es')">ES</button>
-    </div>
-
-    <!-- Zurück zur Übersicht -->
-    <a href="index.html" class="back-link" id="back-link">← Zurück zur Übersicht</a>
-
-    <!-- Kopfbereich -->
-    <header>
-      <div class="eyebrow" id="eyebrow">US-Senatsuntersuchung · Waldorf-Astoria, New York</div>
-      <h1 id="page-title">Tag 1 – Freitag, 19. April 1912</h1>
-      <p class="subtitle" id="page-subtitle">
-        Erster Verhandlungstag vor dem Unterausschuss des US-Senats unter Vorsitz von Senator William Alden Smith.
-      </p>
-    </header>
-
-    <!-- Zeugenliste -->
-    <div class="witness-list">
-
-      <!-- Zeuge 1: J. Bruce Ismay -->
-      <details class="witness-card" open>
-        <summary>
-          <div>
-            <span class="witness-name">1. J. Bruce Ismay</span>
-            <span class="witness-role" data-role="ismay">Geschäftsführender Direktor, White Star Line</span>
-          </div>
-          <span class="toggle-icon">+</span>
-        </summary><!DOCTYPE html>
-<html lang="de">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>J. Bruce Ismay – Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
-  <style>
-    :root {
-      --bg-deep: #09111e;
-      --bg-card: #101c2e;
-      --bg-card-hover: #15243b;
-      --gold: #d4b06a;
-      --gold-dim: rgba(212, 176, 106, 0.25);
-      --text-main: #e6ecf5;
-      --text-muted: #93a4bd;
-      --border: #1e2f47;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--bg-deep);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.7;
-      padding: 20px 16px 60px;
-    }
-
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .back-link {
-      color: var(--gold);
-      text-decoration: none;
-      font-size: 0.95rem;
-      border: 1px solid var(--gold-dim);
-      padding: 6px 14px;
-      border-radius: 6px;
-      background: var(--bg-card);
-    }
-
-    .lang-switcher {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    .lang-btn {
-      background: var(--bg-card);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-      padding: 6px 11px;
-      border-radius: 6px;
-      cursor: pointer;
       font-size: 0.85rem;
-      font-weight: 600;
-    }
-
-    .lang-btn.active {
-      background: var(--gold);
-      color: var(--bg-deep);
-      border-color: var(--gold);
-    }
-
-    header {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--gold);
-      border-radius: 10px;
-      padding: 22px 20px;
-      margin-bottom: 26px;
-    }
-
-    .day-label {
-      color: var(--gold);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 6px;
-    }
-
-    h1 {
-      font-size: 1.7rem;
-      margin-bottom: 6px;
-    }
-
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    .chapter {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 22px 20px;
-      margin-bottom: 20px;
-    }
-
-    .chapter h2 {
-      color: var(--gold);
-      font-size: 1.15rem;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .chapter p {
-      margin-bottom: 14px;
-    }
-
-    .chapter p:last-child {
-      margin-bottom: 0;
-    }
-
-    .speaker {
-      color: var(--gold);
-      font-weight: 700;
     }
 
     .lang-content {
@@ -371,14 +183,14 @@
     }
 
     .lang-content.active {
-      display: block;
+      display: inline;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="top-bar">
-      <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
+      <a href="index.html" class="back-link">← Home / Archiv</a>
       <div class="lang-switcher">
         <button class="lang-btn active" onclick="setLang('de')">DE</button>
         <button class="lang-btn" onclick="setLang('it')">IT</button>
@@ -389,320 +201,118 @@
     </div>
 
     <header>
-      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
-      <h1>J. Bruce Ismay</h1>
+      <div class="day-label">US Senate Inquiry · Waldorf-Astoria, New York</div>
+      <h1>
+        <span class="lang-content active" data-lang="de">Tag 1 – Freitag, 19. April 1912</span>
+        <span class="lang-content" data-lang="it">Giorno 1 – Venerdì 19 aprile 1912</span>
+        <span class="lang-content" data-lang="en">Day 1 – Friday, April 19, 1912</span>
+        <span class="lang-content" data-lang="fr">Jour 1 – Vendredi 19 avril 1912</span>
+        <span class="lang-content" data-lang="es">Día 1 – Viernes, 19 de abril de 1912</span>
+      </h1>
       <div class="subtitle">
-        <span class="lang-content active" data-lang="de">Geschäftsführender Direktor der White Star Line & Präsident der International Mercantile Marine Co.</span>
-        <span class="lang-content" data-lang="it">Direttore generale della White Star Line & Presidente della International Mercantile Marine Co.</span>
-        <span class="lang-content" data-lang="en">Managing Director of the White Star Line & President of the International Mercantile Marine Co.</span>
-        <span class="lang-content" data-lang="fr">Directeur général de la White Star Line & Président de l'International Mercantile Marine Co.</span>
-        <span class="lang-content" data-lang="es">Director general de la White Star Line y Presidente de la International Mercantile Marine Co.</span>
+        <span class="lang-content active" data-lang="de">Erster Verhandlungstag vor dem Unterausschuss des US-Senats unter Vorsitz von Senator William Alden Smith.</span>
+        <span class="lang-content" data-lang="it">Primo giorno di udienza davanti alla sottocommissione del Senato degli Stati Uniti presieduta dal senatore William Alden Smith.</span>
+        <span class="lang-content" data-lang="en">First day of hearings before the US Senate Subcommittee chaired by Senator William Alden Smith.</span>
+        <span class="lang-content" data-lang="fr">Premier jour d'audience devant la sous-commission du Sénat américain présidée par le sénateur William Alden Smith.</span>
+        <span class="lang-content" data-lang="es">Primer día de audiencias ante el subcomité del Senado de los Estados Unidos presidido por el senador William Alden Smith.</span>
       </div>
     </header>
 
-    <main>
-      <!-- KAPITEL 1 -->
-      <section class="chapter">
-        <div class="lang-content active" data-lang="de">
-          <h2>Kapitel 1: Vereidigung, Position und Beginn der Jungfernfahrt</h2>
-          <p><em>(Freitag, 19. April 1912, 10:30 Uhr – Ostsaal des Waldorf-Astoria Hotels, New York. Senator William Alden Smith eröffnet die Sitzung und vereidigt den ersten Zeugen, Joseph Bruce Ismay.)</em></p>
-          <p><span class="speaker">Senator Smith:</span> Mr. Ismay, bitte nennen Sie dem Ausschuss Ihren vollständigen Namen, Ihren Wohnort und Ihre berufliche Stellung.</p>
-          <p><span class="speaker">Mr. Ismay:</span> Joseph Bruce Ismay. Mein Wohnsitz ist Liverpool, England. Ich bin geschäftsführender Direktor der White Star Line und Präsident der International Mercantile Marine Company.</p>
-          <p><span class="speaker">Senator Smith:</span> Wann und wo wurde die <em>Titanic</em> gebaut, und wer war die Bauwerft?</p>
-          <p><span class="speaker">Mr. Ismay:</span> Sie wurde von Harland &amp; Wolff in Belfast, Irland, gebaut. Wir vergeben den Bau unserer Schiffe an diese Werft ohne feste Preisobergrenze auf Basis der tatsächlichen Baukosten zuzüglich einer Provision, damit niemals an Material oder Qualität gespart wird.</p>
-          <p><span class="speaker">Senator Smith:</span> In welcher Eigenschaft befanden Sie sich an Bord der <em>Titanic</em>? Hatten Sie irgendeine offizielle Funktion oder Befehlsgewalt?</p>
-          <p><span class="speaker">Mr. Ismay:</span> Nein, Sir. Ich reiste ausschließlich als freiwilliger Passagier auf der Jungfernfahrt, um das Verhalten des Schiffes im Betrieb zu beobachten – genau wie ich es zuvor auf der <em>Olympic</em> getan hatte. Die alleinige Verantwortung und das Kommando lagen bei Kapitän Edward J. Smith.</p>
-          <p><span class="speaker">Senator Smith:</span> Wann verließ die <em>Titanic</em> Southampton, und welche Häfen lief sie an?</p>
-          <p><span class="speaker">Mr. Ismay:</span> Wir verließen Southampton am Mittwoch, den 10. April 1912, gegen Mittag, liefen am selben Abend Cherbourg in Frankreich an und am Donnerstag, den 11. April, Queenstown in Irland, bevor wir den Atlantik Richtung New York überquerten.</p>
+    <main class="witness-list">
+      <!-- 1. J. Bruce Ismay -->
+      <a href="day-1-ismay.html" class="witness-card">
+        <div>
+          <span class="witness-name">1. J. Bruce Ismay</span>
+          <span class="witness-role">
+            <span class="lang-content active" data-lang="de">Geschäftsführender Direktor, White Star Line</span>
+            <span class="lang-content" data-lang="it">Direttore generale, White Star Line</span>
+            <span class="lang-content" data-lang="en">Managing Director, White Star Line</span>
+            <span class="lang-content" data-lang="fr">Directeur général, White Star Line</span>
+            <span class="lang-content" data-lang="es">Director general, White Star Line</span>
+          </span>
         </div>
+        <span class="arrow-icon">→</span>
+      </a>
 
-        <div class="lang-content" data-lang="it">
-          <h2>Capitolo 1: Giuramento, incarico e inizio del viaggio inaugurale</h2>
-          <p><em>(Venerdì 19 aprile 1912, ore 10:30 – Sala Est dell'Hotel Waldorf-Astoria, New York. Il senatore William Alden Smith apre la seduta e fa prestare giuramento al primo testimone, Joseph Bruce Ismay.)</em></p>
-          <p><span class="speaker">Senatore Smith:</span> Signor Ismay, voglia dichiarare alla commissione il suo nome completo, la sua residenza e la sua occupazione.</p>
-          <p><span class="speaker">Sig. Ismay:</span> Joseph Bruce Ismay. Risiedo a Liverpool, in Inghilterra. Sono direttore generale della White Star Line e presidente della International Mercantile Marine Company.</p>
-          <p><span class="speaker">Senatore Smith:</span> Quando e dove è stato costruito il <em>Titanic</em>, e da quale cantiere navale?</p>
-          <p><span class="speaker">Sig. Ismay:</span> È stato costruito da Harland &amp; Wolff a Belfast, in Irlanda. Affidiamo la costruzione delle nostre navi a quel cantiere senza limiti di spesa, sulla base dei costi effettivi più una commissione, affinché non si risparmi mai sui materiali o sulla qualità.</p>
-          <p><span class="speaker">Senatore Smith:</span> In quale veste si trovava a bordo del <em>Titanic</em>? Aveva qualche incarico ufficiale o autorità di comando?</p>
-          <p><span class="speaker">Sig. Ismay:</span> No, signore. Viaggiavo esclusivamente come passeggero volontario durante il viaggio inaugurale per osservare il comportamento della nave in servizio, proprio come avevo fatto in precedenza sull'<em>Olympic</em>. L'unica responsabilità e il comando spettavano al capitano Edward J. Smith.</p>
-          <p><span class="speaker">Senatore Smith:</span> Quando è partito il <em>Titanic</em> da Southampton e quali porti ha toccato?</p>
-          <p><span class="speaker">Sig. Ismay:</span> Siamo partiti da Southampton mercoledì 10 aprile 1912 verso mezzogiorno, abbiamo fatto scalo a Cherbourg, in Francia, la sera stessa, e a Queenstown, in Irlanda, giovedì 11 aprile, prima di attraversare l'Atlantico diretti a New York.</p>
-        <div class="transcript-body">
-          <div class="lang-content active" data-lang="de">
-            <p>Vereidigung, Geschwindigkeit, Eiswarnung der <em>Baltic</em>, Kollision, Faltboot C und Rückfahrt auf der <em>Carpathia</em> (5 Kapitel).</p>
-            <p><a href="day-1-ismay.html" style="display:inline-block;margin-top:8px;padding:10px 18px;background:#d4b06a;color:#09111e;text-decoration:none;border-radius:6px;font-weight:700;">Vollständiges Protokoll lesen →</a></p>
-          </div>
-          <div class="lang-content" data-lang="it">
-            <p>Giuramento, velocità, avviso di ghiaccio del <em>Baltic</em>, collisione, pieghevole C e rientro sul <em>Carpathia</em> (5 capitoli).</p>
-            <p><a href="day-1-ismay.html" style="display:inline-block;margin-top:8px;padding:10px 18px;background:#d4b06a;color:#09111e;text-decoration:none;border-radius:6px;font-weight:700;">Leggi il verbale completo →</a></p>
-          </div>
-          <div class="lang-content" data-lang="en">
-            <p>Swearing-in, speed, the <em>Baltic</em> ice warning, collision, Collapsible C, and return aboard the <em>Carpathia</em> (5 chapters).</p>
-            <p><a href="day-1-ismay.html" style="display:inline-block;margin-top:8px;padding:10px 18px;background:#d4b06a;color:#09111e;text-decoration:none;border-radius:6px;font-weight:700;">Read full transcript →</a></p>
-          </div>
-          <div class="lang-content" data-lang="fr">
-            <p>Serment, vitesse, avertissement de glace du <em>Baltic</em>, collision, radeau pliable C et retour à bord du <em>Carpathia</em> (5 chapitres).</p>
-            <p><a href="day-1-ismay.html" style="display:inline-block;margin-top:8px;padding:10px 18px;background:#d4b06a;color:#09111e;text-decoration:none;border-radius:6px;font-weight:700;">Lire la transcription complète →</a></p>
-          </div>
-          <div class="lang-content" data-lang="es">
-            <p>Juramento, velocidad, aviso de hielo del <em>Baltic</em>, colisión, plegable C y regreso a bordo del <em>Carpathia</em> (5 capítulos).</p>
-            <p><a href="day-1-ismay.html" style="display:inline-block;margin-top:8px;padding:10px 18px;background:#d4b06a;color:#09111e;text-decoration:none;border-radius:6px;font-weight:700;">Leer transcripción completa →</a></p>
-          </div>
+      <!-- 2. Captain Arthur Henry Rostron -->
+      <a href="day-1-rostron.html" class="witness-card">
+        <div>
+          <span class="witness-name">2. Captain Arthur Henry Rostron</span>
+          <span class="witness-role">
+            <span class="lang-content active" data-lang="de">Kapitän der RMS Carpathia (Cunard Line)</span>
+            <span class="lang-content" data-lang="it">Comandante del RMS Carpathia (Cunard Line)</span>
+            <span class="lang-content" data-lang="en">Captain of the RMS Carpathia (Cunard Line)</span>
+            <span class="lang-content" data-lang="fr">Commandant du RMS Carpathia (Cunard Line)</span>
+            <span class="lang-content" data-lang="es">Capitán del RMS Carpathia (Cunard Line)</span>
+          </span>
         </div>
+        <span class="arrow-icon">→</span>
+      </a>
 
-
-
-      </details>
-
-      <!-- Zeuge 2: Arthur H. Rostron -->
-      <details class="witness-card">
-        <summary>
-          <div>
-            <span class="witness-name">2. Arthur H. Rostron</span>
-            <span class="witness-role" data-role="rostron">Kapitän der RMS Carpathia</span>
-          </div>
-          <span class="toggle-icon">+</span>
-        </summary>
-        <!DOCTYPE html>
-<html lang="de">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kapitän Arthur H. Rostron – Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
-  <style>
-    :root {
-      --bg-deep: #09111e;
-      --bg-card: #101c2e;
-      --bg-card-hover: #15243b;
-      --gold: #d4b06a;
-      --gold-dim: rgba(212, 176, 106, 0.25);
-      --text-main: #e6ecf5;
-      --text-muted: #93a4bd;
-      --border: #1e2f47;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--bg-deep);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.7;
-      padding: 20px 16px 60px;
-    }
-
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .back-link {
-      color: var(--gold);
-      text-decoration: none;
-      font-size: 0.95rem;
-      border: 1px solid var(--gold-dim);
-      padding: 6px 14px;
-      border-radius: 6px;
-      background: var(--bg-card);
-    }
-
-    .lang-switcher {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    .lang-btn {
-      background: var(--bg-card);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-      padding: 6px 11px;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-
-    .lang-btn.active {
-      background: var(--gold);
-      color: var(--bg-deep);
-      border-color: var(--gold);
-    }
-
-    header {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--gold);
-      border-radius: 10px;
-      padding: 22px 20px;
-      margin-bottom: 26px;
-    }
-
-    .day-label {
-      color: var(--gold);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 6px;
-    }
-
-    h1 {
-      font-size: 1.7rem;
-      margin-bottom: 6px;
-    }
-
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    .chapter {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 22px 20px;
-      margin-bottom: 20px;
-    }
-
-    .chapter h2 {
-      color: var(--gold);
-      font-size: 1.15rem;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .chapter p {
-      margin-bottom: 14px;
-    }
-
-    .chapter p:last-child {
-      margin-bottom: 0;
-    }
-
-    .speaker {
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    .lang-content {
-      display: none;
-    }
-
-    .lang-content.active {
-      display: block;
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <div class="top-bar">
-      <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
-      <div class="lang-switcher">
-        <button class="lang-btn active" onclick="setLang('de')">DE</button>
-        <button class="lang-btn" onclick="setLang('it')">IT</button>
-        <button class="lang-btn" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" onclick="setLang('fr')">FR</button>
-        <button class="lang-btn" onclick="setLang('es')">ES</button>
-      </div>
-    </div>
-
-    <header>
-      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
-      <h1>Kapitän Arthur H. Rostron</h1>
-      <div class="subtitle">
-        <span class="lang-content active" data-lang="de">Kapitän der RMS <em>Carpathia</em> (Cunard Line)</span>
-        <span class="lang-content" data-lang="it">Comandante del RMS <em>Carpathia</em> (Cunard Line)</span>
-        <span class="lang-content" data-lang="en">Captain of the RMS <em>Carpathia</em> (Cunard Line)</span>
-        <span class="lang-content" data-lang="fr">Commandant du RMS <em>Carpathia</em> (Cunard Line)</span>
-        <span class="lang-content" data-lang="es">Capitán del RMS <em>Carpathia</em> (Cunard Line)</span>
-      </div>
-    </header>
-
-    <main>
-      <!-- KAPITEL 1 -->
-      <section class="chapter">
-        <div class="lang-content active" data-lang="de">
-          <h2>Kapitel 1: Vereidigung, der Notruf der <em>Titanic</em> und die sofortige Kursänderung</h2>
-          <p><em>(Freitag, 19. April 1912 – Nachmittagssitzung im Waldorf-Astoria Hotel, New York. Kapitän Arthur Henry Rostron wird als zweiter Zeuge vereidigt.)</em></p>
-          <p><span class="speaker">Senator Smith:</span> Kapitän Rostron, bitte nennen Sie dem Ausschuss Ihren vollständigen Namen, Ihren Beruf und welches Schiff Sie befehligen.</p>
-          <p><span class="speaker">Kapitän Rostron:</span> Arthur Henry Rostron. Ich bin Kapitän der RMS <em>Carpathia</em> der Cunard Line. Wir befanden uns auf der Fahrt von New York nach Gibraltar und ins Mittelmeer.</p>
-          <p><span class="speaker">Senator Smith:</span> Wann und wie erhielten Sie die erste Nachricht von der Notlage der <em>Titanic</em>?</p>
-          <p><span class="speaker">Kapitän Rostron:</span> Um 00:35 Uhr am Montagmorgen, den 15. April, stürmten der Erste Offizier und unser Funker Harold Cottam in meine Kabine. Der Funker meldete mir, er habe soeben einen dringenden Notruf der <em>Titanic</em> empfangen: „Kommt sofort. Wir haben einen Eisberg gerammt. Es ist ein CQD, alter Freund.“</p>
-          <p><span class="speaker">Senator Smith:</span> Was war Ihre allererste Reaktion auf diese Meldung?</p>
-          <p><span class="speaker">Kapitän Rostron:</span> Ich befahl sofort, das Schiff zu wenden, noch während ich mich anzog. Dann fragte ich den Funker: „Sind Sie absolut sicher, dass es die <em>Titanic</em> ist und dass es ein Notruf ist?“ Als er dies bestätigte, ließ ich die genaue Position prüfen: Die <em>Titanic</em> lag etwa 58 Seemeilen (ca. 107 km) entfernt.</p>
-          <p><span class="speaker">Senator Smith:</span> Welche Befehle gaben Sie für die Fahrt durch die Nacht?</p>
-          <p><span class="speaker">Kapitän Rostron:</span> Ich rief den Chefingenieur herbei und wies ihn an, eine zusätzliche Schicht Heizer einzusetzen und jedes verfügbare Quäntchen Dampf herauszuholen. Wir schalteten sogar die Heizung und die Warmwasserversorgung für die Passagiere ab, um maximale Leistung zu erreichen. Obwohl die <em>Carpathia</em> normalerweise nur 14 Knoten (ca. 26 km/h) läuft, erreichten wir in dieser Nacht rund 17 bis 17,5 Knoten (ca. 31,5 bis 32,4 km/h).</p>
+      <!-- 3. Guglielmo Marconi -->
+      <a href="day-1-marconi.html" class="witness-card">
+        <div>
+          <span class="witness-name">3. Guglielmo Marconi</span>
+          <span class="witness-role">
+            <span class="lang-content active" data-lang="de">Präsident der Marconi Wireless Telegraph Company</span>
+            <span class="lang-content" data-lang="it">Presidente della Marconi Wireless Telegraph Company</span>
+            <span class="lang-content" data-lang="en">Chairman of the Marconi Wireless Telegraph Company</span>
+            <span class="lang-content" data-lang="fr">Président de la Marconi Wireless Telegraph Company</span>
+            <span class="lang-content" data-lang="es">Presidente de la Marconi Wireless Telegraph Company</span>
+          </span>
         </div>
+        <span class="arrow-icon">→</span>
+      </a>
 
-        <div class="lang-content" data-lang="it">
-          <h2>Capitolo 1: Giuramento, la richiesta di soccorso del <em>Titanic</em> e l'immediato cambio di rotta</h2>
-          <p><em>(Venerdì 19 aprile 1912 – Seduta pomeridiana all'Hotel Waldorf-Astoria, New York. Il capitano Arthur Henry Rostron presta giuramento come secondo testimone.)</em></p>
-          <p><span class="speaker">Senatore Smith:</span> Capitano Rostron, voglia dichiarare alla commissione il suo nome completo, la sua professione e quale nave comanda.</p>
-          <p><span class="speaker">Capitano Rostron:</span> Arthur Henry Rostron. Sono il comandante del RMS <em>Carpathia</em> della Cunard Line. Eravamo in navigazione da New York verso Gibilterra e il Mediterraneo.</p>
-          <p><span class="speaker">Senatore Smith:</span> Quando e come ricevette la prima notizia della situazione di pericolo del <em>Titanic</em>?</p>
-          <p><span class="speaker">Capitano Rostron:</span> Alle 00:35 di lunedì mattina, 15 aprile, il primo ufficiale e il nostro marconista Harold Cottam irruppero nella mia cabina. Il marconista mi riferì di aver appena ricevuto un urgente segnale di soccorso dal <em>Titanic</em>: «Venite subito. Abbiamo colpito un iceberg. È un CQD, vecchio amico.»</p>
-          <p><span class="speaker">Senatore Smith:</span> Quale fu la sua primissima reazione a quel messaggio?</p>
-          <p><span class="speaker">Capitano Rostron:</span> Ordinai immediatamente di invertire la rotta, mentre mi stavo ancora vestendo. Poi chiesi al marconista: «È assolutamente sicuro che sia il <em>Titanic</em> e che sia una richiesta di soccorso?» Quando confermò, feci verificare la posizione esatta: il <em>Titanic</em> si trovava a circa 58 miglia nautiche (circa 107 km) di distanza.</p>
-          <p><span class="speaker">Senatore Smith:</span> Quali ordini impartì per la navigazione nella notte?</p>
-          <p><span class="speaker">Capitano Rostron:</span> Convocai il capo macchinista e gli ordinai di chiamare un turno supplementare di fuochisti e di ottenere fino all'ultima briciola di vapore possibile. Spegnemmo persino il riscaldamento e l'acqua calda per i passeggeri per ottenere la massima potenza. Sebbene il <em>Carpathia</em> viaggi normalmente a 14 nodi (circa 26 km/h), quella notte raggiungemmo circa 17–17,5 nodi (circa 31,5–32,4 km/h).</p>
+      <!-- 4. Charles Herbert Lightoller -->
+      <a href="day-1-lightoller.html" class="witness-card">
+        <div>
+          <span class="witness-name">4. Charles Herbert Lightoller</span>
+          <span class="witness-role">
+            <span class="lang-content active" data-lang="de">Zweiter Offizier der RMS Titanic</span>
+            <span class="lang-content" data-lang="it">Secondo Ufficiale del RMS Titanic</span>
+            <span class="lang-content" data-lang="en">Second Officer of the RMS Titanic</span>
+            <span class="lang-content" data-lang="fr">Deuxième officier du RMS Titanic</span>
+            <span class="lang-content" data-lang="es">Segundo Oficial del RMS Titanic</span>
+          </span>
         </div>
+        <span class="arrow-icon">→</span>
+      </a>
 
-        <div class="lang-content" data-lang="en">
-          <h2>Chapter 1: Swearing-In, the <em>Titanic</em>'s Distress Call, and Immediate Course Change</h2>
-          <p><em>(Friday, April 19, 1912 – Afternoon session at the Waldorf-Astoria Hotel, New York. Captain Arthur Henry Rostron is sworn in as the second witness.)</em></p>
-          <p><span class="speaker">Senator Smith:</span> Captain Rostron, please state to the committee your full name, occupation, and the ship you command.</p>
-          <p><span class="speaker">Captain Rostron:</span> Arthur Henry Rostron. I am Captain of the Cunard Line steamer RMS <em>Carpathia</em>. We were bound from New York to Gibraltar and the Mediterranean.</p>
-          <p><span class="speaker">Senator Smith:</span> When and how did you receive the first word of the <em>Titanic</em>'s distress?</p>
-          <p><span class="speaker">Captain Rostron:</span> At 12:35 a.m. on Monday morning, April 15, the First Officer and our wireless operator, Harold Cottam, rushed into my cabin. The operator reported that he had just received an urgent distress call from the <em>Titanic</em>: "Come at once. We have struck a berg. It's a CQD, old man."</p>
-          <p><span class="speaker">Senator Smith:</span> What was your very first action upon hearing this?</p>
-          <p><span class="speaker">Captain Rostron:</span> I immediately gave the order to turn the ship around while I was still dressing. Then I asked the operator, "Are you absolutely certain it is the <em>Titanic</em> and that it is a distress call?" When he confirmed it, I had the exact position checked: the <em>Titanic</em> was about 58 nautical miles (approx. 107 km) away.</p>
-          <p><span class="speaker">Senator Smith:</span> What orders did you give for the run through the night?</p>
-          <p><span class="speaker">Captain Rostron:</span> I sent for the Chief Engineer and instructed him to put on another watch of stokers and make every ounce of steam possible. We even shut off the heating and hot water to the passenger cabins to gain maximum power. Although the <em>Carpathia</em> normally makes 14 knots (approx. 26 km/h), that night we pushed her to about 17 to 17.5 knots (approx. 31.5 to 32.4 km/h).</p>
+      <!-- 5. Harold Thomas Cottam -->
+      <a href="day-1-cottam.html" class="witness-card">
+        <div>
+          <span class="witness-name">5. Harold Thomas Cottam</span>
+          <span class="witness-role">
+            <span class="lang-content active" data-lang="de">Marconi-Funker der RMS Carpathia</span>
+            <span class="lang-content" data-lang="it">Marconista del RMS Carpathia</span>
+            <span class="lang-content" data-lang="en">Marconi Wireless Operator, RMS Carpathia</span>
+            <span class="lang-content" data-lang="fr">Opérateur radio Marconi du RMS Carpathia</span>
+            <span class="lang-content" data-lang="es">Operador de radio Marconi del RMS Carpathia</span>
+          </span>
         </div>
+        <span class="arrow-icon">→</span>
+      </a>
 
-        <div class="lang-content" data-lang="fr">
-          <h2>Chapitre 1 : Serment, l'appel de détresse du <em>Titanic</em> et le changement de cap immédiat</h2>
-          <p><em>(Vendredi 19 avril 1912 – Séance de l'après-midi à l'hôtel Waldorf-Astoria, New York. Le commandant Arthur Henry Rostron prête serment en tant que deuxième témoin.)</em></p>
-          <p><span class="speaker">Sénateur Smith :</span> Commandant Rostron, veuillez décliner à la commission votre nom complet, votre profession et le navire que vous commandez.</p>
-          <p><span class="speaker">Commandant Rostron :</span> Arthur Henry Rostron. Je suis le commandant du RMS <em>Carpathia</em> de la Cunard Line. Nous faisions route de New York vers Gibraltar et la Méditerranée.</p>
-          <p><span class="speaker">Sénateur Smith :</span> Quand et comment avez-vous reçu la première nouvelle de la détresse du <em>Titanic</em> ?</p>
-          <p><span class="speaker">Commandant Rostron :</span> À 0 h 35 le lundi matin 15 avril, le premier officier et notre opérateur T.S.F. Harold Cottam ont fait irruption dans ma cabine. L'opérateur m'a annoncé qu'il venait de recevoir un appel de détresse urgent du <em>Titanic</em> : « Venez immédiatement. Nous avons heurté un iceberg. C'est un CQD, mon vieux. »</p>
-          <p><span class="speaker">Sénateur Smith :</span> Quelle a été votre toute première réaction ?</p>
-          <p><span class="speaker">Commandant Rostron :</span> J'ai immédiatement donné l'ordre de faire demi-tour tout en m'habillant. Puis j'ai demandé à l'opérateur : « Êtes-vous absolument certain qu'il s'agit du <em>Titanic</em> et d'un appel de détresse ? » Lorsqu'il l'a confirmé, j'ai fait vérifier la position exacte : le <em>Titanic</em> se trouvait à environ 58 milles nautiques (env. 107 km).</p>
-          <p><span class="speaker">Sénateur Smith :</span> Quels ordres avez-vous donnés pour la traversée nocturne ?</p>
-          <p><span class="speaker">Commandant Rostron :</span> J'ai fait appeler le chef mécanicien et lui ai ordonné de mobiliser une équipe supplémentaire de chauffeurs pour produire le maximum de vapeur possible. Nous avons même coupé le chauffage et l'eau chaude des passagers pour gagner toute la puissance disponible. Bien que le <em>Carpathia</em> file normalement 14 nœuds (env. 26 km/h), nous avons atteint cette nuit-là environ 17 à 17,5 nœuds (env. 31,5 à 32,4 km/h).</p>
+      <!-- 6. Alfred Crawford -->
+      <a href="day-1-crawford.html" class="witness-card">
+        <div>
+          <span class="witness-name">6. Alfred Crawford</span>
+          <span class="witness-role">
+            <span class="lang-content active" data-lang="de">Kabinensteward der 1. Klasse, RMS Titanic</span>
+            <span class="lang-content" data-lang="it">Steward di 1ª classe, RMS Titanic</span>
+            <span class="lang-content" data-lang="en">First Class Bedroom Steward, RMS Titanic</span>
+            <span class="lang-content" data-lang="fr">Steward de 1re classe, RMS Titanic</span>
+            <span class="lang-content" data-lang="es">Camarero de 1.ª clase, RMS Titanic</span>
+          </span>
         </div>
-
-        <div class="lang-content" data-lang="es">
-          <h2>Capítulo 1: Juramento, la llamada de auxilio del <em>Titanic</em> y el cambio inmediato de rumbo</h2>
-          <p><em>(Viernes 19 de abril de 1912 – Sesión de tarde en el Hotel Waldorf-Astoria, Nueva York. El capitán Arthur Henry Rostron presta juramento como segundo testigo.)</em></p>
-          <p><span class="speaker">Senador Smith:</span> Capitán Rostron, por favor indique al comité su nombre completo, ocupación y el barco que comanda.</p>
-          <p><span class="speaker">Capitán Rostron:</span> Arthur Henry Rostron. Soy capitán del RMS <em>Carpathia</em> de la Cunard Line. Navegábamos desde Nueva York rumbo a Gibraltar y el Mediterráneo.</p>
-          <p><span class="speaker">Senador Smith:</span> ¿Cuándo y cómo recibió la primera noticia de la emergencia del <em>Titanic</em>?</p>
-          <p><span class="speaker">Capitán Rostron:</span> A las 00:35 de la madrugada del lunes 15 de abril, el primer oficial y nuestro operador de radio Harold Cottam entraron apresuradamente en mi camarote. El operador me informó de que acababa de recibir una llamada urgente de auxilio del <em>Titanic</em>: «Vengan de inmediato. Hemos chocado contra un iceberg. Es un CQD, viejo amigo.»</p>
-          <p><span class="speaker">Senador Smith:</span> ¿Cuál fue su primera reacción al escuchar eso?</p>
-          <p><span class="speaker">Capitán Rostron:</span> Ordené inmediatamente dar la vuelta al barco mientras aún me vestía. Luego pregunté al operador: «¿Está absolutamente seguro de que es el <em>Titanic</em> y de que es una llamada de auxilio?» Cuando lo confirmó, hice comprobar la posición exacta: el <em>Titanic</em> estaba a unas 58 millas náuticas (aprox. 107 km) de distancia.</p>
-          <p><span class="speaker">Senador Smith:</span> ¿Qué órdenes dio para la travesía durante la noche?</p>
-          <p><span class="speaker">Capitán Rostron:</span> Mandé llamar al jefe de máquinas y le ordené poner un turno adicional de fogoneros para obtener hasta la última gota de vapor posible. Incluso cortamos la calefacción y el agua caliente de los pasajeros para lograr la máxima potencia. Aunque el <em>Carpathia</em> navega normalmente a 14 nudos (aprox. 26 km/h), aquella noche alcanzamos entre 17 y 17,5 nudos (aprox. 31,5 a 32,4 km/h).</p>
-        </div>
-      </section>
-
-      <!-- NÄCHSTES KAPITEL HIER EINFÜGEN -->
+        <span class="arrow-icon">→</span>
+      </a>
     </main>
+
+    <footer>
+      Titanic Inquiry Archive · Historische Quelle: US Senate Inquiry (1912)
+    </footer>
   </div>
 
   <script>
@@ -714,183 +324,6 @@
         btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
       });
       document.documentElement.lang = lang;
-    }
-  </script>
-</body>
-</html>
-
-
-      <!-- Zeuge 3: Guglielmo Marconi -->
-      <details class="witness-card">
-        <summary>
-          <div>
-            <span class="witness-name">3. Guglielmo Marconi</span>
-            <span class="witness-role" data-role="marconi">Vorsitzender der Marconi Wireless Telegraph Company</span>
-          </div>
-          <span class="toggle-icon">+</span>
-        </summary>
-        <div class="transcript-body">
-          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
-          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
-          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
-          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
-          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
-        </div>
-      </details>
-
-      <!-- Zeuge 4: Charles H. Lightoller -->
-      <details class="witness-card">
-        <summary>
-          <div>
-            <span class="witness-name">4. Charles H. Lightoller</span>
-            <span class="witness-role" data-role="lightoller">Zweiter Offizier der RMS Titanic</span>
-          </div>
-          <span class="toggle-icon">+</span>
-        </summary>
-        <div class="transcript-body">
-          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
-          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
-          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
-          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
-          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
-        </div>
-      </details>
-
-      <!-- Zeuge 5: Harold T. Cottam -->
-      <details class="witness-card">
-        <summary>
-          <div>
-            <span class="witness-name">5. Harold T. Cottam</span>
-            <span class="witness-role" data-role="cottam">Funker der RMS Carpathia</span>
-          </div>
-          <span class="toggle-icon">+</span>
-        </summary>
-        <div class="transcript-body">
-          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
-          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
-          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
-          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
-          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
-        </div>
-      </details>
-
-      <!-- Zeuge 6: Alfred Crawford -->
-      <details class="witness-card">
-        <summary>
-          <div>
-            <span class="witness-name">6. Alfred Crawford</span>
-            <span class="witness-role" data-role="crawford">Steward der 1. Klasse, RMS Titanic</span>
-          </div>
-          <span class="toggle-icon">+</span>
-        </summary>
-        <div class="transcript-body">
-          <div class="lang-content active" data-lang="de"><p>Protokoll folgt in Kürze.</p></div>
-          <div class="lang-content" data-lang="it"><p>Verbale in arrivo.</p></div>
-          <div class="lang-content" data-lang="en"><p>Transcript coming soon.</p></div>
-          <div class="lang-content" data-lang="fr"><p>Transcription à venir.</p></div>
-          <div class="lang-content" data-lang="es"><p>Transcripción próximamente.</p></div>
-        </div>
-      </details>
-
-    </div>
-
-    <footer>
-      Titanic Inquiry Archive · Historische Quelle: US Senate Inquiry (1912)
-    </footer>
-  </div>
-
-  <script>
-    const uiText = {
-      de: {
-        back: "← Zurück zur Übersicht",
-        eyebrow: "US-Senatsuntersuchung · Waldorf-Astoria, New York",
-        title: "Tag 1 – Freitag, 19. April 1912",
-        subtitle: "Erster Verhandlungstag vor dem Unterausschuss des US-Senats unter Vorsitz von Senator William Alden Smith.",
-        roles: {
-          ismay: "Geschäftsführender Direktor, White Star Line",
-          rostron: "Kapitän der RMS Carpathia",
-          marconi: "Vorsitzender der Marconi Wireless Telegraph Company",
-          lightoller: "Zweiter Offizier der RMS Titanic",
-          cottam: "Funker der RMS Carpathia",
-          crawford: "Steward der 1. Klasse, RMS Titanic"
-        }
-      },
-      it: {
-        back: "← Torna alla panoramica",
-        eyebrow: "Inchiesta del Senato USA · Waldorf-Astoria, New York",
-        title: "Giorno 1 – Venerdì 19 aprile 1912",
-        subtitle: "Prima giornata di udienze davanti alla sottocommissione del Senato degli Stati Uniti presieduta dal senatore William Alden Smith.",
-        roles: {
-          ismay: "Direttore generale, White Star Line",
-          rostron: "Capitano della RMS Carpathia",
-          marconi: "Presidente della Marconi Wireless Telegraph Company",
-          lightoller: "Secondo Ufficiale della RMS Titanic",
-          cottam: "Marconista della RMS Carpathia",
-          crawford: "Steward di 1ª classe, RMS Titanic"
-        }
-      },
-      en: {
-        back: "← Back to overview",
-        eyebrow: "US Senate Inquiry · Waldorf-Astoria, New York",
-        title: "Day 1 – Friday, April 19, 1912",
-        subtitle: "First day of hearings before the Subcommittee of the US Senate chaired by Senator William Alden Smith.",
-        roles: {
-          ismay: "Managing Director, White Star Line",
-          rostron: "Captain of the RMS Carpathia",
-          marconi: "Chairman, Marconi Wireless Telegraph Company",
-          lightoller: "Second Officer, RMS Titanic",
-          cottam: "Wireless Operator, RMS Carpathia",
-          crawford: "First Class Bedroom Steward, RMS Titanic"
-        }
-      },
-      fr: {
-        back: "← Retour à l'aperçu",
-        eyebrow: "Enquête du Sénat américain · Waldorf-Astoria, New York",
-        title: "Jour 1 – Vendredi 19 avril 1912",
-        subtitle: "Première journée d'audiences devant la sous-commission du Sénat américain présidée par le sénateur William Alden Smith.",
-        roles: {
-          ismay: "Directeur général, White Star Line",
-          rostron: "Commandant du RMS Carpathia",
-          marconi: "Président de la Marconi Wireless Telegraph Company",
-          lightoller: "Deuxième officier du RMS Titanic",
-          cottam: "Opérateur radio du RMS Carpathia",
-          crawford: "Steward de 1re classe, RMS Titanic"
-        }
-      },
-      es: {
-        back: "← Volver al resumen",
-        eyebrow: "Investigación del Senado de EE. UU. · Waldorf-Astoria, Nueva York",
-        title: "Día 1 – Viernes, 19 de abril de 1912",
-        subtitle: "Primer día de audiencias ante el subcomité del Senado de EE. UU. presidido por el senador William Alden Smith.",
-        roles: {
-          ismay: "Director general, White Star Line",
-          rostron: "Capitán del RMS Carpathia",
-          marconi: "Presidente de la Marconi Wireless Telegraph Company",
-          lightoller: "Segundo oficial del RMS Titanic",
-          cottam: "Operador de radio del RMS Carpathia",
-          crawford: "Camarero de 1.ª clase, RMS Titanic"
-        }
-      }
-    };
-
-    function setLang(lang) {
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
-      });
-
-      const t = uiText[lang];
-      document.getElementById('back-link').textContent = t.back;
-      document.getElementById('eyebrow').textContent = t.eyebrow;
-      document.getElementById('page-title').textContent = t.title;
-      document.getElementById('page-subtitle').textContent = t.subtitle;
-
-      document.querySelectorAll('[data-role]').forEach(el => {
-        el.textContent = t.roles[el.dataset.role];
-      });
-
-      document.querySelectorAll('.lang-content').forEach(el => {
-        el.classList.toggle('active', el.dataset.lang === lang);
-      });
     }
   </script>
 </body>
