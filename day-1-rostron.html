@@ -140,36 +140,48 @@
     .lang-content.active {
       display: block;
     }
- <header class="header-flex">
-      <img src="images/rostron.jpg" alt="Captain Arthur Henry Rostron" class="witness-photo">
-      <div>
-        <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
-        <h1>Captain Arthur Henry Rostron</h1>
-        <div class="subtitle">
-          <span class="lang-content active" data-lang="de">Kapitän der RMS Carpathia (Cunard Line)</span>
-          <span class="lang-content" data-lang="it">Comandante del RMS Carpathia (Cunard Line)</span>
-          <span class="lang-content" data-lang="en">Captain of the RMS Carpathia (Cunard Line)</span>
-          <span class="lang-content" data-lang="fr">Commandant du RMS Carpathia (Cunard Line)</span>
-          <span class="lang-content" data-lang="es">Capitán del RMS Carpathia (Cunard Line)</span>
-        </div>
-      </div>
-    </header>
+.header-flex {
+   display: flex;
+   align-items: center;
+   gap: 18px;
+ }
+
+ .witness-photo {
+   width: 90px;
+   height: 112px;
+   object-fit: cover;
+   border-radius: 8px;
+   border: 2px solid var(--gold);
+   filter: grayscale(100%) contrast(1.05);
+   flex-shrink: 0;
+ }
+
+ @media (max-width: 520px) {
+   .header-flex {
+     flex-direction: column;
+     align-items: flex-start;
+   }
+ }
+  </style>
 </head>
 <body>
   <div class="container">
     <div class="top-bar">
       <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
-      <div class="lang-switcher">
-        <button class="lang-btn active" onclick="setLang('de')">DE</button>
-        <button class="lang-btn" onclick="setLang('it')">IT</button>
-        <button class="lang-btn" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" onclick="setLang('fr')">FR</button>
-        <button class="lang-btn" onclick="setLang('es')">ES</button>
-      </div>
-    </div>
-
-    <header>
-      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+     <header class="header-flex">
+   <img src="images/rostron.jpg" alt="Captain Arthur Henry Rostron" class="witness-photo">
+   <div>
+     <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+     <h1>Captain Arthur Henry Rostron</h1>
+     <div class="subtitle">
+       <span class="lang-content active" data-lang="de">Kapitän der RMS Carpathia (Cunard Line)</span>
+       <span class="lang-content" data-lang="it">Comandante del RMS Carpathia (Cunard Line)</span>
+       <span class="lang-content" data-lang="en">Captain of the RMS Carpathia (Cunard Line)</span>
+       <span class="lang-content" data-lang="fr">Commandant du RMS Carpathia (Cunard Line)</span>
+       <span class="lang-content" data-lang="es">Capitán del RMS Carpathia (Cunard Line)</span>
+     </div>
+   </div>
+ </header>
       <h1>Kapitän Arthur H. Rostron</h1>
       <div class="subtitle">
         <span class="lang-content active" data-lang="de">Kapitän der RMS <em>Carpathia</em> (Cunard Line)</span>
