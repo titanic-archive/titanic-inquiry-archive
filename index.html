@@ -26,11 +26,19 @@
       min-height: 100vh;
     }
 
-    header {
-      border-bottom: 1px solid var(--border);
-      padding: 2rem 1.25rem 2.5rem;
+  header {
+      border-bottom: 1px solid var(--gold-soft);
+      padding: 3rem 1.25rem 4.5rem;
       text-align: center;
-      background: rgba(6, 13, 25, 0.75);
+      background:
+        linear-gradient(
+          to bottom,
+          rgba(6, 13, 25, 0.25) 0%,
+          rgba(6, 13, 25, 0.55) 55%,
+          rgba(6, 13, 25, 0.98) 100%
+        ),
+        url('images/IMG_1584.jpeg') center 38% / cover no-repeat;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
     }
 
     .lang-bar {
