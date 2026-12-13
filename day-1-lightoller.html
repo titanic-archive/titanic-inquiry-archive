@@ -140,36 +140,48 @@
     .lang-content.active {
       display: block;
     }
- <header class="header-flex">
-      <img src="images/lightoller.jpg" alt="Charles Herbert Lightoller" class="witness-photo">
-      <div>
-        <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
-        <h1>Charles Herbert Lightoller</h1>
-        <div class="subtitle">
-          <span class="lang-content active" data-lang="de">Zweiter Offizier der RMS Titanic (ranghöchster überlebender Offizier)</span>
-          <span class="lang-content" data-lang="it">Secondo Ufficiale del RMS Titanic (ufficiale sopravvissuto più alto in grado)</span>
-          <span class="lang-content" data-lang="en">Second Officer of the RMS Titanic (Most Senior Surviving Officer)</span>
-          <span class="lang-content" data-lang="fr">Deuxième officier du RMS Titanic (officier survivant le plus haut gradé)</span>
-          <span class="lang-content" data-lang="es">Segundo Oficial del RMS Titanic (oficial superviviente de mayor rango)</span>
-        </div>
-      </div>
-    </header>
+.header-flex {
+   display: flex;
+   align-items: center;
+   gap: 18px;
+ }
+
+ .witness-photo {
+   width: 90px;
+   height: 112px;
+   object-fit: cover;
+   border-radius: 8px;
+   border: 2px solid var(--gold);
+   filter: grayscale(100%) contrast(1.05);
+   flex-shrink: 0;
+ }
+
+ @media (max-width: 520px) {
+   .header-flex {
+     flex-direction: column;
+     align-items: flex-start;
+   }
+ }
+  </style>
 </head>
 <body>
   <div class="container">
     <div class="top-bar">
       <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
-      <div class="lang-switcher">
-        <button class="lang-btn active" onclick="setLang('de')">DE</button>
-        <button class="lang-btn" onclick="setLang('it')">IT</button>
-        <button class="lang-btn" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" onclick="setLang('fr')">FR</button>
-        <button class="lang-btn" onclick="setLang('es')">ES</button>
-      </div>
-    </div>
-
-    <header>
-      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+     <header class="header-flex">
+   <img src="images/lightoller.jpg" alt="Charles Herbert Lightoller" class="witness-photo">
+   <div>
+     <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+     <h1>Charles Herbert Lightoller</h1>
+     <div class="subtitle">
+       <span class="lang-content active" data-lang="de">Zweiter Offizier der RMS Titanic (ranghöchster überlebender Offizier)</span>
+       <span class="lang-content" data-lang="it">Secondo Ufficiale del RMS Titanic (ufficiale sopravvissuto più alto in grado)</span>
+       <span class="lang-content" data-lang="en">Second Officer of the RMS Titanic (Most Senior Surviving Officer)</span>
+       <span class="lang-content" data-lang="fr">Deuxième officier du RMS Titanic (officier survivant le plus haut gradé)</span>
+       <span class="lang-content" data-lang="es">Segundo Oficial del RMS Titanic (oficial superviviente de mayor rango)</span>
+     </div>
+   </div>
+ </header>
       <h1>Charles Herbert Lightoller</h1>
       <div class="subtitle">
         <span class="lang-content active" data-lang="de">Zweiter Offizier der RMS Titanic (ranghöchster überlebender Offizier)</span>
