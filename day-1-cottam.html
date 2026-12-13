@@ -140,7 +140,28 @@
     .lang-content.active {
       display: block;
     }
-  </style>
+  .header-flex {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 520px) {
+      .header-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
 </head>
 <body>
   <div class="container">
@@ -154,8 +175,19 @@
         <button class="lang-btn" onclick="setLang('es')">ES</button>
       </div>
     </div>
-
-    <header>
+<header class="header-flex">
+      <img src="images/cottam.jpg" alt="Harold Thomas Cottam" class="witness-photo">
+      <div>
+        <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+        <h1>Harold Thomas Cottam</h1>
+        <div class="subtitle">
+          <span class="lang-content active" data-lang="de">Marconi-Funker an Bord der RMS Carpathia</span>
+          <span class="lang-content" data-lang="it">Operatore radio Marconi a bordo del RMS Carpathia</span>
+          <span class="lang-content" data-lang="en">Marconi Wireless Operator Aboard the RMS Carpathia</span>
+          <span class="lang-content" data-lang="fr">Opérateur radio Marconi à bord du RMS Carpathia</span>
+          <span class="lang-content" data-lang="es">Operador de radio Marconi a bordo del RMS Carpathia</span>
+        </div>
+      </div>    
       <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
       <h1>Harold Thomas Cottam</h1>
       <div class="subtitle">
