@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles H. Lightoller – Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chapter p {
+      margin-bottom: 14px;
+    }
+
+    .chapter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header>
+      <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+      <h1>Charles Herbert Lightoller</h1>
+      <div class="subtitle">
+        <span class="lang-content active" data-lang="de">Zweiter Offizier der RMS Titanic (ranghöchster überlebender Offizier)</span>
+        <span class="lang-content" data-lang="it">Secondo Ufficiale del RMS Titanic (ufficiale sopravvissuto più alto in grado)</span>
+        <span class="lang-content" data-lang="en">Second Officer of the RMS Titanic (Most Senior Surviving Officer)</span>
+        <span class="lang-content" data-lang="fr">Deuxième officier du RMS Titanic (officier survivant le plus haut gradé)</span>
+        <span class="lang-content" data-lang="es">Segundo Oficial del RMS Titanic (oficial superviviente de mayor rango)</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- KAPITEL 1 -->
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Kapitel 1: Wache, Beladen der Rettungsboote und Disziplin an Deck</h2>
+          <p><em>(Freitag, 19. April 1912 – Nachmittagssitzung im Waldorf-Astoria Hotel, New York. Charles H. Lightoller wird als vierter Zeuge vereidigt.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Mr. Lightoller, welche Stellung hatten Sie an Bord der <em>Titanic</em> inne, und wo befanden Sie sich zum Zeitpunkt der Kollision?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> Ich war der Zweite Offizier. Meine Wache auf der Brücke endete um 22:00 Uhr, als mich der Erste Offizier Mr. Murdoch ablöste. Zum Zeitpunkt des Zusammenstoßes befand ich mich in meiner Kabine.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie ging das Beladen der Rettungsboote auf Ihrer Seite des Schiffes vonstatten?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> Ich war für die Backbordseite verantwortlich. Auf Befehl von Kapitän Smith ließen wir ausschließlich Frauen und Kinder in die Boote – Männer nur dann, wenn sie als Seeleute zum Rudern und Steuern benötigt wurden. Die Ordnung war bemerkenswert; es gab kaum Panik.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Capitolo 1: Turno di guardia, imbarco sulle scialuppe e disciplina sul ponte</h2>
+          <p><em>(Venerdì 19 aprile 1912 – Seduta pomeridiana all'Hotel Waldorf-Astoria, New York. Charles H. Lightoller presta giuramento come quarto testimone.)</em></p>
+          <p><span class="speaker">Senatore Smith:</span> Signor Lightoller, quale incarico ricopriva a bordo del <em>Titanic</em> e dove si trovava al momento della collisione?</p>
+          <p><span class="speaker">Sig. Lightoller:</span> Ero il Secondo Ufficiale. Il mio turno sul ponte di comando era terminato alle 22:00, quando fui sostituito dal Primo Ufficiale, signor Murdoch. Al momento dell'impatto mi trovavo nella mia cabina.</p>
+          <p><span class="speaker">Senatore Smith:</span> Come si svolse l'imbarco sulle scialuppe dal suo lato della nave?</p>
+          <p><span class="speaker">Sig. Lightoller:</span> Ero responsabile del lato di sinistra. Su ordine del capitano Smith facemmo salire esclusivamente donne e bambini, ammettendo uomini solo se necessari come marinai per remare e governare le lance. L'ordine fu notevole; vi fu pochissimo panico.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Chapter 1: Watch Duty, Loading the Lifeboats, and Discipline on Deck</h2>
+          <p><em>(Friday, April 19, 1912 – Afternoon session at the Waldorf-Astoria Hotel, New York. Charles H. Lightoller is sworn in as the fourth witness.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Mr. Lightoller, what position did you hold aboard the <em>Titanic</em>, and where were you at the time of the collision?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> I was Second Officer. My watch on the bridge ended at 10:00 p.m., when First Officer Mr. Murdoch relieved me. At the time of the impact I was in my cabin.</p>
+          <p><span class="speaker">Senator Smith:</span> How was the loading of the lifeboats conducted on your side of the ship?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> I was in charge of the port side. Under Captain Smith's orders we put only women and children into the boats—men only when required as seamen to row and handle them. The discipline was remarkable; there was minimal panic.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Chapitre 1 : Quart, chargement des canots et discipline sur le pont</h2>
+          <p><em>(Vendredi 19 avril 1912 – Séance de l'après-midi à l'hôtel Waldorf-Astoria, New York. Charles H. Lightoller prête serment en tant que quatrième témoin.)</em></p>
+          <p><span class="speaker">Sénateur Smith :</span> Monsieur Lightoller, quel poste occupiez-vous à bord du <em>Titanic</em> et où vous trouviez-vous au moment de la collision ?</p>
+          <p><span class="speaker">M. Lightoller :</span> J'étais deuxième officier. Mon quart sur la passerelle s'est terminé à 22 heures, lorsque le premier officier, M. Murdoch, m'a relevé. Au moment du choc, j'étais dans ma cabine.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Comment s'est déroulé le chargement des canots de sauvetage de votre côté du navire ?</p>
+          <p><span class="speaker">M. Lightoller :</span> J'étais chargé du côté bâbord. Sur ordre du commandant Smith, nous n'avons embarqué que des femmes et des enfants, et des hommes uniquement lorsqu'ils étaient indispensables comme marins pour ramer et diriger les canots. L'ordre était remarquable ; il y a eu très peu de panique.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Capítulo 1: Guardia, carga de los botes salvavidas y disciplina en cubierta</h2>
+          <p><em>(Viernes 19 de abril de 1912 – Sesión de tarde en el Hotel Waldorf-Astoria, Nueva York. Charles H. Lightoller presta juramento como cuarto testigo.)</em></p>
+          <p><span class="speaker">Senador Smith:</span> Señor Lightoller, ¿qué puesto ocupaba a bordo del <em>Titanic</em> y dónde se encontraba en el momento de la colisión?</p>
+          <p><span class="speaker">Sr. Lightoller:</span> Era el Segundo Oficial. Mi guardia en el puente terminó a las 22:00, cuando me relevó el Primer Oficial, el señor Murdoch. En el momento del impacto me encontraba en mi camarote.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cómo se llevó a cabo la carga de los botes salvavidas en su lado del barco?</p>
+          <p><span class="speaker">Sr. Lightoller:</span> Yo estaba a cargo del lado de babor. Por orden del capitán Smith embarcamos únicamente a mujeres y niños, y a hombres solo cuando eran necesarios como marineros para remar y gobernar los botes. El orden fue notable; hubo muy poco pánico.</p>
+        </div>
+      </section>
+
+      <!-- KAPITEL 2 -->
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Kapitel 2: Der Untergang der <em>Titanic</em> und Rettung auf Faltboot B</h2>
+          <p><span class="speaker">Senator Smith:</span> Wann und wie haben Sie selbst die <em>Titanic</em> verlassen?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> Ich habe das Schiff nicht verlassen, Sir – das Schiff hat mich verlassen. Als das Wasser über die Brücke und das Dach der Offiziersquartiere stieg, wurde ich beim Versuch, das Faltboot B loszumachen, ins eiskalte Wasser gespült und schließlich von der Strömung wieder an die Oberfläche gedrückt.</p>
+          <p><span class="speaker">Senator Smith:</span> Ist das Schiff beim Untergang auseinandergebrochen?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> Nein, Sir. Nach meiner Beobachtung ging die <em>Titanic</em> in einem Stück unter. Ich konnte mich mit rund dreißig weiteren Männern auf den gekenterten Kiel des Faltboots B retten, bis wir bei Tagesanbruch von anderen Rettungsbooten und schließlich von der <em>Carpathia</em> aufgenommen wurden.</p>
+          <p><em>(Vorläufige Zusammenfassung der Kernpunkte – vollständiges 1:1-Originalprotokoll folgt.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Capitolo 2: L'affondamento del <em>Titanic</em> e il salvataggio sulla pieghevole B</h2>
+          <p><span class="speaker">Senatore Smith:</span> Quando e come ha lasciato personalmente il <em>Titanic</em>?</p>
+          <p><span class="speaker">Sig. Lightoller:</span> Non ho lasciato io la nave, signore – è stata la nave a lasciare me. Mentre l'acqua saliva sopra il ponte di comando e il tetto degli alloggi ufficiali, nel tentativo di liberare la scialuppa pieghevole B fui trascinato nell'acqua gelida e poi spinto nuovamente in superficie dalla corrente.</p>
+          <p><span class="speaker">Senatore Smith:</span> La nave si è spezzata durante l'affondamento?</p>
+          <p><span class="speaker">Sig. Lightoller:</span> No, signore. Per quanto ho osservato, il <em>Titanic</em> affondò tutto intero. Riuscii a mettermi in salvo insieme a una trentina di altri uomini sulla chiglia rovesciata della pieghevole B, finché all'alba fummo raccolti da altre scialuppe e infine dal <em>Carpathia</em>.</p>
+          <p><em>(Sintesi provvisoria dei punti principali – il verbale originale integrale 1:1 seguirà.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Chapter 2: The Sinking of the <em>Titanic</em> and Rescue on Collapsible B</h2>
+          <p><span class="speaker">Senator Smith:</span> When and how did you yourself leave the <em>Titanic</em>?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> I did not leave the ship, sir—the ship left me. As the water rose over the bridge and the roof of the officers' quarters, while trying to free Collapsible B, I was washed into the freezing sea and eventually forced back to the surface by the surge.</p>
+          <p><span class="speaker">Senator Smith:</span> Did the ship break apart as she went down?</p>
+          <p><span class="speaker">Mr. Lightoller:</span> No, sir. As far as I observed, the <em>Titanic</em> went down intact. Together with about thirty other men, I managed to cling to the overturned keel of Collapsible B until we were picked up by other lifeboats at daybreak and taken aboard the <em>Carpathia</em>.</p>
+          <p><em>(Preliminary summary of key points – full verbatim transcript to follow.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Chapitre 2 : Le naufrage du <em>Titanic</em> et le sauvetage sur le radeau pliable B</h2>
+          <p><span class="speaker">Sénateur Smith :</span> Quand et comment avez-vous vous-même quitté le <em>Titanic</em> ?</p>
+          <p><span class="speaker">M. Lightoller :</span> Je n'ai pas quitté le navire, monsieur – c'est le navire qui m'a quitté. Alors que l'eau montait sur la passerelle et le toit des quartiers des officiers, en essayant de libérer le radeau pliable B, j'ai été emporté dans l'eau glacée avant d'être repoussé vers la surface.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Le navire s'est-il brisé en coulant ?</p>
+          <p><span class="speaker">M. Lightoller :</span> Non, monsieur. D'après ce que j'ai observé, le <em>Titanic</em> a coulé d'un seul bloc. Avec une trentaine d'autres hommes, j'ai pu me réfugier sur la quille retournée du pliable B jusqu'à ce que d'autres canots nous recueillent à l'aube pour rejoindre le <em>Carpathia</em>.</p>
+          <p><em>(Résumé provisoire des points clés – la transcription intégrale mot à mot suivra.)</em></p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Capítulo 2: El hundimiento del <em>Titanic</em> y el rescate en el plegable B</h2>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuándo y cómo abandonó usted mismo el <em>Titanic</em>?</p>
+          <p><span class="speaker">Sr. Lightoller:</span> Yo no abandoné el barco, señor; el barco me abandonó a mí. Cuando el agua cubrió el puente y el techo de los camarotes de oficiales, al intentar liberar el bote plegable B fui arrastrado al agua helada y finalmente devuelto a la superficie por la corriente.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Se partió el barco al hundirse?</p>
+          <p><span class="speaker">Sr. Lightoller:</span> No, señor. Según lo que observé, el <em>Titanic</em> se hundió entero. Junto con unos treinta hombres más logré mantenerme sobre la quilla volcada del plegable B hasta que otros botes nos recogieron al amanecer y nos llevaron al <em>Carpathia</em>.</p>
+          <p><em>(Resumen provisional de los puntos clave – la transcripción íntegra palabra por palabra seguirá.)</em></p>
+        </div>
+      </section>
+
+      <!-- NÄCHSTES KAPITEL HIER EINFÜGEN -->
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
