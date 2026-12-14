@@ -140,35 +140,75 @@
     .lang-content.active {
       display: block;
     }
-.header-flex {
-   display: flex;
-   align-items: center;
-   gap: 18px;
- }
 
- .witness-photo {
-   width: 90px;
-   height: 112px;
-   object-fit: cover;
-   border-radius: 8px;
-   border: 2px solid var(--gold);
-   filter: grayscale(100%) contrast(1.05);
-   flex-shrink: 0;
- }
+    .header-flex {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
 
- @media (max-width: 520px) {
-   .header-flex {
-     flex-direction: column;
-     align-items: flex-start;
-   }
- }
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 520px) {
+      .header-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bio-meta strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .bio-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="top-bar">
       <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
-   <div class="lang-switcher">
+      <div class="lang-switcher">
         <button class="lang-btn active" onclick="setLang('de')">DE</button>
         <button class="lang-btn" onclick="setLang('it')">IT</button>
         <button class="lang-btn" onclick="setLang('en')">EN</button>
@@ -191,6 +231,58 @@
         </div>
       </div>
     </header>
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 30. März 1874, Chorley (Lancashire, England)</span>
+          <span><strong>Gestorben:</strong> 8. Dezember 1952, Twickenham (London, Alter: 78)</span>
+          <span><strong>Funktion 1912:</strong> Zweiter Offizier der RMS <em>Titanic</em> (38 Jahre alt)</span>
+        </div>
+        <p class="bio-text">Charles Herbert Lightoller fuhr seit seinem 13. Lebensjahr zur See, trat 1900 in die White Star Line ein und diente auf der Jungfernfahrt der RMS <em>Titanic</em> als Zweiter Offizier. In der Unglücksnacht leitete er die Evakuierung auf der Backbordseite, setzte den Befehl „Frauen und Kinder zuerst“ besonders streng um und blieb bis zum Untergang an Bord, als er beim Losmachen von Faltboot B über Bord gespült wurde und sich auf dessen gekenterten Kiel rettete. Als ranghöchster überlebender Offizier war er ein zentraler Zeuge sowohl vor dem US-Senatsausschuss als auch bei der britischen Untersuchung. Im Ersten Weltkrieg diente er als hochdekorierter Offizier der Royal Navy, und 1940 fuhr er im Alter von 66 Jahren mit seiner privaten Motoryacht <em>Sundowner</em> nach Dünkirchen, um über 120 alliierte Soldaten zu evakuieren.</p>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 30 marzo 1874, Chorley (Lancashire, Inghilterra)</span>
+          <span><strong>Morto:</strong> 8 dicembre 1952, Twickenham (Londra, 78 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Secondo Ufficiale del RMS <em>Titanic</em> (38 anni)</span>
+        </div>
+        <p class="bio-text">Charles Herbert Lightoller andò per mare fin dall'età di 13 anni, entrò nella White Star Line nel 1900 e prestò servizio come Secondo Ufficiale sul viaggio inaugurale del RMS <em>Titanic</em>. Nella notte del naufragio diresse l'evacuazione sul lato di sinistra applicando con estremo rigore l'ordine «prima donne e bambini» e rimase a bordo fino all'affondamento, quando fu trascinato in mare mentre cercava di liberare la pieghevole B, salvandosi poi sulla sua chiglia rovesciata. In quanto ufficiale sopravvissuto più alto in grado, fu un testimone chiave sia nell'inchiesta del Senato statunitense sia in quella britannica. Durante la Prima guerra mondiale servì con onore nella Royal Navy e nel 1940, a 66 anni, salpò con il suo yacht privato <em>Sundowner</em> verso Dunkerque per evacuare oltre 120 soldati alleati.</p>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> March 30, 1874, Chorley (Lancashire, England)</span>
+          <span><strong>Died:</strong> December 8, 1952, Twickenham (London, aged 78)</span>
+          <span><strong>Role in 1912:</strong> Second Officer of RMS <em>Titanic</em> (aged 38)</span>
+        </div>
+        <p class="bio-text">Charles Herbert Lightoller went to sea at the age of 13, joined the White Star Line in 1900, and served as Second Officer on RMS <em>Titanic</em>'s maiden voyage. During the sinking he supervised the port-side lifeboats, strictly enforcing the "women and children only" order, and remained aboard until the ship went down, being washed overboard while freeing Collapsible B and surviving atop its overturned hull. As the most senior surviving officer, he became a key witness at both the U.S. Senate and British inquiries. He later served with distinction in the Royal Navy during World War I, and in 1940, at age 66, sailed his private yacht <em>Sundowner</em> to Dunkirk to evacuate more than 120 Allied soldiers.</p>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né le :</strong> 30 mars 1874, Chorley (Lancashire, Angleterre)</span>
+          <span><strong>Mort le :</strong> 8 décembre 1952, Twickenham (Londres, à 78 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Deuxième officier du RMS <em>Titanic</em> (38 ans)</span>
+        </div>
+        <p class="bio-text">Charles Herbert Lightoller prit la mer dès l'âge de 13 ans, entra à la White Star Line en 1900 et servit comme deuxième officier lors du voyage inaugural du RMS <em>Titanic</em>. Durant le naufrage, il dirigea l'évacuation du côté bâbord en appliquant strictement la consigne « les femmes et les enfants d'abord » et resta à bord jusqu'à la fin, emporté par les flots en libérant le radeau pliable B avant de survivre sur sa coque retournée. Officier survivant le plus haut gradé, il fut un témoin majeur devant les commissions d'enquête américaine et britannique. Officier décoré de la Royal Navy durant la Première Guerre mondiale, il mena encore en 1940, à 66 ans, son yacht privé <em>Sundowner</em> à Dunkerque pour évacuer plus de 120 soldats alliés.</p>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 30 de marzo de 1874, Chorley (Lancashire, Inglaterra)</span>
+          <span><strong>Fallecido:</strong> 8 de diciembre de 1952, Twickenham (Londres, 78 años)</span>
+          <span><strong>Función en 1912:</strong> Segundo Oficial del RMS <em>Titanic</em> (38 años)</span>
+        </div>
+        <p class="bio-text">Charles Herbert Lightoller se hizo a la mar a los 13 años, ingresó en la White Star Line en 1900 y sirvió como Segundo Oficial en el viaje inaugural del RMS <em>Titanic</em>. Durante el hundimiento dirigió la evacuación por el costado de babor aplicando con rigor la orden de «mujeres y niños primero» y permaneció a bordo hasta el final, siendo arrastrado al agua al liberar el bote plegable B y sobreviviendo sobre su casco volcado. Como oficial superviviente de mayor rango, fue un testigo clave tanto en la investigación del Senado estadounidense como en la británica. Sirvió con distinción en la Royal Navy durante la Primera Guerra Mundial y en 1940, a los 66 años, navegó con su yate privado <em>Sundowner</em> hasta Dunkerque para evacuar a más de 120 soldados aliados.</p>
+      </div>
+    </section>
 
     <main>
       <!-- KAPITEL 1 -->
