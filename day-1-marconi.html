@@ -140,35 +140,75 @@
     .lang-content.active {
       display: block;
     }
-.header-flex {
-   display: flex;
-   align-items: center;
-   gap: 18px;
- }
 
- .witness-photo {
-   width: 90px;
-   height: 112px;
-   object-fit: cover;
-   border-radius: 8px;
-   border: 2px solid var(--gold);
-   filter: grayscale(100%) contrast(1.05);
-   flex-shrink: 0;
- }
+    .header-flex {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
 
- @media (max-width: 520px) {
-   .header-flex {
-     flex-direction: column;
-     align-items: flex-start;
-   }
- }
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 520px) {
+      .header-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bio-meta strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .bio-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="top-bar">
       <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
-   <div class="lang-switcher">
+      <div class="lang-switcher">
         <button class="lang-btn active" onclick="setLang('de')">DE</button>
         <button class="lang-btn" onclick="setLang('it')">IT</button>
         <button class="lang-btn" onclick="setLang('en')">EN</button>
@@ -191,6 +231,58 @@
         </div>
       </div>
     </header>
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 25. April 1874, Bologna (Italien)</span>
+          <span><strong>Gestorben:</strong> 20. Juli 1937, Rom (Alter: 63)</span>
+          <span><strong>Funktion 1912:</strong> Vorsitzender der Marconi Company &amp; Physik-Nobelpreisträger 1909 (37 Jahre alt)</span>
+        </div>
+        <p class="bio-text">Guglielmo Marconi entwickelte die drahtlose Funktelegrafie zur praktischen Einsatzreife, erhielt dafür 1909 den Nobelpreis für Physik und rüstete mit seiner Gesellschaft sowohl die RMS <em>Titanic</em> als auch die RMS <em>Carpathia</em> mit Funkanlagen und Telegrafisten aus. Ursprünglich hatte er eine Einladung für die Jungfernfahrt der <em>Titanic</em> erhalten, reiste jedoch einige Tage früher an Bord der <em>Lusitania</em> nach New York. Nach der Ankunft der <em>Carpathia</em> begrüßte er persönlich die Funker Harold Cottam und Harold Bride und sagte vor dem US-Senatsausschuss über Funkreichweiten, Notrufsignale und die dringende Notwendigkeit einer lückenlosen 24-Stunden-Funkwache auf See aus. Die Rettung der 705 Überlebenden verschaffte seiner Erfindung weltweite Anerkennung; später wirkte Marconi unter anderem als italienischer Senator und Präsident der Königlich-Italienischen Akademie.</p>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 25 aprile 1874, Bologna (Italia)</span>
+          <span><strong>Morto:</strong> 20 luglio 1937, Roma (63 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Presidente della Marconi Company &amp; Premio Nobel per la fisica 1909 (37 anni)</span>
+        </div>
+        <p class="bio-text">Guglielmo Marconi sviluppò la radiotelegrafia rendendola utilizzabile su larga scala, vinse il Premio Nobel per la fisica nel 1909 e fornì attraverso la sua società gli impianti radio e gli operatori sia al RMS <em>Titanic</em> sia al RMS <em>Carpathia</em>. Invitato originariamente al viaggio inaugurale del <em>Titanic</em>, scelse invece di partire qualche giorno prima per New York a bordo del <em>Lusitania</em>. All'arrivo del <em>Carpathia</em> salì a bordo per incontrare i marconisti Harold Cottam e Harold Bride e testimoniò davanti alla commissione del Senato statunitense sulla portata degli apparati, sui segnali di soccorso e sull'urgenza di una guardia radio continua 24 ore su 24. Il salvataggio dei 705 superstiti consacrò definitivamente la sua invenzione; in seguito Marconi fu senatore del Regno d'Italia e presidente della Reale Accademia d'Italia.</p>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> April 25, 1874, Bologna (Italy)</span>
+          <span><strong>Died:</strong> July 20, 1937, Rome (aged 63)</span>
+          <span><strong>Role in 1912:</strong> Chairman of the Marconi Company &amp; 1909 Nobel Laureate in Physics (aged 37)</span>
+        </div>
+        <p class="bio-text">Guglielmo Marconi pioneered practical long-distance wireless telegraphy, winning the 1909 Nobel Prize in Physics, and through his company supplied both the wireless equipment and operators aboard RMS <em>Titanic</em> and RMS <em>Carpathia</em>. Although originally offered passage on the <em>Titanic</em>'s maiden voyage, he sailed for New York a few days earlier aboard the <em>Lusitania</em>. When the <em>Carpathia</em> docked, he personally boarded to commend operators Harold Cottam and Harold Bride, and testified before the U.S. Senate committee on wireless range, distress signals, and the urgent need for continuous 24-hour radio watches at sea. The rescue of 705 survivors cemented the reputation of wireless telegraphy worldwide; Marconi later served as an Italian Senator and President of the Royal Academy of Italy.</p>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né le :</strong> 25 avril 1874, Bologne (Italie)</span>
+          <span><strong>Mort le :</strong> 20 juillet 1937, Rome (à 63 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Président de la Marconi Company &amp; Prix Nobel de physique 1909 (37 ans)</span>
+        </div>
+        <p class="bio-text">Guglielmo Marconi mit au point la télégraphie sans fil à longue distance, ce qui lui valut le prix Nobel de physique en 1909, et équipa par sa société aussi bien le RMS <em>Titanic</em> que le RMS <em>Carpathia</em> en appareils radio et en opérateurs. D'abord invité à embarquer pour la traversée inaugurale du <em>Titanic</em>, il prit finalement la mer quelques jours plus tôt pour New York à bord du <em>Lusitania</em>. À l'arrivée du <em>Carpathia</em>, il monta saluer les opérateurs Harold Cottam et Harold Bride et déposa devant la commission du Sénat américain sur la portée des émetteurs, les signaux de détresse et la nécessité d'une veille radio permanente 24 heures sur 24. Le sauvetage des 705 rescapés consacra mondialement son invention ; Marconi devint par la suite sénateur d'Italie et président de l'Académie royale d'Italie.</p>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 25 de abril de 1874, Bolonia (Italia)</span>
+          <span><strong>Fallecido:</strong> 20 de julio de 1937, Roma (63 años)</span>
+          <span><strong>Función en 1912:</strong> Presidente de la Marconi Company y Premio Nobel de Física 1909 (37 años)</span>
+        </div>
+        <p class="bio-text">Guglielmo Marconi desarrolló la telegrafía inalámbrica a larga distancia, por la que recibió el Premio Nobel de Física en 1909, y a través de su compañía dotó de equipos de radio y operadores tanto al RMS <em>Titanic</em> como al RMS <em>Carpathia</em>. Aunque inicialmente había sido invitado al viaje inaugural del <em>Titanic</em>, zarpó rumbo a Nueva York unos días antes a bordo del <em>Lusitania</em>. Al atracar el <em>Carpathia</em> subió a bordo para saludar a los operadores Harold Cottam y Harold Bride, y testificó ante el comité del Senado estadounidense sobre el alcance de las transmisiones, las señales de socorro y la urgente necesidad de una guardia radial continua de 24 horas. El rescate de los 705 supervivientes consagró su invento en todo el mundo; posteriormente fue senador de Italia y presidente de la Real Academia de Italia.</p>
+      </div>
+    </section>
 
     <main>
       <!-- KAPITEL 1 -->
