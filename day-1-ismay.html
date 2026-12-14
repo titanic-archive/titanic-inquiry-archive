@@ -140,7 +140,8 @@
     .lang-content.active {
       display: block;
     }
-.header-flex {
+
+    .header-flex {
       display: flex;
       align-items: center;
       gap: 18px;
@@ -161,9 +162,48 @@
         flex-direction: column;
         align-items: flex-start;
       }
-    } 
-    </style>
-</head>  
+    }
+
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bio-meta strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .bio-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+  </style>
+</head>
 <body>
   <div class="container">
     <div class="top-bar">
@@ -191,7 +231,58 @@
         </div>
       </div>
     </header>
-    
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 12. Dezember 1862, Crosby (Lancashire, England)</span>
+          <span><strong>Gestorben:</strong> 17. Oktober 1937, London (Alter: 74)</span>
+          <span><strong>Funktion 1912:</strong> Geschäftsführender Direktor der White Star Line &amp; Präsident der IMM (49 Jahre alt)</span>
+        </div>
+        <p class="bio-text">Joseph Bruce Ismay übernahm nach dem Tod seines Vaters Thomas Henry Ismay die Leitung der White Star Line und trieb gemeinsam mit Lord Pirrie von der Werft Harland &amp; Wolff den Bau der drei Schiffe der <em>Olympic</em>-Klasse voran. Auf der Jungfernfahrt der RMS <em>Titanic</em> reiste er als Passagier der Ersten Klasse mit, half in der Unglücksnacht beim Besetzen mehrerer Rettungsboote und stieg schließlich kurz vor dem Untergang in das Faltboot C ein, als dort keine Frauen und Kinder mehr in unmittelbarer Nähe waren. Obwohl sowohl die amerikanische als auch die britische Untersuchungskommission ihn von einem Fehlverhalten freisprachen, blieb er zeitlebens scharfer öffentlicher Kritik ausgesetzt. Im Jahr 1913 trat Ismay von seinen führenden Ämtern bei der International Mercantile Marine Co. und der White Star Line zurück und lebte fortan weitgehend zurückgezogen in Irland und London.</p>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 12 dicembre 1862, Crosby (Lancashire, Inghilterra)</span>
+          <span><strong>Morto:</strong> 17 ottobre 1937, Londra (74 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Direttore generale della White Star Line &amp; Presidente della IMM (49 anni)</span>
+        </div>
+        <p class="bio-text">Joseph Bruce Ismay assunse la guida della White Star Line dopo la morte del padre Thomas Henry Ismay e, insieme a Lord Pirrie dei cantieri Harland &amp; Wolff, promosse la costruzione dei tre transatlantici della classe <em>Olympic</em>. Viaggiò sul viaggio inaugurale del RMS <em>Titanic</em> come passeggero di prima classe; nella notte del naufragio aiutò a imbarcare numerosi passeggeri sulle scialuppe e salì infine sul canotto pieghevole C poco prima dell'affondamento, quando non vi erano più donne o bambini nelle immediate vicinanze. Sebbene sia la commissione d'inchiesta americana sia quella britannica lo avessero scagionato da ogni responsabilità, rimase per tutta la vita bersaglio di dure critiche da parte della stampa. Nel 1913 si dimise dalle sue cariche di vertice nella International Mercantile Marine Co. e nella White Star Line, ritirandosi a vita privata tra l'Irlanda e Londra.</p>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> December 12, 1862, Crosby (Lancashire, England)</span>
+          <span><strong>Died:</strong> October 17, 1937, London (aged 74)</span>
+          <span><strong>Role in 1912:</strong> Managing Director of the White Star Line &amp; President of IMM (aged 49)</span>
+        </div>
+        <p class="bio-text">Joseph Bruce Ismay succeeded his father, Thomas Henry Ismay, as head of the White Star Line and, together with Lord Pirrie of Harland &amp; Wolff, conceived the three <em>Olympic</em>-class liners. Traveling aboard RMS <em>Titanic</em>'s maiden voyage as a first-class passenger, he assisted in loading several lifeboats during the sinking before stepping into Collapsible Boat C shortly before the ship went down, when no more women or children were in the immediate vicinity. Although both the American and British inquiries cleared him of wrongdoing, he faced fierce and lasting public criticism in the press. In 1913, Ismay resigned from his leadership positions at the International Mercantile Marine Co. and the White Star Line, spending his remaining years largely out of the public eye in Ireland and London.</p>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né le :</strong> 12 décembre 1862, Crosby (Lancashire, Angleterre)</span>
+          <span><strong>Mort le :</strong> 17 octobre 1937, Londres (à 74 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Directeur général de la White Star Line &amp; Président de l'IMM (49 ans)</span>
+        </div>
+        <p class="bio-text">Joseph Bruce Ismay succéda à son père Thomas Henry Ismay à la tête de la White Star Line et lança, avec Lord Pirrie des chantiers Harland &amp; Wolff, la construction des trois paquebots de la classe <em>Olympic</em>. Voyageant comme passager de première classe lors de la traversée inaugurale du RMS <em>Titanic</em>, il aida à embarquer des passagers dans plusieurs canots durant le naufrage avant de prendre place dans le radeau pliable C peu avant la disparition du navire, alors qu'aucune femme ni aucun enfant ne se trouvait plus à proximité immédiate. Bien que les commissions d'enquête américaine et britannique l'aient officiellement disculpé, il resta toute sa vie la cible de vives critiques publiques. En 1913, Ismay démissionna de ses fonctions dirigeantes à l'International Mercantile Marine Co. et à la White Star Line, puis vécut retiré entre l'Irlande et Londres.</p>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 12 de diciembre de 1862, Crosby (Lancashire, Inglaterra)</span>
+          <span><strong>Fallecido:</strong> 17 de octubre de 1937, Londres (74 años)</span>
+          <span><strong>Función en 1912:</strong> Director general de la White Star Line y Presidente de la IMM (49 años)</span>
+        </div>
+        <p class="bio-text">Joseph Bruce Ismay sucedió a su padre, Thomas Henry Ismay, al frente de la White Star Line e impulsó, junto con Lord Pirrie de los astilleros Harland &amp; Wolff, la construcción de los tres transatlánticos de la clase <em>Olympic</em>. Viajó en el trayecto inaugural del RMS <em>Titanic</em> como pasajero de primera clase; durante el hundimiento ayudó a embarcar a numerosos pasajeros en los botes salvavidas y subió finalmente al bote plegable C poco antes de que el buque se hundiera, cuando ya no había mujeres ni niños en las inmediaciones. Aunque tanto la comisión de investigación estadounidense como la británica lo exoneraron de culpa, sufrió una dura y persistente crítica pública en la prensa. En 1913 dimitió de sus cargos directivos en la International Mercantile Marine Co. y la White Star Line, pasando sus últimos años alejado de la vida pública entre Irlanda y Londres.</p>
+      </div>
+    </section>
 
     <main>
       <!-- ABSCHNITT 1 (EISBERGE, FUNK UND RETTUNGSBOOTE) -->
