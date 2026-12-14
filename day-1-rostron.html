@@ -140,35 +140,75 @@
     .lang-content.active {
       display: block;
     }
-.header-flex {
-   display: flex;
-   align-items: center;
-   gap: 18px;
- }
 
- .witness-photo {
-   width: 90px;
-   height: 112px;
-   object-fit: cover;
-   border-radius: 8px;
-   border: 2px solid var(--gold);
-   filter: grayscale(100%) contrast(1.05);
-   flex-shrink: 0;
- }
+    .header-flex {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
 
- @media (max-width: 520px) {
-   .header-flex {
-     flex-direction: column;
-     align-items: flex-start;
-   }
- }
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 520px) {
+      .header-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bio-meta strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .bio-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="top-bar">
       <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
-   <div class="lang-switcher">
+      <div class="lang-switcher">
         <button class="lang-btn active" onclick="setLang('de')">DE</button>
         <button class="lang-btn" onclick="setLang('it')">IT</button>
         <button class="lang-btn" onclick="setLang('en')">EN</button>
@@ -191,6 +231,58 @@
         </div>
       </div>
     </header>
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 14. Mai 1869, Astley Bridge, Bolton (Lancashire, England)</span>
+          <span><strong>Gestorben:</strong> 4. November 1940, Chippenham (Wiltshire, Alter: 71)</span>
+          <span><strong>Funktion 1912:</strong> Kapitän der RMS <em>Carpathia</em> (Cunard Line, 42 Jahre alt)</span>
+        </div>
+        <p class="bio-text">Arthur Henry Rostron trat 1895 in die Dienste der Cunard Line ein und übernahm im Januar 1912 das Kommando über die RMS <em>Carpathia</em>. Als ihn in der Nacht des 15. April 1912 der Notruf der <em>Titanic</em> erreichte, ließ er sofort den Kurs ändern, mobilisierte alle Kräfte im Maschinenraum und steuerte sein Schiff mit Höchstgeschwindigkeit durch gefährliche Eisfelder über 58 Seemeilen (ca. 107 km) zur Unglücksstelle, wo alle 705 Überlebenden geborgen werden konnten. Für seine außergewöhnliche Entschlossenheit und Umsicht wurde er unter anderem mit der Congressional Gold Medal des US-Kongresses ausgezeichnet und 1926 zum Ritter geschlagen (Sir Arthur Rostron). Später befehligte er Flaggschiffe wie die <em>Mauretania</em> und die <em>Berengaria</em> und stieg bis zu seinem Ruhestand 1931 zum Kommodore der Cunard-Flotte auf.</p>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 14 maggio 1869, Astley Bridge, Bolton (Lancashire, Inghilterra)</span>
+          <span><strong>Morto:</strong> 4 novembre 1940, Chippenham (Wiltshire, 71 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Comandante del RMS <em>Carpathia</em> (Cunard Line, 42 anni)</span>
+        </div>
+        <p class="bio-text">Arthur Henry Rostron entrò nella Cunard Line nel 1895 e assunse il comando del RMS <em>Carpathia</em> nel gennaio 1912. Quando nella notte del 15 aprile 1912 ricevette la chiamata di soccorso del <em>Titanic</em>, ordinò immediatamente di invertire la rotta, spinse le macchine al massimo e guidò la sua nave attraverso pericolosi campi di ghiaccio per 58 miglia nautiche (circa 107 km) fino al luogo del naufragio, traendo in salvo tutti i 705 superstiti. Per la sua straordinaria determinazione e perizia marinaresca ricevette la Medaglia d'Oro del Congresso statunitense e fu nominato cavaliere nel 1926 (Sir Arthur Rostron). In seguito comandò grandi transatlantici come il <em>Mauretania</em> e il <em>Berengaria</em>, diventando commodoro della flotta Cunard fino al ritiro nel 1931.</p>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> May 14, 1869, Astley Bridge, Bolton (Lancashire, England)</span>
+          <span><strong>Died:</strong> November 4, 1940, Chippenham (Wiltshire, aged 71)</span>
+          <span><strong>Role in 1912:</strong> Captain of RMS <em>Carpathia</em> (Cunard Line, aged 42)</span>
+        </div>
+        <p class="bio-text">Arthur Henry Rostron joined the Cunard Line in 1895 and took command of RMS <em>Carpathia</em> in January 1912. Upon receiving the <em>Titanic</em>'s distress call in the early hours of April 15, 1912, he immediately ordered the ship turned around, pushed the engines beyond their normal maximum, and navigated 58 nautical miles (approx. 107 km) through hazardous ice fields to rescue all 705 survivors. Celebrated worldwide for his decisive leadership and seamanship, he was awarded the U.S. Congressional Gold Medal and knighted in 1926 (Sir Arthur Rostron). He later commanded Cunard flagships including <em>Mauretania</em> and <em>Berengaria</em>, rising to Commodore of the Cunard fleet before retiring in 1931.</p>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né le :</strong> 14 mai 1869, Astley Bridge, Bolton (Lancashire, Angleterre)</span>
+          <span><strong>Mort le :</strong> 4 novembre 1940, Chippenham (Wiltshire, à 71 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Commandant du RMS <em>Carpathia</em> (Cunard Line, 42 ans)</span>
+        </div>
+        <p class="bio-text">Arthur Henry Rostron entra à la Cunard Line en 1895 et prit le commandement du RMS <em>Carpathia</em> en janvier 1912. Lorsqu'il reçut l'appel de détresse du <em>Titanic</em> dans la nuit du 15 avril 1912, il fit immédiatement demi-tour, poussa les machines au-delà de leur régime normal et parcourut 58 milles nautiques (env. 107 km) à travers de dangereux champs de glace pour recueillir les 705 rescapés. Salué pour son sang-froid et son sens marin exemplaire, il reçut notamment la médaille d'or du Congrès américain et fut anobli en 1926 (Sir Arthur Rostron). Il commanda ensuite des paquebots prestigieux tels que le <em>Mauretania</em> et le <em>Berengaria</em>, devenant commodore de la flotte Cunard avant de prendre sa retraite en 1931.</p>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 14 de mayo de 1869, Astley Bridge, Bolton (Lancashire, Inglaterra)</span>
+          <span><strong>Fallecido:</strong> 4 de noviembre de 1940, Chippenham (Wiltshire, 71 años)</span>
+          <span><strong>Función en 1912:</strong> Capitán del RMS <em>Carpathia</em> (Cunard Line, 42 años)</span>
+        </div>
+        <p class="bio-text">Arthur Henry Rostron ingresó en la Cunard Line en 1895 y asumió el mando del RMS <em>Carpathia</em> en enero de 1912. Al recibir la llamada de socorro del <em>Titanic</em> en la madrugada del 15 de abril de 1912, ordenó virar de inmediato, forzó las máquinas al máximo y navegó 58 millas náuticas (aprox. 107 km) entre peligrosos campos de hielo hasta el lugar del naufragio, logrando rescatar a los 705 supervivientes. Reconocido por su extraordinaria determinación y pericia marinera, recibió la Medalla de Oro del Congreso de los Estados Unidos y fue nombrado caballero en 1926 (Sir Arthur Rostron). Posteriormente comandó buques insignia como el <em>Mauretania</em> y el <em>Berengaria</em>, alcanzando el rango de comodoro de la flota Cunard antes de retirarse en 1931.</p>
+      </div>
+    </section>
 
     <main>
       <!-- KAPITEL 1 -->
@@ -261,7 +353,7 @@
         </div>
       </section>
 
-            <!-- KAPITEL 2 -->
+      <!-- KAPITEL 2 -->
       <section class="chapter">
         <div class="lang-content active" data-lang="de">
           <h2>Kapitel 2: Vorbereitungen an Bord, Fahrt durch das Eisfeld und die ersten Rettungsboote</h2>
@@ -376,8 +468,6 @@
           <p><em>(Fin del testimonio del capitán Arthur H. Rostron en el 1.er día de audiencia, 19 de abril de 1912.)</em></p>
         </div>
       </section>
-
-
     </main>
   </div>
 
