@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -5,7 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Titanic Inquiry Archive — 1912 US Senate Investigation</title>
   <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="apple-touch-icon" href="/favicon.png">  <meta name="description" content="Complete 1912 US Senate Titanic Inquiry transcripts & witness biographies in 5 languages (EN, DE, IT, FR, ES). Vollständige Vernehmungsprotokolle der Titanic-Untersuchung 1912.">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <meta name="description" content="Complete 1912 US Senate Titanic Inquiry transcripts & witness biographies in 5 languages (EN, DE, IT, FR, ES). Vollständige Vernehmungsprotokolle der Titanic-Untersuchung 1912.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://titanic-inquiry-archive.org/">
 
@@ -41,7 +43,7 @@
       min-height: 100vh;
     }
 
-  header {
+    header {
       border-bottom: 1px solid var(--gold-soft);
       padding: 3rem 1.25rem 4.5rem;
       text-align: center;
@@ -270,8 +272,16 @@
         dayLabel: "Tag",
         ready: "Verfügbar",
         soon: "In Vorbereitung",
-        day1Date: "Freitag, 19. April 1912",
-        day1Witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford",
+        days: {
+          1: {
+            date: "Freitag, 19. April 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Samstag, 20. April 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin u. a."
+          }
+        },
         impressum: "Impressum",
         privacy: "Datenschutz",
         footer: "Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen & Gestaltung © Titanic Inquiry Archive."
@@ -283,8 +293,16 @@
         dayLabel: "Giorno",
         ready: "Disponibile",
         soon: "In preparazione",
-        day1Date: "Venerdì 19 aprile 1912",
-        day1Witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford",
+        days: {
+          1: {
+            date: "Venerdì 19 aprile 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Sabato 20 aprile 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin e altri"
+          }
+        },
         impressum: "Note legali (Impressum)",
         privacy: "Privacy",
         footer: "Verbali originali del 1912: Pubblico Dominio. Traduzioni e design © Titanic Inquiry Archive."
@@ -296,8 +314,16 @@
         dayLabel: "Day",
         ready: "Available",
         soon: "In preparation",
-        day1Date: "Friday, April 19, 1912",
-        day1Witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford",
+        days: {
+          1: {
+            date: "Friday, April 19, 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Saturday, April 20, 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al."
+          }
+        },
         impressum: "Legal Notice",
         privacy: "Privacy Policy",
         footer: "Original 1912 transcripts: Public Domain. Translations & design © Titanic Inquiry Archive."
@@ -309,8 +335,16 @@
         dayLabel: "Jour",
         ready: "Disponible",
         soon: "En préparation",
-        day1Date: "Vendredi 19 avril 1912",
-        day1Witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford",
+        days: {
+          1: {
+            date: "Vendredi 19 avril 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Samedi 20 avril 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al."
+          }
+        },
         impressum: "Mentions légales",
         privacy: "Confidentialité",
         footer: "Transcriptions originales de 1912 : Domaine public. Traductions et design © Titanic Inquiry Archive."
@@ -322,8 +356,16 @@
         dayLabel: "Día",
         ready: "Disponible",
         soon: "En preparación",
-        day1Date: "Viernes, 19 de abril de 1912",
-        day1Witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford",
+        days: {
+          1: {
+            date: "Viernes, 19 de abril de 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Sábado, 20 de abril de 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin y otros"
+          }
+        },
         impressum: "Aviso legal",
         privacy: "Privacidad",
         footer: "Actas originales de 1912: Dominio público. Traducciones y diseño © Titanic Inquiry Archive."
@@ -336,10 +378,11 @@
       grid.innerHTML = "";
 
       for (let i = 1; i <= 18; i++) {
-        const isReady = i === 1;
+        const dayInfo = t.days[i];
+        const isReady = Boolean(dayInfo);
         const card = document.createElement(isReady ? "a" : "div");
         card.className = "day-card " + (isReady ? "active" : "pending");
-        if (isReady) card.href = "day-1.html";
+        if (isReady) card.href = `day-${i}.html`;
 
         card.innerHTML = `
           <div>
@@ -347,8 +390,8 @@
               <span class="day-num">${t.dayLabel} ${i}</span>
               <span class="badge ${isReady ? "ready" : "soon"}">${isReady ? t.ready : t.soon}</span>
             </div>
-            ${isReady ? `<div class="day-date">${t.day1Date}</div>` : ""}
-            ${isReady ? `<p class="day-witnesses">${t.day1Witnesses}</p>` : ""}
+            ${isReady ? `<div class="day-date">${dayInfo.date}</div>` : ""}
+            ${isReady ? `<p class="day-witnesses">${dayInfo.witnesses}</p>` : ""}
           </div>
         `;
         grid.appendChild(card);
@@ -376,3 +419,4 @@
   </script>
 </body>
 </html>
+  
