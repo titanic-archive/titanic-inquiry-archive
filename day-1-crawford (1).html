@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfred Crawford – Tag 1 (19. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .chapter p {
+      margin-bottom: 14px;
+    }
+
+    .chapter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+
+    .header-flex {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 520px) {
+      .header-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bio-meta strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .bio-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-1.html" class="back-link">← Tag 1 / Day 1</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="header-flex">
+      <img src="images/Alfed Crawford.jpeg" alt="Alfred Crawford" class="witness-photo">
+      <div>
+        <div class="day-label">US Senate Inquiry · 19. April 1912 · Waldorf-Astoria, New York</div>
+        <h1>Alfred Crawford</h1>
+        <div class="subtitle">
+          <span class="lang-content active" data-lang="de">Kabinensteward der Ersten Klasse an Bord der RMS Titanic</span>
+          <span class="lang-content" data-lang="it">Steward di cabina di Prima Classe a bordo del RMS Titanic</span>
+          <span class="lang-content" data-lang="en">First Class Bedroom Steward Aboard the RMS Titanic</span>
+          <span class="lang-content" data-lang="fr">Steward de cabine de Première Classe à bord du RMS Titanic</span>
+          <span class="lang-content" data-lang="es">Camarero de camarote de Primera Clase a bordo del RMS Titanic</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 1875, Southampton (Hampshire, England)</span>
+          <span><strong>Gestorben:</strong> 1953, Southampton (Alter: 78)</span>
+          <span><strong>Funktion 1912:</strong> Kabinensteward der Ersten Klasse auf der RMS <em>Titanic</em> (36 Jahre alt)</span>
+        </div>
+        <p class="bio-text">Alfred Crawford stammte aus Southampton und diente bereits auf anderen Schiffen der White Star Line, darunter der RMS <em>Olympic</em>, bevor er für die Jungfernfahrt der RMS <em>Titanic</em> als Kabinensteward der Ersten Klasse anheuerte. In der Unglücksnacht weckte er die Passagiere in seinem Abschnitt, half ihnen beim Anlegen der Rettungswesten und wurde anschließend auf der Backbordseite als Ruderer in Rettungsboot Nr. 8 befohlen, in dem auch die Gräfin von Rothes (Countess of Rothes) saß. Nach der Rettung durch die <em>Carpathia</em> sagte er am 19. April 1912 als sechster und letzter Zeuge des ersten Verhandlungstages vor dem US-Senatsausschuss aus. Später kehrte er nach Southampton zurück und blieb noch viele Jahre in der Handelsmarine tätig.</p>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 1875, Southampton (Hampshire, Inghilterra)</span>
+          <span><strong>Morto:</strong> 1953, Southampton (78 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Steward di cabina di Prima Classe sul RMS <em>Titanic</em> (36 anni)</span>
+        </div>
+        <p class="bio-text">Alfred Crawford era originario di Southampton e aveva già prestato servizio su altre navi della White Star Line, tra cui il RMS <em>Olympic</em>, prima di imbarcarsi come steward di cabina di Prima Classe sul viaggio inaugurale del RMS <em>Titanic</em>. Nella notte del naufragio svegliò i passeggeri della sua sezione, li aiutò a indossare i giubbotti di salvataggio e ricevette poi l'ordine di salire come rematore sulla scialuppa n. 8 sul lato di sinistra, nella quale si trovava anche la contessa di Rothes. Dopo il salvataggio da parte del <em>Carpathia</em>, il 19 aprile 1912 testimoniò come sesto e ultimo testimone del primo giorno davanti alla commissione del Senato statunitense. In seguito fece ritorno a Southampton e continuò a lavorare per molti anni nella marina mercantile.</p>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> 1875, Southampton (Hampshire, England)</span>
+          <span><strong>Died:</strong> 1953, Southampton (aged 78)</span>
+          <span><strong>Role in 1912:</strong> First Class Bedroom Steward aboard RMS <em>Titanic</em> (aged 36)</span>
+        </div>
+        <p class="bio-text">Alfred Crawford was a native of Southampton who had previously served aboard White Star Line vessels including RMS <em>Olympic</em> before signing on as a First Class bedroom steward for RMS <em>Titanic</em>'s maiden voyage. On the night of the sinking he woke the passengers in his section, helped them put on their life belts, and was then ordered into port-side Lifeboat No. 8 as an oarsman alongside passengers including the Countess of Rothes. Following his rescue by the <em>Carpathia</em>, he testified on April 19, 1912 as the sixth and final witness of Day 1 before the U.S. Senate Inquiry. He later returned to Southampton and continued serving in the merchant marine for many years.</p>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né en :</strong> 1875, Southampton (Hampshire, Angleterre)</span>
+          <span><strong>Mort en :</strong> 1953, Southampton (à 78 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Steward de cabine de Première Classe à bord du RMS <em>Titanic</em> (36 ans)</span>
+        </div>
+        <p class="bio-text">Originaire de Southampton, Alfred Crawford avait déjà servi sur d'autres navires de la White Star Line, dont le RMS <em>Olympic</em>, avant de s'engager comme steward de cabine de Première Classe pour le voyage inaugural du RMS <em>Titanic</em>. Dans la nuit du naufrage, il réveilla les passagers de sa section, les aida à enfiler leurs gilets de sauvetage, puis reçut l'ordre d'embarquer comme rameur dans le canot n° 8 à bâbord, où avait également pris place la comtesse de Rothes. Recueilli par le <em>Carpathia</em>, il déposa le 19 avril 1912 comme sixième et dernier témoin du premier jour devant la commission du Sénat américain. Il retourna ensuite à Southampton et poursuivit sa carrière dans la marine marchande pendant de nombreuses années.</p>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 1875, Southampton (Hampshire, Inglaterra)</span>
+          <span><strong>Fallecido:</strong> 1953, Southampton (78 años)</span>
+          <span><strong>Función en 1912:</strong> Camarero de camarote de Primera Clase a bordo del RMS <em>Titanic</em> (36 años)</span>
+        </div>
+        <p class="bio-text">Alfred Crawford era natural de Southampton y ya había servido en otros buques de la White Star Line, incluido el RMS <em>Olympic</em>, antes de enrolarse como camarero de camarote de Primera Clase para el viaje inaugural del RMS <em>Titanic</em>. La noche del hundimiento despertó a los pasajeros de su sección, les ayudó a ponerse los chalecos salvavidas y recibió después la orden de embarcar como remero en el bote salvavidas n.º 8 por el costado de babor, en el que también viajaba la condesa de Rothes. Tras ser rescatado por el <em>Carpathia</em>, testificó el 19 de abril de 1912 como sexto y último testigo del primer día ante el comité del Senado estadounidense. Posteriormente regresó a Southampton y continuó trabajando en la marina mercante durante muchos años.</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Vollständiges Vernehmungsprotokoll (19. April 1912)</h2>
+          <p><em>(Der Zeuge wurde vom Vorsitzenden ordnungsgemäß vereidigt.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Wie lautet Ihr vollständiger Name?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Alfred Crawford.</p>
+          <p><span class="speaker">Senator Smith:</span> Und wo wohnen Sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> In Southampton.</p>
+          <p><span class="speaker">Senator Smith:</span> England?</p>
+          <p><span class="speaker">Mr. Crawford:</span> England; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie alt sind Sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Einundvierzig.</p>
+          <p><span class="speaker">Senator Smith:</span> Was ist Ihr Gewerbe oder Ihr Beruf?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Kabinensteward.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie lange üben Sie diese Tätigkeit schon aus?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich fahre seit 1881 zur See, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie lange sind Sie bei der White Star Line beschäftigt?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich bin seit sechs Jahren bei der White Star Line.</p>
+          <p><span class="speaker">Senator Smith:</span> Auf welchen Schiffen haben Sie gedient?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Auf der <em>Adriatic</em>, der <em>Olympic</em> und der <em>Titanic</em>.</p>
+          <p><span class="speaker">Senator Smith:</span> Immer in derselben Funktion?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Worin bestehen Ihre Aufgaben?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Mich um alle Bedürfnisse der Passagiere zu kümmern, ihre Kabinen zu reinigen und alles, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> In einem bestimmten Teil des Schiffes?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; in einem bestimmten Bereich. Ich war auf dem B-Deck, ganz vorne.</p>
+          <p><span class="speaker">Senator Smith:</span> Wo ist das?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Im vorderen Teil des Schiffes; im Bugteil.</p>
+          <p><span class="speaker">Senator Smith:</span> Das ist auf dem zweiten Deck unterhalb des Bootsdecks?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Das zweite vom Bootsdeck; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Vorne?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Kennen Sie irgendwelche Passagiere aus Ihrem Teil dieses Schiffes?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich kenne drei Damen, Mrs. Rogers [Elisabeth Robert], Miss Rogers [Georgette Madill] und ihre Nichte [Elizabeth Allen]; außerdem Mr. Stewart [Albert Stewart], den ich in meiner Abteilung hatte, und da waren ein Mr. und Mrs. Bishop [Dickinson und Helen Bishop].</p>
+          <p><span class="speaker">Senator Smith:</span> Mr. und Mrs. Bishop?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Erinnern Sie sich an Mr. Bishops Initialen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein; ich weiß nicht, wie seine Initialen lauteten.</p>
+          <p><span class="speaker">Senator Smith:</span> Waren das alle?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sie waren ein frisch vermähltes Paar.</p>
+          <p><span class="speaker">Senator Smith:</span> Die Bishops?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja.</p>
+          <p><span class="speaker">Senator Smith:</span> War er ein Mann ungefähr in Ihrem Alter?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein; er war ein Mann von ungefähr 24 Jahren, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Ein junger Mann.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ein junger Mann; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Waren dies alle Passagiere in Ihrer Abteilung?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Alle, die ich in meiner Abteilung hatte. Es gab dort oben noch einige andere Passagiere.</p>
+          <p><span class="speaker">Senator Smith:</span> Erinnern Sie sich an sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich erinnere mich nicht an ihre Namen, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Kannten Sie Mr. und Mrs. Straus? [Isidor und Ida Straus]</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich stand an dem Boot, in das einzusteigen sie sich weigerten.</p>
+          <p><span class="speaker">Senator Smith:</span> Ist Mrs. Straus in das Boot eingestiegen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sie versuchte zunächst, in das Boot einzusteigen, und ging dann wieder zurück. Ihre Zofe [Ellen Bird] stieg in das Boot ein.</p>
+          <p><span class="speaker">Senator Smith:</span> Was meinen Sie mit „sie versuchte“, einzusteigen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sie wollte vom Deck hinüber in das Boot steigen, ging aber dann zu ihrem Ehemann zurück.</p>
+          <p><span class="speaker">Senator Smith:</span> Trat sie auf das Boot?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sie trat auf das Boot, auf das Dollbord, Sir; dann ging sie zurück.</p>
+          <p><span class="speaker">Senator Smith:</span> Was geschah daraufhin?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sie sagte: „Wir haben viele Jahre zusammen gelebt, und wohin du gehst, gehe ich auch.“</p>
+          <p><span class="speaker">Senator Smith:</span> Zu wem sprach sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Zu ihrem Ehemann.</p>
+          <p><span class="speaker">Senator Smith:</span> Stand er neben ihr?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja; er stand etwas weiter zurück, als sie vom Boot wegging.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie sagen, es war auch eine Zofe dort?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Eine Zofe stieg in das Boot und wurde gerettet; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Stieg die Zofe vor Mrs. Straus in das Boot?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Mrs. Straus sagte der Zofe, sie solle in das Boot steigen und sie würde ihr folgen; dann änderte sie ihre Meinung und ging zu ihrem Ehemann zurück.</p>
+          <p><span class="speaker">Senator Smith:</span> Welches der Boote war das?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nr. 8, auf der Backbordseite.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie meinen das achte Boot, das zu Wasser gelassen wurde?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; die Steuerbordboote wurden vor unseren zu Wasser gelassen. Wir waren auf der Backbordseite; Boot Nr. 8, auf der Backbordseite.</p>
+          <p><span class="speaker">Senator Smith:</span> Wer beaufsichtigte das Besetzen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Der Erste Offizier beaufsichtigte es und ich selbst.</p>
+          <p><span class="speaker">Senator Smith:</span> Und das Fieren?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Und Kapitän Smith.</p>
+          <p><span class="speaker">Senator Smith:</span> Alle jene Rettungsboote auf der Backbordseite?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Kapitän Smith und der Erste Offizier; Kapitän Smith und der Steward fierten die vorderen Taljen des Bootes, in dem ich war.</p>
+          <p><span class="speaker">Senator Smith:</span> Das war vorne?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie weit von der Brücke entfernt?</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Er sagte die vorderen Taljen, Senator; das ist das vordere Tau, aber es war das hintere Boot auf der Backbordseite.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie weit von der Brücke entfernt?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Es war ungefähr 20 oder 30 Yards von der Brücke entfernt, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Und der Kapitän des Schiffes beaufsichtigte persönlich das Besetzen und das Fieren?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Von diesem einen bestimmten Boot; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Von diesem achten Boot?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Von Boot Nr. 8; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Beaufsichtigte er dort vorne das Besetzen und Fieren irgendeines anderen Bootes?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich glaube, er ging zu Boot Nr. 10. Ich konnte nicht sehen, wie jenes ins Wasser gefiert wurde. Er gab uns Anweisung, auf ein Licht zuzurudern, das er sah, und dann die Damen an Land zu setzen und wieder zum Schiff zurückzukehren. Es war das Licht eines Schiffes in der Ferne. Wir ruderten und ruderten, aber wir konnten es nicht erreichen.</p>
+          <p><span class="speaker">Senator Smith:</span> Dann sind Sie nicht zum Schiff zurückgekehrt?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wo befand sich der Kapitän, als Sie ihn zuletzt sahen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Er stand dort oben auf dem Deck, wo wir die Taljen fierten. Nachdem wir vom Bootsdeck weg waren, konnte ich ihn nicht mehr sehen.</p>
+          <p><span class="speaker">Senator Smith:</span> Nachdem Sie unterhalb des Bootsdecks waren?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja.</p>
+          <p><span class="speaker">Senator Smith:</span> Er blieb auf dem Bootsdeck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie viele Seeleute oder Männer der Besatzung wurden in Boot Nr. 8 gesetzt?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Vier, Sir; zwei waren darin, und Kapitän Smith sagte mir, ich solle einsteigen.</p>
+          <p><span class="speaker">Senator Smith:</span> Zwei waren darin?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Zwei Matrosen waren zuerst im Boot.</p>
+          <p><span class="speaker">Senator Smith:</span> Und Kapitän Smith sagte Ihnen, Sie sollten einsteigen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; ich selbst und ein Koch stiegen ein. Wir waren die Letzten, die in das Boot einstiegen – es waren so viele Damen darin, dass für niemand anderen mehr Platz war.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie viele Passagiere waren in jenem Boot?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich würde sagen ungefähr 35, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> War das ein reguläres Rettungsboot oder eines dieser Faltboote aus Segeltuch?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir, es war ein reguläres Rettungsboot.</p>
+          <p><span class="speaker">Senator Smith:</span> Als Sie zu Wasser gelassen wurden, wer übernahm das Kommando über dieses Rettungsboot?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Der Mann im hinteren Teil des Rettungsbootes, ein Matrose. [Thomas Jones]</p>
+          <p><span class="speaker">Senator Smith:</span> Ein Matrose?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Und was wurde getan?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Wir nahmen alle ein Ruder und ruderten vom Schiff weg. Eine Dame – ich kenne ihren Namen nicht [die Gräfin von Rothes] – übernahm die Ruderpinne.</p>
+          <p><span class="speaker">Senator Smith:</span> Eine Dame übernahm die Ruderpinne und die Männer nahmen die Ruder?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Vier Männer nahmen die Ruder und ruderten weg.</p>
+          <p><span class="speaker">Senator Smith:</span> Kannten Sie irgendeine der Frauen oder Männer in jenem Boot?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; es waren nur Damen darin. Es waren keine Männer darin, außer vier von der Besatzung.</p>
+          <p><span class="speaker">Senator Smith:</span> Was ist mit Mr. und Mrs. Bishop?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sie waren nicht in jenem Boot.</p>
+          <p><span class="speaker">Senator Smith:</span> In welchem Boot waren sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich könnte nicht sagen, in welches Boot sie eingestiegen sind. Ich sah sie später auf der <em>Carpathia</em>.</p>
+          <p><span class="speaker">Senator Smith:</span> Hatte jedes der Boote vorne auf der Backbordseite vier Mann?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich glaube ja, Sir, ich könnte es nicht sicher sagen. Ich war draußen und habe alle Boote besetzt, während wir vorangingen.</p>
+          <p><span class="speaker">Senator Smith:</span> Soweit Sie beobachtet haben, gab es irgendein Gerangel –</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; überhaupt keines.</p>
+          <p><span class="speaker">Senator Smith:</span> <em>(fortfahrend)</em> – um in die Rettungsboote zu gelangen, seitens Männern oder Frauen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; überhaupt keines.</p>
+          <p><span class="speaker">Senator Smith:</span> Sank das Schiff zu diesem Zeitpunkt?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sie nahm am Bug schnell Wasser auf; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Und war irgendein Sog spürbar?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Um das Boot herum?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; ich glaube nicht.</p>
+          <p><span class="speaker">Senator Smith:</span> Als sie zu sinken begann?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Erzählen Sie einfach, was Sie von dem Zeitpunkt an taten, als Sie zu Wasser gelassen wurden.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Wir ruderten immer weiter und versuchten, ein Licht zu erreichen, und wir schienen ihm nicht näher zu kommen. Wir ruderten und ruderten bis zum Tagesanbruch. Dann sahen wir die <em>Carpathia</em> herankommen, und wir drehten um und fuhren zu ihr zurück.</p>
+          <p><span class="speaker">Senator Smith:</span> Um wie viel Uhr brach am Montag der Tag an?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ungefähr um 4 Uhr, würde ich sagen, begann es hell zu werden.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie waren im Boot und ruderten?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; bis zu dem Zeitpunkt, als wir aufgenommen wurden.</p>
+          <p><span class="speaker">Senator Smith:</span> Von 1 Uhr bis ungefähr zum Tageslicht?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Als Sie aufgenommen wurden, hatte das Boot da dieselbe Anzahl von Insassen wie beim Verlassen der <em>Titanic</em>?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Und alle wurden gerettet?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Und alle wurden gerettet; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wo befanden Sie sich, als diese Kollision geschah?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich war ganz vorne auf dem B-Deck.</p>
+          <p><span class="speaker">Senator Smith:</span> Wo ist das?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Zwei Decks unterhalb des Bootsdecks.</p>
+          <p><span class="speaker">Senator Smith:</span> Erzählen Sie, was Sie erlebt haben.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich hatte Wache bis 12 Uhr und wartete darauf, dass meine Ablösung heraufkam. Ich sollte um 12 Uhr abgelöst werden. Ich hörte den Zusammenstoß, ging hinaus auf das Außendeck und sah den Eisberg längsseits vorbeitreiben. Ich ging zurück, und da kamen eine Menge Passagiere heraus.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie gingen hinaus auf das Außendeck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Auf welcher Seite?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Auf der Steuerbordseite.</p>
+          <p><span class="speaker">Senator Smith:</span> Und sahen den Eisberg?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich sah den Eisberg vorbeiziehen.</p>
+          <p><span class="speaker">Senator Smith:</span> Lag irgendwelches Eis auf dem Deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> So weit nach vorne bin ich nicht gegangen, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wurde irgendjemand verletzt, wovon Sie etwas wissen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir, ich ging zu allen Kabinen der Damen. Sie stürzten alle heraus, und ich sagte ihnen, ich glaube nicht, dass unmittelbare Gefahr bestehe, und nachdem der Befehl für die Rettungsgürtel durchgegeben worden war, band ich den Damen die Rettungsgürtel um, sowie einem alten Herrn namens Stewart [Albert Stewart], und band ihm seine Schuhe zu.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie sagen, nachdem der Befehl für die Rettungsgürtel durchgegeben worden war?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja.</p>
+          <p><span class="speaker">Senator Smith:</span> Wer gab diesen Befehl?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Der Kapitän, glaube ich.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie lange nach der Kollision?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich würde sagen ungefähr 30 Minuten.</p>
+          <p><span class="speaker">Senator Smith:</span> Gelang es Ihnen, die Rettungsgürtel anzulegen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Bei allen Damen und allen Passagieren; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Bei allen Passagieren, sagen Sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; bei allen, die auf diesem Deck waren.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie sich in dieser Hinsicht persönlich um die Passagiere auf diesem Deck gekümmert?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Hat Ihnen jemand geholfen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Auf der anderen Seite war noch ein Mann. Auf jeder Seite war ein Mann.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie sagen, dass alle Passagiere mit Rettungsgürteln ausgestattet wurden?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; jede Person. Es waren drei, vier Rettungsgürtel in jeder Kabine.</p>
+          <p><span class="speaker">Senator Smith:</span> Waren irgendwelche Kinder auf diesem Deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; auf dem Deck, wo ich war, waren keine.</p>
+          <p><span class="speaker">Senator Smith:</span> Kannten Sie irgendwelche der anderen Passagiere auf diesem Deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; ich könnte nicht sagen, dass ich sie kannte.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie dort von irgendwelchen amerikanischen Passagieren gehört?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein.</p>
+          <p><span class="speaker">Senator Smith:</span> Auf diesem Deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Ich meine damit, ob irgendwelche besonderen Namen genannt wurden?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; ich habe von keinen gehört.</p>
+          <p><span class="speaker">Senator Smith:</span> Jene Personen, die Sie aufgezählt haben, sind die einzigen, die Sie namentlich kennen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Das sind alle; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie irgendeine Explosion oder irgendein Anzeichen einer Explosion gehört?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich hörte eine Explosion, als wir im Wasser beigedreht lagen, im Boot, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> In welchem Boot?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Im Rettungsboot.</p>
+          <p><span class="speaker">Senator Smith:</span> Welcher Art war die Explosion?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Eine Art scharfer Knall, als ob Dinge in die Luft gesprengt würden.</p>
+          <p><span class="speaker">Senator Smith:</span> Gab es irgendein äußeres Anzeichen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; wir haben keines gesehen, weil wir sehr kräftig weggerudert sind.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie gesehen, wie das Schiff unterging?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Wir sahen sie aus der Ferne; ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> In welcher Lage befand sie sich, als Sie sie zuletzt sahen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Es schien, als ginge ihr Bug zuerst unter.</p>
+          <p><span class="speaker">Senator Smith:</span> In was für einem Winkel?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Wir sahen, wie alle Lichter auf ihrem vorderen Teil ausgingen.</p>
+          <p><span class="speaker">Senator Smith:</span> Und auf dem hinteren Teil noch brannten?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie viel vom hinteren Teil ragte aus dem Wasser?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ein gutes Stück des Heckteils ragte aus dem Wasser.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie viele Decks?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich könnte nicht sagen, wie viele Decks dort waren, Sir, aber es schien von mittschiffs bis achtern alles frei zu sein.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie viele Menschen gesehen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich sah eine große Anzahl an Deck.</p>
+          <p><span class="speaker">Senator Smith:</span> Zu diesem Zeitpunkt an Bord des Schiffes.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Was taten sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Als wir ablegten, versuchten sie, die anderen Boote zu fieren; die weiter achtern gelegenen Boote.</p>
+          <p><span class="speaker">Senator Smith:</span> Wurden Sie beim Rudern des Bootes, in dem Sie saßen, von einer Frau unterstützt, die ein Ruder zog?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wer war sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich kenne ihren Namen nicht, Sir. Es waren mehrere dort, die sich beim Rudern abwechselten.</p>
+          <p><span class="speaker">Senator Smith:</span> Waren es Angestellte?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Es waren weibliche Passagiere?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; weibliche Passagiere.</p>
+          <p><span class="speaker">Senator Smith:</span> Aber Sie wissen nicht, wer sie waren?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie haben sie seither nie wieder gesehen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; ich habe sie seither nie wieder gesehen.</p>
+          <p><span class="speaker">Senator Smith:</span> Kannten Sie Mr. Ismay – den geschäftsführenden Direktor?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie ihn dort gesehen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; ich sah ihn auch auf der Steuerbordseite ein Boot fieren, zusammen mit Mr. Murdoch.</p>
+          <p><span class="speaker">Senator Smith:</span> Er und Mr. Murdoch?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Erinnern Sie sich, welches Boot es war?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich glaube, es war Nr. 5.</p>
+          <p><span class="speaker">Senator Smith:</span> Vorne.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; es war direkt unter der Brücke.</p>
+          <p><span class="speaker">Senator Smith:</span> In der Reihenfolge, in der sie zu Wasser gelassen wurden, welche Nummer war es?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Das Boot, Sir?</p>
+          <p><span class="speaker">Senator Smith:</span> Ja.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nr. 5, Steuerbordseite.</p>
+          <p><span class="speaker">Senator Smith:</span> War es das fünfte Boot, das zu Wasser gelassen wurde?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; wahrscheinlich das dritte.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie gesehen, wie er irgendein anderes Boot fierte?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein; ich ging hinüber auf die Backbordseite.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie gesehen, wie er in ein Boot einstieg?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Oder aus einem ausstieg?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir; ich sah, wie er den Damen in dieses eine bestimmte Boot half; er und Mr. Murdoch hatten das Boot zu Wasser gelassen.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie sahen, wie er den Damen hineinhalf?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Braucht man zwei Männer, um die Boote zu fieren?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Und er verrichtete den Dienst eines Mannes?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Mr. Murdoch ließ es durch die Blöcke laufen.</p>
+          <p><span class="speaker">Senator Smith:</span> Und welche Stellung hatte Mr. Murdoch inne?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Erster Offizier.</p>
+          <p><span class="speaker">Senator Smith:</span> Hat er überlebt?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie, entweder bevor Sie in dieses Rettungsboot stiegen oder nachdem Sie eingestiegen waren, viele Personen im Wasser gesehen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie viele?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich habe niemanden im Wasser gesehen, nachdem wir die Boote zu Wasser gelassen hatten.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie nicht?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie jemanden im Wasser gesehen, bevor Sie das Boot zu Wasser ließen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Kennen Sie den Zustand dieser Rettungsboote?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Dasjenige, in dem ich war, befand sich in sehr gutem Zustand.</p>
+          <p><span class="speaker">Senator Smith:</span> War es neu?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; und vollkommen trocken.</p>
+          <p><span class="speaker">Senator Smith:</span> Gab es irgendeine Schwierigkeit beim Fieren der Rettungsboote?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Überhaupt keine, Sir. Sie gingen sehr leicht hinunter.</p>
+          <p><span class="speaker">Senator Smith:</span> Nachdem der Kapitän Ihnen gesagt hatte, Sie sollten in dieses Boot steigen, haben Sie ihn nicht wieder gesehen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Waren irgendwelche Offiziere in dem Boot, in dem Sie saßen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie gesehen, wie irgendwelche der Offiziere in irgendwelche Boote einstiegen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein; das habe ich nicht, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie gesehen, dass irgendein Versuch unternommen wurde, in eines der Boote zu gelangen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie Mr. Lightoller gesehen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Kennen Sie ihn?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ich kannte ihn nicht; nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Mr. Murdoch kannten Sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir; ich bin mit ihm auf mehreren Schiffen gefahren.</p>
+          <p><span class="speaker">Senator Smith:</span> Was war Ihre Notfall-Bootsstation?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Nr. 8. Jeder Mann ging auf seine Station.</p>
+          <p><span class="speaker">Senator Smith:</span> Das war Ihre Notfallstation?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Was war Ihre Feuerlöschstation?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Den Schlauch in jedem Abschnitt für die Schlafkabinen auszulegen.</p>
+          <p><span class="speaker">Senator Smith:</span> Gab es irgendeine Übung?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Oh, ja; wir haben auf jeder Reise eine Übung, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Hatten Sie auf dieser Reise eine?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja.</p>
+          <p><span class="speaker">Senator Smith:</span> Wann?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Das war in Belfast.</p>
+          <p><span class="speaker">Senator Smith:</span> Vor dem Auslaufen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Vor dem Auslaufen.</p>
+          <p><span class="speaker">Senator Smith:</span> War das zur Zeit der Probefahrt?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wer leitete sie?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Der Erste Offizier, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie seinen Namen?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Mr. Wilde, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Ich bin noch nicht fertig mit Ihnen, aber ich wäre froh, wenn Sie morgen früh hierherkämen. Wir werden mit diesen Männern nicht mehr durchkommen.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Dann werden wir sie für Sie hierbehalten. Wollen Sie diese 4 Offiziere und diese 12 Männer?</p>
+          <p><span class="speaker">Senator Smith:</span> Ja.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Die Übrigen können nach Hause fahren?</p>
+          <p><span class="speaker">Senator Smith:</span> Nein, das kann ich nicht sagen.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Wir haben etwa 100 von ihnen – 95 Stewards und 70 Heizer –, die alle bereit sind, mit der <em>Lapland</em> nach Hause zu fahren; natürlich stehen sie Ihnen jederzeit zur Verfügung; aber dort ist ihr Zuhause.</p>
+          <p><span class="speaker">Senator Smith:</span> Das verstehe ich; aber ich bin nicht darauf vorbereitet, dieser Bitte nachzukommen.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Wir können nicht dafür verantwortlich gemacht werden, dass sie hier für Sie festgehalten werden, wenn das Schiff abfährt. Sie sind völlig frei von uns. Sie werden auf Pensionen oder sonst etwas angewiesen sein. Wenn der Ausschuss sie zusammentreiben will, ist das eine Sache. Es ist für eine Dampfschifffahrtsgesellschaft völlig unmöglich, für 200 Menschen zu sorgen, ohne einen Dampfer zu haben, auf dem man sie unterbringen kann.</p>
+          <p><span class="speaker">Senator Smith:</span> Ich werde nicht alle diese Männer vorladen. So wie ich es verstehe, wird uns die Anwesenheit der Offiziere und dieser 15 Männer garantiert?</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Ja; derjenigen, die Sie ausgewählt haben.</p>
+          <p><span class="speaker">Senator Smith:</span> Ich werde die anderen nicht freigeben.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Aber sie stehen nicht unter gerichtlicher Vorladung.</p>
+          <p><span class="speaker">Senator Smith:</span> Das tun sie nicht.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Danke. Wir verstehen, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Ich möchte niemanden freigeben, und ich möchte insbesondere diese 15.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Sie werden hier sein.</p>
+          <p><span class="speaker">Senator Smith:</span> Und die anderen leitenden Angestellten der Gesellschaft?</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Sie werden Ihnen morgen zur Verfügung stehen. Um wie viel Uhr?</p>
+          <p><span class="speaker">Senator Smith:</span> Um 10 Uhr.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Sehr wohl, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Der Sergeant at Arms sagt, es seien 12 statt 15.</p>
+          <p><span class="speaker">Mr. Franklin:</span> Hat der Sergeant at Arms die Namen der 12 Männer und der 4 Offiziere?</p>
+          <p><span class="speaker">Senator Smith:</span> Ja.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Wir werden sie hier haben. Sie werden morgen früh um 10 Uhr hier sein.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Verbale integrale della testimonianza (19 aprile 1912)</h2>
+          <p><em>(Il testimone è stato debitamente fatto giurare dal presidente.)</em></p>
+          <p><span class="speaker">Senatore Smith:</span> Qual è il suo nome completo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Alfred Crawford.</p>
+          <p><span class="speaker">Senatore Smith:</span> E dove risiede?</p>
+          <p><span class="speaker">Sig. Crawford:</span> A Southampton.</p>
+          <p><span class="speaker">Senatore Smith:</span> Inghilterra?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Inghilterra; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanti anni ha?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Quarantuno.</p>
+          <p><span class="speaker">Senatore Smith:</span> Qual è la sua attività o occupazione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Steward di cabina.</p>
+          <p><span class="speaker">Senatore Smith:</span> Da quanto tempo svolge questo impiego?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Vado per mare dal 1881, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Da quanto tempo è impiegato presso la White Star Line?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sono nella White Star Line da sei anni.</p>
+          <p><span class="speaker">Senatore Smith:</span> Su quali navi ha prestato servizio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sull'<em>Adriatic</em>, sull'<em>Olympic</em> e sul <em>Titanic</em>.</p>
+          <p><span class="speaker">Senatore Smith:</span> Sempre con la stessa mansione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quali sono i suoi compiti?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Provvedere a tutte le esigenze dei passeggeri, pulire le loro cabine e tutto il resto, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> In una particolare parte della nave?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; in una determinata parte. Ero sul ponte B, proprio a prua.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dove si trova?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Nella parte anteriore della nave; nella zona di prua.</p>
+          <p><span class="speaker">Senatore Smith:</span> È il secondo ponte sotto il ponte lance?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Il secondo dal ponte lance; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> A prua?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Conosceva qualcuno dei passeggeri nella sua parte della nave?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Conosco tre signore, la signora Rogers [Elisabeth Robert], la signorina Rogers [Georgette Madill] e sua nipote [Elizabeth Allen]; inoltre il signor Stewart [Albert Stewart], che avevo nella mia sezione, e c'erano un signor e una signora Bishop [Dickinson e Helen Bishop].</p>
+          <p><span class="speaker">Senatore Smith:</span> Il signor e la signora Bishop?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ricorda le iniziali del signor Bishop?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No; non so quali fossero le sue iniziali.</p>
+          <p><span class="speaker">Senatore Smith:</span> Erano tutti lì?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Erano una coppia sposata di recente.</p>
+          <p><span class="speaker">Senatore Smith:</span> I Bishop?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì.</p>
+          <p><span class="speaker">Senatore Smith:</span> Era un uomo all'incirca della sua età?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No; era un uomo di circa 24 anni, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Un uomo giovane.</p>
+          <p><span class="speaker">Sig. Crawford:</span> Un uomo giovane; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Erano questi tutti i passeggeri della sua sezione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Tutti quelli che avevo nella mia sezione. C'erano alcuni altri passeggeri lassù.</p>
+          <p><span class="speaker">Senatore Smith:</span> Se li ricorda?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non ricordo i loro nomi, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Conosceva il signor e la signora Straus? [Isidor e Ida Straus]</p>
+          <p><span class="speaker">Sig. Crawford:</span> Mi trovavo presso la lancia in cui si sono rifiutati di salire.</p>
+          <p><span class="speaker">Senatore Smith:</span> La signora Straus è salita sulla lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Prima ha tentato di salire sulla lancia ed è tornata indietro. La sua cameriera [Ellen Bird] è salita sulla lancia.</p>
+          <p><span class="speaker">Senatore Smith:</span> Cosa intende con «ha tentato» di salire?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ha fatto per passare dal ponte alla lancia, ma poi è tornata da suo marito.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha messo piede sulla lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ha messo piede sulla lancia, sulla falchetta, signore; poi è tornata indietro.</p>
+          <p><span class="speaker">Senatore Smith:</span> Cosa è successo dopo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ha detto: «Abbiamo vissuto insieme per molti anni, e dove vai tu vado anch'io.»</p>
+          <p><span class="speaker">Senatore Smith:</span> A chi parlava?</p>
+          <p><span class="speaker">Sig. Crawford:</span> A suo marito.</p>
+          <p><span class="speaker">Senatore Smith:</span> Era accanto a lei?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì; se ne stava un po' più indietro quando lei si è allontanata dalla lancia.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lei dice che c'era anche una cameriera?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Una cameriera è salita sulla lancia ed è stata salvata; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> La cameriera ha preceduto la signora Straus nella lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> La signora Straus ha detto alla cameriera di salire sulla lancia e che l'avrebbe seguita; poi ha cambiato idea ed è tornata da suo marito.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quale delle lance era quella?</p>
+          <p><span class="speaker">Sig. Crawford:</span> La n. 8, sul lato di sinistra.</p>
+          <p><span class="speaker">Senatore Smith:</span> Intende l'ottava lancia ad essere calata in mare?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; le lance di dritta sono state calate prima delle nostre. Noi eravamo sul lato di sinistra; la lancia n. 8, sul lato di sinistra.</p>
+          <p><span class="speaker">Senatore Smith:</span> Chi ha sovrinteso all'imbarco?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Vi ha sovrinteso il Primo Ufficiale, e io stesso.</p>
+          <p><span class="speaker">Senatore Smith:</span> E all'ammainata?</p>
+          <p><span class="speaker">Sig. Crawford:</span> E il comandante Smith.</p>
+          <p><span class="speaker">Senatore Smith:</span> Tutte quelle lance di salvataggio sul lato di sinistra?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Il comandante Smith e il Primo Ufficiale; il comandante Smith e lo steward hanno filato i paranchi di prua della lancia su cui mi trovavo.</p>
+          <p><span class="speaker">Senatore Smith:</span> Questo era a prua?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanto distante dal ponte di comando?</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Ha detto i paranchi di prua, Senatore; cioè la cima di prua, ma era l'imbarcazione di poppa sul lato di sinistra.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanto distante dal ponte di comando?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Era a circa 20 o 30 iarde dal ponte di comando, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> E il comandante della nave ha sovrinteso personalmente all'imbarco e all'ammainata?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Di quella particolare lancia; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Di questa ottava lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Della lancia n. 8; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha sovrinteso all'imbarco e all'ammainata di qualche altra lancia lì a prua?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Credo sia andato alla lancia n. 10. Non ho potuto vederla calare in acqua. Ci ha dato istruzioni di remare verso una luce che vedeva, sbarcare lì le signore e poi tornare indietro alla nave. Era la luce di una nave in lontananza. Abbiamo remato e remato, ma non siamo riusciti a raggiungerla.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quindi non siete tornati alla nave?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dov'era il comandante quando lo ha visto l'ultima volta?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Stava lassù sul ponte, dove stavamo filando i paranchi. Dopo che siamo scesi sotto il ponte lance non ho più potuto vederlo.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dopo che siete scesi sotto il ponte lance?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lui è rimasto sul ponte lance?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanti marinai o uomini dell'equipaggio sono stati messi nella lancia n. 8?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Quattro, signore; due erano già dentro e il comandante Smith mi ha detto di salire.</p>
+          <p><span class="speaker">Senatore Smith:</span> Due erano dentro?</p>
+          <p><span class="speaker">Sig. Crawford:</span> All'inizio c'erano due marinai nella lancia.</p>
+          <p><span class="speaker">Senatore Smith:</span> E il comandante Smith le ha detto di salire?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; siamo saliti io e un cuoco. Siamo stati gli ultimi a salire sulla lancia: c'erano talmente tante signore che non c'era più posto per nessun altro.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanti passeggeri c'erano su quella lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Direi circa 35, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Era una regolare scialuppa di salvataggio o una di quelle lance pieghevoli in tela?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore, era una regolare scialuppa di salvataggio.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quando siete stati calati in acqua, chi ha assunto il comando di questa scialuppa di salvataggio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> L'uomo nella parte poppiera della scialuppa, un marinaio. [Thomas Jones]</p>
+          <p><span class="speaker">Senatore Smith:</span> Un marinaio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> E cosa è stato fatto?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Abbiamo preso tutti un remo e ci siamo allontanati dalla nave remando. Una signora – non conosco il suo nome [la Contessa di Rothes] – ha preso la barra del timone.</p>
+          <p><span class="speaker">Senatore Smith:</span> Una signora ha preso la barra del timone e gli uomini hanno preso i remi?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Quattro uomini hanno preso i remi e si sono allontanati remando.</p>
+          <p><span class="speaker">Senatore Smith:</span> Conosceva qualcuno degli uomini o delle donne su quella lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; c'erano solo signore. Non c'erano uomini, tranne quattro dell'equipaggio.</p>
+          <p><span class="speaker">Senatore Smith:</span> E il signor e la signora Bishop?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non erano su quella lancia.</p>
+          <p><span class="speaker">Senatore Smith:</span> Su quale lancia erano?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non saprei dire su quale lancia siano saliti. Li ho visti in seguito sul <em>Carpathia</em>.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ciascuna delle lance a prua sul lato di sinistra aveva quattro uomini?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Credo di sì, signore, non saprei dirlo con certezza. Ero fuori a caricare tutte le lance man mano che procedevamo.</p>
+          <p><span class="speaker">Senatore Smith:</span> Per quanto ha potuto osservare, c'è stata qualche colluttazione –</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; nessuna assolutamente.</p>
+          <p><span class="speaker">Senatore Smith:</span> <em>(continuando)</em> – per salire sulle scialuppe di salvataggio, da parte di uomini o donne?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; nessuna assolutamente.</p>
+          <p><span class="speaker">Senatore Smith:</span> La nave stava affondando in quel momento?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Imbarcava rapidamente acqua a prua; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> E c'è stato qualche risucchio percettibile?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Intorno alla lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; non credo.</p>
+          <p><span class="speaker">Senatore Smith:</span> Mentre iniziava ad affondare?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Racconti semplicemente cosa avete fatto dal momento in cui siete stati calati in acqua.</p>
+          <p><span class="speaker">Sig. Crawford:</span> Abbiamo continuato a remare cercando di raggiungere una luce, e sembrava che non riuscissimo ad avvicinarci affatto. Abbiamo continuato a remare e remare fino all'alba. Poi abbiamo visto arrivare il <em>Carpathia</em>, abbiamo virato e siamo tornati verso di lui.</p>
+          <p><span class="speaker">Senatore Smith:</span> A che ora è spuntato il giorno lunedì?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Verso le 4, direi, ha iniziato a farsi chiaro.</p>
+          <p><span class="speaker">Senatore Smith:</span> Eravate sulla lancia e remavate?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; fino al momento in cui siamo stati raccolti.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dall'una fino a circa l'alba?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quando siete stati raccolti, la lancia aveva lo stesso numero di occupanti di quando aveva lasciato il <em>Titanic</em>?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> E tutti si sono salvati?</p>
+          <p><span class="speaker">Sig. Crawford:</span> E tutti si sono salvati; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dov'era quando è avvenuta questa collisione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ero proprio a prua sul ponte B.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dove si trova?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Due ponti sotto il ponte lance.</p>
+          <p><span class="speaker">Senatore Smith:</span> Racconti ciò che ha vissuto.</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ero di guardia fino alle 12 e stavo aspettando che salisse il mio cambio. Dovevo essere rilevato alle 12. Ho sentito lo schianto, sono uscito sul ponte esterno e ho visto l'iceberg che galleggiava lungo il fianco. Sono rientrato e c'erano moltissimi passeggeri che uscivano.</p>
+          <p><span class="speaker">Senatore Smith:</span> È uscito sul ponte esterno?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Da quale lato?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sul lato di dritta.</p>
+          <p><span class="speaker">Senatore Smith:</span> E ha visto l'iceberg?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ho visto l'iceberg passare oltre.</p>
+          <p><span class="speaker">Senatore Smith:</span> C'era del ghiaccio sul ponte?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non sono andato così avanti a prua, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> C'era qualcuno ferito di cui lei sappia qualcosa?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore, sono andato in tutte le cabine delle signore. Stavano uscendo tutte di corsa e ho detto loro che non credevo ci fosse un pericolo immediato, e dopo che è stato diramato l'ordine per le cinture di salvataggio, ho legato le cinture di salvataggio alle signore e a un anziano signore di nome Stewart [Albert Stewart], e gli ho allacciato le scarpe.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dice dopo che è stato diramato l'ordine per le cinture di salvataggio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì.</p>
+          <p><span class="speaker">Senatore Smith:</span> Chi ha dato quell'ordine?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Il comandante, credo.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanto tempo dopo la collisione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Direi circa 30 minuti.</p>
+          <p><span class="speaker">Senatore Smith:</span> È riuscito a far indossare le cinture di salvataggio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> A tutte le signore e a tutti i passeggeri; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> A tutti i passeggeri, dice?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; a tutti quelli che erano su quel ponte.</p>
+          <p><span class="speaker">Senatore Smith:</span> Si è occupato personalmente dei passeggeri su quel ponte a tale riguardo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Qualcuno l'ha aiutata?</p>
+          <p><span class="speaker">Sig. Crawford:</span> C'era un altro uomo sull'altro lato. C'era un uomo su ciascun lato.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lei dice che tutti i passeggeri sono stati muniti di cinture di salvataggio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; ogni persona. C'erano tre, quattro cinture di salvataggio in ogni cabina.</p>
+          <p><span class="speaker">Senatore Smith:</span> C'erano bambini su quel ponte?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; non ce n'erano sul ponte dove mi trovavo io.</p>
+          <p><span class="speaker">Senatore Smith:</span> Conosceva qualcuno degli altri passeggeri su quel ponte?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; non potrei dire di averli conosciuti.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha sentito parlare di qualche passeggero americano lì?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No.</p>
+          <p><span class="speaker">Senatore Smith:</span> Su quel ponte?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Intendo dire, qualche nome particolare che sia stato fatto?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; non ho sentito alcun nome.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quelle persone che ha elencato sono le uniche che conosce per nome?</p>
+          <p><span class="speaker">Sig. Crawford:</span> È tutto; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha sentito qualche esplosione o qualche indizio di un'esplosione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ho sentito un'esplosione quando eravamo fermi alla cappa in acqua, nella lancia, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> In quale lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Nella scialuppa di salvataggio.</p>
+          <p><span class="speaker">Senatore Smith:</span> Che tipo di esplosione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Una specie di scoppio secco, come se ci fossero cose che saltavano in aria.</p>
+          <p><span class="speaker">Senatore Smith:</span> C'è stato qualche segno esteriore?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; non ne abbiamo visti, perché stavamo remando con molta forza per allontanarci.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha visto la nave affondare?</p>
+          <p><span class="speaker">Sig. Crawford:</span> L'abbiamo vista a distanza; sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> In che assetto si trovava quando l'ha vista l'ultima volta?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sembrava che stesse affondando prima di prua.</p>
+          <p><span class="speaker">Senatore Smith:</span> Con quale inclinazione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Abbiamo visto tutte le luci spegnersi nella sua parte prodiera.</p>
+          <p><span class="speaker">Senatore Smith:</span> E ancora accese nella parte poppiera?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanta parte di poppa era fuori dall'acqua?</p>
+          <p><span class="speaker">Sig. Crawford:</span> C'era una buona parte della poppa fuori dall'acqua.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanti ponti?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non saprei dire quanti ponti ci fossero lì, signore, ma sembrava tutto libero da mezzanave fino a poppa.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha visto molte persone?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Ho visto un gran numero di persone sul ponte.</p>
+          <p><span class="speaker">Senatore Smith:</span> A bordo della nave in quel momento.</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Cosa stavano facendo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Quando ce ne siamo andati stavano cercando di calare le altre lance; le lance più a poppa.</p>
+          <p><span class="speaker">Senatore Smith:</span> È stato aiutato a remare nella lancia su cui si trovava da una donna che tirava un remo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Chi era?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non conosco il suo nome, signore. Ce n'erano diverse lì che si davano il cambio a remare.</p>
+          <p><span class="speaker">Senatore Smith:</span> Erano dipendenti?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Erano passeggere?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; passeggere.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ma non sa chi fossero?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non le ha più viste da allora?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; non le ho più viste da allora.</p>
+          <p><span class="speaker">Senatore Smith:</span> Conosceva il sig. Ismay – l'amministratore delegato?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lo ha visto lì?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; l'ho visto anche calare una lancia sul lato di dritta, insieme al sig. Murdoch.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lui e il sig. Murdoch?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ricorda quale lancia fosse?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Credo fosse la n. 5.</p>
+          <p><span class="speaker">Senatore Smith:</span> A prua.</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; era proprio sotto il ponte di comando.</p>
+          <p><span class="speaker">Senatore Smith:</span> Nell'ordine in cui sono state calate in acqua, che numero era?</p>
+          <p><span class="speaker">Sig. Crawford:</span> La lancia, signore?</p>
+          <p><span class="speaker">Senatore Smith:</span> Sì.</p>
+          <p><span class="speaker">Sig. Crawford:</span> La n. 5, lato di dritta.</p>
+          <p><span class="speaker">Senatore Smith:</span> Era la quinta lancia ad essere calata in acqua?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; probabilmente la terza.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lo ha visto calare qualche altra lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No; sono andato sul lato di sinistra.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lo ha visto salire su una lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> O scendere da una?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore; l'ho visto aiutare le signore a salire su quella particolare lancia; lui e il sig. Murdoch avevano calato la lancia in acqua.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lo ha visto aiutare le signore a salire?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Occorrono due uomini per calare le lance?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> E lui stava svolgendo il servizio di un uomo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Il sig. Murdoch lo stava facendo scorrere attraverso i bozzelli.</p>
+          <p><span class="speaker">Senatore Smith:</span> E qual era il grado del sig. Murdoch?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Primo Ufficiale.</p>
+          <p><span class="speaker">Senatore Smith:</span> È sopravvissuto?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Sia prima di salire su questa scialuppa di salvataggio sia dopo esservi salito, ha visto molte persone in acqua?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quante?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non ho visto nessuno in acqua dopo che abbiamo calato le lance.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non ne ha viste?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha visto qualcuno in acqua prima di calare la lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Conosce le condizioni di queste scialuppe di salvataggio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Quella in cui ero io era in ottime condizioni.</p>
+          <p><span class="speaker">Senatore Smith:</span> Era nuova?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; e perfettamente asciutta.</p>
+          <p><span class="speaker">Senatore Smith:</span> C'è stata qualche difficoltà nel calare le scialuppe di salvataggio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Nessuna assolutamente, signore. Sono scese molto facilmente.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dopo che il comandante le ha detto di salire su questa lancia, non l'ha più visto?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> C'erano ufficiali nella lancia su cui si trovava?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha visto qualcuno degli ufficiali salire su qualche lancia?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No; non l'ho visto, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha visto fare qualche tentativo di salire su una qualsiasi delle lance?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ha visto il sig. Lightoller?</p>
+          <p><span class="speaker">Sig. Crawford:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lo conosce?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Non lo conoscevo; no, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Il sig. Murdoch invece lo conosceva?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore; ho navigato con lui su diverse navi.</p>
+          <p><span class="speaker">Senatore Smith:</span> Qual era il suo posto di emergenza alle lance?</p>
+          <p><span class="speaker">Sig. Crawford:</span> N. 8. Ogni uomo andava al proprio posto.</p>
+          <p><span class="speaker">Senatore Smith:</span> Era quello il suo posto di emergenza?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Qual era il suo posto antincendio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Stendere la manichetta in ogni sezione delle cabine letto.</p>
+          <p><span class="speaker">Senatore Smith:</span> C'è stata qualche esercitazione?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Oh, sì; facciamo un'esercitazione a ogni viaggio, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ne avete fatta una in questo viaggio?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quando?</p>
+          <p><span class="speaker">Sig. Crawford:</span> È stato a Belfast.</p>
+          <p><span class="speaker">Senatore Smith:</span> Prima della partenza?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Prima della partenza.</p>
+          <p><span class="speaker">Senatore Smith:</span> È stato al momento della prova di collaudo?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Chi l'ha diretta?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Il Comandante in seconda (Chief Officer), signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Sa il suo nome?</p>
+          <p><span class="speaker">Sig. Crawford:</span> Sig. Wilde, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non ho ancora finito con lei, ma le sarei grato se potesse tornare qui domattina. Non riusciremo a finire con questi uomini.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Allora li tratterremo per lei. Vuole questi 4 ufficiali e questi 12 uomini?</p>
+          <p><span class="speaker">Senatore Smith:</span> Sì.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Gli altri possono tornare a casa?</p>
+          <p><span class="speaker">Senatore Smith:</span> No, non posso dirlo.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Ne abbiamo circa 100 – 95 steward e 70 fuochisti – tutti pronti a tornare a casa con la <em>Lapland</em>; a sua disposizione, naturalmente, in qualsiasi momento; ma quella è casa loro.</p>
+          <p><span class="speaker">Senatore Smith:</span> Lo capisco; ma non sono disposto ad accogliere tale richiesta.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Non possiamo assumerci la responsabilità di trattenerli qui per lei se la nave parte. Sono del tutto svincolati da noi. Saranno costretti ad affidarsi a pensioni o a qualsiasi altra sistemazione. Se la commissione vuole radunarli, è un'altra questione. È del tutto impossibile per una compagnia di navigazione prendersi cura di 200 persone senza alcun piroscafo su cui sistemarle.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non intendo emettere una citazione a comparire per tutti quegli uomini. Da quanto comprendo, ci viene garantita la presenza degli ufficiali e di questi 15 uomini?</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Sì; quelli che lei ha selezionato.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non intendo rilasciare gli altri.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Ma non sono sotto citazione a comparire.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non lo sono.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Grazie. Comprendiamo, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non voglio rilasciare nessuno, e voglio in particolare questi 15.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Saranno qui.</p>
+          <p><span class="speaker">Senatore Smith:</span> E gli altri funzionari della compagnia?</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Saranno a sua disposizione domani. A che ora?</p>
+          <p><span class="speaker">Senatore Smith:</span> Alle 10.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Benissimo, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Il Sergeant at Arms dice che sono 12 invece di 15.</p>
+          <p><span class="speaker">Sig. Franklin:</span> Il Sergeant at Arms ha i nomi dei 12 uomini e dei 4 ufficiali?</p>
+          <p><span class="speaker">Senatore Smith:</span> Sì.</p>
+          <p><span class="speaker">Sig. Burlingham:</span> Li faremo trovare qui. Saranno qui domani mattina alle 10.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Full Verbatim Testimony (April 19, 1912)</h2>
+          <p><em>(The witness was duly sworn by the chairman.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> What is your full name?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Alfred Crawford.</p>
+          <p><span class="speaker">Senator Smith:</span> And where do you reside?</p>
+          <p><span class="speaker">Mr. Crawford:</span> In Southampton.</p>
+          <p><span class="speaker">Senator Smith:</span> England?</p>
+          <p><span class="speaker">Mr. Crawford:</span> England; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> How old are you?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Forty-one.</p>
+          <p><span class="speaker">Senator Smith:</span> What is your business or occupation?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Bedroom steward.</p>
+          <p><span class="speaker">Senator Smith:</span> How long have you been engaged in that employment?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I have been going to sea since 1881, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> How long have you been employed on the White Star Line?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I have been on the White Star Line six years.</p>
+          <p><span class="speaker">Senator Smith:</span> What boats have you served on?</p>
+          <p><span class="speaker">Mr. Crawford:</span> On the <em>Adriatic</em>, the <em>Olympic</em>, and the <em>Titanic</em>.</p>
+          <p><span class="speaker">Senator Smith:</span> Always in the same capacity?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> What are your duties?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Attending to all the passengers requirements, cleaning their rooms and everything, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> In any particular part of the ship?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; in one certain part. I was on B deck, right forward.</p>
+          <p><span class="speaker">Senator Smith:</span> That is where?</p>
+          <p><span class="speaker">Mr. Crawford:</span> In the fore part of the ship; in the bow part.</p>
+          <p><span class="speaker">Senator Smith:</span> That is on the second from the boat deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> The second from the boat deck; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Forward?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you know any of the passengers in your part of this ship?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I know three ladies, Mrs. Rogers [Elisabeth Robert], Miss Rogers [Georgette Madill], and her niece [Elizabeth Allen]; also Mr. Stewart [Albert Stewart], that I had in my section, and there was a Mr. and Mrs. Bishop [Dickinson and Helen Bishop].</p>
+          <p><span class="speaker">Senator Smith:</span> Mr. and Mrs. Bishop?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you remember Mr. Bishop's initials?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No; I do not know what were his initials.</p>
+          <p><span class="speaker">Senator Smith:</span> Were those all?</p>
+          <p><span class="speaker">Mr. Crawford:</span> They were a newly married couple.</p>
+          <p><span class="speaker">Senator Smith:</span> The Bishops?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes.</p>
+          <p><span class="speaker">Senator Smith:</span> He was a man about your age?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No; he was a man about 24, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> A young man.</p>
+          <p><span class="speaker">Mr. Crawford:</span> A young man; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Were these all passengers in your section?</p>
+          <p><span class="speaker">Mr. Crawford:</span> All I had in my section. There were some other passengers up there.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you remember them?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I do not remember their names, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you know Mr. and Mrs. Straus? [Isidor and Ida Straus]</p>
+          <p><span class="speaker">Mr. Crawford:</span> I stood at the boat where they refused to get in.</p>
+          <p><span class="speaker">Senator Smith:</span> Did Mrs. Straus get into the boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> She attempted to get into the boat first and she got back again. Her maid [Ellen Bird] got into the boat.</p>
+          <p><span class="speaker">Senator Smith:</span> What do you mean by "she attempted" to get in?</p>
+          <p><span class="speaker">Mr. Crawford:</span> She went to get over from the deck to the boat, but then went back to her husband.</p>
+          <p><span class="speaker">Senator Smith:</span> Did she step on the boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> She stepped on to the boat, on to the gunwales sir; then she went back.</p>
+          <p><span class="speaker">Senator Smith:</span> What followed?</p>
+          <p><span class="speaker">Mr. Crawford:</span> She said, "We have been living together for many years, and where you go I go."</p>
+          <p><span class="speaker">Senator Smith:</span> To whom did she speak?</p>
+          <p><span class="speaker">Mr. Crawford:</span> To her husband.</p>
+          <p><span class="speaker">Senator Smith:</span> Was he beside her?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes; he was standing away back when she went from the boat.</p>
+          <p><span class="speaker">Senator Smith:</span> You say there was a maid there also?</p>
+          <p><span class="speaker">Mr. Crawford:</span> A maid got in the boat and was saved; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did the maid precede Mrs. Straus into the boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Mrs. Straus told the maid to get into the boat and she would follow her; then she altered her mind and went back to her husband.</p>
+          <p><span class="speaker">Senator Smith:</span> Which one of the boats was that?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No. 8, on the port side.</p>
+          <p><span class="speaker">Senator Smith:</span> You mean the eighth boat to be lowered?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; the starboard boats were lowered before ours were. We were on the port side; No. 8 boat, on the port side.</p>
+          <p><span class="speaker">Senator Smith:</span> Who superintended the loading?</p>
+          <p><span class="speaker">Mr. Crawford:</span> The chief officer superintended it, and myself.</p>
+          <p><span class="speaker">Senator Smith:</span> And the lowering?</p>
+          <p><span class="speaker">Mr. Crawford:</span> And Capt. Smith.</p>
+          <p><span class="speaker">Senator Smith:</span> All those lifeboats on the port side?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Capt. Smith and the chief officer; Capt. Smith and the steward lowered the forward falls of the boat I was in.</p>
+          <p><span class="speaker">Senator Smith:</span> This was forward?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> How far from the bridge?</p>
+          <p><span class="speaker">Mr. Burlingham:</span> He said the forward falls, Senator; that is the forward rope, but it was the after boat on the port side.</p>
+          <p><span class="speaker">Senator Smith:</span> How far from the bridge?</p>
+          <p><span class="speaker">Mr. Crawford:</span> It was about 20 or 30 yards from the bridge, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> And the captain of the boat personally superintended the loading and the lowering?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Of that one particular boat; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Of this eighth boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Of No. 8 boat; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did he superintend the loading and lowering of any other boat there forward?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I think he went to No. 10 boat. I could not see that being lowered into the water. He gave us instructions to pull to a light that he saw and then land the ladies and return back to the ship again. It was the light of a vessel in the distance. We pulled and pulled, but we could not reach it.</p>
+          <p><span class="speaker">Senator Smith:</span> Then you didn't get back to the ship?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Where was the captain when you saw him last?</p>
+          <p><span class="speaker">Mr. Crawford:</span> He stood up on the deck there, where we were lowering away the falls. After we got from the boat deck I could not see him again.</p>
+          <p><span class="speaker">Senator Smith:</span> After you got below the boat deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes.</p>
+          <p><span class="speaker">Senator Smith:</span> He remained on the boat deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> How many seamen or men of the crew were put into boat No. 8?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Four, sir; two were in and Capt. Smith told me to get in.</p>
+          <p><span class="speaker">Senator Smith:</span> Two were in?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Two sailors were in the boat at first.</p>
+          <p><span class="speaker">Senator Smith:</span> And Capt. Smith told you to get in?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; myself and a cook got in. We were the last to get in the boat — there were so many ladies that there wasn't room for any more.</p>
+          <p><span class="speaker">Senator Smith:</span> How many passengers were in that boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I should say about 35, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Was that a regular lifeboat or one of these canvas collapsible boats?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir, it was a regular lifeboat.</p>
+          <p><span class="speaker">Senator Smith:</span> When you were lowered to the water, who assumed charge of this lifeboat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> The man in the afterpart of the lifeboat, a sailor. [Thomas Jones]</p>
+          <p><span class="speaker">Senator Smith:</span> A sailor?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> And what was done?</p>
+          <p><span class="speaker">Mr. Crawford:</span> We all took an oar and pulled away from the ship. A lady — I don't know her name [the Countess of Rothes] — took the tiller.</p>
+          <p><span class="speaker">Senator Smith:</span> A lady took the tiller and the men took the oars?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Four men took the oars and pulled away.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you know any of the women or men in that boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; there were only ladies. There were no men, except four of the crew.</p>
+          <p><span class="speaker">Senator Smith:</span> What about Mr. and Mrs. Bishop?</p>
+          <p><span class="speaker">Mr. Crawford:</span> They weren't in that boat.</p>
+          <p><span class="speaker">Senator Smith:</span> What boat were they in?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I couldn't say what boat they got into. I saw them afterwards on the <em>Carpathia</em>.</p>
+          <p><span class="speaker">Senator Smith:</span> Did each of the boats forward on the port side have four men?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I think they did, sir, I couldn't say. I was out loading all the boats as we got along.</p>
+          <p><span class="speaker">Senator Smith:</span> So far as you observed, was there any struggle —</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; none whatever.</p>
+          <p><span class="speaker">Senator Smith:</span> <em>(continuing)</em> To get into the lifeboats, by men or women?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; none whatever.</p>
+          <p><span class="speaker">Senator Smith:</span> Was the ship sinking at this time?</p>
+          <p><span class="speaker">Mr. Crawford:</span> She was making water fast at the bows; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> And was there any noticeable suction?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> About the boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; I do not think so.</p>
+          <p><span class="speaker">Senator Smith:</span> As she began to sink?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Just tell what you did from that time that you were lowered to the water.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Kept pulling and trying to make a light, and we could not seem to get any closer to it. We kept pulling and pulling until daybreak. Then we saw the <em>Carpathia</em> coming up, and we turned around and came back to her.</p>
+          <p><span class="speaker">Senator Smith:</span> What time did the day break on Monday?</p>
+          <p><span class="speaker">Mr. Crawford:</span> About 4 o'clock, I should say, it began to get light.</p>
+          <p><span class="speaker">Senator Smith:</span> You were in the boat and pulling?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; until the time we were picked up.</p>
+          <p><span class="speaker">Senator Smith:</span> From 1 o'clock until about daylight?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> When you were picked up, did the boat have the same number of occupants as when she left the <em>Titanic</em>?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> And all were saved?</p>
+          <p><span class="speaker">Mr. Crawford:</span> And all were saved; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Where were you when this collision occurred?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I was right forward in B deck.</p>
+          <p><span class="speaker">Senator Smith:</span> Where is that?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Two decks underneath the boat deck.</p>
+          <p><span class="speaker">Senator Smith:</span> Tell what you experienced.</p>
+          <p><span class="speaker">Mr. Crawford:</span> I was on watch until 12 o'clock, and I was waiting for my relief to come up. I was to be relieved at 12 o'clock. I heard the crash, and I went out on the outer deck and saw the iceberg floating alongside. I went back, and there were a lot of passengers coming out.</p>
+          <p><span class="speaker">Senator Smith:</span> You went out on the outer deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> On which side?</p>
+          <p><span class="speaker">Mr. Crawford:</span> On the starboard side.</p>
+          <p><span class="speaker">Senator Smith:</span> And saw the iceberg?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I saw the iceberg going by.</p>
+          <p><span class="speaker">Senator Smith:</span> Was there any ice on the deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I did not go so far forward as that, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Was there anybody injured that you know anything about?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir, I went to all the ladies' cabins. They were all rushing out, and I told them I didn't think there was any immediate danger, and after the order was passed for the lifebelts, I tied the lifebelts on the ladies, and an old gentleman by the name of Stewart [Albert Stewart], and tied his shoes on for him.</p>
+          <p><span class="speaker">Senator Smith:</span> You say after the order was passed for the lifebelts?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes.</p>
+          <p><span class="speaker">Senator Smith:</span> Who gave that order?</p>
+          <p><span class="speaker">Mr. Crawford:</span> The captain, I believe.</p>
+          <p><span class="speaker">Senator Smith:</span> How long after the collision?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I should say about 30 minutes.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you succeed in getting the lifebelts on?</p>
+          <p><span class="speaker">Mr. Crawford:</span> On all the ladies, and all the passengers; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> On all passengers you say?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; all that were on that deck.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you personally look after the passengers on that deck in that regard?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did anybody assist you?</p>
+          <p><span class="speaker">Mr. Crawford:</span> There was another man on the other side. There was one man on each side.</p>
+          <p><span class="speaker">Senator Smith:</span> You say that all the passengers were fitted with lifebelts?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; each person. There were three four lifebelts in each stateroom.</p>
+          <p><span class="speaker">Senator Smith:</span> Were there any children on that deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; there was none on the deck where I was.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you know any of the other passengers on that deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; I could not say that I did.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you hear of any American passengers there?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No.</p>
+          <p><span class="speaker">Senator Smith:</span> On that deck?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> I mean by that, any special names that were suggested?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; I have not heard of any.</p>
+          <p><span class="speaker">Senator Smith:</span> Those people you have enumerated are the only ones you know by name?</p>
+          <p><span class="speaker">Mr. Crawford:</span> That is all; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you hear any explosion or any evidence of an explosion?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I heard an explosion when we were lying to in the water, in the boat, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> In what boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> In the lifeboat.</p>
+          <p><span class="speaker">Senator Smith:</span> What character of explosion?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Sort of a sharp, like as if there were things being blown up.</p>
+          <p><span class="speaker">Senator Smith:</span> Was there any outward indication?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; we did not see any, because we were pulling very hard away.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see the ship go down?</p>
+          <p><span class="speaker">Mr. Crawford:</span> We saw her at a distance; yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> What shape was she in when you saw her last?</p>
+          <p><span class="speaker">Mr. Crawford:</span> It seemed as if her bow was going down first.</p>
+          <p><span class="speaker">Senator Smith:</span> At how much of an angle?</p>
+          <p><span class="speaker">Mr. Crawford:</span> We saw all the lights going out on the forward part of her.</p>
+          <p><span class="speaker">Senator Smith:</span> And still burning on the after part?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> How much of the after part was out of the water?</p>
+          <p><span class="speaker">Mr. Crawford:</span> There was a good bit of the stern part out of water.</p>
+          <p><span class="speaker">Senator Smith:</span> How many decks?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I could not say how many decks there, sir, but it seemed all clear right from amidships to aft.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see many people?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I saw a great number on deck.</p>
+          <p><span class="speaker">Senator Smith:</span> On board of her at that time.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> What were they doing?</p>
+          <p><span class="speaker">Mr. Crawford:</span> When we left they were trying to lower the other boats; the farther aft boats.</p>
+          <p><span class="speaker">Senator Smith:</span> Were you assisted in rowing the boat that you were in by a woman pulling an oar?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Who was she?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I don't know her name, sir. There were several there who took turns at pulling.</p>
+          <p><span class="speaker">Senator Smith:</span> Were they employees?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> They were lady passengers?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; lady passengers.</p>
+          <p><span class="speaker">Senator Smith:</span> But you don't know who they were?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> You have never seen them since?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; I have never seen them since.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you know Mr. Ismay — the managing director?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see him there?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; I saw him lowering a boat on the starboard side too, and Mr. Murdoch.</p>
+          <p><span class="speaker">Senator Smith:</span> He and Mr. Murdoch?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you remember what boat it was?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I think it was No. 5.</p>
+          <p><span class="speaker">Senator Smith:</span> Forward.</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; it was just under the bridge.</p>
+          <p><span class="speaker">Senator Smith:</span> In their order of being lowered into the water, what number was it?</p>
+          <p><span class="speaker">Mr. Crawford:</span> The boat, sir?</p>
+          <p><span class="speaker">Senator Smith:</span> Yes.</p>
+          <p><span class="speaker">Mr. Crawford:</span> No. 5, starboard side.</p>
+          <p><span class="speaker">Senator Smith:</span> Was it the fifth boat that was lowered into the water?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; probably the third.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see him lowering any other boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No; I went around the port side.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see him get into a boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Or get out of one?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir; I saw him assisting the ladies into this one particular boat; he and Mr. Murdoch had lowered the boat into the water.</p>
+          <p><span class="speaker">Senator Smith:</span> You saw him assist the ladies in?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Does it take two men to lower the boats?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> And he was performing the service of one man?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Mr. Murdoch was running it through the blocks.</p>
+          <p><span class="speaker">Senator Smith:</span> And Mr. Murdoch's position was what?</p>
+          <p><span class="speaker">Mr. Crawford:</span> First officer.</p>
+          <p><span class="speaker">Senator Smith:</span> Did he survive?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Either before you got into this lifeboat or after you got into it, did you see many persons in the water?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> How many?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I did not see any in the water after we lowered the boats.</p>
+          <p><span class="speaker">Senator Smith:</span> You did not?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see any in the water before you lowered the boat?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you know the condition of these lifeboats?</p>
+          <p><span class="speaker">Mr. Crawford:</span> The one I was in was in very good condition.</p>
+          <p><span class="speaker">Senator Smith:</span> Was it new?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; and perfectly dry.</p>
+          <p><span class="speaker">Senator Smith:</span> Was there any difficulty in lowering the lifeboats?</p>
+          <p><span class="speaker">Mr. Crawford:</span> None whatever, sir. They went down very easily.</p>
+          <p><span class="speaker">Senator Smith:</span> After the captain told you to get into this boat, you did not see him again?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Were there any officers in the boat that you were in?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see any of the officers get into any boats?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No; I did not, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see any attempt made to get into any of the boats?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you see Mr. Lightoller?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you know him?</p>
+          <p><span class="speaker">Mr. Crawford:</span> I did not know him; no, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> You did know Mr. Murdoch?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir; I have been with him on several ships.</p>
+          <p><span class="speaker">Senator Smith:</span> What was your emergency boat station?</p>
+          <p><span class="speaker">Mr. Crawford:</span> No. 8. Each man went to his station.</p>
+          <p><span class="speaker">Senator Smith:</span> Was that your emergency station?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> What was your fire station?</p>
+          <p><span class="speaker">Mr. Crawford:</span> To get the hose out on each section for the bed rooms.</p>
+          <p><span class="speaker">Senator Smith:</span> Was there any drill?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Oh, yes; we have a drill every voyage, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you have any on this voyage?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes.</p>
+          <p><span class="speaker">Senator Smith:</span> When?</p>
+          <p><span class="speaker">Mr. Crawford:</span> That was in Belfast.</p>
+          <p><span class="speaker">Senator Smith:</span> Before leaving?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Before leaving.</p>
+          <p><span class="speaker">Senator Smith:</span> Was that at the time of the trial test?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Who conducted it?</p>
+          <p><span class="speaker">Mr. Crawford:</span> The chief officer, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you have his name?</p>
+          <p><span class="speaker">Mr. Crawford:</span> Mr. Wilde, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> I have not finished with you, but I would be glad to have you come here in the morning. We shall not be able to get through with these men.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Then we will retain them for you. Do you want these 4 officers and these 12 men?</p>
+          <p><span class="speaker">Senator Smith:</span> Yes.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> The rest can go home?</p>
+          <p><span class="speaker">Senator Smith:</span> No, I cannot say that.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> We have about 100 of them — 95 stewards and 70 firemen — all prepared to go home by the <em>Lapland</em>; at your service of course, at any time; but that is their home.</p>
+          <p><span class="speaker">Senator Smith:</span> I understand that; but I am not prepared to meet that request.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> We can not be responsible for their being kept here for you if the ship goes. They are absolutely free from us. They will be subject to boarding houses, or anything else. If the committee wants to herd them up, that is one thing. It is perfectly impossible for a steamship company to take care of 200 people without any steamer to put them on.</p>
+          <p><span class="speaker">Senator Smith:</span> I am not going to subpoena all of those men. As I understand it, we are to be guaranteed the presence of the officers and these 15 men?</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Yes; those that you have selected.</p>
+          <p><span class="speaker">Senator Smith:</span> I am not going to release the others.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> But they are not under subpoena.</p>
+          <p><span class="speaker">Senator Smith:</span> They are not.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Thank you. We understand, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> I do not want to release anybody, and I particularly want these 15.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> They will be here.</p>
+          <p><span class="speaker">Senator Smith:</span> And the other officers of the company?</p>
+          <p><span class="speaker">Mr. Burlingham:</span> They will be at your disposal tomorrow. At what time?</p>
+          <p><span class="speaker">Senator Smith:</span> At 10 o'clock.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> Very well, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> The Sergeant at Arms says there are 12 instead of 15.</p>
+          <p><span class="speaker">Mr. Franklin:</span> Has the Sergeant at Arms the names of the 12 men and the 4 officers?</p>
+          <p><span class="speaker">Senator Smith:</span> Yes.</p>
+          <p><span class="speaker">Mr. Burlingham:</span> We will have them here. They will be here at 10 o'clock tomorrow morning.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Transcription intégrale du témoignage (19 avril 1912)</h2>
+          <p><em>(Le témoin a été dûment assermenté par le président.)</em></p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel est votre nom complet ?</p>
+          <p><span class="speaker">M. Crawford :</span> Alfred Crawford.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et où résidez-vous ?</p>
+          <p><span class="speaker">M. Crawford :</span> À Southampton.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Angleterre ?</p>
+          <p><span class="speaker">M. Crawford :</span> Angleterre ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel âge avez-vous ?</p>
+          <p><span class="speaker">M. Crawford :</span> Quarante et un ans.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel est votre métier ou votre occupation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Steward de cabine.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Depuis combien de temps exercez-vous cet emploi ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je navigue depuis 1881, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Depuis combien de temps êtes-vous employé à la White Star Line ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je suis à la White Star Line depuis six ans.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Sur quels navires avez-vous servi ?</p>
+          <p><span class="speaker">M. Crawford :</span> Sur l'<em>Adriatic</em>, l'<em>Olympic</em> et le <em>Titanic</em>.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Toujours en la même qualité ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quelles sont vos fonctions ?</p>
+          <p><span class="speaker">M. Crawford :</span> Répondre à tous les besoins des passagers, nettoyer leurs cabines et tout le reste, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Dans une partie particulière du navire ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; dans une certaine partie. J'étais sur le pont B, tout à l'avant.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Où cela se trouve-t-il ?</p>
+          <p><span class="speaker">M. Crawford :</span> Dans la partie avant du navire ; dans la partie de la proue.</p>
+          <p><span class="speaker">Sénateur Smith :</span> C'est le deuxième pont à partir du pont des embarcations ?</p>
+          <p><span class="speaker">M. Crawford :</span> Le deuxième à partir du pont des embarcations ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À l'avant ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Connaissez-vous certains des passagers de votre partie de ce navire ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je connais trois dames, Mme Rogers [Elisabeth Robert], Mlle Rogers [Georgette Madill] et sa nièce [Elizabeth Allen] ; également M. Stewart [Albert Stewart], que j'avais dans ma section, et il y avait un M. et Mme Bishop [Dickinson et Helen Bishop].</p>
+          <p><span class="speaker">Sénateur Smith :</span> M. et Mme Bishop ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous souvenez-vous des initiales de M. Bishop ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non ; je ne sais pas quelles étaient ses initiales.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Étaient-ce tous ?</p>
+          <p><span class="speaker">M. Crawford :</span> C'était un couple de jeunes mariés.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Les Bishop ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Était-ce un homme à peu près de votre âge ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non ; c'était un homme d'environ 24 ans, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Un jeune homme.</p>
+          <p><span class="speaker">M. Crawford :</span> Un jeune homme ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Étaient-ce là tous les passagers de votre section ?</p>
+          <p><span class="speaker">M. Crawford :</span> Tous ceux que j'avais dans ma section. Il y avait quelques autres passagers là-haut.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous souvenez-vous d'eux ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je ne me souviens pas de leurs noms, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Connaissiez-vous M. et Mme Straus ? [Isidor et Ida Straus]</p>
+          <p><span class="speaker">M. Crawford :</span> Je me tenais près de l'embarcation dans laquelle ils ont refusé de monter.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Mme Straus est-elle montée dans l'embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Elle a d'abord tenté de monter dans l'embarcation, puis elle est revenue en arrière. Sa femme de chambre [Ellen Bird] est montée dans l'embarcation.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Que voulez-vous dire par « elle a tenté » de monter ?</p>
+          <p><span class="speaker">M. Crawford :</span> Elle a fait le geste de passer du pont à l'embarcation, mais elle est ensuite retournée vers son mari.</p>
+          <p><span class="speaker">Sénateur Smith :</span> A-t-elle mis le pied sur l'embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Elle a mis le pied sur l'embarcation, sur le plat-bord, monsieur ; puis elle est revenue en arrière.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Que s'est-il passé ensuite ?</p>
+          <p><span class="speaker">M. Crawford :</span> Elle a dit : « Nous avons vécu ensemble pendant de nombreuses années, et où tu vas, je vais. »</p>
+          <p><span class="speaker">Sénateur Smith :</span> À qui parlait-elle ?</p>
+          <p><span class="speaker">M. Crawford :</span> À son mari.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Était-il à côté d'elle ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui ; il se tenait un peu en retrait lorsqu'elle s'est éloignée de l'embarcation.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous dites qu'il y avait aussi une femme de chambre là ?</p>
+          <p><span class="speaker">M. Crawford :</span> Une femme de chambre est montée dans l'embarcation et a été sauvée ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> La femme de chambre a-t-elle précédé Mme Straus dans l'embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Mme Straus a dit à la femme de chambre de monter dans l'embarcation et qu'elle la suivrait ; puis elle a changé d'avis et est retournée vers son mari.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Laquelle des embarcations était-ce ?</p>
+          <p><span class="speaker">M. Crawford :</span> Le n° 8, du côté bâbord.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous voulez dire la huitième embarcation à être mise à l'eau ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; les embarcations de tribord ont été mises à l'eau avant les nôtres. Nous étions du côté bâbord ; l'embarcation n° 8, du côté bâbord.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Qui a supervisé l'embarquement ?</p>
+          <p><span class="speaker">M. Crawford :</span> Le Premier Officier l'a supervisé, et moi-même.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et la mise à l'eau ?</p>
+          <p><span class="speaker">M. Crawford :</span> Et le commandant Smith.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Toutes ces embarcations de sauvetage du côté bâbord ?</p>
+          <p><span class="speaker">M. Crawford :</span> Le commandant Smith et le Premier Officier ; le commandant Smith et le steward ont affalé les garants avant de l'embarcation dans laquelle je me trouvais.</p>
+          <p><span class="speaker">Sénateur Smith :</span> C'était à l'avant ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À quelle distance de la passerelle ?</p>
+          <p><span class="speaker">M. Burlingham :</span> Il a dit les garants avant, Sénateur ; c'est-à-dire le cordage avant, mais c'était l'embarcation arrière du côté bâbord.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À quelle distance de la passerelle ?</p>
+          <p><span class="speaker">M. Crawford :</span> C'était à environ 20 ou 30 yards de la passerelle, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et le commandant du navire a personnellement supervisé l'embarquement et la mise à l'eau ?</p>
+          <p><span class="speaker">M. Crawford :</span> De cette embarcation particulière ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> De cette huitième embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> De l'embarcation n° 8 ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> A-t-il supervisé l'embarquement et la mise à l'eau d'une autre embarcation là à l'avant ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je crois qu'il est allé à l'embarcation n° 10. Je n'ai pas pu la voir être descendue à l'eau. Il nous a donné pour instruction de ramer vers une lumière qu'il voyait, puis de débarquer les dames et de revenir ensuite au navire. C'était la lumière d'un navire au loin. Nous avons ramé et ramé, mais nous n'avons pas pu l'atteindre.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous n'êtes donc pas revenus au navire ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Où était le commandant lorsque vous l'avez vu pour la dernière fois ?</p>
+          <p><span class="speaker">M. Crawford :</span> Il se tenait là-haut sur le pont, là où nous affalions les garants. Une fois que nous avons quitté le pont des embarcations, je n'ai plus pu le voir.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Une fois que vous êtes descendus sous le pont des embarcations ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Il est resté sur le pont des embarcations ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Combien de marins ou d'hommes d'équipage ont été placés dans l'embarcation n° 8 ?</p>
+          <p><span class="speaker">M. Crawford :</span> Quatre, monsieur ; deux étaient dedans et le commandant Smith m'a dit d'y monter.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Deux étaient dedans ?</p>
+          <p><span class="speaker">M. Crawford :</span> Deux matelots étaient dans l'embarcation au début.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et le commandant Smith vous a dit d'y monter ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; moi-même et un cuisinier y sommes montés. Nous avons été les derniers à monter dans l'embarcation – il y avait tellement de dames qu'il n'y avait plus de place pour personne d'autre.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Combien de passagers y avait-il dans cette embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je dirais environ 35, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Était-ce une embarcation de sauvetage ordinaire ou l'un de ces canots pliants en toile ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur, c'était une embarcation de sauvetage ordinaire.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Lorsque vous avez été descendus à l'eau, qui a pris le commandement de cette embarcation de sauvetage ?</p>
+          <p><span class="speaker">M. Crawford :</span> L'homme à l'arrière de l'embarcation de sauvetage, un matelot. [Thomas Jones]</p>
+          <p><span class="speaker">Sénateur Smith :</span> Un matelot ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et qu'a-t-on fait ?</p>
+          <p><span class="speaker">M. Crawford :</span> Nous avons tous pris un aviron et nous nous sommes éloignés du navire en ramant. Une dame – je ne connais pas son nom [la comtesse de Rothes] – a pris la barre du gouvernail.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Une dame a pris la barre du gouvernail et les hommes ont pris les avirons ?</p>
+          <p><span class="speaker">M. Crawford :</span> Quatre hommes ont pris les avirons et se sont éloignés en ramant.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Connaissiez-vous l'une des femmes ou l'un des hommes dans cette embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; il n'y avait que des dames. Il n'y avait pas d'hommes, à l'exception de quatre membres de l'équipage.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Qu'en est-il de M. et Mme Bishop ?</p>
+          <p><span class="speaker">M. Crawford :</span> Ils n'étaient pas dans cette embarcation.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Dans quelle embarcation étaient-ils ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je ne saurais dire dans quelle embarcation ils sont montés. Je les ai vus ensuite sur le <em>Carpathia</em>.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Chacune des embarcations à l'avant du côté bâbord avait-elle quatre hommes ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je crois que oui, monsieur, je ne saurais l'affirmer. J'étais dehors à charger toutes les embarcations au fur et à mesure.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Pour autant que vous ayez pu l'observer, y a-t-il eu une quelconque bousculade –</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; aucune.</p>
+          <p><span class="speaker">Sénateur Smith :</span> <em>(poursuivant)</em> – pour monter dans les embarcations de sauvetage, de la part des hommes ou des femmes ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; aucune.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Le navire coulait-il à ce moment-là ?</p>
+          <p><span class="speaker">M. Crawford :</span> Il embarquait rapidement de l'eau par l'avant ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et y a-t-il eu une succion perceptible ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Autour de l'embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; je ne crois pas.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Lorsqu'il a commencé à couler ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Racontez simplement ce que vous avez fait à partir du moment où vous avez été descendus à l'eau.</p>
+          <p><span class="speaker">M. Crawford :</span> Nous avons continué à ramer en essayant d'atteindre une lumière, et nous ne semblions pas pouvoir nous en rapprocher. Nous avons continué à ramer et ramer jusqu'au lever du jour. Puis nous avons vu le <em>Carpathia</em> arriver, nous avons fait demi-tour et nous sommes revenus vers lui.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À quelle heure le jour s'est-il levé lundi ?</p>
+          <p><span class="speaker">M. Crawford :</span> Vers 4 heures, je dirais, il a commencé à faire jour.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous étiez dans l'embarcation et vous ramiez ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; jusqu'au moment où nous avons été recueillis.</p>
+          <p><span class="speaker">Sénateur Smith :</span> De 1 heure jusqu'au point du jour environ ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Lorsque vous avez été recueillis, l'embarcation avait-elle le même nombre d'occupants que lorsqu'elle avait quitté le <em>Titanic</em> ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et tous ont été sauvés ?</p>
+          <p><span class="speaker">M. Crawford :</span> Et tous ont été sauvés ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Où étiez-vous lorsque cette collision s'est produite ?</p>
+          <p><span class="speaker">M. Crawford :</span> J'étais tout à l'avant sur le pont B.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Où cela se trouve-t-il ?</p>
+          <p><span class="speaker">M. Crawford :</span> Deux ponts sous le pont des embarcations.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Racontez ce que vous avez vécu.</p>
+          <p><span class="speaker">M. Crawford :</span> J'étais de quart jusqu'à minuit et j'attendais que ma relève monte. Je devais être relevé à minuit. J'ai entendu le choc, je suis sorti sur le pont extérieur et j'ai vu l'iceberg flotter le long du bord. Je suis rentré, et il y avait beaucoup de passagers qui sortaient.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous êtes sorti sur le pont extérieur ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> De quel côté ?</p>
+          <p><span class="speaker">M. Crawford :</span> Du côté tribord.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et vous avez vu l'iceberg ?</p>
+          <p><span class="speaker">M. Crawford :</span> J'ai vu l'iceberg passer.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Y avait-il de la glace sur le pont ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je ne suis pas allé aussi loin vers l'avant, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Y a-t-il eu quelqu'un de blessé dont vous ayez connaissance ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur, je suis allé dans toutes les cabines des dames. Elles sortaient toutes en courant, et je leur ai dit que je ne pensais pas qu'il y eût un danger immédiat, et après que l'ordre eut été donné pour les ceintures de sauvetage, j'ai attaché les ceintures de sauvetage aux dames ainsi qu'à un vieux monsieur du nom de Stewart [Albert Stewart], et je lui ai lacé ses chaussures.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous dites après que l'ordre eut été donné pour les ceintures de sauvetage ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Qui a donné cet ordre ?</p>
+          <p><span class="speaker">M. Crawford :</span> Le commandant, je crois.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Combien de temps après la collision ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je dirais environ 30 minutes.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous réussi à faire mettre les ceintures de sauvetage ?</p>
+          <p><span class="speaker">M. Crawford :</span> À toutes les dames et à tous les passagers ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À tous les passagers, dites-vous ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; tous ceux qui se trouvaient sur ce pont.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous êtes-vous occupé personnellement des passagers de ce pont à cet égard ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quelqu'un vous a-t-il aidé ?</p>
+          <p><span class="speaker">M. Crawford :</span> Il y avait un autre homme de l'autre côté. Il y avait un homme de chaque côté.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous dites que tous les passagers ont été équipés de ceintures de sauvetage ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; chaque personne. Il y avait trois, quatre ceintures de sauvetage dans chaque cabine.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Y avait-il des enfants sur ce pont ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; il n'y en avait aucun sur le pont où je me trouvais.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Connaissiez-vous d'autres passagers sur ce pont ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; je ne saurais dire que j'en connaissais.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous entendu parler de passagers américains à cet endroit ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Sur ce pont ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> J'entends par là, des noms particuliers qui auraient été mentionnés ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; je n'ai entendu parler d'aucun.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Les personnes que vous avez énumérées sont les seules que vous connaissiez par leur nom ?</p>
+          <p><span class="speaker">M. Crawford :</span> C'est tout ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous entendu une explosion ou quelque indice d'une explosion ?</p>
+          <p><span class="speaker">M. Crawford :</span> J'ai entendu une explosion alors que nous étions à la cape sur l'eau, dans l'embarcation, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Dans quelle embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Dans l'embarcation de sauvetage.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel genre d'explosion ?</p>
+          <p><span class="speaker">M. Crawford :</span> Une sorte de détonation sèche, comme si des choses sautaient.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Y a-t-il eu quelque signe extérieur ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; nous n'en avons vu aucun, parce que nous ramions très fort pour nous éloigner.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous vu le navire couler ?</p>
+          <p><span class="speaker">M. Crawford :</span> Nous l'avons vu à distance ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Dans quelle position était-il lorsque vous l'avez vu pour la dernière fois ?</p>
+          <p><span class="speaker">M. Crawford :</span> Il semblait que sa proue s'enfonçait en premier.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Sous quel angle ?</p>
+          <p><span class="speaker">M. Crawford :</span> Nous avons vu toutes les lumières s'éteindre sur sa partie avant.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et toujours allumées sur la partie arrière ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quelle proportion de la partie arrière était hors de l'eau ?</p>
+          <p><span class="speaker">M. Crawford :</span> Une bonne partie de la poupe était hors de l'eau.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Combien de ponts ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je ne saurais dire combien de ponts il y avait là, monsieur, mais tout semblait dégagé depuis le milieu du navire jusqu'à l'arrière.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous vu beaucoup de monde ?</p>
+          <p><span class="speaker">M. Crawford :</span> J'ai vu un grand nombre de personnes sur le pont.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À bord du navire à ce moment-là.</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Que faisaient-elles ?</p>
+          <p><span class="speaker">M. Crawford :</span> Lorsque nous sommes partis, elles essayaient de mettre à l'eau les autres embarcations ; les embarcations situées plus à l'arrière.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous été aidé pour ramer dans l'embarcation où vous vous trouviez par une femme tirant sur un aviron ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Qui était-elle ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je ne connais pas son nom, monsieur. Elles étaient plusieurs à se relayer aux avirons.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Étaient-ce des employées ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> C'étaient des passagères ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; des passagères.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Mais vous ne savez pas qui elles étaient ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous ne les avez jamais revues depuis ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; je ne les ai jamais revues depuis.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Connaissiez-vous M. Ismay – le directeur général ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> L'avez-vous vu là-bas ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; je l'ai vu aussi affaler une embarcation du côté tribord, avec M. Murdoch.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Lui et M. Murdoch ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous souvenez-vous de quelle embarcation il s'agissait ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je crois que c'était le n° 5.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À l'avant.</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; c'était juste sous la passerelle.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Dans l'ordre de mise à l'eau, quel numéro portait-elle ?</p>
+          <p><span class="speaker">M. Crawford :</span> L'embarcation, monsieur ?</p>
+          <p><span class="speaker">Sénateur Smith :</span> Oui.</p>
+          <p><span class="speaker">M. Crawford :</span> Le n° 5, côté tribord.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Était-ce la cinquième embarcation qui fut descendue à l'eau ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; probablement la troisième.</p>
+          <p><span class="speaker">Sénateur Smith :</span> L'avez-vous vu affaler une autre embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non ; je suis passé du côté bâbord.</p>
+          <p><span class="speaker">Sénateur Smith :</span> L'avez-vous vu monter dans une embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Ou descendre de l'une d'elles ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur ; je l'ai vu aider les dames à monter dans cette embarcation particulière ; lui et M. Murdoch avaient descendu l'embarcation à l'eau.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous l'avez vu aider les dames à y monter ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Faut-il deux hommes pour affaler les embarcations ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et il remplissait le rôle d'un homme ?</p>
+          <p><span class="speaker">M. Crawford :</span> M. Murdoch faisait filer le cordage dans les poulies.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et quelle était la fonction de M. Murdoch ?</p>
+          <p><span class="speaker">M. Crawford :</span> Premier Officier.</p>
+          <p><span class="speaker">Sénateur Smith :</span> A-t-il survécu ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Soit avant de monter dans cette embarcation de sauvetage, soit après y être monté, avez-vous vu beaucoup de personnes dans l'eau ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Combien ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je n'ai vu personne dans l'eau après que nous avons mis les embarcations à l'eau.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous n'en avez pas vu ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous vu quelqu'un dans l'eau avant de mettre l'embarcation à l'eau ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Connaissez-vous l'état de ces embarcations de sauvetage ?</p>
+          <p><span class="speaker">M. Crawford :</span> Celle dans laquelle je me trouvais était en très bon état.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Était-elle neuve ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; et parfaitement sèche.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Y a-t-il eu quelque difficulté à descendre les embarcations de sauvetage ?</p>
+          <p><span class="speaker">M. Crawford :</span> Aucune, monsieur. Elles sont descendues très facilement.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Après que le commandant vous a dit de monter dans cette embarcation, vous ne l'avez plus revu ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Y avait-il des officiers dans l'embarcation où vous vous trouviez ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous vu l'un des officiers monter dans une embarcation ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non ; je ne l'ai pas vu, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous vu faire quelque tentative pour monter dans l'une des embarcations ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous vu M. Lightoller ?</p>
+          <p><span class="speaker">M. Crawford :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Le connaissez-vous ?</p>
+          <p><span class="speaker">M. Crawford :</span> Je ne le connaissais pas ; non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous connaissiez M. Murdoch ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur ; j'ai navigué avec lui sur plusieurs navires.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel était votre poste d'embarcation d'urgence ?</p>
+          <p><span class="speaker">M. Crawford :</span> Le n° 8. Chaque homme s'est rendu à son poste.</p>
+          <p><span class="speaker">Sénateur Smith :</span> C'était votre poste d'urgence ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel était votre poste d'incendie ?</p>
+          <p><span class="speaker">M. Crawford :</span> Sortir le tuyau dans chaque section des cabines.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Y a-t-il eu un exercice ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oh, oui ; nous faisons un exercice à chaque traversée, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> En avez-vous eu un lors de ce voyage ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quand ?</p>
+          <p><span class="speaker">M. Crawford :</span> C'était à Belfast.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avant le départ ?</p>
+          <p><span class="speaker">M. Crawford :</span> Avant le départ.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Était-ce au moment des essais ?</p>
+          <p><span class="speaker">M. Crawford :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Qui l'a dirigé ?</p>
+          <p><span class="speaker">M. Crawford :</span> Le Commandant en second (Chief Officer), monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous son nom ?</p>
+          <p><span class="speaker">M. Crawford :</span> M. Wilde, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Je n'en ai pas fini avec vous, mais je serais heureux que vous reveniez ici demain matin. Nous ne pourrons pas terminer avec ces hommes.</p>
+          <p><span class="speaker">M. Burlingham :</span> Alors nous allons les retenir pour vous. Voulez-vous ces 4 officiers et ces 12 hommes ?</p>
+          <p><span class="speaker">Sénateur Smith :</span> Oui.</p>
+          <p><span class="speaker">M. Burlingham :</span> Les autres peuvent rentrer chez eux ?</p>
+          <p><span class="speaker">Sénateur Smith :</span> Non, je ne peux pas dire cela.</p>
+          <p><span class="speaker">M. Burlingham :</span> Nous en avons environ 100 – 95 stewards et 70 chauffeurs – tous prêts à rentrer chez eux par le <em>Lapland</em> ; à votre disposition bien entendu, à tout moment ; mais c'est là que se trouve leur foyer.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Je comprends cela ; mais je ne suis pas disposé à accéder à cette demande.</p>
+          <p><span class="speaker">M. Burlingham :</span> Nous ne pouvons pas être tenus responsables du fait qu'ils soient retenus ici pour vous si le navire part. Ils sont entièrement dégagés de tout lien avec nous. Ils devront s'en remettre à des pensions ou à n'importe quoi d'autre. Si la commission veut les rassembler, c'est une chose. Il est parfaitement impossible pour une compagnie maritime de prendre soin de 200 personnes sans aucun paquebot sur lequel les loger.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Je ne vais pas assigner à comparaître tous ces hommes. D'après ce que je comprends, la présence des officiers et de ces 15 hommes nous est garantie ?</p>
+          <p><span class="speaker">M. Burlingham :</span> Oui ; ceux que vous avez choisis.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Je ne vais pas libérer les autres.</p>
+          <p><span class="speaker">M. Burlingham :</span> Mais ils ne sont pas sous le coup d'une assignation à comparaître.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Ils ne le sont pas.</p>
+          <p><span class="speaker">M. Burlingham :</span> Merci. Nous comprenons, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Je ne veux libérer personne, et je veux particulièrement ces 15 hommes.</p>
+          <p><span class="speaker">M. Burlingham :</span> Ils seront ici.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et les autres dirigeants de la compagnie ?</p>
+          <p><span class="speaker">M. Burlingham :</span> Ils seront à votre disposition demain. À quelle heure ?</p>
+          <p><span class="speaker">Sénateur Smith :</span> À 10 heures.</p>
+          <p><span class="speaker">M. Burlingham :</span> Très bien, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Le Sergeant at Arms dit qu'ils sont 12 au lieu de 15.</p>
+          <p><span class="speaker">M. Franklin :</span> Le Sergeant at Arms a-t-il les noms des 12 hommes et des 4 officiers ?</p>
+          <p><span class="speaker">Sénateur Smith :</span> Oui.</p>
+          <p><span class="speaker">M. Burlingham :</span> Nous les ferons venir ici. Ils seront ici demain matin à 10 heures.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Transcripción íntegra del testimonio (19 de abril de 1912)</h2>
+          <p><em>(El testigo prestó el debido juramento ante el presidente.)</em></p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál es su nombre completo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Alfred Crawford.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y dónde reside?</p>
+          <p><span class="speaker">Sr. Crawford:</span> En Southampton.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Inglaterra?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Inglaterra; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuántos años tiene?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Cuarenta y uno.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál es su oficio u ocupación?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Camarero de camarote.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuánto tiempo lleva dedicado a ese empleo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Navego desde 1881, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuánto tiempo lleva empleado en la White Star Line?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Llevo seis años en la White Star Line.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En qué buques ha prestado servicio?</p>
+          <p><span class="speaker">Sr. Crawford:</span> En el <em>Adriatic</em>, el <em>Olympic</em> y el <em>Titanic</em>.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Siempre en el mismo cargo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuáles son sus deberes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Atender todos los requerimientos de los pasajeros, limpiar sus camarotes y todo lo demás, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En alguna parte en particular del buque?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; en una parte determinada. Estaba en la cubierta B, bien a proa.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dónde queda eso?</p>
+          <p><span class="speaker">Sr. Crawford:</span> En la parte delantera del buque; en la parte de proa.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Esa es la segunda cubierta desde la cubierta de botes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> La segunda desde la cubierta de botes; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿A proa?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Conoce a alguno de los pasajeros de su parte de este buque?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Conozco a tres damas, la Sra. Rogers [Elisabeth Robert], la Srta. Rogers [Georgette Madill] y su sobrina [Elizabeth Allen]; también al Sr. Stewart [Albert Stewart], a quien tenía en mi sección, y había un Sr. y una Sra. Bishop [Dickinson y Helen Bishop].</p>
+          <p><span class="speaker">Senador Smith:</span> ¿El Sr. y la Sra. Bishop?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Recuerda las iniciales del Sr. Bishop?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No; no sé cuáles eran sus iniciales.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Eran todos?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Eran una pareja recién casada.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Los Bishop?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Era un hombre aproximadamente de su edad?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No; era un hombre de unos 24 años, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> Un hombre joven.</p>
+          <p><span class="speaker">Sr. Crawford:</span> Un hombre joven; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Eran estos todos los pasajeros de su sección?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Todos los que tenía en mi sección. Había algunos otros pasajeros allí arriba.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Los recuerda?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No recuerdo sus nombres, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Conocía usted al Sr. y a la Sra. Straus? [Isidor e Ida Straus]</p>
+          <p><span class="speaker">Sr. Crawford:</span> Estuve junto al bote en el que se negaron a subir.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Subió la Sra. Straus al bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Primero intentó subir al bote y volvió atrás. Su doncella [Ellen Bird] sí subió al bote.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué quiere decir con que «intentó» subir?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Hizo ademán de pasar de la cubierta al bote, pero luego regresó junto a su esposo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Llegó a pisar el bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Pisó el bote, sobre la regala, señor; luego volvió atrás.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué ocurrió a continuación?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Dijo: «Hemos vivido juntos durante muchos años, y adonde tú vayas, iré yo.»</p>
+          <p><span class="speaker">Senador Smith:</span> ¿A quién le hablaba?</p>
+          <p><span class="speaker">Sr. Crawford:</span> A su esposo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Estaba él a su lado?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí; estaba parado un poco más atrás cuando ella se apartó del bote.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dice usted que también había una doncella allí?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Una doncella subió al bote y se salvó; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Subió la doncella al bote antes que la Sra. Straus?</p>
+          <p><span class="speaker">Sr. Crawford:</span> La Sra. Straus le dijo a la doncella que subiera al bote y que ella la seguiría; luego cambió de opinión y regresó junto a su esposo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál de los botes era ese?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El n.º 8, en la banda de babor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Quiere decir el octavo bote en ser arriado?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; los botes de estribor fueron arriados antes que los nuestros. Nosotros estábamos en la banda de babor; el bote n.º 8, en la banda de babor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Quién supervisó el embarque?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Lo supervisó el Primer Oficial, y yo mismo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y el arriado?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Y el capitán Smith.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Todos esos botes salvavidas en la banda de babor?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El capitán Smith y el Primer Oficial; el capitán Smith y el camarero arriaron los aparejos de proa del bote en el que yo iba.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Esto era a proa?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿A qué distancia del puente?</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Dijo los aparejos de proa, Senador; es decir, el cabo de proa, pero era el bote de popa en la banda de babor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿A qué distancia del puente?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Estaba a unas 20 o 30 yardas del puente, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y el capitán del buque supervisó personalmente el embarque y el arriado?</p>
+          <p><span class="speaker">Sr. Crawford:</span> De ese bote en particular; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿De este octavo bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Del bote n.º 8; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Supervisó el embarque y el arriado de algún otro bote allí a proa?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Creo que fue al bote n.º 10. No pude ver cómo lo arriaban al agua. Nos dio instrucciones de remar hacia una luz que veía, desembarcar allí a las damas y regresar de nuevo al buque. Era la luz de un buque a lo lejos. Remamos y remamos, pero no pudimos alcanzarla.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Entonces no regresaron al buque?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dónde estaba el capitán cuando lo vio por última vez?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Estaba allí arriba en la cubierta, donde estábamos arriando los aparejos. Después de que bajamos de la cubierta de botes no pude volver a verlo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Después de que bajaron por debajo de la cubierta de botes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Él permaneció en la cubierta de botes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuántos marineros u hombres de la tripulación fueron puestos en el bote n.º 8?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Cuatro, señor; dos estaban dentro y el capitán Smith me dijo que subiera.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dos estaban dentro?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Al principio había dos marineros en el bote.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y el capitán Smith le dijo que subiera?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; subimos un cocinero y yo mismo. Fuimos los últimos en subir al bote; había tantas damas que ya no quedaba sitio para nadie más.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuántos pasajeros iban en ese bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Yo diría que unos 35, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Era un bote salvavidas común o uno de esos botes plegables de lona?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor, era un bote salvavidas común.</p>
+          <p><span class="speaker">Senador Smith:</span> Cuando fueron arriados al agua, ¿quién asumió el mando de este bote salvavidas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El hombre que iba en la parte de popa del bote salvavidas, un marinero. [Thomas Jones]</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Un marinero?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y qué se hizo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Todos tomamos un remo y nos alejamos del buque remando. Una dama —no sé su nombre [la condesa de Rothes]— tomó la caña del timón.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Una dama tomó la caña del timón y los hombres tomaron los remos?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Cuatro hombres tomaron los remos y se alejaron remando.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Conocía usted a alguna de las mujeres o de los hombres de ese bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; solo había damas. No había hombres, excepto cuatro de la tripulación.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué hay del Sr. y la Sra. Bishop?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No iban en ese bote.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En qué bote iban?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No sabría decir en qué bote subieron. Los vi después en el <em>Carpathia</em>.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Tenía cuatro hombres cada uno de los botes de proa en la banda de babor?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Creo que sí, señor, no sabría decirlo. Yo estaba fuera embarcando todos los botes a medida que avanzábamos.</p>
+          <p><span class="speaker">Senador Smith:</span> Por lo que usted observó, ¿hubo algún forcejeo...</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; ninguno en absoluto.</p>
+          <p><span class="speaker">Senador Smith:</span> <em>(continuando)</em> ... para subir a los botes salvavidas, por parte de hombres o mujeres?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; ninguno en absoluto.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Se estaba hundiendo el buque en ese momento?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Hacía agua rápidamente por la proa; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y hubo alguna succión perceptible?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Alrededor del bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; no lo creo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuando empezó a hundirse?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> Cuente simplemente lo que hicieron desde el momento en que fueron arriados al agua.</p>
+          <p><span class="speaker">Sr. Crawford:</span> Seguimos remando e intentando alcanzar una luz, y parecía que no lográbamos acercarnos a ella. Seguimos remando y remando hasta el amanecer. Entonces vimos acercarse al <em>Carpathia</em>, dimos la vuelta y regresamos hacia él.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿A qué hora amaneció el lunes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Alrededor de las 4, diría yo, empezó a clarear.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Estaban ustedes en el bote remando?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; hasta el momento en que fuimos recogidos.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Desde la 1 hasta aproximadamente el amanecer?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> Cuando fueron recogidos, ¿tenía el bote el mismo número de ocupantes que cuando dejó el <em>Titanic</em>?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y todos se salvaron?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Y todos se salvaron; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dónde estaba usted cuando ocurrió esta colisión?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Estaba bien a proa en la cubierta B.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dónde queda eso?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Dos cubiertas por debajo de la cubierta de botes.</p>
+          <p><span class="speaker">Senador Smith:</span> Cuente lo que experimentó.</p>
+          <p><span class="speaker">Sr. Crawford:</span> Estaba de guardia hasta las 12 y esperaba a que subiera mi relevo. Debían relevarme a las 12. Oí el choque, salí a la cubierta exterior y vi el iceberg flotando al costado. Volví adentro, y había muchos pasajeros saliendo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Salió usted a la cubierta exterior?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Por qué banda?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Por la banda de estribor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y vio el iceberg?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Vi pasar el iceberg.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Había hielo sobre la cubierta?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No fui tan hacia proa, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Hubo algún herido del que usted sepa algo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor, fui a todos los camarotes de las damas. Todas salían corriendo, y les dije que no creía que hubiera peligro inmediato, y después de que se transmitió la orden de los cinturones salvavidas, les até los cinturones salvavidas a las damas y a un caballero anciano llamado Stewart [Albert Stewart], y le até los zapatos.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dice usted después de que se transmitió la orden de los cinturones salvavidas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Quién dio esa orden?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El capitán, creo.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuánto tiempo después de la colisión?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Yo diría que unos 30 minutos.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Logró ponerles los cinturones salvavidas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> A todas las damas y a todos los pasajeros; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿A todos los pasajeros, dice usted?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; a todos los que estaban en esa cubierta.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Se ocupó usted personalmente de los pasajeros de esa cubierta en ese sentido?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Le ayudó alguien?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Había otro hombre en el otro lado. Había un hombre en cada lado.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dice usted que a todos los pasajeros se les colocaron cinturones salvavidas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; a cada persona. Había tres, cuatro cinturones salvavidas en cada camarote.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Había niños en esa cubierta?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; no había ninguno en la cubierta donde yo estaba.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Conocía a alguno de los otros pasajeros de esa cubierta?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; no podría decir que los conociera.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Oyó hablar de algún pasajero estadounidense allí?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En esa cubierta?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> Me refiero a si se mencionó algún nombre en especial.</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; no he oído hablar de ninguno.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Esas personas que ha enumerado son las únicas que conoce por su nombre?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Eso es todo; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Oyó alguna explosión o algún indicio de una explosión?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Oí una explosión cuando estábamos al pairo en el agua, en el bote, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En qué bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> En el bote salvavidas.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué clase de explosión?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Una especie de estallido seco, como si estuvieran volando cosas por los aires.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Hubo alguna señal exterior?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; no vimos ninguna, porque estábamos remando con mucha fuerza para alejarnos.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Vio hundirse el buque?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Lo vimos a lo lejos; sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En qué posición se encontraba cuando lo vio por última vez?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Parecía como si su proa se estuviera hundiendo primero.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Con qué ángulo de inclinación?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Vimos apagarse todas las luces en la parte delantera del buque.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y seguían encendidas en la parte de popa?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué tanto de la parte de popa quedaba fuera del agua?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Había una buena parte de la popa fuera del agua.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuántas cubiertas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No sabría decir cuántas cubiertas había allí, señor, pero parecía todo despejado desde el centro del buque hasta popa.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Vio a mucha gente?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Vi a un gran número de personas en cubierta.</p>
+          <p><span class="speaker">Senador Smith:</span> A bordo del buque en ese momento.</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué estaban haciendo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Cuando nos fuimos estaban tratando de arriar los otros botes; los botes más a popa.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Le ayudó a remar en el bote en el que usted iba una mujer tirando de un remo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Quién era ella?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No sé su nombre, señor. Había varias allí que se turnaban para remar.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Eran empleadas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Eran pasajeras?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; pasajeras.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Pero usted no sabe quiénes eran?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Nunca ha vuelto a verlas desde entonces?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; nunca he vuelto a verlas desde entonces.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Conocía usted al Sr. Ismay, el director gerente?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Lo vio allí?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; también lo vi arriando un bote en la banda de estribor, junto con el Sr. Murdoch.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Él y el Sr. Murdoch?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Recuerda qué bote era?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Creo que era el n.º 5.</p>
+          <p><span class="speaker">Senador Smith:</span> A proa.</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; estaba justo debajo del puente.</p>
+          <p><span class="speaker">Senador Smith:</span> En el orden en que fueron arriados al agua, ¿qué número era?</p>
+          <p><span class="speaker">Sr. Crawford:</span> ¿El bote, señor?</p>
+          <p><span class="speaker">Senador Smith:</span> Sí.</p>
+          <p><span class="speaker">Sr. Crawford:</span> El n.º 5, banda de estribor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Fue el quinto bote que se arrió al agua?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; probablemente el tercero.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Lo vio arriando algún otro bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No; di la vuelta hacia la banda de babor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Lo vio subir a un bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿O bajar de uno?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor; lo vi ayudando a las damas a subir a ese bote en particular; él y el Sr. Murdoch habían arriado el bote al agua.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Lo vio ayudar a las damas a subir?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Se necesitan dos hombres para arriar los botes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y él estaba desempeñando la labor de un hombre?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El Sr. Murdoch lo estaba haciendo correr por los motones.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y cuál era el cargo del Sr. Murdoch?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Primer Oficial.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Sobrevivió?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> Ya sea antes de subir a este bote salvavidas o después de haber subido a él, ¿vio a muchas personas en el agua?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuántas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No vi a nadie en el agua después de que arriamos los botes.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿No vio a nadie?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Vio a alguien en el agua antes de arriar el bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Conoce el estado de estos botes salvavidas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El que yo ocupaba estaba en muy buen estado.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Era nuevo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; y perfectamente seco.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Hubo alguna dificultad para arriar los botes salvavidas?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Ninguna en absoluto, señor. Bajaron con mucha facilidad.</p>
+          <p><span class="speaker">Senador Smith:</span> Después de que el capitán le dijo que subiera a este bote, ¿no volvió a verlo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Había algún oficial en el bote en el que usted iba?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Vio a alguno de los oficiales subir a algún bote?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No; no lo vi, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Vio que se hiciera algún intento de subir a cualquiera de los botes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Vio al Sr. Lightoller?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Lo conoce?</p>
+          <p><span class="speaker">Sr. Crawford:</span> No lo conocía; no, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Al Sr. Murdoch sí lo conocía?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor; he navegado con él en varios buques.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál era su puesto de emergencia en los botes?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El n.º 8. Cada hombre fue a su puesto.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Ese era su puesto de emergencia?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál era su puesto contra incendios?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sacar la manguera en cada sección para los camarotes.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Hubo algún simulacro?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Oh, sí; tenemos un simulacro en cada viaje, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Tuvieron alguno en este viaje?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuándo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Eso fue en Belfast.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Antes de zarpar?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Antes de zarpar.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Fue en el momento de las pruebas de ensayo?</p>
+          <p><span class="speaker">Sr. Crawford:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Quién lo dirigió?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El Jefe de Oficiales (Chief Officer), señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Tiene su nombre?</p>
+          <p><span class="speaker">Sr. Crawford:</span> El Sr. Wilde, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> No he terminado con usted, pero me agradaría que viniera aquí por la mañana. No podremos terminar con estos hombres.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Entonces los retendremos para usted. ¿Quiere a estos 4 oficiales y a estos 12 hombres?</p>
+          <p><span class="speaker">Senador Smith:</span> Sí.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> ¿Los demás pueden volver a casa?</p>
+          <p><span class="speaker">Senador Smith:</span> No, no puedo decir eso.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Tenemos a unos 100 de ellos —95 camareros y 70 fogoneros— todos preparados para volver a casa en el <em>Lapland</em>; a su servicio, por supuesto, en cualquier momento; pero ese es su hogar.</p>
+          <p><span class="speaker">Senador Smith:</span> Lo entiendo; pero no estoy dispuesto a atender esa solicitud.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> No podemos hacernos responsables de que sean retenidos aquí para usted si el buque zarpa. Están totalmente desvinculados de nosotros. Quedarán a merced de casas de huéspedes o cualquier otra cosa. Si el comité quiere reunirlos, eso es una cosa. Es completamente imposible para una compañía naviera hacerse cargo de 200 personas sin ningún vapor en el que alojarlas.</p>
+          <p><span class="speaker">Senador Smith:</span> No voy a citar judicialmente a todos esos hombres. Según entiendo, ¿se nos garantiza la presencia de los oficiales y de estos 15 hombres?</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Sí; los que usted ha seleccionado.</p>
+          <p><span class="speaker">Senador Smith:</span> No voy a dejar libres a los demás.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Pero no están bajo citación judicial.</p>
+          <p><span class="speaker">Senador Smith:</span> No lo están.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Gracias. Entendemos, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> No quiero dejar libre a nadie, y en particular quiero a estos 15.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Estarán aquí.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y los otros directivos de la compañía?</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Estarán a su disposición mañana. ¿A qué hora?</p>
+          <p><span class="speaker">Senador Smith:</span> A las 10 en punto.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Muy bien, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> El Sergeant at Arms dice que son 12 en lugar de 15.</p>
+          <p><span class="speaker">Sr. Franklin:</span> ¿Tiene el Sergeant at Arms los nombres de los 12 hombres y de los 4 oficiales?</p>
+          <p><span class="speaker">Senador Smith:</span> Sí.</p>
+          <p><span class="speaker">Sr. Burlingham:</span> Los tendremos aquí. Estarán aquí mañana por la mañana a las 10 en punto.</p>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
