@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senator William Alden Smith – Presseerklärung · Tag 2 (20. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.95rem; }
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .chapter p { margin-bottom: 14px; }
+    .chapter p:last-child { margin-bottom: 0; }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .header-flex { display: flex; align-items: center; gap: 18px; }
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+    @media (max-width: 520px) { .header-flex { flex-direction: column; align-items: flex-start; } }
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .bio-meta strong { color: var(--text-main); font-weight: 600; }
+    .bio-text { font-size: 0.95rem; color: var(--text-main); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-2.html" class="back-link">← Tag 2 / Day 2</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="header-flex">
+      <img src="William Alden Smith.jpeg" alt="Senator William Alden Smith" class="witness-photo" onerror="this.style.display='none'">
+      <div>
+        <div class="day-label">US Senate Inquiry · 20. April 1912 · Waldorf-Astoria, New York</div>
+        <h1>Senator William Alden Smith</h1>
+        <div class="subtitle">
+          <span class="lang-content active" data-lang="de">Presseerklärung · Vorsitzender des US-Senats-Unterausschusses</span>
+          <span class="lang-content" data-lang="it">Dichiarazione alla stampa · Presidente della sottocommissione del Senato USA</span>
+          <span class="lang-content" data-lang="en">Press Statement · Chairman of the US Senate Subcommittee</span>
+          <span class="lang-content" data-lang="fr">Déclaration à la presse · Président de la sous-commission du Sénat américain</span>
+          <span class="lang-content" data-lang="es">Declaración ante la prensa · Presidente del subcomité del Senado de EE. UU.</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 12. Mai 1859, Dowagiac (Michigan, USA)</span>
+          <span><strong>Gestorben:</strong> 11. Oktober 1932, Grand Rapids (Michigan, Alter: 73)</span>
+          <span><strong>Funktion 1912:</strong> US-Senator für Michigan &amp; Vorsitzender des <em>Titanic</em>-Untersuchungsausschusses</span>
+        </div>
+        <p class="bio-text">William Alden Smith leitete den Unterausschuss des US-Senats zur Untersuchung des Untergangs der <em>Titanic</em>. Unmittelbar nach Ankunft der <em>Carpathia</em> in New York eröffnete er am 19. April 1912 die Anhörungen im Waldorf-Astoria und gab am Ende des zweiten Verhandlungstages diese offizielle Presseerklärung ab, bevor die Untersuchung am 22. April 1912 in Washington, D.C. fortgesetzt wurde.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 12 maggio 1859, Dowagiac (Michigan, USA)</span>
+          <span><strong>Morto:</strong> 11 ottobre 1932, Grand Rapids (Michigan, 73 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Senatore USA del Michigan e presidente della commissione d'inchiesta sul <em>Titanic</em></span>
+        </div>
+        <p class="bio-text">William Alden Smith presiedette la sottocommissione del Senato statunitense incaricata di indagare sull'affondamento del <em>Titanic</em>. Subito dopo l'arrivo del <em>Carpathia</em> a New York aprì le udienze al Waldorf-Astoria il 19 aprile 1912 e al termine del secondo giorno rilasciò questa dichiarazione ufficiale alla stampa, prima che l'inchiesta proseguisse a Washington, D.C. il 22 aprile 1912.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> May 12, 1859, Dowagiac (Michigan, USA)</span>
+          <span><strong>Died:</strong> October 11, 1932, Grand Rapids (Michigan, aged 73)</span>
+          <span><strong>Role in 1912:</strong> US Senator from Michigan &amp; Chairman of the <em>Titanic</em> Inquiry Subcommittee</span>
+        </div>
+        <p class="bio-text">William Alden Smith chaired the US Senate subcommittee investigating the sinking of the <em>Titanic</em>. Immediately after the arrival of the <em>Carpathia</em> in New York, he opened the hearings at the Waldorf-Astoria on April 19, 1912, and issued this official press statement at the close of the second day before the inquiry resumed in Washington, D.C. on April 22, 1912.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né le :</strong> 12 mai 1859, Dowagiac (Michigan, États-Unis)</span>
+          <span><strong>Mort le :</strong> 11 octobre 1932, Grand Rapids (Michigan, à 73 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Sénateur américain du Michigan et président de la sous-commission d'enquête sur le <em>Titanic</em></span>
+        </div>
+        <p class="bio-text">William Alden Smith présida la sous-commission du Sénat américain chargée d'enquêter sur le naufrage du <em>Titanic</em>. Dès l'arrivée du <em>Carpathia</em> à New York, il ouvrit les audiences au Waldorf-Astoria le 19 avril 1912 et fit cette déclaration officielle à la presse à l'issue de la deuxième journée, avant la reprise de l'enquête à Washington, D.C. le 22 avril 1912.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 12 de mayo de 1859, Dowagiac (Míchigan, EE. UU.)</span>
+          <span><strong>Fallecido:</strong> 11 de octubre de 1932, Grand Rapids (Míchigan, 73 años)</span>
+          <span><strong>Función en 1912:</strong> Senador de EE. UU. por Míchigan y presidente del subcomité de investigación del <em>Titanic</em></span>
+        </div>
+        <p class="bio-text">William Alden Smith presidió el subcomité del Senado estadounidense encargado de investigar el hundimiento del <em>Titanic</em>. Inmediatamente después de la llegada del <em>Carpathia</em> a Nueva York inauguró las audiencias en el Waldorf-Astoria el 19 de abril de 1912 y emitió esta declaración oficial ante la prensa al concluir el segundo día, antes de que la investigación continuara en Washington, D. C. el 22 de abril de 1912.</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Erklärung von Senator William A. Smith gegenüber der Presse (20. April 1912)</h2>
+          <p>Nach Rücksprache mit meinen Kollegen im Ausschuss haben wir beschlossen, Mr. J. Bruce Ismay, Mr. P. A. S. Franklin, Mr. Harold Bride, Mr. H. T. Cottam, Mr. C. L. Lightoller, Zweiter Offizier; Mr. H. J. Pitman, Dritter Offizier; Mr. J. G. Boxhall, Vierter Offizier; Mr. H. G. Lowe, Fünfter Offizier; sowie weitere Personen vorzuladen – da sie die einzigen überlebenden Offiziere der <em>Titanic</em> sind – und ebenso weitere Mitglieder der Besatzung.</p>
+          <p>Wir haben außerdem W. Perkis, E. Archer, W. H. Taylor, W. Brice, E. J. Buley, S. S. Hemming, F. O. Evans, T. Jones, Frank Osman, G. Moore, A. Cunningham, A. Olliver, F. Fleet, G. A. Hogg, A. Crawford, W. Burke, Edward Wheelton, F. Clench, Fred D. Ray, G. F. Crowe, C. E. Andrews, J. Widgery, H. S. Etches, G. T. Rowe, John Collins, A. J. Bright, G. Symons, J. Hardy und Albert Haines von der Schiffsbesatzung vorgeladen.</p>
+          <p>Alle diese Zeugen sind vorgeladen worden, am Montagmorgen um 10 Uhr in Washington zu erscheinen; zu diesem Zeitpunkt wird diese Untersuchung wieder aufgenommen, und in dieser Sitzung werden keine weiteren Aussagen mehr entgegengenommen.</p>
+          <p>Ich bin gebeten worden, eine öffentliche Erklärung abzugeben. Bevor ich dies tue, bitte ich darum, dass kein Vertreter der Presse und keine andere Person mir vor Beginn, während meiner Erklärung oder nach deren Abschluss irgendeine Frage stellt. Ich wünsche, dass das, was ich sage, genau wiedergegeben wird, und ich möchte, dass die Öffentlichkeit weiß, dass diese Erklärung die einzige offizielle Äußerung ist, die ich vor der Wiederaufnahme unserer Untersuchung in Washington abgeben werde.</p>
+          <p>Der Zweck dieses Ausschusses, zeitgleich mit der Ankunft der <em>Carpathia</em> nach New York zu kommen, entsprang dem Wunsch, uns Informationen aus erster Hand von den unmittelbar Beteiligten dieses traurigen Ereignisses zu verschaffen. Unser Vorgehen wurde allein von diesem Ziel geleitet – ohne Verzögerung genaue Informationen zu erlangen.</p>
+          <p>Es waren Informationen eingegangen, dass einige der Offiziere der <em>Titanic</em> sowie der Geschäftsführende Direktor der White Star Line, die britische Staatsangehörige mit Wohnsitz in England sind, unmittelbar nach der Ankunft in diesem Hafen in ihre Heimat zurückzukehren wünschten und beabsichtigten. Wir kamen zu dem Schluss, dass es höchst bedauerlich wäre, wenn uns ihre Aussagen für unbestimmte Zeit entzogen würden, und waren der Ansicht, dass ihre Abreise außerhalb des Zuständigkeitsbereichs unserer Befugnisse unser Vorhaben erschweren und möglicherweise vereiteln könnte.</p>
+          <p>Wir begaben uns unmittelbar nach der Ankunft der <em>Carpathia</em> direkt auf das Schiff, wurden vom Kapitän und den Offizieren dieses Schiffes zuvorkommend empfangen und erhielten umgehend eine Unterredung mit dem Geschäftsführenden Direktor und dem Vizepräsidenten der White Star Line.</p>
+          <p>Wir baten um das Erscheinen dieser Offiziere sowie der übrigen überlebenden Offiziere und darum, dass die Besatzung zu unserer Verfügung gehalten werde. Wir überzeugten uns davon, dass man sich auf die Zusagen von Mr. Ismay und Mr. Franklin verlassen konnte, waren ihrer Anwesenheit bei der Anhörung am Freitagmorgen gewiss und sahen uns nicht veranlasst, drastischere Mittel anzuwenden, um dieses Ergebnis zu erreichen.</p>
+          <p>Mr. Ismay beabsichtigte, unverzüglich nach England zurückzukehren, ist jedoch auf unsere Bitte hin hier geblieben, ebenso wie die übrigen Offiziere und Mitglieder der Besatzung.</p>
+          <p>Es erwies sich als notwendig, die Aussage von Kapitän Rostron von der <em>Carpathia</em> sofort entgegenzunehmen, damit ihm bei der Abreise mit seinem für das Mittelmeer bestimmten Schiff nach seinem höchst anerkennenswerten Verhalten in einer äußerst schweren Notlage, das höchstes Lob verdient, keine weiteren Unannehmlichkeiten entstehen. Wir waren der Ansicht, dass es kein Zeichen unserer Wertschätzung für seine Tapferkeit, Umsicht und Tüchtigkeit wäre, ihn, sein Schiff und seine Passagiere noch länger aufzuhalten, nachdem er die Überlebenden der <em>Titanic</em> freiwillig in diesen Hafen gebracht hatte.</p>
+          <p>Die Überlebenden der <em>Titanic</em> und ihre Freunde in aller Welt stehen gegenüber Kapitän Rostron in einer Dankesschuld, die niemals abgetragen werden kann. Seine Schnelligkeit, mit der er auf den Notruf reagierte, führte zur Rettung zahlreicher Menschenleben, die ohne ihn unmöglich gewesen wäre; und indem ich den Gefühlen meiner Landsleute Ausdruck verleihe, danke ich ihm in ihrem Namen und im Namen der Regierung der Vereinigten Staaten für seinen selbstlosen und edlen Beitrag zur Sache der Menschlichkeit.</p>
+          <p>Wir haben den Zweiten Offizier der <em>Titanic</em>, Mr. Lightoller, vernommen, weil er in den Stunden unmittelbar vor der Kollision das Kommando innehatte, und wir hielten es für ratsam, seine Aussage sofort aufzunehmen.</p>
+          <p>Mr. Bride ist ein Funker der <em>Titanic</em>, der überlebte, verletzt worden war und nicht ohne Weiteres aus New York fortgebracht werden konnte; und da die Aussage des Funkers der <em>Carpathia</em> so eng mit der Aussage des überlebenden Funkers der <em>Titanic</em> verknüpft war, beschlossen wir, die Aussagen beider unverzüglich aufzunehmen; und um über jeden Zweifel erhaben die Aussage von Mr. Ismay offiziell in unseren Protokollen festzuhalten, entschieden wir uns, auch seine Aussage sofort aufzunehmen.</p>
+          <p>Nach Abschluss der Befragung wurden alle Zeugen darüber in Kenntnis gesetzt, dass wir mit ihnen noch nicht fertig sind, und wurden gebeten, weiterhin den Anordnungen des Ausschusses zur Verfügung zu stehen.</p>
+          <p>Nach Rücksprache mit meinen Kollegen haben wir beschlossen, von unserer Befugnis Gebrauch zu machen und sämtliche überlebenden Offiziere der <em>Titanic</em> – einschließlich der eben genannten und weiterer, noch nicht vereidigter – zusammen mit etwa 30 Mitgliedern der Schiffsbesatzung förmlich vorzuladen. Dies ist geschehen, und weitere Aussagen werden vorerst in Washington entgegengenommen, wo alle Mitglieder des Unterausschusses anwesend sein können.</p>
+          <p>Bei der Vorladung der überlebenden Passagiere, von denen viele geschwächt und tief erschüttert, einige recht krank und andere verletzt waren, hielten wir es für ratsam, mit Sorgfalt und Rücksicht auf ihren körperlichen und seelischen Zustand vorzugehen. Viele von ihnen sind bereits vorgeladen worden, doch liegen die Zustellungsnachweise noch nicht vor, und ich bin heute nicht in der Lage, der Presse die Namen der Vorgeladenen zu nennen.</p>
+          <p>Zum Abschluss dieser Erklärung möchte ich den Vertretern der Presse unseren Dank für ihre bemerkenswerte Rücksichtnahme und Höflichkeit in dieser äußerst schwierigen Lage aussprechen und ihnen versichern, dass alles von öffentlichem Interesse, was sich ereignet hat, vollständig in ihrer Gegenwart stattgefunden hat und dass dieser Kurs, soweit es mich betrifft, auch bei den künftigen Anhörungen vor dem Ausschuss fortgesetzt wird.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Dichiarazione del senatore William A. Smith alla stampa (20 aprile 1912)</h2>
+          <p>Dopo essermi consultato con i miei colleghi della commissione, abbiamo deciso di citare a comparire il sig. J. Bruce Ismay, il sig. P. A. S. Franklin, il sig. Harold Bride, il sig. H. T. Cottam, il sig. C. L. Lightoller, secondo ufficiale; il sig. H. J. Pitman, terzo ufficiale; il sig. J. G. Boxhall, quarto ufficiale; il sig. H. G. Lowe, quinto ufficiale; ed altri, essendo essi gli unici ufficiali superstiti del <em>Titanic</em>; nonché altri membri dell'equipaggio.</p>
+          <p>Abbiamo inoltre citato W. Perkis, E. Archer, W. H. Taylor, W. Brice, E. J. Buley, S. S. Hemming, F. O. Evans, T. Jones, Frank Osman, G. Moore, A. Cunningham, A. Olliver, F. Fleet, G. A. Hogg, A. Crawford, W. Burke, Edward Wheelton, F. Clench, Fred D. Ray, G. F. Crowe, C. E. Andrews, J. Widgery, H. S. Etches, G. T. Rowe, John Collins, A. J. Bright, G. Symons, J. Hardy e Albert Haines, membri dell'equipaggio della nave.</p>
+          <p>Tutti questi testimoni sono stati convocati a comparire a Washington lunedì mattina alle ore 10, momento in cui questa inchiesta riprenderà, e non saranno raccolte ulteriori testimonianze in questa udienza.</p>
+          <p>Mi è stato chiesto di rilasciare una dichiarazione pubblica. Prima di farlo chiedo che nessun rappresentante della stampa o altra persona mi rivolga domande prima dell'inizio, durante la mia dichiarazione o dopo che avrò terminato. Desidero che quanto dico sia riportato con precisione e voglio che il pubblico sappia che questa dichiarazione è l'unica esternazione ufficiale che farò prima di riprendere la nostra inchiesta a Washington.</p>
+          <p>Lo scopo di questa commissione nel recarsi a New York in coincidenza con l'arrivo del <em>Carpathia</em> è stato dettato dal desiderio di avvalerci di informazioni di prima mano dai partecipanti attivi a questa triste vicenda. La nostra condotta è stata guidata unicamente da questo scopo: ottenere informazioni accurate senza indugio.</p>
+          <p>Erano giunte informazioni secondo cui alcuni degli ufficiali del <em>Titanic</em> e il direttore generale della White Star Line, sudditi britannici residenti in Inghilterra, desideravano e intendevano fare ritorno alle loro case immediatamente dopo l'arrivo in questo porto. Abbiamo concluso che sarebbe stato estremamente spiacevole essere privati della loro testimonianza per un periodo indefinito e abbiamo ritenuto che il loro allontanamento al di fuori della giurisdizione della nostra autorità avrebbe potuto complicare e forse vanificare il nostro scopo.</p>
+          <p>Ci siamo recati direttamente sul <em>Carpathia</em> al suo arrivo, siamo stati ricevuti cortesemente dal comandante e dagli ufficiali di quella nave e ci è stato accordato un pronto colloquio con il direttore generale e il vicepresidente della White Star Line.</p>
+          <p>Abbiamo richiesto la presenza di questi ufficiali, degli altri ufficiali superstiti e che l'equipaggio fosse tenuto a nostra disposizione. Ci siamo accertati che si potesse fare affidamento sulle promesse del sig. Ismay e del sig. Franklin, ci siamo sentiti sicuri della loro presenza all'udienza di venerdì mattina e non abbiamo ritenuto necessario ricorrere a mezzi più drastici per ottenere tale risultato.</p>
+          <p>Il sig. Ismay intendeva rientrare immediatamente in Inghilterra, ma su nostra richiesta è rimasto qui, così come gli altri ufficiali e membri dell'equipaggio.</p>
+          <p>Si è reso necessario raccogliere immediatamente la testimonianza del comandante Rostron del <em>Carpathia</em>, affinché non subisse ulteriori disagi nella partenza con la sua nave, diretta nel Mediterraneo, dopo la sua condotta altamente meritoria in un'emergenza difficilissima, degna del più alto elogio. Abbiamo ritenuto che non sarebbe stata una prova del nostro apprezzamento per il suo coraggio, la sua premura e la sua efficienza trattenere più a lungo lui, la sua nave e i suoi passeggeri dopo che aveva portato volontariamente i superstiti del <em>Titanic</em> in questo porto.</p>
+          <p>I superstiti del <em>Titanic</em> e i loro amici in tutto il mondo hanno verso il comandante Rostron un debito di gratitudine che non potrà mai essere ripagato. La sua prontezza nel rispondere alla chiamata di soccorso ha portato al salvataggio di molte vite che, senza di lui, sarebbe stato impossibile; e, facendomi interprete dei sentimenti dei miei connazionali, lo ringrazio a loro nome e a nome del Governo degli Stati Uniti per il suo contributo disinteressato e nobile alla causa dell'umanità.</p>
+          <p>Abbiamo interrogato il secondo ufficiale del <em>Titanic</em>, il sig. Lightoller, perché era al comando nelle ore immediatamente precedenti la collisione e abbiamo ritenuto opportuno raccogliere subito la sua testimonianza.</p>
+          <p>Il sig. Bride è un telegrafista del <em>Titanic</em> sopravvissuto, rimasto ferito e impossibilitato a essere trasferito agevolmente da New York; e poiché la testimonianza del marconista del <em>Carpathia</em> era così strettamente legata a quella del marconista superstite del <em>Titanic</em>, abbiamo deciso di raccogliere immediatamente le deposizioni di entrambi; e affinché potessimo avere, al di là di ogni dubbio, la dichiarazione del sig. Ismay ufficialmente agli atti, abbiamo deciso di raccogliere subito la sua testimonianza.</p>
+          <p>Al termine dell'interrogatorio tutti i testimoni sono stati informati del fatto che non avevamo concluso con loro e sono stati invitati a rimanere a disposizione della commissione.</p>
+          <p>Dopo consultazione con i miei colleghi, abbiamo deciso di esercitare la nostra autorità e di citare formalmente tutti gli ufficiali superstiti del <em>Titanic</em>, compresi quelli appena menzionati e altri non ancora chiamati a giurare, insieme a circa 30 membri dell'equipaggio della nave. Ciò è stato fatto, e per il momento le ulteriori testimonianze saranno raccolte a Washington, dove potranno essere presenti tutti i membri della sottocommissione.</p>
+          <p>Nel convocare i passeggeri superstiti, molti dei quali erano deboli e profondamente scossi, alcuni piuttosto malati e altri feriti, abbiamo ritenuto saggio procedere con cura e considerazione per le loro condizioni fisiche e mentali. Molti di loro sono già stati citati, ma le notifiche non sono ancora state restituite e oggi non sono in grado di comunicare alla stampa i nomi dei citati.</p>
+          <p>Nel chiudere questa dichiarazione desidero riconoscere il nostro debito di gratitudine verso i rappresentanti della stampa per la loro spiccata considerazione e cortesia in questa situazione così difficile, e desidero assicurarli che tutto ciò che è emerso di pubblico interesse si è svolto interamente in loro presenza, e che questa linea sarà seguita, per quanto mi riguarda, anche nelle future udienze davanti alla commissione.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Statement of Senator William A. Smith to Press and Reporters (April 20, 1912)</h2>
+          <p>That, after conference with my colleagues of the committee, we have concluded to subpoena Mr. J. Bruce Ismay, Mr. P. A. S. Franklin, Mr. Harold Bride, Mr. H. T. Cottam, Mr. C. L. Lightoller, second officer; Mr. H. J. Pitman, third officer; Mr. J. G. Boxhall, fourth officer; Mr. H. G. Lowe, fifth officer; and others; they being the only surviving officers of the <em>Titanic</em>; also others of the crew.</p>
+          <p>We have also subpoenaed W. Perkis, E. Archer, W. H. Taylor, W. Brice, E. J. Buley, S. S. Hemming, F. O. Evans, T. Jones, Frank Osman, G. Moore, A. Cunningham, A. Olliver, F. Fleet, G. A. Hogg, A. Crawford, W. Burke, Edward Wheelton, F. Clench, Fred D. Ray, G. F. Crowe, C. E. Andrews, J. Widgery, H. S. Etches, G. T. Rowe, John Collins, A. J. Bright, G. Symons, J. Hardy, and Albert Haines, of the ship's crew.</p>
+          <p>All of these witnesses have been summoned to appear in Washington on Monday morning at 10 o'clock, and at that time this investigation will be resumed and no further testimony will be taken at this hearing.</p>
+          <p>I have been asked to make a public statement. Before doing so I request that no representative of the press or other person shall ask any question of me before beginning or during my statement or after I have finished. What I say I desire reported accurately, and I wish the public to know that this statement is the only official utterance I shall make before resuming our inquiry in Washington.</p>
+          <p>The object of this committee in coming to New York coincident with the arrival of the <em>Carpathia</em> was prompted by the desire to avail ourselves of first-hand information from the active participants in this sad affair. Our course has been guided solely by this purpose – to obtain accurate information without delay.</p>
+          <p>Information had been received that some of the officers of the <em>Titanic</em>, and the managing director of the White Star Line, who are British subjects, residing in England, desired and intended to return to their homes immediately upon arrival at this port. We concluded that it would be most unfortunate if we were deprived of their testimony for any indefinite period, and felt that their removal beyond the jurisdiction of our authority might complicate and possibly defeat our purpose.</p>
+          <p>We went directly to the <em>Carpathia</em> upon her arrival, were received courteously by the captain and officers of that ship, and were accorded with a prompt interview with the managing director and vice president of the White Star Line.</p>
+          <p>We requested the attendance of these officers, the other surviving officers, and that the crew might be held subject to our orders. We satisfied ourselves that the promises of Mr. Ismay and Mr. Franklin could be relied upon, felt assured of their presence at the hearing Friday morning, and did not feel called upon to use more drastic means to accomplish that result.</p>
+          <p>Mr. Ismay intended to return to England forthwith, but at our request has remained here, as have the other officers and members of the crew.</p>
+          <p>It was found necessary to take the testimony of Capt. Rostron, of the <em>Carpathia</em>, immediately, in order that he might not be further inconvenienced in his departure with his ship, destined for the Mediterranean, after his most creditable conduct in a most trying emergency, worthy of the highest praise. We felt that it would not be an evidence of our appreciation of his gallantry, thoughtfulness, and efficiency to detain him and his ship and passengers longer after he had brought the survivors of the <em>Titanic</em> voluntarily to this port.</p>
+          <p>The survivors of the <em>Titanic</em> and their friends throughout the world are under a debt of gratitude to Capt. Rostron which can never be repaid. His promptness in responding to the call of distress resulted in a large saving of life which, but for him, would have been impossible; and, voicing the sentiments of my countrymen, I thank him in their name and in the name of the Government of the United States for his unselfish and noble contribution to the cause of humanity.</p>
+          <p>We examined the second officer of the <em>Titanic</em>, Mr. Lightoller, because he was in command during the hours immediately preceding the collision, and we thought it wise to take his testimony immediately.</p>
+          <p>Mr. Bride is a telegrapher on the <em>Titanic</em>, who survived, had been injured and was unable to be conveniently moved from New York, and, as the testimony of the wireless operator of the <em>Carpathia</em> was so intimately related to the testimony of the surviving operator of the <em>Titanic</em>, we concluded to take the testimony of both forthwith; and in order that we might, beyond peradventure, have the statement of Mr. Ismay officially upon our records, we decided to take his testimony immediately.</p>
+          <p>At the completion of the examination all the witnesses were notified of the fact that we had not finished with them, and were requested to remain subject to the orders of the committee.</p>
+          <p>After conference with my associates, we concluded to exercise our authority and formally subpoena all of the surviving officers of the <em>Titanic</em>, including those just mentioned and others not sworn, together with about 30 members of the ship's crew. This has been done, and further testimony for the present will be taken at Washington, where all the members of the subcommittee can be present.</p>
+          <p>In summoning the surviving passengers, many of whom were weak and greatly distressed, some quite ill and others injured, we have thought it wise to proceed with care and consideration for their physical and mental condition. Many of them have already been subpoenaed, but returns have not yet been made, and I am unable to give the names of those subpoenaed to the press today.</p>
+          <p>In closing this statement I desire to acknowledge our debt of gratitude to the representatives of the press for their marked consideration and courtesy in this most trying situation, and wish to assure them that everything that has transpired of public interest has been entirely in their presence, and that this course will be pursued, so far as I am concerned, in the future hearings before the committee.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Déclaration du sénateur William A. Smith à la presse (20 avril 1912)</h2>
+          <p>Après m'être entretenu avec mes collègues de la commission, nous avons décidé d'assigner à comparaître M. J. Bruce Ismay, M. P. A. S. Franklin, M. Harold Bride, M. H. T. Cottam, M. C. L. Lightoller, deuxième officier ; M. H. J. Pitman, troisième officier ; M. J. G. Boxhall, quatrième officier ; M. H. G. Lowe, cinquième officier ; et d'autres, ceux-ci étant les seuls officiers survivants du <em>Titanic</em> ; ainsi que d'autres membres de l'équipage.</p>
+          <p>Nous avons également assigné W. Perkis, E. Archer, W. H. Taylor, W. Brice, E. J. Buley, S. S. Hemming, F. O. Evans, T. Jones, Frank Osman, G. Moore, A. Cunningham, A. Olliver, F. Fleet, G. A. Hogg, A. Crawford, W. Burke, Edward Wheelton, F. Clench, Fred D. Ray, G. F. Crowe, C. E. Andrews, J. Widgery, H. S. Etches, G. T. Rowe, John Collins, A. J. Bright, G. Symons, J. Hardy et Albert Haines, de l'équipage du navire.</p>
+          <p>Tous ces témoins ont été convoqués pour comparaître à Washington lundi matin à 10 heures, moment auquel cette enquête reprendra, et aucun autre témoignage ne sera recueilli lors de cette audience.</p>
+          <p>On m'a demandé de faire une déclaration publique. Avant de le faire, je demande qu'aucun représentant de la presse ni aucune autre personne ne me pose de question avant de commencer, pendant ma déclaration ou après que j'aurai terminé. Je désire que ce que je dis soit rapporté avec exactitude, et je souhaite que le public sache que cette déclaration est la seule parole officielle que je prononcerai avant la reprise de notre enquête à Washington.</p>
+          <p>L'objet de cette commission en venant à New York au moment de l'arrivée du <em>Carpathia</em> a été dicté par le désir de disposer d'informations de première main provenant des participants actifs à cette triste affaire. Notre démarche a été guidée uniquement par ce but : obtenir des informations exactes sans délai.</p>
+          <p>Des informations avaient été reçues selon lesquelles certains des officiers du <em>Titanic</em> et le directeur général de la White Star Line, sujets britanniques résidant en Angleterre, désiraient et avaient l'intention de regagner leurs foyers immédiatement après leur arrivée dans ce port. Nous avons conclu qu'il serait des plus fâcheux d'être privés de leur témoignage pour une durée indéterminée, et nous avons estimé que leur éloignement hors du ressort de notre autorité pourrait compliquer et peut-être compromettre notre objectif.</p>
+          <p>Nous nous sommes rendus directement à bord du <em>Carpathia</em> dès son arrivée, avons été reçus courtoisement par le commandant et les officiers de ce navire, et avons obtenu un prompt entretien avec le directeur général et le vice-président de la White Star Line.</p>
+          <p>Nous avons demandé la présence de ces officiers, des autres officiers survivants, et que l'équipage soit tenu à notre disposition. Nous nous sommes assurés que l'on pouvait se fier aux promesses de M. Ismay et de M. Franklin, nous nous sommes sentis assurés de leur présence à l'audience de vendredi matin, et nous n'avons pas jugé nécessaire de recourir à des moyens plus drastiques pour obtenir ce résultat.</p>
+          <p>M. Ismay avait l'intention de retourner immédiatement en Angleterre, mais à notre demande il est resté ici, tout comme les autres officiers et membres de l'équipage.</p>
+          <p>Il s'est révélé nécessaire de recueillir immédiatement le témoignage du commandant Rostron, du <em>Carpathia</em>, afin qu'il ne soit pas davantage retardé dans son départ avec son navire à destination de la Méditerranée, après sa conduite des plus méritoires dans une urgence extrêmement éprouvante, digne des plus grands éloges. Nous avons estimé que ce ne serait pas témoigner notre appréciation de sa bravoure, de sa prévenance et de son efficacité que de le retenir plus longtemps, lui, son navire et ses passagers, après qu'il eut amené volontairement les survivants du <em>Titanic</em> dans ce port.</p>
+          <p>Les survivants du <em>Titanic</em> et leurs amis à travers le monde ont envers le commandant Rostron une dette de gratitude qui ne pourra jamais être acquittée. Sa promptitude à répondre à l'appel de détresse a permis de sauver un grand nombre de vies qui, sans lui, auraient été perdues ; et, me faisant l'interprète des sentiments de mes compatriotes, je le remercie en leur nom et au nom du Gouvernement des États-Unis pour sa contribution désintéressée et noble à la cause de l'humanité.</p>
+          <p>Nous avons interrogé le deuxième officier du <em>Titanic</em>, M. Lightoller, parce qu'il était de quart durant les heures qui ont immédiatement précédé la collision, et nous avons jugé sage de recueillir son témoignage immédiatement.</p>
+          <p>M. Bride est un télégraphiste du <em>Titanic</em> qui a survécu, a été blessé et ne pouvait pas être déplacé aisément hors de New York ; et comme le témoignage de l'opérateur radio du <em>Carpathia</em> était si intimement lié à celui de l'opérateur survivant du <em>Titanic</em>, nous avons décidé de recueillir immédiatement les témoignages des deux ; et afin d'avoir, hors de tout doute, la déclaration de M. Ismay officiellement consignée dans nos procès-verbaux, nous avons décidé de recueillir son témoignage immédiatement.</p>
+          <p>À l'issue de l'interrogatoire, tous les témoins ont été informés du fait que nous n'en avions pas fini avec eux et ont été priés de rester à la disposition de la commission.</p>
+          <p>Après m'être concerté avec mes collègues, nous avons décidé d'exercer notre autorité et d'assigner formellement tous les officiers survivants du <em>Titanic</em>, y compris ceux qui viennent d'être mentionnés et d'autres n'ayant pas encore prêté serment, ainsi qu'environ 30 membres de l'équipage du navire. Cela a été fait, et pour l'instant les témoignages suivants seront recueillis à Washington, où tous les membres de la sous-commission pourront être présents.</p>
+          <p>En convoquant les passagers survivants, dont beaucoup étaient affaiblis et profondément bouleversés, certains très malades et d'autres blessés, nous avons jugé sage de procéder avec soin et considération pour leur état physique et moral. Beaucoup d'entre eux ont déjà été assignés, mais les procès-verbaux de signification n'ont pas encore été retournés et je ne suis pas en mesure de communiquer aujourd'hui à la presse les noms des personnes assignées.</p>
+          <p>En concluant cette déclaration, je tiens à exprimer notre dette de gratitude aux représentants de la presse pour leur considération et leur courtoisie remarquables dans cette situation si éprouvante, et je souhaite les assurer que tout ce qui s'est produit d'intérêt public a eu lieu entièrement en leur présence, et que cette ligne de conduite sera poursuivie, en ce qui me concerne, lors des futures audiences devant la commission.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Declaración del senador William A. Smith ante la prensa (20 de abril de 1912)</h2>
+          <p>Tras conferenciar con mis colegas de la comisión, hemos decidido citar mediante orden judicial al Sr. J. Bruce Ismay, al Sr. P. A. S. Franklin, al Sr. Harold Bride, al Sr. H. T. Cottam, al Sr. C. L. Lightoller, segundo oficial; al Sr. H. J. Pitman, tercer oficial; al Sr. J. G. Boxhall, cuarto oficial; al Sr. H. G. Lowe, quinto oficial; y a otros, siendo ellos los únicos oficiales supervivientes del <em>Titanic</em>; así como a otros miembros de la tripulación.</p>
+          <p>También hemos citado a W. Perkis, E. Archer, W. H. Taylor, W. Brice, E. J. Buley, S. S. Hemming, F. O. Evans, T. Jones, Frank Osman, G. Moore, A. Cunningham, A. Olliver, F. Fleet, G. A. Hogg, A. Crawford, W. Burke, Edward Wheelton, F. Clench, Fred D. Ray, G. F. Crowe, C. E. Andrews, J. Widgery, H. S. Etches, G. T. Rowe, John Collins, A. J. Bright, G. Symons, J. Hardy y Albert Haines, de la tripulación del barco.</p>
+          <p>Todos estos testigos han sido convocados para comparecer en Washington el lunes por la mañana a las 10 en punto, momento en el cual se reanudará esta investigación, y no se tomarán más testimonios en esta audiencia.</p>
+          <p>Se me ha pedido que haga una declaración pública. Antes de hacerlo, ruego que ningún representante de la prensa ni ninguna otra persona me haga pregunta alguna antes de comenzar, durante mi declaración o después de haber terminado. Deseo que lo que digo se informe con exactitud, y quiero que el público sepa que esta declaración es la única manifestación oficial que haré antes de reanudar nuestra investigación en Washington.</p>
+          <p>El propósito de esta comisión al venir a Nueva York coincidiendo con la llegada del <em>Carpathia</em> obedeció al deseo de disponer de información de primera mano de los participantes activos en este triste suceso. Nuestro proceder ha estado guiado únicamente por este fin: obtener información precisa sin demora.</p>
+          <p>Se había recibido información de que algunos de los oficiales del <em>Titanic</em> y el director general de la White Star Line, súbditos británicos residentes en Inglaterra, deseaban y tenían la intención de regresar a sus hogares inmediatamente después de llegar a este puerto. Concluimos que sería sumamente lamentable vernos privados de su testimonio por un periodo indefinido, y estimamos que su salida fuera de la jurisdicción de nuestra autoridad podría complicar y posiblemente frustrar nuestro propósito.</p>
+          <p>Acudimos directamente al <em>Carpathia</em> a su llegada, fuimos recibidos cortésmente por el capitán y los oficiales de ese barco y se nos concedió una pronta entrevista con el director general y el vicepresidente de la White Star Line.</p>
+          <p>Solicitamos la comparecencia de estos oficiales, de los demás oficiales supervivientes y que la tripulación quedara sujeta a nuestras órdenes. Comprobamos que se podía confiar en las promesas del Sr. Ismay y del Sr. Franklin, nos sentimos seguros de su presencia en la audiencia del viernes por la mañana y no consideramos necesario emplear medidas más drásticas para lograr ese resultado.</p>
+          <p>El Sr. Ismay tenía la intención de regresar de inmediato a Inglaterra, pero a petición nuestra ha permanecido aquí, al igual que los demás oficiales y miembros de la tripulación.</p>
+          <p>Se consideró necesario tomar de inmediato el testimonio del capitán Rostron, del <em>Carpathia</em>, para que no sufriera mayores contratiempos en su partida con su barco rumbo al Mediterráneo, tras su conducta sumamente encomiable en una emergencia dificilísima, digna del más alto elogio. Estimamos que no sería una muestra de nuestro aprecio por su valentía, consideración y eficiencia retenerlo más tiempo a él, a su barco y a sus pasajeros después de haber traído voluntariamente a los supervivientes del <em>Titanic</em> a este puerto.</p>
+          <p>Los supervivientes del <em>Titanic</em> y sus amigos en todo el mundo tienen con el capitán Rostron una deuda de gratitud que nunca podrá pagarse. Su prontitud al responder a la llamada de socorro permitió salvar un gran número de vidas que, sin él, habría sido imposible; y, haciéndome eco de los sentimientos de mis compatriotas, le doy las gracias en su nombre y en el nombre del Gobierno de los Estados Unidos por su desinteresada y noble contribución a la causa de la humanidad.</p>
+          <p>Interrogamos al segundo oficial del <em>Titanic</em>, el Sr. Lightoller, porque estuvo al mando durante las horas inmediatamente anteriores a la colisión, y juzgamos prudente tomar su testimonio de inmediato.</p>
+          <p>El Sr. Bride es un telegrafista del <em>Titanic</em> que sobrevivió, resultó herido y no podía ser trasladado cómodamente desde Nueva York; y como el testimonio del operador de radio del <em>Carpathia</em> estaba tan íntimamente relacionado con el del operador superviviente del <em>Titanic</em>, decidimos tomar el testimonio de ambos de inmediato; y para tener, sin lugar a dudas, la declaración del Sr. Ismay oficialmente en nuestras actas, decidimos tomar su testimonio de inmediato.</p>
+          <p>Al finalizar el interrogatorio, se notificó a todos los testigos que aún no habíamos terminado con ellos y se les pidió que permanecieran sujetos a las órdenes de la comisión.</p>
+          <p>Tras conferenciar con mis colegas, decidimos ejercer nuestra autoridad y citar formalmente a todos los oficiales supervivientes del <em>Titanic</em>, incluidos los recién mencionados y otros que aún no habían prestado juramento, junto con unos 30 miembros de la tripulación del barco. Esto ya se ha hecho, y por el momento los testimonios posteriores se tomarán en Washington, donde podrán estar presentes todos los miembros del subcomité.</p>
+          <p>Al citar a los pasajeros supervivientes, muchos de los cuales estaban débiles y profundamente conmocionados, algunos bastante enfermos y otros heridos, hemos juzgado prudente proceder con cuidado y consideración hacia su estado físico y mental. Muchos de ellos ya han sido citados, pero aún no se han devuelto las diligencias de notificación, y hoy no puedo facilitar a la prensa los nombres de los citados.</p>
+          <p>Al cerrar esta declaración, deseo reconocer nuestra deuda de gratitud hacia los representantes de la prensa por su notable consideración y cortesía en esta situación tan difícil, y quiero asegurarles que todo lo ocurrido de interés público ha tenido lugar enteramente en su presencia, y que esta línea se mantendrá, en lo que a mí respecta, en las futuras audiencias ante la comisión.</p>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
