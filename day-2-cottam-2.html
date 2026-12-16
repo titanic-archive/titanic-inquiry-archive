@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harold Thomas Cottam – Zweite Vernehmung · Tag 2 (20. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.95rem; }
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .chapter p { margin-bottom: 14px; }
+    .chapter p:last-child { margin-bottom: 0; }
+    .speaker { color: var(--gold); font-weight: 700; }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .header-flex { display: flex; align-items: center; gap: 18px; }
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+    @media (max-width: 520px) { .header-flex { flex-direction: column; align-items: flex-start; } }
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .bio-meta strong { color: var(--text-main); font-weight: 600; }
+    .bio-text { font-size: 0.95rem; color: var(--text-main); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-2.html" class="back-link">← Tag 2 / Day 2</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="header-flex">
+      <img src="images/Harold Cottam.jpeg" alt="Harold Thomas Cottam" class="witness-photo" onerror="this.style.display='none'">
+      <div>
+        <div class="day-label">US Senate Inquiry · 20. April 1912 · Waldorf-Astoria, New York</div>
+        <h1>Harold Thomas Cottam</h1>
+        <div class="subtitle">
+          <span class="lang-content active" data-lang="de">Zweite Vernehmung · Marconi-Funker der RMS Carpathia</span>
+          <span class="lang-content" data-lang="it">Seconda deposizione · Marconista del RMS Carpathia</span>
+          <span class="lang-content" data-lang="en">Second Testimony · Marconi Wireless Operator, RMS Carpathia</span>
+          <span class="lang-content" data-lang="fr">Deuxième témoignage · Opérateur radio Marconi du RMS Carpathia</span>
+          <span class="lang-content" data-lang="es">Segundo testimonio · Operador de radio Marconi del RMS Carpathia</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 27. Januar 1891, Southwell (Nottinghamshire, England)</span>
+          <span><strong>Gestorben:</strong> 30. Mai 1984, Lowdham (Nottinghamshire, Alter: 93)</span>
+          <span><strong>Funktion 1912:</strong> Marconi-Funker auf der RMS <em>Carpathia</em> (21 Jahre alt)</span>
+        </div>
+        <p class="bio-text">Harold Thomas Cottam empfing in der Nacht zum 15. April 1912 zufällig noch vor dem Schlafengehen den Notruf der <em>Titanic</em> und alarmierte sofort Kapitän Arthur Rostron. Während der Rettungsaktion und Rückfahrt nach New York arbeitete er über Stunden ununterbrochen am Funkgerät und übermittelte unter anderem die Namen der Überlebenden. Am 20. April 1912 wurde er noch einmal kurz zur <em>Frankfurt</em> befragt.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 27 gennaio 1891, Southwell (Nottinghamshire, Inghilterra)</span>
+          <span><strong>Morto:</strong> 30 maggio 1984, Lowdham (Nottinghamshire, 93 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Marconista sul RMS <em>Carpathia</em> (21 anni)</span>
+        </div>
+        <p class="bio-text">Harold Thomas Cottam captò per caso, poco prima di coricarsi nella notte del 15 aprile 1912, il segnale di soccorso del <em>Titanic</em> e avvertì immediatamente il comandante Arthur Rostron. Durante i soccorsi e il rientro verso New York lavorò per ore senza sosta all'apparecchio radio, trasmettendo tra l'altro gli elenchi dei superstiti. Il 20 aprile 1912 fu richiamato brevemente per domande sul <em>Frankfurt</em>.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> January 27, 1891, Southwell (Nottinghamshire, England)</span>
+          <span><strong>Died:</strong> May 30, 1984, Lowdham (Nottinghamshire, aged 93)</span>
+          <span><strong>Role in 1912:</strong> Marconi Wireless Operator aboard RMS <em>Carpathia</em> (aged 21)</span>
+        </div>
+        <p class="bio-text">Harold Thomas Cottam happened to pick up the <em>Titanic</em> distress call just before turning in on the night of April 14–15, 1912, and immediately alerted Captain Arthur Rostron. During the rescue and voyage to New York he worked for hours at the wireless set, transmitting survivor lists among other traffic. On April 20, 1912, he was recalled briefly regarding the <em>Frankfurt</em>.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né le :</strong> 27 janvier 1891, Southwell (Nottinghamshire, Angleterre)</span>
+          <span><strong>Mort le :</strong> 30 mai 1984, Lowdham (Nottinghamshire, à 93 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Opérateur radio Marconi à bord du RMS <em>Carpathia</em> (21 ans)</span>
+        </div>
+        <p class="bio-text">Harold Thomas Cottam capta par hasard, peu avant de se coucher dans la nuit du 14 au 15 avril 1912, le signal de détresse du <em>Titanic</em> et alerta aussitôt le commandant Arthur Rostron. Lors du sauvetage et de la route vers New York, il travailla des heures sans relâche à la T.S.F., transmettant notamment les listes de survivants. Le 20 avril 1912, il fut brièvement rappelé à propos du <em>Frankfurt</em>.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 27 de enero de 1891, Southwell (Nottinghamshire, Inglaterra)</span>
+          <span><strong>Fallecido:</strong> 30 de mayo de 1984, Lowdham (Nottinghamshire, 93 años)</span>
+          <span><strong>Función en 1912:</strong> Operador de radio Marconi a bordo del RMS <em>Carpathia</em> (21 años)</span>
+        </div>
+        <p class="bio-text">Harold Thomas Cottam captó por casualidad, justo antes de acostarse en la noche del 14 al 15 de abril de 1912, la llamada de socorro del <em>Titanic</em> y avisó de inmediato al capitán Arthur Rostron. Durante el rescate y la travesía hacia Nueva York trabajó horas sin descanso en la radio, transmitiendo entre otras cosas las listas de supervivientes. El 20 de abril de 1912 fue llamado brevemente sobre el <em>Frankfurt</em>.</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Zweite Vernehmung (20. April 1912)</h2>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie irgendeine Nachricht von der <em>Frankfurt</em> erhalten?</p>
+          <p><span class="speaker">Mr. Cottam:</span> Nein, Sir; überhaupt keine.</p>
+          <p><span class="speaker">Senator Smith:</span> Zu keiner Zeit?</p>
+          <p><span class="speaker">Mr. Cottam:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wissen Sie, ob eine von der <em>Carpathia</em> an die <em>Frankfurt</em> gesendet wurde?</p>
+          <p><span class="speaker">Mr. Cottam:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie keine versprengten Nachrichten aufgefangen?</p>
+          <p><span class="speaker">Mr. Cottam:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> In Ordnung.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Seconda deposizione (20 aprile 1912)</h2>
+          <p><span class="speaker">Senatore Smith:</span> Ha ricevuto qualche messaggio dal <em>Frankfurt</em>?</p>
+          <p><span class="speaker">Sig. Cottam:</span> No, signore; assolutamente nessuno.</p>
+          <p><span class="speaker">Senatore Smith:</span> In nessun momento?</p>
+          <p><span class="speaker">Sig. Cottam:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Sa se ne sia stato inviato qualcuno dal <em>Carpathia</em> al <em>Frankfurt</em>?</p>
+          <p><span class="speaker">Sig. Cottam:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non ha captato alcun messaggio vagante?</p>
+          <p><span class="speaker">Sig. Cottam:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Bene.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Second Testimony (April 20, 1912)</h2>
+          <p><span class="speaker">Senator Smith:</span> Did you receive any message from the <em>Frankfurt</em>?</p>
+          <p><span class="speaker">Mr. Cottam:</span> No, sir; none whatever.</p>
+          <p><span class="speaker">Senator Smith:</span> At no time?</p>
+          <p><span class="speaker">Mr. Cottam:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you know of any being sent from the <em>Carpathia</em> to the <em>Frankfurt</em>?</p>
+          <p><span class="speaker">Mr. Cottam:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> You did not pick up any stray messages?</p>
+          <p><span class="speaker">Mr. Cottam:</span> No, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> All right.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Deuxième témoignage (20 avril 1912)</h2>
+          <p><span class="speaker">Sénateur Smith :</span> Avez-vous reçu un message du <em>Frankfurt</em> ?</p>
+          <p><span class="speaker">M. Cottam :</span> Non, monsieur ; aucun absolument.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À aucun moment ?</p>
+          <p><span class="speaker">M. Cottam :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Savez-vous si un message a été envoyé du <em>Carpathia</em> au <em>Frankfurt</em> ?</p>
+          <p><span class="speaker">M. Cottam :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous n'avez capté aucun message errant ?</p>
+          <p><span class="speaker">M. Cottam :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Très bien.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Segundo testimonio (20 de abril de 1912)</h2>
+          <p><span class="speaker">Senador Smith:</span> ¿Recibió algún mensaje del <em>Frankfurt</em>?</p>
+          <p><span class="speaker">Sr. Cottam:</span> No, señor; ninguno en absoluto.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En ningún momento?</p>
+          <p><span class="speaker">Sr. Cottam:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Sabe si se envió alguno desde el <em>Carpathia</em> al <em>Frankfurt</em>?</p>
+          <p><span class="speaker">Sr. Cottam:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿No captó ningún mensaje suelto?</p>
+          <p><span class="speaker">Sr. Cottam:</span> No, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> Muy bien.</p>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
