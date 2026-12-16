@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herbert John Pitman · Tag 2 (20. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.95rem; }
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .chapter p { margin-bottom: 14px; }
+    .chapter p:last-child { margin-bottom: 0; }
+    .speaker { color: var(--gold); font-weight: 700; }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .header-flex { display: flex; align-items: center; gap: 18px; }
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+    @media (max-width: 520px) { .header-flex { flex-direction: column; align-items: flex-start; } }
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+    .bio-title {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .bio-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .bio-meta strong { color: var(--text-main); font-weight: 600; }
+    .bio-text { font-size: 0.95rem; color: var(--text-main); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-2.html" class="back-link">← Tag 2 / Day 2</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="header-flex">
+      <img src="images/Herbert Pitman.jpeg" alt="Herbert John Pitman" class="witness-photo" onerror="this.style.display='none'">
+      <div>
+        <div class="day-label">US Senate Inquiry · 20. April 1912 · Waldorf-Astoria, New York</div>
+        <h1>Herbert John Pitman</h1>
+        <div class="subtitle">
+          <span class="lang-content active" data-lang="de">Dritter Offizier der RMS Titanic</span>
+          <span class="lang-content" data-lang="it">Terzo Ufficiale del RMS Titanic</span>
+          <span class="lang-content" data-lang="en">Third Officer, RMS Titanic</span>
+          <span class="lang-content" data-lang="fr">Troisième officier du RMS Titanic</span>
+          <span class="lang-content" data-lang="es">Tercer oficial del RMS Titanic</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="bio-card">
+      <div class="lang-content active" data-lang="de">
+        <div class="bio-title">Biografische Notiz</div>
+        <div class="bio-meta">
+          <span><strong>Geboren:</strong> 20. November 1877, Sutton Montis (Somerset, England)</span>
+          <span><strong>Gestorben:</strong> 7. Dezember 1961, Pitcombe (Somerset, England, Alter: 84)</span>
+          <span><strong>Funktion 1912:</strong> Dritter Offizier auf der RMS <em>Titanic</em> (34 Jahre alt)</span>
+        </div>
+        <p class="bio-text">Herbert John Pitman war Dritter Offizier an Bord der <em>Titanic</em>. In der Nacht zum 15. April 1912 half er beim Klarmachen der Rettungsboote an Steuerbord und übernahm auf Befehl des Ersten Offiziers William Murdoch das Kommando über Rettungsboot Nr. 5, mit dem er das sinkende Schiff verließ und später von der <em>Carpathia</em> aufgenommen wurde.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <div class="bio-title">Nota biografica</div>
+        <div class="bio-meta">
+          <span><strong>Nato:</strong> 20 novembre 1877, Sutton Montis (Somerset, Inghilterra)</span>
+          <span><strong>Morto:</strong> 7 dicembre 1961, Pitcombe (Somerset, Inghilterra, 84 anni)</span>
+          <span><strong>Ruolo nel 1912:</strong> Terzo Ufficiale sul RMS <em>Titanic</em> (34 anni)</span>
+        </div>
+        <p class="bio-text">Herbert John Pitman era Terzo Ufficiale a bordo del <em>Titanic</em>. Nella notte sul 15 aprile 1912 contribuì a preparare le lance di salvataggio sul lato di dritta e, su ordine del primo ufficiale William Murdoch, assunse il comando della lancia n. 5, con cui lasciò la nave e fu poi tratto in salvo dal <em>Carpathia</em>.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <div class="bio-title">Biographical Note</div>
+        <div class="bio-meta">
+          <span><strong>Born:</strong> November 20, 1877, Sutton Montis (Somerset, England)</span>
+          <span><strong>Died:</strong> December 7, 1961, Pitcombe (Somerset, England, aged 84)</span>
+          <span><strong>Role in 1912:</strong> Third Officer aboard RMS <em>Titanic</em> (aged 34)</span>
+        </div>
+        <p class="bio-text">Herbert John Pitman served as Third Officer aboard the <em>Titanic</em>. On the night of April 14–15, 1912, he helped clear the starboard lifeboats and, under orders from First Officer William Murdoch, took command of Lifeboat No. 5, leaving the sinking ship and later being picked up by the <em>Carpathia</em>.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <div class="bio-title">Notice biographique</div>
+        <div class="bio-meta">
+          <span><strong>Né le :</strong> 20 novembre 1877, Sutton Montis (Somerset, Angleterre)</span>
+          <span><strong>Mort le :</strong> 7 décembre 1961, Pitcombe (Somerset, Angleterre, à 84 ans)</span>
+          <span><strong>Fonction en 1912 :</strong> Troisième officier à bord du RMS <em>Titanic</em> (34 ans)</span>
+        </div>
+        <p class="bio-text">Herbert John Pitman était troisième officier à bord du <em>Titanic</em>. Dans la nuit du 14 au 15 avril 1912, il aida à dégager les embarcations de sauvetage à tribord et, sur l'ordre du premier officier William Murdoch, prit le commandement du canot n° 5, quittant le navire avant d'être recueilli par le <em>Carpathia</em>.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <div class="bio-title">Nota biográfica</div>
+        <div class="bio-meta">
+          <span><strong>Nacido:</strong> 20 de noviembre de 1877, Sutton Montis (Somerset, Inglaterra)</span>
+          <span><strong>Fallecido:</strong> 7 de diciembre de 1961, Pitcombe (Somerset, Inglaterra, 84 años)</span>
+          <span><strong>Función en 1912:</strong> Tercer oficial a bordo del RMS <em>Titanic</em> (34 años)</span>
+        </div>
+        <p class="bio-text">Herbert John Pitman fue tercer oficial a bordo del <em>Titanic</em>. En la noche del 14 al 15 de abril de 1912 ayudó a preparar los botes salvavidas de estribor y, por orden del primer oficial William Murdoch, asumió el mando del bote salvavidas n.º 5, abandonando el barco y siendo recogido más tarde por el <em>Carpathia</em>.</p>
+      </div>
+    </section>
+
+    <main>
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Vernehmungsprotokoll (20. April 1912)</h2>
+          <p><em>(Mr. Pitman wurde vom Vorsitzenden vereidigt.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> Nennen Sie bitte Ihren vollständigen Namen.</p>
+          <p><span class="speaker">Mr. Pitman:</span> Herbert John Pitman.</p>
+          <p><span class="speaker">Senator Smith:</span> Wo wohnen Sie?</p>
+          <p><span class="speaker">Mr. Pitman:</span> England.</p>
+          <p><span class="speaker">Senator Smith:</span> An welchem Ort?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Somerset.</p>
+          <p><span class="speaker">Senator Smith:</span> Somerset, England?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie alt sind Sie?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Vierunddreißig.</p>
+          <p><span class="speaker">Senator Smith:</span> Was ist Ihr Beruf?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Seemann.</p>
+          <p><span class="speaker">Senator Smith:</span> Wie lange sind Sie als Seemann tätig?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Sechzehn Jahre.</p>
+          <p><span class="speaker">Senator Smith:</span> In welchen Stellungen?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Vom Schiffsjungen bis zum Offizier.</p>
+          <p><span class="speaker">Senator Smith:</span> Ich möchte wissen, ob Sie aus eigener Kenntnis hinreichend unterrichtet sind, um zu sagen, ob das Schiffstagebuch erhalten geblieben oder von der <em>Titanic</em> mitgenommen worden ist?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Meines Wissens nicht; ich ging nicht in das Kartenhaus, daher weiß ich es nicht.</p>
+          <p><span class="speaker">Senator Smith:</span> Wissen Sie, ob Mr. Lightoller, der Zweite Offizier, Mr. Boxhall, der Vierte Offizier, oder Mr. Lowe, der Fünfte Offizier, das Schiffstagebuch an sich genommen hat?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Das kann ich nicht sagen, Sir.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Verbale d'udienza (20 aprile 1912)</h2>
+          <p><em>(Il sig. Pitman ha prestato giuramento davanti al presidente.)</em></p>
+          <p><span class="speaker">Senatore Smith:</span> Dica il suo nome completo, per favore.</p>
+          <p><span class="speaker">Sig. Pitman:</span> Herbert John Pitman.</p>
+          <p><span class="speaker">Senatore Smith:</span> Dove risiede?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Inghilterra.</p>
+          <p><span class="speaker">Senatore Smith:</span> In quale località?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Somerset.</p>
+          <p><span class="speaker">Senatore Smith:</span> Somerset, Inghilterra?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> Quanti anni ha?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Trentaquattro.</p>
+          <p><span class="speaker">Senatore Smith:</span> Qual è la sua professione?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Marinaio.</p>
+          <p><span class="speaker">Senatore Smith:</span> Da quanto tempo lavora come marinaio?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Sedici anni.</p>
+          <p><span class="speaker">Senatore Smith:</span> Con quali mansioni?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Da apprendista fino a ufficiale.</p>
+          <p><span class="speaker">Senatore Smith:</span> Vorrei sapere se sia sufficientemente informato, per conoscenza diretta, per dire se il giornale di bordo sia stato conservato o portato via dal <em>Titanic</em>?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Non a mia conoscenza; non sono entrato nella sala nautica, quindi non lo so.</p>
+          <p><span class="speaker">Senatore Smith:</span> Sa se il sig. Lightoller, il secondo ufficiale, il sig. Boxhall, il quarto ufficiale, o il sig. Lowe, il quinto ufficiale, abbia preso in custodia il giornale di bordo?</p>
+          <p><span class="speaker">Sig. Pitman:</span> Non saprei dire, signore.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Testimony (April 20, 1912)</h2>
+          <p><em>(Mr. Pitman was sworn by the chairman.)</em></p>
+          <p><span class="speaker">Senator Smith:</span> State your full name, please.</p>
+          <p><span class="speaker">Mr. Pitman:</span> Herbert John Pitman.</p>
+          <p><span class="speaker">Senator Smith:</span> Where do you reside?</p>
+          <p><span class="speaker">Mr. Pitman:</span> England.</p>
+          <p><span class="speaker">Senator Smith:</span> At what place?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Somerset.</p>
+          <p><span class="speaker">Senator Smith:</span> Somerset, England?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> How old are you?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Thirty-four.</p>
+          <p><span class="speaker">Senator Smith:</span> What is your business?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Mariner.</p>
+          <p><span class="speaker">Senator Smith:</span> How long have you been employed as a mariner?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Sixteen years.</p>
+          <p><span class="speaker">Senator Smith:</span> In what capacities?</p>
+          <p><span class="speaker">Mr. Pitman:</span> From apprentice to an officer.</p>
+          <p><span class="speaker">Senator Smith:</span> I would like to know whether you are sufficiently advised, of your own knowledge, to say whether the ship's log was preserved or taken from the <em>Titanic</em>?</p>
+          <p><span class="speaker">Mr. Pitman:</span> Not to my knowledge; I did not go into the chart room, so I do not know.</p>
+          <p><span class="speaker">Senator Smith:</span> Do you know whether Mr. Lightoller, the second officer, Mr. Boxhall, the fourth officer, or Mr. Lowe, the fifth officer, took possession of the ship's log?</p>
+          <p><span class="speaker">Mr. Pitman:</span> I can not say, sir.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Procès-verbal d'audition (20 avril 1912)</h2>
+          <p><em>(M. Pitman a prêté serment devant le président.)</em></p>
+          <p><span class="speaker">Sénateur Smith :</span> Déclinez votre nom complet, s'il vous plaît.</p>
+          <p><span class="speaker">M. Pitman :</span> Herbert John Pitman.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Où résidez-vous ?</p>
+          <p><span class="speaker">M. Pitman :</span> En Angleterre.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À quel endroit ?</p>
+          <p><span class="speaker">M. Pitman :</span> Somerset.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Somerset, Angleterre ?</p>
+          <p><span class="speaker">M. Pitman :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quel âge avez-vous ?</p>
+          <p><span class="speaker">M. Pitman :</span> Trente-quatre ans.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quelle est votre profession ?</p>
+          <p><span class="speaker">M. Pitman :</span> Marin.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Depuis combien de temps êtes-vous employé comme marin ?</p>
+          <p><span class="speaker">M. Pitman :</span> Seize ans.</p>
+          <p><span class="speaker">Sénateur Smith :</span> En quelles qualités ?</p>
+          <p><span class="speaker">M. Pitman :</span> D'apprenti jusqu'à officier.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Je voudrais savoir si vous êtes suffisamment informé, de votre propre connaissance, pour dire si le journal de bord a été conservé ou emporté du <em>Titanic</em> ?</p>
+          <p><span class="speaker">M. Pitman :</span> Pas à ma connaissance ; je ne suis pas entré dans la chambre des cartes, donc je ne sais pas.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Savez-vous si M. Lightoller, le deuxième officier, M. Boxhall, le quatrième officier, ou M. Lowe, le cinquième officier, a pris possession du journal de bord ?</p>
+          <p><span class="speaker">M. Pitman :</span> Je ne saurais le dire, monsieur.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Acta de audiencia (20 de abril de 1912)</h2>
+          <p><em>(El Sr. Pitman prestó juramento ante el presidente.)</em></p>
+          <p><span class="speaker">Senador Smith:</span> Diga su nombre completo, por favor.</p>
+          <p><span class="speaker">Sr. Pitman:</span> Herbert John Pitman.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Dónde reside?</p>
+          <p><span class="speaker">Sr. Pitman:</span> Inglaterra.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En qué lugar?</p>
+          <p><span class="speaker">Sr. Pitman:</span> Somerset.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Somerset, Inglaterra?</p>
+          <p><span class="speaker">Sr. Pitman:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Qué edad tiene?</p>
+          <p><span class="speaker">Sr. Pitman:</span> Treinta y cuatro.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál es su ocupación?</p>
+          <p><span class="speaker">Sr. Pitman:</span> Marino.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuánto tiempo lleva empleado como marino?</p>
+          <p><span class="speaker">Sr. Pitman:</span> Dieciséis años.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿En qué puestos?</p>
+          <p><span class="speaker">Sr. Pitman:</span> Desde aprendiz hasta oficial.</p>
+          <p><span class="speaker">Senador Smith:</span> Me gustaría saber si está suficientemente informado, por conocimiento propio, para decir si el diario de navegación se conservó o se sacó del <em>Titanic</em>.</p>
+          <p><span class="speaker">Sr. Pitman:</span> Que yo sepa, no; no entré en la sala de cartas, así que no lo sé.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Sabe si el Sr. Lightoller, el segundo oficial, el Sr. Boxhall, el cuarto oficial, o el Sr. Lowe, el quinto oficial, tomó posesión del diario de navegación?</p>
+          <p><span class="speaker">Sr. Pitman:</span> No puedo decirlo, señor.</p>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
