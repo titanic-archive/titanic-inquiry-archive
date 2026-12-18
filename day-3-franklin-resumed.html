@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philip A. S. Franklin (Fortsetzung) · Tag 3 (22. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.25);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 26px;
+    }
+    .day-label {
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.95rem; }
+    .chapter {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+    .chapter h2 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .chapter p { margin-bottom: 14px; }
+    .chapter p:last-child { margin-bottom: 0; }
+    .speaker { color: var(--gold); font-weight: 700; }
+    .rule-box {
+      background: rgba(9, 17, 30, 0.72);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 14px 0 18px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .header-flex { display: flex; align-items: center; gap: 18px; }
+    .witness-photo {
+      width: 90px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+    @media (max-width: 520px) { .header-flex { flex-direction: column; align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-3.html" class="back-link">← Tag 3 / Day 3</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="header-flex">
+      <img src="images/Philip Franklin.jpeg" alt="Philip Albright Small Franklin" class="witness-photo" onerror="this.style.display='none'">
+      <div>
+        <div class="day-label">US Senate Inquiry · 22. April 1912 · Washington, D.C.</div>
+        <h1>Philip Albright Small Franklin (Fortsetzung)</h1>
+        <div class="subtitle">
+          <span class="lang-content active" data-lang="de">Vizepräsident der International Mercantile Marine Co. (White Star Line, New York)</span>
+          <span class="lang-content" data-lang="it">Vicepresidente della International Mercantile Marine Co. (White Star Line, New York)</span>
+          <span class="lang-content" data-lang="en">Vice President, International Mercantile Marine Co. (White Star Line, New York)</span>
+          <span class="lang-content" data-lang="fr">Vice-président de l'International Mercantile Marine Co. (White Star Line, New York)</span>
+          <span class="lang-content" data-lang="es">Vicepresidente de la International Mercantile Marine Co. (White Star Line, Nueva York)</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="chapter">
+        <div class="lang-content active" data-lang="de">
+          <h2>Wiederaufnahme der Vernehmung (22. April 1912, ab 15:00 Uhr)</h2>
+          <p><span class="speaker">Senator Smith:</span> Senator Bourne, sind Sie fertig?</p>
+          <p><span class="speaker">Senator Bourne:</span> Ja.</p>
+          <p><span class="speaker">Senator Burton:</span> Mr. Franklin, die <em>Titanic</em> war, soweit ich es verstehe, durch Querschotten in 15 Abteilungen unterteilt?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Richtig.</p>
+          <p><span class="speaker">Senator Burton:</span> Gibt es irgendeine Möglichkeit festzustellen, wie viele dieser verschiedenen wasserdichten Abteilungen durch diese Kollision geöffnet wurden, oder was ist Ihre beste Schätzung, falls es keine Möglichkeit gibt, es festzustellen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ich glaube nicht, dass es nach allem, was ich gehört habe, eine Möglichkeit gibt, das festzustellen. Bei der Vernehmung der Offiziere erhalten Sie vielleicht einige Auskünfte zu diesem Thema, aber ich bezweifle, dass das der Fall sein wird; und was mich betrifft, glaube ich nicht, dass man es schätzen kann. Ich denke – es könnte eine Vermutung sein – fünf oder sechs.</p>
+          <p><span class="speaker">Senator Burton:</span> Das ist Ihre beste Schätzung?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Wir können Ihnen den Generalplan der <em>Olympic</em> zeigen, der Ihnen diese Abteilungen zeigen würde.</p>
+          <p><span class="speaker">Senator Burton:</span> Mr. Franklin, Sie wurden in den Zeitungen vom Montagnachmittag mit der Aussage zitiert, es habe auf der <em>Titanic</em> eine ausreichende Zahl von Rettungsbooten gegeben, um alle Passagiere und die Besatzung an Bord wegzubringen – haben Sie eine solche Aussage gemacht?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ich erinnere mich nicht, eine Aussage dieser Art gemacht zu haben, denn ich glaube nicht, dass jemand dachte, es gäbe genug Rettungsboote, um die gesamte Schiffsbesatzung, Passagiere und Crew, gleichzeitig fortzubewegen – um sie alle unterzubringen. Hier sind die verschiedenen Abteilungen (zeigt auf den Plan). Hier ist ein Plan des Dampfers, der die verschiedenen Abteilungen zeigt. Wie viele davon beschädigt wurden und wie viele sofort Wasser aufnahmen, darüber kann ich Ihnen unmöglich die geringste Auskunft geben. Alles, was ich Ihnen sagen könnte, wäre einfach eine Vermutung.</p>
+          <p><span class="speaker">Senator Burton:</span> Das ist alles, Herr Vorsitzender.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Ich habe nur ein paar Fragen. Wann wurde die International Mercantile Marine Co. gegründet?</p>
+          <p><span class="speaker">Mr. Franklin:</span> 1902, Sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Eine ausländische Gesellschaft?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die International Mercantile Marine Co. ist eine Gesellschaft nach dem Recht von New Jersey.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Sie bekleiden also das Amt des Vizepräsidenten, seit sie gegründet wurde?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Nicht sofort. Meiner Erinnerung nach etwa sechs oder sieben Monate, nachdem die Gründung abgeschlossen war.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Waren Sie vor dieser Zeit mit irgendwelchen Schifffahrtsinteressen verbunden?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ich war mit der Atlantic Transport Line verbunden, einer Tochtergesellschaft der International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Ihre Stellung ist das höchste Amt dieser Gesellschaft in Amerika?</p>
+          <p><span class="speaker">Mr. Franklin:</span> In Amerika; ja, Sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Welche offizielle Stellung hat Mr. Ismay?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Er ist Präsident dieser Gesellschaft.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Er ist auch Geschäftsführer [managing director] der White Star Line?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Der Oceanic Steam Navigation Co., welche die White Star Line ist.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Diese Stellung eines Geschäftsführers verbindet doch gewissermaßen sowohl die Pflichten eines Präsidenten als auch die eines Generaldirektors einer Gesellschaft, nicht wahr?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ja, Sir; er ist absolut der Leiter der betreffenden Gesellschaft.</p>
+          <p><span class="speaker">Senator Fletcher:</span> So dass er zum Zeitpunkt des Untergangs der <em>Titanic</em> der höchste Beamte dieser Gesellschaft an Bord war?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Richtig, Sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Wussten Sie, wann die <em>Titanic</em> in New York eintreffen sollte?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ich hatte nicht die geringste Ahnung. Ich erhielt nie Meldungen darüber, wann die <em>Titanic</em> in New York erwartet wurde.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Ihr Büro hatte also keine Mitteilung hinsichtlich der Zeit, zu der die <em>Titanic</em> voraussichtlich eintreffen würde?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Nein, Sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Sie hörten weder aus Belfast noch aus Southampton etwas?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Von niemandem.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Wissen Sie, ob die <em>Titanic</em> während des Verlaufs der Reise von Zeit zu Zeit nach Southampton oder Belfast berichtete?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das könnte ich Ihnen nicht sagen. Davon hätte ich keinerlei Kenntnis.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Wäre das üblich?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Sie könnte am ersten Tag auf See nach Southampton oder Liverpool melden, wo sie gerade steht, rein formal.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Wissen Sie, ob zum Beispiel die <em>Olympic</em> auf einer solchen Reise berichtet?</p>
+          <p><span class="speaker">Mr. Franklin:</span> In der Regel berichten die Dampfer nur bei ihrer Ankunft. Nachdem sie den Hafen verlassen haben, erstatten sie in der Regel keine weiteren Berichte. Das geschieht nur im Hinblick darauf, Freunde von Passagieren und dergleichen über das Begegnen des Schiffes benachrichtigen zu können.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Wissen Sie, warum die Mitteilung, die nach Cape Race gesandt wurde, dorthin gesandt wurde und nicht direkt an Ihr Büro in New York?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Seit langer Zeit werden diese Mitteilungen an die Telegrafengesellschaften selbst gesandt, in der Absicht, dass dies der schnellste Weg ist, diese Informationen an alle Interessierten zu verbreiten und den Zeitungen, Schifffahrtsbörsen und dergleichen zu melden. Etwas später erhalten wir häufig Informationen, wenn sich das Schiff zum Beispiel Nantucket oder Siasconset nähert. Dann erhalten wir vielleicht selbst ein Telegramm vom Kapitän, dass er sich in dieser oder jener Position befindet und erwartet, zu dieser oder jener Zeit bei Sandy Hook einzutreffen, damit wir Vorkehrungen für den Empfang am Dock treffen und die Freunde der Passagiere benachrichtigen können. Es ist reine Formsache; ein Routinegeschäft.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Soweit ich verstehe, rief Sie etwa 20 Minuten vor 2 Uhr am Montagmorgen der Reporter an und sagte, sie hätten gehört, die <em>Titanic</em> sinke, und diese Information sei über den Dampfer <em>Virginian</em> gekommen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das wurde mir zu diesem Zeitpunkt gemeldet.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Über Montreal?</p>
+          <p><span class="speaker">Mr. Franklin:</span> So wurde es mir gemeldet.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Können Sie sich erinnern, wie lange es danach dauerte, bis Sie eine Bestätigung dieser Meldung hatten?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Wie ich sagte, rief ich sofort das Dock an. Dann erreichte ich sogleich die Associated Press, die die Meldung bestätigte. Dann bekam ich Montreal ans Telefon, und ich würde sagen, in etwa einer Stunde, oder vielleicht einer Dreiviertelstunde, bestätigten sie diese Information telefonisch.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Zu welcher Linie gehörte die <em>Olympic</em>?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die <em>Olympic</em> gehörte zur White Star Line.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Und die <em>Virginian</em>?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die <em>Virginian</em> gehört zur Allan Line [orig.: Allen Line].</p>
+          <p><span class="speaker">Senator Fletcher:</span> Das ist eine konkurrierende Linie?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das ist eine konkurrierende Linie. Wenn ich „konkurrierende Linie“ sage, stehen alle Transatlantiklinien mehr oder weniger im Wettbewerb, aber es ist eine Linie, die im Allgemeinen zwischen Kanada und England verkehrt. Einige Dampfer fahren nach Boston.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Und die <em>Baltic</em>?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die <em>Baltic</em> ist ein Dampfer im Eigentum der White Star Line, derselben Linie. Die <em>Baltic</em> war ostwärts unterwegs und hatte die Unglücksstelle passiert.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Sie sprachen heute Morgen von Ihrem Marine-Inspektor [marine superintendent], nannten aber weder seinen Namen noch seine Adresse. Können Sie das nachholen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das war im Zusammenhang mit der Board-of-Trade-Inspektion, und der Marine-Inspektor, der die Board-of-Trade-Inspektion dieses Schiffes geleitet hätte, wäre der in Southampton ansässige Mann. Sein Name ist Kapitän Steele.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Die Hauptverwaltung der White Star Line ist hier?</p>
+          <p><span class="speaker">Mr. Franklin:</span> In Liverpool.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Wo war die <em>Titanic</em> registriert?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ich glaube, sie war in Liverpool registriert.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Das ist alles.</p>
+          <p><span class="speaker">Senator Newlands:</span> Mr. Franklin, wie verhielt sich die Geschwindigkeit der <em>Titanic</em> zu der der <em>Lusitania</em> und der <em>Mauretania</em>?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die Geschwindigkeit der <em>Titanic</em> lag, soweit ich es verstehe, zwischen 3 und 4 Meilen [ca. 5,6–7,4 km bzw. kn] unter der Geschwindigkeit der <em>Mauretania</em> und der <em>Lusitania</em>.</p>
+          <p><span class="speaker">Senator Newlands:</span> Unter der Höchstgeschwindigkeit?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Unter einigen ihrer Durchschnittsreisen, so nehme ich an, und niemand hielt es je für möglich, dass die <em>Titanic</em> auch nur annähernd die Geschwindigkeit der <em>Mauretania</em> und der <em>Lusitania</em> erreichen würde; das wurde von niemandem erwartet.</p>
+          <p><span class="speaker">Senator Newlands:</span> Sie war bei dieser Gelegenheit nicht auf ihre Höchstgeschwindigkeit gebracht worden?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Soweit ich weiß, ist sie nie mit ihrer Höchstgeschwindigkeit gefahren.</p>
+          <p><span class="speaker">Senator Newlands:</span> Was ist die übliche Geschwindigkeit dieser Schnelldampfer bei Nebel?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das liegt vollständig unter der Kontrolle und der Zuständigkeit des Kapitäns, und da steht die Meinung des einen gegen die des anderen. Es ist das, was der Kapitän des Dampfers zu dem Zeitpunkt unter Berücksichtigung der Nebeldichte usw. und allem, was ihn leitet, für eine umsichtige Geschwindigkeit hält.</p>
+          <p><span class="speaker">Senator Newlands:</span> Werden von den Dampfschifffahrtsgesellschaften keine Vorschriften über diese Dinge erlassen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Doch; die Dampfschifffahrtsgesellschaften haben sehr strenge Vorschriften. Ich glaube, das Fairste ist, die White-Star-Vorschrift vorzulesen, die genau einen solchen Punkt betrifft.</p>
+          <p><span class="speaker">Senator Newlands:</span> Haben Sie Vorschriften, die sowohl die Frage des Eises als auch des Nebels abdecken?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Sie deckt alles ab, was der Kommandant in irgendeiner Weise für gefährlich hält. Es ist eine allgemeine Vorschrift.</p>
+          <p><span class="speaker">Senator Newlands:</span> Lesen Sie die Vorschrift vor.</p>
+          <p><span class="speaker">Mr. Franklin:</span> Es ist Vorschrift 101, sagt Mr. Burlingham. Sie lautet wie folgt:</p>
+          <div class="rule-box"><p>Die Kommandanten müssen klar verstehen, dass der Erlass dieser Vorschriften sie in keiner Weise von der Verantwortung für die sichere und sachgemäße Navigation ihrer jeweiligen Schiffe entbindet, und sie sind ferner nachdrücklich angewiesen, kein Risiko einzugehen, das möglicherweise zu einem Unfall ihres Schiffes führen könnte. Es ist zu hoffen, dass sie stets im Auge behalten, dass die Sicherheit des Lebens und des Eigentums, die ihrer Obhut anvertraut sind, der leitende Grundsatz ist, der sie bei der Navigation ihrer Schiffe bestimmen muss, und dass kein vermeintlicher Gewinn an Eile oder Zeitersparnis auf der Reise um den Preis von Unfällen erkauft werden darf. Die Gesellschaft wünscht, für ihre Schiffe den Ruf der Sicherheit zu bewahren, und erwartet auf den verschiedenen Reisen nur eine solche Geschwindigkeit, wie sie mit sicherer und umsichtiger Navigation vereinbar ist. Die Kommandanten werden daran erinnert, dass die Dampfer zu einem großen Teil unversichert sind und dass ihr eigener Lebensunterhalt ebenso wie der der Gesellschaft von der Freiheit vor Unfällen abhängt. Keine Vorsichtsmaßnahme, die eine sichere Navigation gewährleistet, ist als übertrieben anzusehen.</p></div>
+          <p>Wenn ich das hinzufüge, möchte ich sagen, dass ich nicht glaube, dass irgendeine Gesellschaft, die den Atlantik überquert, einen so großen Teil ihrer eigenen Versicherung trägt wie die Tochtergesellschaften der International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senator Newlands:</span> Es ist nicht ungewöhnlich, auf dem größten Teil des Weges über den Ozean Nebel zu haben, oder?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Nun, ich würde sagen, es wäre höchst ungewöhnlich, ihn auf dem größten Teil des Weges zu haben. Sie können ihn ein oder zwei Tage lang haben.</p>
+          <p><span class="speaker">Senator Newlands:</span> Ein oder zwei Tage lang?</p>
+          <p><span class="speaker">Mr. Franklin:</span> So etwas in der Art, oder möglicherweise länger.</p>
+          <p><span class="speaker">Senator Newlands:</span> Wissen Sie, was der Brauch dieser schnellen Schiffe bei Nebel ist?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Auch dazu kann ich nur sagen, dass es vom Kommandanten abhängt; es hängt von dem Mann selbst und den Nebelverhältnissen ab. Ich habe darüber überhaupt keine genauen Informationen. Das ist keine Angelegenheit, die in unseren Zuständigkeitsbereich fällt, oder eine Angelegenheit, auf die wir, die wir nicht zum Betriebspersonal gehören, im Einzelnen eingehen. Aber sie treffen jede mögliche Vorsichtsmaßnahme, die sie für nötig halten, und keiner unserer Kommandanten, dessen bin ich sicher, hat nach all den Gesprächen usw., die ich mit ihnen geführt habe, je die Vorstellung, dass die Gesellschaft Rekorde aufgestellt haben möchte.</p>
+          <p><span class="speaker">Senator Newlands:</span> Was ist Ihre Ansicht aus Ihrer Erfahrung auf diesen Ozeanreisen; ist es nicht Tatsache, dass bei diesen schnellen Dampfern jede Fahrt durch Nebel ein erhebliches Risiko birgt?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Natürlich besteht kein Zweifel, dass immer, wenn man im Nebel ist, mehr oder weniger Risiko besteht – Nebel oder ein Schneesturm –, aber dennoch ist dieses Risiko durch die benutzten Ozeanrouten, auf denen alle Schiffe in der einen Richtung die eine Route und alle Schiffe in der anderen Richtung die andere Route benutzen, und durch den Funk, der genau angibt, wo auf See sich die größeren Schiffe befinden, verringert worden.</p>
+          <p><span class="speaker">Senator Newlands:</span> Die Gefahren, denen man begegnet, sind die Gefahr der Kollision und die Gefahr von Eisbergen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die Gefahr der Kollision und die Gefahr von Eisbergen.</p>
+          <p><span class="speaker">Senator Newlands:</span> Die Gefahr von Eisbergen ist natürlich der seltenere Zustand?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Der seltenere, und darüber lässt sich natürlich schwer etwas sagen, weil ein Segelschiff oder etwas Ähnliches die Route kreuzen kann.</p>
+          <p><span class="speaker">Senator Smith:</span> Heute Morgen sprachen Sie von der Firma Ismay & Imrie. Wissen Sie, was das für eine Firma ist?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Es war die Verwaltungsfirma der White Star Line, und als das Geschäft der White Star Line gekauft wurde, war das Geschäft der Herren Ismay & Imrie als Manager in dem Kauf mit eingeschlossen, und heute könnte man es ebenso gut als Handelsnamen bezeichnen. Es ist in seinem heutigen Zustand eine leere Hülle.</p>
+          <p><span class="speaker">Senator Smith:</span> Es gibt keine körperschaftliche Organisation?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das glaube ich nicht; ich glaube, es ist eine Firma, eine offene Handelsgesellschaft [copartnership].</p>
+          <p><span class="speaker">Senator Smith:</span> Worin bestand ihr Geschäft?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Sie waren die Agenten und Manager der White Star Line.</p>
+          <p><span class="speaker">Senator Bourne:</span> War die White Star Line jemals eine Aktiengesellschaft [corporation], oder war sie immer nur ein Name, eine Bezeichnung?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die White Star Line ließe sich in dieser Hinsicht mit der Pennsylvania Railroad vergleichen. Die Pennsylvania Railroad ist nichts als ein Handelsname –</p>
+          <p><span class="speaker">Senator Bourne:</span> Und die White Star war nur ein Handelsname?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ein Handelsname; ja.</p>
+          <p><span class="speaker">Senator Bourne:</span> Sie erwähnten die Ostroute und die Westroute für Schiffe, die nach Osten und nach Westen fahren.</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das tat ich.</p>
+          <p><span class="speaker">Senator Bourne:</span> Wie breit in Meilen sind die Routen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Der Abstand voneinander?</p>
+          <p><span class="speaker">Senator Bourne:</span> Ja.</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ich glaube, es sind etwa 60 Meilen [ca. 111 km].</p>
+          <p><span class="speaker">Senator Bourne:</span> Sechzig Meilen sind als Breite jeder Route vorgesehen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die Routen sind 60 Meilen [ca. 111 km] voneinander entfernt, und man soll auf der Route bleiben.</p>
+          <p><span class="speaker">Senator Bourne:</span> Das beruht auf einer Vereinbarung zwischen den verschiedenen Gesellschaften?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das war eine Angelegenheit, die allen Experten aller verschiedenen Gesellschaften vorgelegt, von allen verschiedenen Gesellschaften geprüft und nach Einholung des bestmöglichen Ratschlags zur Lage vereinbart wurde.</p>
+          <p><span class="speaker">Senator Bourne:</span> Und die <em>Titanic</em> war auf ihrer richtigen Route?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die <em>Titanic</em> war auf ihrer richtigen Route, und der Kapitän der <em>Carpathia</em> sagte aus, dass die <em>Titanic</em> genau an der Position war, an der sie auf der Route hätte sein sollen.</p>
+          <p><span class="speaker">Senator Bourne:</span> Führt keiner der Transatlantik-Liner einen Scheinwerfer mit?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Davon habe ich nie gehört.</p>
+          <p><span class="speaker">Senator Bourne:</span> Glauben Sie nicht, dass es eine Verbesserung wäre, wenn sie es täten, angesichts der Erfahrungen, die man gemacht hat?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Nun, ich weiß nicht. Wenn es an mir läge, würde ich lieber den Rat der Fachleute einholen; ich würde lieber die Marine-Inspektoren und die Kapitäne fragen. Ich weiß nicht genau, wo er vorteilhaft angebracht werden könnte. Der Gedanke ist stets, das Licht nicht nach vorn strahlen zu lassen, denn wir haben auf jedem Schiff, wie dieses Schiff hatte, drei Offiziere auf der Brücke, von denen jeder ein Offizierspatent, ein Kapitänspatent hat.</p>
+          <p><span class="speaker">Senator Bourne:</span> Sie könnten die Dunkelheit des Nebels nicht durchdringen.</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ich sage, man müsste vorsichtig sein, wo man ein solches Licht anbringt, damit die Wachoffiziere nicht daran gehindert werden, nach vorn zu sehen. Das ist eine Frage der Untersuchung, und Praktiker sollten Ihnen das sagen.</p>
+          <p><span class="speaker">Senator Bourne:</span> Der Dampfer fuhr damals etwa 21 Knoten?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Alles, was ich darüber weiß, ist das, was ich gehört habe. Ich habe darüber überhaupt keine Informationen.</p>
+          <p><span class="speaker">Senator Bourne:</span> Bei einer solchen Geschwindigkeit haben sie irgendwelche Beweise über die Zeit, die zum Stoppen erforderlich ist?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Die haben sie.</p>
+          <p><span class="speaker">Senator Bourne:</span> Auf welche Entfernung könnte sie gestoppt werden?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Das könnte ich Ihnen nicht sagen, aber die Erbauer könnten Ihnen das alles sagen.</p>
+          <p><span class="speaker">Senator Smith:</span> Schloss Ihre Antwort auf meine Frage von heute Morgen bezüglich der telegrafischen und drahtlosen Verbindung zwischen Ihnen und den Offizieren Ihres Schiffes sowie den Offizieren anderer Schiffe und den Passagieren und der Besatzung anderer Schiffe alle Kabelnachrichten ebenso wie Kabeltelegramme und Funknachrichten ein?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Wir haben keine Kabelnachricht gesandt, um nach irgendeiner Information oder dergleichen zu fragen, was die Position eines Schiffes oder irgendjemandes auf einem Schiff betrifft.</p>
+          <p><span class="speaker">Senator Smith:</span> Haben Sie überhaupt eine gesandt, die sich auf diese Angelegenheit bezieht?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ja, Sir.</p>
+          <p><span class="speaker">Senator Smith:</span> An wen?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Liverpool; wir senden ihnen verschiedene Kabel.</p>
+          <p><span class="speaker">Senator Smith:</span> Und Sie haben Abschriften davon?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Ja, Sir. Ich werde sie im Ganzen vorlegen oder vorlesen, wie es Ihnen lieb ist.</p>
+          <p><span class="speaker">Senator Smith:</span> Sie können diese Nachrichten dem Stenografen übergeben, es sei denn, es gibt eine, die Sie erklären möchten.</p>
+          <p><span class="speaker">Mr. Franklin:</span> Hier ist nichts, was wir erklären könnten. Sie benachrichtigen sie nur über das, was wir hatten; das ist wirklich alles, was sie sind. Sie können sie durchsehen und sehen, ob Ihnen etwas auffällt.</p>
+          <p><span class="speaker">Senator Smith:</span> Senator Bourne, wollen Sie diese Papiere freundlicherweise prüfen, um zu sehen, ob etwas Wichtiges darin ist (überreicht Senator Bourne die Papiere). Das wäre für den Augenblick alles, Mr. Franklin, und Sie können sich den Anweisungen des Ausschusses zur Verfügung halten.</p>
+        </div>
+
+        <div class="lang-content" data-lang="it">
+          <h2>Ripresa dell'udienza (22 aprile 1912, dalle 15:00)</h2>
+          <p><span class="speaker">Senatore Smith:</span> Senatore Bourne, ha finito?</p>
+          <p><span class="speaker">Senatore Bourne:</span> Sì.</p>
+          <p><span class="speaker">Senatore Burton:</span> Sig. Franklin, il <em>Titanic</em> era diviso in 15 compartimenti da paratie trasversali, se ben capisco?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Esatto.</p>
+          <p><span class="speaker">Senatore Burton:</span> C'è modo di stabilire quanti di quei diversi compartimenti stagni siano stati aperti da questa collisione, o qual è la sua migliore stima, se non c'è modo di stabilirlo?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non credo che vi sia modo di stabilirlo, da quanto ho sentito. Interrogando gli ufficiali potrà forse ottenere qualche informazione su questo argomento, ma dubito che ciò accada; e per quanto mi riguarda, non credo che si possa stimare. Credo – potrebbe essere un'ipotesi – cinque o sei.</p>
+          <p><span class="speaker">Senatore Burton:</span> È questa la sua migliore stima?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Possiamo mostrarle il piano generale dell'<em>Olympic</em>, che le mostrerebbe quei compartimenti.</p>
+          <p><span class="speaker">Senatore Burton:</span> Sig. Franklin, sui giornali di lunedì pomeriggio è stato citato come se avesse detto che sul <em>Titanic</em> vi era un numero sufficiente di lance di salvataggio per portare via tutti i passeggeri e l'equipaggio a bordo – ha fatto una dichiarazione del genere?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non ricordo di aver fatto una dichiarazione di questo tipo, perché non credo che qualcuno pensasse che vi fossero abbastanza lance per trasferire l'intero equipaggio della nave, passeggeri e personale, allo stesso tempo – per sistemarli tutti. Ecco i vari compartimenti (indicando sul piano). Ecco un piano del piroscafo, che mostra i vari compartimenti. Quanti di essi siano stati danneggiati e quanti stessero immettendo acqua immediatamente è impossibile per me fornirle la minima informazione. Qualunque cosa potessi dirle sarebbe semplicemente un'ipotesi.</p>
+          <p><span class="speaker">Senatore Burton:</span> È tutto, signor presidente.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Ho solo poche domande. Quando è stata costituita la International Mercantile Marine Co.?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Nel 1902, signore.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Una società estera?</p>
+          <p><span class="speaker">Sig. Franklin:</span> La International Mercantile Marine Co. è una società del New Jersey.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Ricopre dunque la carica di vicepresidente da quando è stata costituita?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non subito. A mio ricordo circa sei o sette mesi dopo il completamento della costituzione.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Prima di allora era legato a qualche interesse armatoriale?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Ero legato alla Atlantic Transport Line, che è una società controllata dalla International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> La sua carica è la più alta di quella compagnia in America?</p>
+          <p><span class="speaker">Sig. Franklin:</span> In America; sì, signore.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Qual è il rapporto ufficiale del sig. Ismay?</p>
+          <p><span class="speaker">Sig. Franklin:</span> È presidente di quella compagnia.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> È anche amministratore delegato [managing director] della White Star Line?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Della Oceanic Steam Navigation Co., che è la White Star Line.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Questa carica di amministratore delegato combina in un certo senso sia i doveri di presidente sia quelli di direttore generale di una società, non è vero?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Sì, signore; è il capo della particolare società, in modo assoluto.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Sicché era il più alto funzionario di quella società a bordo del <em>Titanic</em> al momento in cui affondò?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Esatto, signore.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Sapeva quando era previsto che il <em>Titanic</em> arrivasse a New York?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non ne avevo la minima idea. Non ricevetti mai avvisi su quando il <em>Titanic</em> fosse atteso a New York.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Il suo ufficio non ebbe dunque alcuna comunicazione riguardo all'orario in cui si prevedeva arrivasse il <em>Titanic</em>?</p>
+          <p><span class="speaker">Sig. Franklin:</span> No, signore.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Non sentì nulla né da Belfast né da Southampton?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Da nessuno.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Sa se il <em>Titanic</em> abbia o meno segnalato di tanto in tanto, durante il corso del viaggio, a Southampton o Belfast?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Questo non saprei dirglielo. Non ne avrei alcuna conoscenza, assolutamente.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Sarebbe consuetudine?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Potrebbe segnalare il primo giorno in mare a Southampton o Liverpool dov'è, per semplice formalità.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Sa se l'<em>Olympic</em>, per esempio, segnali in un viaggio del genere?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Di norma i piroscafi non segnalano se non quando stanno arrivando. Dopo aver lasciato il porto, di regola, non fanno ulteriori rapporti. Ciò viene fatto solo allo scopo di poter avvisare gli amici dei passeggeri, e così via, circa l'incrocio della nave.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Sa perché la comunicazione inviata a Cape Race fu mandata lì anziché direttamente al suo ufficio a New York?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Da molto tempo queste comunicazioni vengono inviate alle stesse compagnie telegrafiche affinché sia il modo più rapido per diffondere tali informazioni a quanti sono interessati e riferirle ai giornali e alle borse marittime, ecc. Un po' più tardi riceviamo spesso informazioni; quando la nave si avvicina a Nantucket, per fare un esempio, o a Siasconset. Possiamo allora ricevere noi stessi un telegramma dal comandante che dice di trovarsi in tale posizione e di prevedere l'arrivo a Sandy Hook a tale ora, così da poter predisporre l'accoglienza in banchina e avvisare gli amici dei passeggeri. È pura formalità; è routine.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> A quanto capisco, circa 20 minuti prima delle 2 di lunedì mattina, il cronista la chiamò dicendo che avevano saputo che il <em>Titanic</em> stava affondando, e questa informazione arrivava tramite il piroscafo <em>Virginian</em>?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Mi fu riferito in quel momento.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Tramite Montreal?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Così mi fu riferito.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Ricorda quanto tempo dopo ebbe conferma di quella notizia?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Come dico, chiamai subito la banchina. Poi contattai subito l'Associated Press, che confermò la notizia. Poi chiamai Montreal al telefono, e direi che in circa un'ora, o forse tre quarti d'ora, confermarono quell'informazione per telefono.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> A quale linea apparteneva l'<em>Olympic</em>?</p>
+          <p><span class="speaker">Sig. Franklin:</span> L'<em>Olympic</em> apparteneva alla White Star Line.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> E il <em>Virginian</em>?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Il <em>Virginian</em> appartiene alla Allan Line [orig.: Allen Line].</p>
+          <p><span class="speaker">Senatore Fletcher:</span> È una linea concorrente?</p>
+          <p><span class="speaker">Sig. Franklin:</span> È una linea concorrente. Quando dico «linea concorrente», tutte le linee transatlantiche sono più o meno in concorrenza, ma è una linea che opera tra il Canada e l'Inghilterra, in linea generale. Alcuni piroscafi vanno a Boston.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> E il <em>Baltic</em>?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Il <em>Baltic</em> è un piroscafo di proprietà della White Star Line, la stessa linea. Il <em>Baltic</em> era diretto a est ed era passato dal luogo del disastro.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Questa mattina ha parlato del suo sovrintendente navale [marine superintendent], ma non ha fatto il suo nome né dato il suo indirizzo. Può farlo?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Ciò era in relazione all'ispezione del Board of Trade, e il sovrintendente navale, che avrebbe avuto l'incarico dell'ispezione del Board of Trade di questa nave, sarebbe l'uomo di stanza a Southampton. Il suo nome è cap. Steele.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> La sede centrale della White Star Line è qui?</p>
+          <p><span class="speaker">Sig. Franklin:</span> A Liverpool.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> Dov'era immatricolato il <em>Titanic</em>?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Credo fosse immatricolato a Liverpool.</p>
+          <p><span class="speaker">Senatore Fletcher:</span> È tutto.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Sig. Franklin, come si confrontava la velocità del <em>Titanic</em> con quella del <em>Lusitania</em> e del <em>Mauretania</em>?</p>
+          <p><span class="speaker">Sig. Franklin:</span> La velocità del <em>Titanic</em>, per quanto ne so, era tra le 3 e le 4 miglia [nodi] inferiore a quella del <em>Mauretania</em> e del <em>Lusitania</em>.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Inferiore alla velocità massima?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Inferiore a quella di alcuni dei loro viaggi medi, ritengo, e non fu mai pensato da nessuno che il <em>Titanic</em> potesse neppure lontanamente eguagliare la velocità del <em>Mauretania</em> e del <em>Lusitania</em>; non era mai stato previsto da alcuno.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Non era stato spinto alla sua velocità massima in quell'occasione?</p>
+          <p><span class="speaker">Sig. Franklin:</span> A quanto mi risulta, non era mai stato fatto navigare alla velocità massima.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Qual è la velocità consueta di questi piroscafi veloci nell'attraversare la nebbia?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Ciò è interamente sotto il controllo e la giurisdizione del comandante, ed è un parere contro un altro. È ciò che il comandante del piroscafo in quel momento ritiene una velocità prudente, tenuto conto della densità della nebbia, ecc., e di tutto ciò che lo guida.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Non vengono stabilite norme su queste materie dalle compagnie di navigazione?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Sì; le compagnie di navigazione hanno norme molto rigorose. Credo che la cosa più equa sia leggere la norma della White Star che riguarda proprio questo punto.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Avete norme che coprano sia la questione del ghiaccio sia quella della nebbia?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Copre tutto ciò che il comandante ritiene in qualche modo pericoloso. È una norma generale.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Legga la norma.</p>
+          <p><span class="speaker">Sig. Franklin:</span> È la norma 101, dice il sig. Burlingham. È la seguente:</p>
+          <div class="rule-box"><p>I comandanti devono comprendere chiaramente che l'emanazione di tali norme non li solleva in alcun modo dalla responsabilità per la navigazione sicura ed efficiente delle rispettive navi, e sono inoltre esortati a ricordare che non devono correre alcun rischio che possa in qualsiasi eventualità provocare un incidente alla propria nave. È auspicabile che tengano sempre presente che la sicurezza delle vite e dei beni affidati alle loro cure è il principio supremo che deve guidarli nella navigazione delle loro navi e che nessun presunto guadagno di rapidità o risparmio di tempo nel viaggio deve essere acquistato a rischio di incidenti. La compagnia desidera mantenere per le proprie navi una reputazione di sicurezza e si attende sui vari viaggi soltanto quella velocità che sia compatibile con una navigazione sicura e prudente. Si ricorda ai comandanti che i piroscafi sono in larga misura non assicurati e che il loro stesso sostentamento, così come quello della compagnia, dipende dall'immunità da incidenti. Nessuna precauzione che assicuri una navigazione sicura deve essere considerata eccessiva.</p></div>
+          <p>Aggiungendo a ciò, vorrei dire che non credo esista alcuna compagnia che attraversa l'Atlantico che assuma in proprio una quota così ampia della propria assicurazione come le società controllate dalla International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Non è insolito avere nebbia per la maggior parte della traversata oceanica, vero?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Beh, direi che sarebbe assai insolito averla per la maggior parte del tragitto. Possono averla per un giorno o due.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Per un giorno o due?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Qualcosa del genere, o forse di più.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Sa qual è l'abitudine di queste navi veloci quando attraversano la nebbia?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Ancora una volta, l'unica cosa che posso dire è che dipende dal comandante; dipende dall'uomo stesso e dalle condizioni della nebbia. Non ho alcuna informazione precisa su questo argomento. Non è una materia che rientra nella nostra giurisdizione, né una materia in cui noi, che non siamo addetti all'esercizio, entriamo nei dettagli. Ma prendono ogni possibile precauzione che ritengano necessaria, e nessuno dei nostri comandanti, ne sono certo, da tutte le conversazioni ecc. che ho avuto con loro ha mai avuto l'idea che la compagnia voglia record.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Qual è il suo parere, dall'esperienza di queste traversate oceaniche; non è forse vero che su questi piroscafi veloci ogni traversata nella nebbia comporta un rischio considerevole?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Naturalmente non v'è dubbio che ogni volta che si è nella nebbia vi sia un rischio più o meno grande – nebbia o tormenta di neve –, ma tuttavia con le rotte oceaniche utilizzate, tutte le navi che vanno in una direzione seguendo una rotta e tutte quelle che vengono nell'altra seguendo l'altra rotta, e con la radio che indica esattamente dove si trovano in mare le navi maggiori, quel rischio è stato ridotto.</p>
+          <p><span class="speaker">Senatore Newlands:</span> I pericoli da affrontare sono il pericolo di collisione e il pericolo di iceberg?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Il pericolo di collisione e il pericolo di iceberg.</p>
+          <p><span class="speaker">Senatore Newlands:</span> Il pericolo di iceberg, naturalmente, è la condizione più rara?</p>
+          <p><span class="speaker">Sig. Franklin:</span> La più rara, e naturalmente è difficile dirlo, perché si può avere un veliero o qualcosa del genere che attraversa la rotta.</p>
+          <p><span class="speaker">Senatore Smith:</span> Questa mattina ha parlato della ditta Ismay & Imrie. Sa che ditta è?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Era la società di gestione della White Star Line, e quando fu acquistata l'attività della White Star Line, anche l'attività dei signori Ismay & Imrie come gestori fu inclusa nell'acquisto, e ora si potrebbe definirla un marchio commerciale quanto altro. È un guscio vuoto così com'è oggi.</p>
+          <p><span class="speaker">Senatore Smith:</span> Non c'è un'organizzazione societaria?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non credo; credo sia una ditta, una società in nome collettivo [copartnership].</p>
+          <p><span class="speaker">Senatore Smith:</span> Qual era la loro attività?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Erano gli agenti e i gestori della White Star Line.</p>
+          <p><span class="speaker">Senatore Bourne:</span> La White Star Line è mai stata una società di capitali, o è sempre stata solo un nome, una denominazione?</p>
+          <p><span class="speaker">Sig. Franklin:</span> La White Star Line si potrebbe paragonare sotto questo aspetto alla Pennsylvania Railroad. La Pennsylvania Railroad non è altro che un marchio commerciale –</p>
+          <p><span class="speaker">Senatore Bourne:</span> E la White Star era solo un marchio commerciale?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Un marchio commerciale; sì.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Ha fatto qualche accenno alla rotta verso est e alla rotta verso ovest per le navi dirette a est e a ovest.</p>
+          <p><span class="speaker">Sig. Franklin:</span> Sì.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Qual è la larghezza in miglia delle rotte?</p>
+          <p><span class="speaker">Sig. Franklin:</span> La distanza tra loro?</p>
+          <p><span class="speaker">Senatore Bourne:</span> Sì.</p>
+          <p><span class="speaker">Sig. Franklin:</span> Credo sia circa 60 miglia [ca. 111 km].</p>
+          <p><span class="speaker">Senatore Bourne:</span> Sessanta miglia sono consentite come larghezza di ciascuna rotta?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Le rotte distano 60 miglia [ca. 111 km] l'una dall'altra, e si deve restare sulla rotta.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Ciò avviene in base a un accordo tra le diverse compagnie?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Fu una questione sottoposta a tutti gli esperti delle varie compagnie, esaminata da tutte le diverse compagnie e concordata dopo aver raccolto il miglior consiglio possibile sulla situazione.</p>
+          <p><span class="speaker">Senatore Bourne:</span> E il <em>Titanic</em> era sulla sua rotta corretta?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Il <em>Titanic</em> era sulla sua rotta corretta, e il comandante del <em>Carpathia</em> testimoniò che il <em>Titanic</em> si trovava esattamente nella posizione in cui avrebbe dovuto essere sulla rotta.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Nessuno dei transatlantici porta un proiettore [riflettore]?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non ne ho mai sentito parlare.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Non crede che sarebbe un miglioramento se lo facessero, alla luce dell'esperienza avuta?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Beh, non saprei. Se dipendesse da me, preferirei chiedere il parere dei tecnici; preferirei chiedere ai sovrintendenti navali e ai comandanti. Non so esattamente dove potrebbe essere collocato utilmente. L'idea è sempre quella di non avere la luce puntata in avanti, perché su ogni nave, come aveva questa nave, abbiamo tre ufficiali in plancia, ciascuno dei quali ha il brevetto di ufficiale, il brevetto di capitano.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Non potrebbero penetrare l'oscurità della nebbia.</p>
+          <p><span class="speaker">Sig. Franklin:</span> Dico che bisognerebbe fare attenzione a dove collocare una tale luce, per non impedire agli ufficiali di guardia di vedere davanti a sé. È materia d'indagine e dovrebbero dirglielo persone pratiche.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Il piroscafo andava a circa 21 nodi in quel momento?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Tutto ciò che so è quello che ho sentito. Non ho alcuna informazione al riguardo.</p>
+          <p><span class="speaker">Senatore Bourne:</span> Andando a tale velocità, hanno qualche prova sul tempo necessario per fermarsi?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Ce l'hanno.</p>
+          <p><span class="speaker">Senatore Bourne:</span> In quale distanza potrebbe essere fermato?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non saprei dirglielo, ma i costruttori potrebbero darle tutto ciò.</p>
+          <p><span class="speaker">Senatore Smith:</span> Nel rispondere alla mia domanda di stamane riguardo alle comunicazioni telegrafiche e radio tra lei e gli ufficiali della sua nave e gli ufficiali di altre navi e i passeggeri e l'equipaggio di altre navi, la sua risposta comprendeva tutti i cablogrammi nonché i marconigrammi e i radiotelegrammi?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Non inviammo alcun cablogramma chiedendo informazioni o simili riguardo alla posizione di una nave o di qualcuno su una nave.</p>
+          <p><span class="speaker">Senatore Smith:</span> Ne inviaste qualcuno relativo a questa faccenda?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Sì, signore.</p>
+          <p><span class="speaker">Senatore Smith:</span> A chi?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Liverpool; inviamo loro vari cablogrammi.</p>
+          <p><span class="speaker">Senatore Smith:</span> E ne ha copie?</p>
+          <p><span class="speaker">Sig. Franklin:</span> Sì, signore. Li depositerò nel loro insieme o li leggerò, come preferisce.</p>
+          <p><span class="speaker">Senatore Smith:</span> Può depositare questi messaggi presso lo stenografo, a meno che non ve ne sia qualcuno che desideri spiegare.</p>
+          <p><span class="speaker">Sig. Franklin:</span> Qui non c'è nulla che possiamo spiegare. Si limitano a informarli di ciò che avevamo; è davvero tutto ciò che sono. Può darvi un'occhiata e vedere se qualcosa la colpisce.</p>
+          <p><span class="speaker">Senatore Smith:</span> Senatore Bourne, vuole esaminare gentilmente quelle carte per vedere se vi sia qualcosa d'importante (consegnando le carte al senatore Bourne). Per il momento è tutto, sig. Franklin, e potrà tenersi a disposizione degli ordini della commissione.</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h2>Resumed Testimony (April 22, 1912, from 3:00 p.m.)</h2>
+          <p><span class="speaker">Senator Smith:</span> Senator Bourne, have you finished?</p>
+          <p><span class="speaker">Senator Bourne:</span> Yes.</p>
+          <p><span class="speaker">Senator Burton:</span> Mr. Franklin, the <em>Titanic</em> was divided into 15 compartments by transverse partitions, as I understand it?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Right.</p>
+          <p><span class="speaker">Senator Burton:</span> Is there any way of telling how many of those different watertight compartments were opened up by this collision, or what is your best estimate, if there is no way of telling?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I do not think there is any way of telling, from anything I have heard. You may find, in examining the officers - you might get some information on that subject, but I doubt if you will; and as far as I am concerned, I do not think you can estimate. I think - it might be a guess - five or six.</p>
+          <p><span class="speaker">Senator Burton:</span> That is your best estimate?</p>
+          <p><span class="speaker">Mr. Franklin:</span> We can show you the general plan of the <em>Olympic</em>, which would show you those compartments.</p>
+          <p><span class="speaker">Senator Burton:</span> Mr. Franklin, you were quoted in the papers of the afternoon of Monday as saying there was a sufficient number of lifeboats on the <em>Titanic</em> to take away all the passengers and crew on board - did you make any such statement as that?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I do not remember making any statement of that kind, because I do not think anybody thought there were enough lifeboats to move the entire ship's company, passengers and crew, at the same time - to accommodate them all. Here are the various compartments (indicating on plan). here is a plan of the steamer, showing the various compartments. How many of those were damaged and how many were admitting water immediately it is impossible for me to give you the slightest information. Anything I might say to you would simply be a guess.</p>
+          <p><span class="speaker">Senator Burton:</span> That is all, Mr. Chairman.</p>
+          <p><span class="speaker">Senator Fletcher:</span> I have just a few questions. When was the International Mercantile Marine Co. organized?</p>
+          <p><span class="speaker">Mr. Franklin:</span> In 1902, sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> A foreign corporation?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The International Mercantile Marine Co. is a New Jersey corporation.</p>
+          <p><span class="speaker">Senator Fletcher:</span> You have held the position of vice president, then, since it was organized?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Not immediately. My recollection is about six or seven months after the organization was completed.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Prior to that time were you connected with any shipping interests?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I was connected with the Atlantic Transport Line, which is a subsidiary company of the International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Your position is the highest office in that company in America?</p>
+          <p><span class="speaker">Mr. Franklin:</span> In America; yes, sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Mr. Ismay's official relation is what?</p>
+          <p><span class="speaker">Mr. Franklin:</span> He is president of that company.</p>
+          <p><span class="speaker">Senator Fletcher:</span> He is managing director, also, of the White Star Line?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Of the Oceanic Steam Navigation Co., which is the White Star Line.</p>
+          <p><span class="speaker">Senator Fletcher:</span> This position of managing director is one which rather combines both the duties of a president and also a general manager of a corporation, does it not?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Yes, sir; he is the head of the particular corporation, absolutely.</p>
+          <p><span class="speaker">Senator Fletcher:</span> So that he was the highest official of that corporation on board the <em>Titanic</em> at the time she went down?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Right, sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Did you know when it was intended to have the <em>Titanic</em> arrive at New York?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I had not the slightest idea. I never had any advices on when the <em>Titanic</em> was expected to arrive in New York.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Your office had no communication, then, with respect to the time it was expected the <em>Titanic</em> would arrive?</p>
+          <p><span class="speaker">Mr. Franklin:</span> No, sir.</p>
+          <p><span class="speaker">Senator Fletcher:</span> You heard nothing either from Belfast or from Southampton?</p>
+          <p><span class="speaker">Mr. Franklin:</span> From nobody.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Do you know whether or not the <em>Titanic</em> reported from time to time during the progress of the voyage to Southampton or Belfast?</p>
+          <p><span class="speaker">Mr. Franklin:</span> That I could not tell you. I would have no knowledge of that, whatsoever.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Would that be customary?</p>
+          <p><span class="speaker">Mr. Franklin:</span> She might report for the first day out to Southampton or Liverpool just where she was, as a matter of form.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Do you know whether the <em>Olympic</em>, for instance; reports on such a voyage as that?</p>
+          <p><span class="speaker">Mr. Franklin:</span> As a rule the steamers do not report except as they are arriving. After they have left the port, as a rule, they do not make any further reports. It is only with a view of being able to advise the friends of passengers, and so forth, regarding the meeting of the ship that that is done.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Do you know why the communication that was sent in to Cape Race was sent there rather than direct to your office in New York?</p>
+          <p><span class="speaker">Mr. Franklin:</span> For a long time these communications have been sent to the telegraph companies themselves with a view of that being the quickest way to send that information throughout to those who are interested, and report it to the papers and the maritime exchanges, and so forth. A little later on frequently we get information; when the ship approaches Nantucket, for the sake of argument, or Siasconsett. We might then get a telegram ourselves from the captain saying he is in such and such position and expects to arrive at Sandy Hook at such and such a time, so that we can make arrangements for receiving them at the dock and notify the friends of passengers. It is a pure matter of form; it is a routine business.</p>
+          <p><span class="speaker">Senator Fletcher:</span> As I understand, about 20 minutes before 2 on Monday morning, the reporter rang you up, and said that they had heard the <em>Titanic</em> was sinking , and this came through the steamship <em>Virginian</em> - that information?</p>
+          <p><span class="speaker">Mr. Franklin:</span> That was reported to me at that time.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Via Montreal?</p>
+          <p><span class="speaker">Mr. Franklin:</span> So it was reported to me.</p>
+          <p><span class="speaker">Senator Fletcher:</span> Can you recall how long it was after that before you had confirmation of that report?</p>
+          <p><span class="speaker">Mr. Franklin:</span> As I say, I immediately got the dock. Then I at once got the Associated Press, who confirmed the report. Then I got Montreal on the telephone, and I would say in about an hour, or probably three-quarters of an hour, they confirmed that information over the telephone.</p>
+          <p><span class="speaker">Senator Fletcher:</span> What line did the <em>Olympic</em> belong to?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The <em>Olympic</em> belonged to the White Star Line.</p>
+          <p><span class="speaker">Senator Fletcher:</span> And the <em>Virginian</em>?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The <em>Virginian</em> belongs to the Allen Line.</p>
+          <p><span class="speaker">Senator Fletcher:</span> That is a competing line?</p>
+          <p><span class="speaker">Mr. Franklin:</span> That is a competing line. When I say a "competing line," all trans-Atlantic lines are more or less competing, but it is a line running between Canada and England, as a general proposition. Some steamers go to Boston.</p>
+          <p><span class="speaker">Senator Fletcher:</span> And the <em>Baltic</em>?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The <em>Baltic</em> is a steamer owned by the White Star Line, the same line. The <em>Baltic</em> was bound east and had passed the scene of the disaster.</p>
+          <p><span class="speaker">Senator Fletcher:</span> You spoke of your marine superintendent this morning, but you did not name him or give his address. Can you do that?</p>
+          <p><span class="speaker">Mr. Franklin:</span> That was in connection with the Board of Trade inspection, and the marine superintendent, who would have had charge of the Board of Trade inspection of this ship, would be the man located in Southampton. His name is Capt. Steele.</p>
+          <p><span class="speaker">Senator Fletcher:</span> The home office of the White Star Line is here?</p>
+          <p><span class="speaker">Mr. Franklin:</span> In Liverpool.</p>
+          <p><span class="speaker">Senator Fletcher:</span> The <em>Titanic</em> was registered where?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I think she was registered in Liverpool.</p>
+          <p><span class="speaker">Senator Fletcher:</span> That is all.</p>
+          <p><span class="speaker">Senator Newlands:</span> Mr. Franklin; how did the speed of the <em>Titanic</em> compare with that of the <em>Lusitania</em> and the <em>Mauretania</em>?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The speed of the <em>Titanic</em>, as I understand she was running, was between 3 and 4 miles less than the speed of the <em>Mauretania</em> and the <em>Lusitania</em>.</p>
+          <p><span class="speaker">Senator Newlands:</span> Less than the maximum speed?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Less than some of their average voyages, I am taking it, and it was never thought by anybody that the <em>Titanic</em> would anything like equal the speed of the <em>Mauretania</em> and the <em>Lusitania</em>; it was never expected by anyone.</p>
+          <p><span class="speaker">Senator Newlands:</span> She had not been put up to her maximum speed on this occasion?</p>
+          <p><span class="speaker">Mr. Franklin:</span> My understanding is that she had never been run at her maximum speed.</p>
+          <p><span class="speaker">Senator Newlands:</span> What is the customary speed of these fast steamers in going through fog?</p>
+          <p><span class="speaker">Mr. Franklin:</span> That is entirely under the control and the jurisdiction of the captain, and it is one man's opinion against another man's. It is what the captain of the steamer at the time thinks a prudent speed, considering the density of the fog, and so forth, and anything else he has to govern him.</p>
+          <p><span class="speaker">Senator Newlands:</span> No rules regarding these matters are laid down by the steamship companies?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Yes; the steamship companies have very stringent rules. I think the fairest thing is to read off the White Star rule covering just that sort of a point.</p>
+          <p><span class="speaker">Senator Newlands:</span> Do you have rules covering the question of ice as well as fog?</p>
+          <p><span class="speaker">Mr. Franklin:</span> It covers everything that the commander thinks is in anyway hazardous. It is a general rule.</p>
+          <p><span class="speaker">Senator Newlands:</span> Read the rule.</p>
+          <p><span class="speaker">Mr. Franklin:</span> It is rule 101, Mr. Burlingham says. It is as follows:</p>
+          <div class="rule-box"><p>Commanders must distinctly understand that the issue of these regulations does not in any way relieve them from the responsibility for the safe and efficient navigation of their respective vessels, and they are also enjoined to remember that they must run no risk which might by any possibility result in accident to their ship. It is to be hoped that they will ever bear in mind that the safety of the lives and property intrusted to their care is the ruling principle that should govern them in the navigation of their vessels and that no supposed gaining of expedition or saving of time on the voyage is to be purchased at the risk of accidents. The company desires to maintain for its vessels a reputation for safety and only looks for such speed on the various voyages as is consistent with safe and prudent navigation. Commanders are reminded that the steamers are to a great extent uninsured and that their only livelihood, as well as the company's, depends upon immunity from accident. No precaution which insures safe navigation is to be considered excessive.</p></div>
+          <p>Adding to that, I would like to say that I do not believe there is any company crossing the Atlantic that carries such a large proportion of its own insurance as the subsidiary companies of the International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senator Newlands:</span> It is not unusual to have fog the larger part of the way across the ocean, is it?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Well, I would say that it would be most unusual to have it the larger part of the way. They may have it for a day or two.</p>
+          <p><span class="speaker">Senator Newlands:</span> For a day or two?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Something like that, or possibly longer.</p>
+          <p><span class="speaker">Senator Newlands:</span> Do you know what the custom of these fast ships is when going through fog?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Again, the only thing I can say to that is that it depends upon the commander; it depends upon the man himself and the condition of the fog. I have no accurate information at all on that subject. It is not a matter that comes under our jurisdiction, or a matter that we, who are not the operating people, go into in detail. But they take every possible precaution that they think is necessary, and none of our commanders, I am sure, from all the conversations and so on that I have had with them ever have any idea that the company wants records made.</p>
+          <p><span class="speaker">Senator Newlands:</span> What is your view from your experience on these ocean trips; is it not the fact that on these fast steamers every trip through fog involves considerable risk?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Of course there is not any doubt that whenever you are in fog there is more or less risk - a fog or a snowstorm - but nevertheless with the ocean tracks that are used, all ships going one way using one track and all ships coming the other way using the other track, and with the wireless telling exactly where on the sea the larger ships are, that risk has been reduced.</p>
+          <p><span class="speaker">Senator Newlands:</span> The dangers that are to be encountered are the danger of collision and the danger of icebergs?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The danger of collision and the danger of icebergs.</p>
+          <p><span class="speaker">Senator Newlands:</span> The danger of icebergs, of course, is the more infrequent condition?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The more infrequent, and of course it is difficult to say about that, because you may have a sailing vessel or something of that kind crossing the track.</p>
+          <p><span class="speaker">Senator Smith:</span> This morning you spoke of the firm of Ismay & Imrie. Do you know what firm that is?</p>
+          <p><span class="speaker">Mr. Franklin:</span> It was the managing firm of the White Star Line, and when the business of the White Star Line was purchased the business of Messrs. Ismay & Imrie as managers was also included in the purchase, and now you might call it a trade name as much as anything else. It is an empty shell as it stands today.</p>
+          <p><span class="speaker">Senator Smith:</span> There is no corporate organization?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I don't think so; I think it is a firm, a copartnership.</p>
+          <p><span class="speaker">Senator Smith:</span> What was their business?</p>
+          <p><span class="speaker">Mr. Franklin:</span> They were the agents and managers of the White Star Line.</p>
+          <p><span class="speaker">Senator Bourne:</span> Was the White Star Line ever a corporation, or has it always been just a name, a designation?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The White Star Line might be compared in that respect to the Pennsylvania Railroad. The Pennsylvania Railroad is nothing but a trade name-</p>
+          <p><span class="speaker">Senator Bourne:</span> And the White Star was only a trade name?</p>
+          <p><span class="speaker">Mr. Franklin:</span> A trade name; yes.</p>
+          <p><span class="speaker">Senator Bourne:</span> You made some mention of the eastward track and the westward track for ships going east and west.</p>
+          <p><span class="speaker">Mr. Franklin:</span> I did.</p>
+          <p><span class="speaker">Senator Bourne:</span> What is the width in miles of the tracks?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The distance apart?</p>
+          <p><span class="speaker">Senator Bourne:</span> Yes.</p>
+          <p><span class="speaker">Mr. Franklin:</span> I think it is about 60 miles.</p>
+          <p><span class="speaker">Senator Bourne:</span> Sixty miles is allowed as the width of each track?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The tracks are 60 miles apart, and you are supposed to stay on the track.</p>
+          <p><span class="speaker">Senator Bourne:</span> That is under agreement between the different companies?</p>
+          <p><span class="speaker">Mr. Franklin:</span> That was a matter that was submitted to all the experts of all the different companies, considered by all the different companies, and agreed upon after having taken the very best advice upon the situation they could.</p>
+          <p><span class="speaker">Senator Bourne:</span> And the <em>Titanic</em> was in her proper track?</p>
+          <p><span class="speaker">Mr. Franklin:</span> The <em>Titanic</em> was in her proper track, and the captain of the <em>Carpathia</em> testified that the <em>Titanic</em> was in the exact position that she ought to have been on the track.</p>
+          <p><span class="speaker">Senator Bourne:</span> Do none of the trans-Atlantic liners carry a searchlight?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I have never heard of it.</p>
+          <p><span class="speaker">Senator Bourne:</span> Do you not think it would be an improvement if they did, in view of the experience they have had?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Well I do not know. If it was up to me, I would rather get the advice of the technical people; I would rather ask the marine superintendents and the captains. I do not know just where it could be located to advantage. The idea always is not to have the light shining forward, because we have on each ship, as this ship had, three officers on the bridge, each one of whom had an officer's certificate, a master's certificate.</p>
+          <p><span class="speaker">Senator Bourne:</span> They could not pierce the darkness of the fog.</p>
+          <p><span class="speaker">Mr. Franklin:</span> I say you would have to be careful where you should locate such a light, so as not to prevent the officers on watch from seeing ahead. That is a matter of investigation and practical people ought to give you that.</p>
+          <p><span class="speaker">Senator Bourne:</span> The steamer was going about 21 knots at the time?</p>
+          <p><span class="speaker">Mr. Franklin:</span> All I know about it is what I have heard. I have no information on that at all.</p>
+          <p><span class="speaker">Senator Bourne:</span> Going at such a speed, have they any evidence as to the time required to stop?</p>
+          <p><span class="speaker">Mr. Franklin:</span> They have that.</p>
+          <p><span class="speaker">Senator Bourne:</span> In what distance could she be stopped?</p>
+          <p><span class="speaker">Mr. Franklin:</span> I could not tell you that, but the builders could give you all that.</p>
+          <p><span class="speaker">Senator Smith:</span> In making your answer to my inquiry this morning regarding the telegraphic and wireless communication between yourself and the officers of your ship and the officers of other ships and the passengers and crew of other ships, did your answer include all cable messages as well as cablegrams and wireless messages?</p>
+          <p><span class="speaker">Mr. Franklin:</span> We did not send any cable message asking for any information or anything of that kind, regarding the position of any ship or anybody on any ship.</p>
+          <p><span class="speaker">Senator Smith:</span> Did you send any relating to this matter at all?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Yes, sir.</p>
+          <p><span class="speaker">Senator Smith:</span> To whom?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Liverpool; We send them various cables.</p>
+          <p><span class="speaker">Senator Smith:</span> And you have copies of them?</p>
+          <p><span class="speaker">Mr. Franklin:</span> Yes, sir. I will put them in as a whole or read them off, whichever you like.</p>
+          <p><span class="speaker">Senator Smith:</span> You may file these messages with the reporter, unless there is some one which you desire to explain.</p>
+          <p><span class="speaker">Mr. Franklin:</span> There is nothing here that there is anything we could do to explain. They are only advising them of whatever we had; that is really all they are. You might glance through them and see if anything strikes you.</p>
+          <p><span class="speaker">Senator Smith:</span> Senator Bourne, will you kindly examine those papers to see if there is anything important in them (handing papers to Senator Bourne). That will be all at the present time, Mr. Franklin, and you may hold yourself subject to the orders of the committee.</p>
+        </div>
+
+        <div class="lang-content" data-lang="fr">
+          <h2>Reprise de l'audition (22 avril 1912, à partir de 15 h)</h2>
+          <p><span class="speaker">Sénateur Smith :</span> Sénateur Bourne, avez-vous terminé ?</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Oui.</p>
+          <p><span class="speaker">Sénateur Burton :</span> M. Franklin, le <em>Titanic</em> était divisé en 15 compartiments par des cloisons transversales, si je comprends bien ?</p>
+          <p><span class="speaker">M. Franklin :</span> Exact.</p>
+          <p><span class="speaker">Sénateur Burton :</span> Existe-t-il un moyen de savoir combien de ces différents compartiments étanches ont été ouverts par cette collision, ou quelle est votre meilleure estimation, s'il n'y a pas moyen de le savoir ?</p>
+          <p><span class="speaker">M. Franklin :</span> Je ne pense pas qu'il y ait moyen de le savoir, d'après tout ce que j'ai entendu. En interrogeant les officiers, vous obtiendrez peut-être quelques renseignements à ce sujet, mais je doute que ce soit le cas ; et en ce qui me concerne, je ne pense pas qu'on puisse l'estimer. Je crois – ce pourrait être une supposition – cinq ou six.</p>
+          <p><span class="speaker">Sénateur Burton :</span> C'est votre meilleure estimation ?</p>
+          <p><span class="speaker">M. Franklin :</span> Nous pouvons vous montrer le plan général de l'<em>Olympic</em>, qui vous montrerait ces compartiments.</p>
+          <p><span class="speaker">Sénateur Burton :</span> M. Franklin, vous avez été cité dans les journaux de lundi après-midi comme ayant déclaré qu'il y avait un nombre suffisant d'embarcations de sauvetage sur le <em>Titanic</em> pour évacuer tous les passagers et l'équipage à bord – avez-vous fait une déclaration de ce genre ?</p>
+          <p><span class="speaker">M. Franklin :</span> Je ne me souviens pas d'avoir fait une déclaration de ce genre, car je ne crois pas que quiconque ait pensé qu'il y eût assez d'embarcations de sauvetage pour transporter l'ensemble du personnel du navire, passagers et équipage, en même temps – pour les loger tous. Voici les différents compartiments (indiquant sur le plan). Voici un plan du vapeur, montrant les différents compartiments. Combien d'entre eux ont été endommagés et combien laissaient entrer l'eau immédiatement, il m'est impossible de vous en donner la moindre indication. Tout ce que je pourrais vous dire serait simplement une supposition.</p>
+          <p><span class="speaker">Sénateur Burton :</span> C'est tout, monsieur le président.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Je n'ai que quelques questions. Quand l'International Mercantile Marine Co. a-t-elle été constituée ?</p>
+          <p><span class="speaker">M. Franklin :</span> En 1902, monsieur.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Une société étrangère ?</p>
+          <p><span class="speaker">M. Franklin :</span> L'International Mercantile Marine Co. est une société du New Jersey.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Vous occupez donc le poste de vice-président depuis sa constitution ?</p>
+          <p><span class="speaker">M. Franklin :</span> Pas immédiatement. Selon mon souvenir, environ six ou sept mois après l'achèvement de la constitution.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Avant cela, étiez-vous lié à des intérêts maritimes ?</p>
+          <p><span class="speaker">M. Franklin :</span> J'étais lié à l'Atlantic Transport Line, qui est une filiale de l'International Mercantile Marine Co.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Votre poste est la plus haute fonction de cette compagnie en Amérique ?</p>
+          <p><span class="speaker">M. Franklin :</span> En Amérique ; oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Quelle est la fonction officielle de M. Ismay ?</p>
+          <p><span class="speaker">M. Franklin :</span> Il est président de cette compagnie.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Il est également administrateur délégué [managing director] de la White Star Line ?</p>
+          <p><span class="speaker">M. Franklin :</span> De l'Oceanic Steam Navigation Co., qui est la White Star Line.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Ce poste d'administrateur délégué réunit en quelque sorte à la fois les fonctions d'un président et celles d'un directeur général d'une société, n'est-ce pas ?</p>
+          <p><span class="speaker">M. Franklin :</span> Oui, monsieur ; il est absolument le chef de cette société particulière.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> De sorte qu'il était le plus haut dirigeant de cette société à bord du <em>Titanic</em> au moment où il a coulé ?</p>
+          <p><span class="speaker">M. Franklin :</span> Exact, monsieur.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Saviez-vous à quel moment il était prévu que le <em>Titanic</em> arrive à New York ?</p>
+          <p><span class="speaker">M. Franklin :</span> Je n'en avais pas la moindre idée. Je n'ai jamais reçu d'avis sur l'heure prévue d'arrivée du <em>Titanic</em> à New York.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Votre bureau n'a donc eu aucune communication quant à l'heure prévue d'arrivée du <em>Titanic</em> ?</p>
+          <p><span class="speaker">M. Franklin :</span> Non, monsieur.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Vous n'avez rien entendu ni de Belfast ni de Southampton ?</p>
+          <p><span class="speaker">M. Franklin :</span> De personne.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Savez-vous si le <em>Titanic</em> a fait rapport de temps à autre, au cours du voyage, à Southampton ou à Belfast ?</p>
+          <p><span class="speaker">M. Franklin :</span> Cela je ne saurais vous le dire. Je n'en aurais aucune connaissance, absolument.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Serait-ce habituel ?</p>
+          <p><span class="speaker">M. Franklin :</span> Il pourrait signaler le premier jour en mer à Southampton ou à Liverpool où il se trouve, par pure formalité.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Savez-vous si l'<em>Olympic</em>, par exemple, fait rapport lors d'un tel voyage ?</p>
+          <p><span class="speaker">M. Franklin :</span> En règle générale, les vapeurs ne font rapport qu'à leur arrivée. Après avoir quitté le port, en règle générale, ils ne font plus d'autres rapports. Cela ne se fait que dans le but de pouvoir informer les amis des passagers, et ainsi de suite, au sujet du croisement du navire.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Savez-vous pourquoi la communication envoyée à Cape Race l'a été là-bas plutôt que directement à votre bureau à New York ?</p>
+          <p><span class="speaker">M. Franklin :</span> Depuis longtemps, ces communications sont envoyées aux compagnies télégraphiques elles-mêmes, afin que ce soit le moyen le plus rapide de diffuser ces informations aux personnes intéressées et de les signaler aux journaux et aux bourses maritimes, etc. Un peu plus tard, nous recevons fréquemment des informations ; lorsque le navire approche de Nantucket, pour prendre un exemple, ou de Siasconset. Nous pouvons alors recevoir nous-mêmes un télégramme du commandant disant qu'il est à telle position et prévoit d'arriver à Sandy Hook à telle heure, afin que nous puissions prendre nos dispositions pour l'accueillir à quai et prévenir les amis des passagers. C'est une pure formalité ; c'est de la routine.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Si je comprends bien, environ 20 minutes avant 2 heures lundi matin, le journaliste vous a téléphoné pour dire qu'il avait entendu que le <em>Titanic</em> coulait, et cette information venait du vapeur <em>Virginian</em> ?</p>
+          <p><span class="speaker">M. Franklin :</span> Cela m'a été signalé à ce moment-là.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Via Montréal ?</p>
+          <p><span class="speaker">M. Franklin :</span> C'est ainsi que cela m'a été signalé.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Pouvez-vous rappeler combien de temps après cela vous avez eu confirmation de ce rapport ?</p>
+          <p><span class="speaker">M. Franklin :</span> Comme je le dis, j'ai immédiatement appelé le quai. Puis j'ai aussitôt joint l'Associated Press, qui a confirmé le rapport. Puis j'ai eu Montréal au téléphone, et je dirais qu'en une heure environ, ou peut-être trois quarts d'heure, ils ont confirmé cette information par téléphone.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> À quelle compagnie appartenait l'<em>Olympic</em> ?</p>
+          <p><span class="speaker">M. Franklin :</span> L'<em>Olympic</em> appartenait à la White Star Line.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Et le <em>Virginian</em> ?</p>
+          <p><span class="speaker">M. Franklin :</span> Le <em>Virginian</em> appartient à l'Allan Line [orig. : Allen Line].</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> C'est une compagnie concurrente ?</p>
+          <p><span class="speaker">M. Franklin :</span> C'est une compagnie concurrente. Quand je dis « compagnie concurrente », toutes les compagnies transatlantiques sont plus ou moins concurrentes, mais c'est une compagnie qui assure la liaison entre le Canada et l'Angleterre, d'une manière générale. Certains vapeurs vont à Boston.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Et le <em>Baltic</em> ?</p>
+          <p><span class="speaker">M. Franklin :</span> Le <em>Baltic</em> est un vapeur appartenant à la White Star Line, la même compagnie. Le <em>Baltic</em> faisait route vers l'est et avait dépassé le lieu du désastre.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Vous avez parlé ce matin de votre surintendant de la marine [marine superintendent], mais vous n'avez ni nommé ni donné l'adresse de celui-ci. Pouvez-vous le faire ?</p>
+          <p><span class="speaker">M. Franklin :</span> C'était en rapport avec l'inspection du Board of Trade, et le surintendant de la marine, qui aurait été chargé de l'inspection du Board of Trade de ce navire, serait celui qui se trouve à Southampton. Il s'appelle le cap. Steele.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Le siège de la White Star Line est ici ?</p>
+          <p><span class="speaker">M. Franklin :</span> À Liverpool.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> Où le <em>Titanic</em> était-il immatriculé ?</p>
+          <p><span class="speaker">M. Franklin :</span> Je crois qu'il était immatriculé à Liverpool.</p>
+          <p><span class="speaker">Sénateur Fletcher :</span> C'est tout.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> M. Franklin, comment la vitesse du <em>Titanic</em> se comparait-elle à celle du <em>Lusitania</em> et du <em>Mauretania</em> ?</p>
+          <p><span class="speaker">M. Franklin :</span> La vitesse du <em>Titanic</em>, d'après ce que je comprends, était inférieure de 3 à 4 milles [nœuds] à celle du <em>Mauretania</em> et du <em>Lusitania</em>.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Inférieure à la vitesse maximale ?</p>
+          <p><span class="speaker">M. Franklin :</span> Inférieure à celle de certains de leurs voyages moyens, je suppose, et personne n'a jamais pensé que le <em>Titanic</em> égalerait en quoi que ce soit la vitesse du <em>Mauretania</em> et du <em>Lusitania</em> ; cela n'a jamais été attendu par personne.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Il n'avait pas été poussé à sa vitesse maximale en cette occasion ?</p>
+          <p><span class="speaker">M. Franklin :</span> À ma connaissance, il n'a jamais été exploité à sa vitesse maximale.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Quelle est la vitesse habituelle de ces vapeurs rapides par temps de brouillard ?</p>
+          <p><span class="speaker">M. Franklin :</span> Cela relève entièrement du contrôle et de la compétence du commandant, et c'est l'opinion d'un homme contre celle d'un autre. C'est ce que le commandant du vapeur estime alors être une vitesse prudente, compte tenu de la densité du brouillard, etc., et de tout ce qui le guide.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Aucune règle n'est fixée à ce sujet par les compagnies de navigation ?</p>
+          <p><span class="speaker">M. Franklin :</span> Si ; les compagnies de navigation ont des règles très strictes. Je crois que le plus équitable est de lire la règle de la White Star qui couvre précisément ce point.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Avez-vous des règles couvrant la question des glaces aussi bien que celle du brouillard ?</p>
+          <p><span class="speaker">M. Franklin :</span> Elle couvre tout ce que le commandant juge dangereux d'une manière ou d'une autre. C'est une règle générale.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Lisez la règle.</p>
+          <p><span class="speaker">M. Franklin :</span> C'est la règle 101, dit M. Burlingham. Elle est ainsi rédigée :</p>
+          <div class="rule-box"><p>Les commandants doivent comprendre nettement que la publication de ces règlements ne les dégage en aucune manière de la responsabilité de la navigation sûre et efficace de leurs navires respectifs, et ils sont également invités à se rappeler qu'ils ne doivent courir aucun risque susceptible d'entraîner un accident pour leur navire. Il est à espérer qu'ils garderont toujours à l'esprit que la sécurité des vies et des biens confiés à leurs soins est le principe directeur qui doit les guider dans la navigation de leurs navires et qu'aucun gain supposé de rapidité ou d'économie de temps au cours du voyage ne doit être acheté au risque d'accidents. La compagnie souhaite maintenir pour ses navires une réputation de sécurité et n'attend lors des divers voyages qu'une vitesse compatible avec une navigation sûre et prudente. Il est rappelé aux commandants que les vapeurs sont dans une large mesure non assurés et que leur propre subsistance, comme celle de la compagnie, dépend de l'absence d'accidents. Aucune précaution assurant une navigation sûre ne doit être considérée comme excessive.</p></div>
+          <p>En ajoutant à cela, je tiens à dire que je ne crois pas qu'il existe une compagnie traversant l'Atlantique qui assume une part aussi importante de sa propre assurance que les filiales de l'International Mercantile Marine Co.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Il n'est pas inhabituel d'avoir du brouillard pendant la majeure partie de la traversée de l'océan, n'est-ce pas ?</p>
+          <p><span class="speaker">M. Franklin :</span> Eh bien, je dirais qu'il serait tout à fait inhabituel d'en avoir pendant la majeure partie du trajet. Ils peuvent en avoir pendant un jour ou deux.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Pendant un jour ou deux ?</p>
+          <p><span class="speaker">M. Franklin :</span> Quelque chose comme cela, ou peut-être plus longtemps.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Savez-vous quel est l'usage de ces navires rapides lorsqu'ils traversent le brouillard ?</p>
+          <p><span class="speaker">M. Franklin :</span> Là encore, la seule chose que je puisse dire est que cela dépend du commandant ; cela dépend de l'homme lui-même et des conditions de brouillard. Je n'ai aucune information précise à ce sujet. Ce n'est pas une question qui relève de notre compétence, ni une question dans laquelle nous, qui ne sommes pas l'exploitation, entrons dans les détails. Mais ils prennent toutes les précautions possibles qu'ils jugent nécessaires, et aucun de nos commandants, j'en suis sûr, d'après toutes les conversations, etc., que j'ai eues avec eux, n'a jamais eu l'idée que la compagnie veuille des records.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Quel est votre avis, d'après votre expérience de ces traversées océaniques ; n'est-il pas vrai que sur ces vapeurs rapides tout passage dans le brouillard comporte un risque considérable ?</p>
+          <p><span class="speaker">M. Franklin :</span> Bien sûr, il ne fait aucun doute que chaque fois que l'on est dans le brouillard il y a plus ou moins de risque – brouillard ou tempête de neige –, mais néanmoins, avec les routes océaniques utilisées, tous les navires allant dans un sens empruntant une route et tous ceux venant dans l'autre empruntant l'autre route, et avec la T.S.F. indiquant exactement où se trouvent en mer les plus grands navires, ce risque a été réduit.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Les dangers à rencontrer sont le risque de collision et le risque d'icebergs ?</p>
+          <p><span class="speaker">M. Franklin :</span> Le risque de collision et le risque d'icebergs.</p>
+          <p><span class="speaker">Sénateur Newlands :</span> Le risque d'icebergs est évidemment la situation la plus rare ?</p>
+          <p><span class="speaker">M. Franklin :</span> La plus rare, et bien sûr il est difficile de le dire, car vous pouvez avoir un voilier ou quelque chose de ce genre qui traverse la route.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Ce matin, vous avez parlé de la maison Ismay & Imrie. Savez-vous quelle maison c'est ?</p>
+          <p><span class="speaker">M. Franklin :</span> C'était la société de gestion de la White Star Line, et lorsque l'activité de la White Star Line a été achetée, l'activité de MM. Ismay & Imrie en tant que gestionnaires a également été incluse dans l'achat, et aujourd'hui on pourrait tout autant appeler cela une raison sociale. C'est une coquille vide telle qu'elle se présente aujourd'hui.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Il n'y a pas d'organisation en société ?</p>
+          <p><span class="speaker">M. Franklin :</span> Je ne le pense pas ; je crois que c'est une maison, une société en nom collectif [copartnership].</p>
+          <p><span class="speaker">Sénateur Smith :</span> Quelle était leur activité ?</p>
+          <p><span class="speaker">M. Franklin :</span> Ils étaient les agents et gestionnaires de la White Star Line.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> La White Star Line a-t-elle jamais été une société par actions, ou a-t-elle toujours été simplement un nom, une désignation ?</p>
+          <p><span class="speaker">M. Franklin :</span> La White Star Line pourrait être comparée à cet égard au Pennsylvania Railroad. Le Pennsylvania Railroad n'est rien d'autre qu'une raison sociale –</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Et la White Star n'était qu'une raison sociale ?</p>
+          <p><span class="speaker">M. Franklin :</span> Une raison sociale ; oui.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Vous avez fait quelque mention de la route vers l'est et de la route vers l'ouest pour les navires allant vers l'est et vers l'ouest.</p>
+          <p><span class="speaker">M. Franklin :</span> Oui.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Quelle est la largeur en milles des routes ?</p>
+          <p><span class="speaker">M. Franklin :</span> La distance qui les sépare ?</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Oui.</p>
+          <p><span class="speaker">M. Franklin :</span> Je crois que c'est environ 60 milles [env. 111 km].</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Soixante milles sont accordés comme largeur de chaque route ?</p>
+          <p><span class="speaker">M. Franklin :</span> Les routes sont espacées de 60 milles [env. 111 km], et vous êtes censé rester sur la route.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Cela résulte d'un accord entre les différentes compagnies ?</p>
+          <p><span class="speaker">M. Franklin :</span> C'était une question soumise à tous les experts de toutes les différentes compagnies, examinée par toutes les différentes compagnies et convenue après avoir pris le meilleur avis possible sur la situation.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Et le <em>Titanic</em> était sur sa bonne route ?</p>
+          <p><span class="speaker">M. Franklin :</span> Le <em>Titanic</em> était sur sa bonne route, et le capitaine du <em>Carpathia</em> a témoigné que le <em>Titanic</em> se trouvait exactement à la position où il aurait dû être sur la route.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Aucun des paquebots transatlantiques n'emporte de projecteur ?</p>
+          <p><span class="speaker">M. Franklin :</span> Je n'en ai jamais entendu parler.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Ne pensez-vous pas que ce serait une amélioration s'ils le faisaient, au vu de l'expérience qu'ils ont eue ?</p>
+          <p><span class="speaker">M. Franklin :</span> Eh bien, je ne sais pas. Si cela dépendait de moi, je préférerais demander l'avis des techniciens ; je préférerais demander aux surintendants de la marine et aux capitaines. Je ne sais pas exactement où il pourrait être placé utilement. L'idée est toujours de ne pas avoir la lumière dirigée vers l'avant, car nous avons sur chaque navire, comme en avait celui-ci, trois officiers sur la passerelle, chacun d'eux titulaire d'un brevet d'officier, d'un brevet de capitaine.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Ils ne pourraient pas percer l'obscurité du brouillard.</p>
+          <p><span class="speaker">M. Franklin :</span> Je dis qu'il faudrait faire attention à l'endroit où placer un tel projecteur, afin de ne pas empêcher les officiers de quart de voir devant eux. C'est une affaire d'enquête et des praticiens devraient vous le dire.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Le vapeur filait environ 21 nœuds à ce moment-là ?</p>
+          <p><span class="speaker">M. Franklin :</span> Tout ce que j'en sais, c'est ce que j'ai entendu. Je n'ai aucune information à ce sujet.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> À une telle vitesse, ont-ils des éléments sur le temps nécessaire pour s'arrêter ?</p>
+          <p><span class="speaker">M. Franklin :</span> Ils ont cela.</p>
+          <p><span class="speaker">Sénateur Bourne :</span> Sur quelle distance pourrait-il être arrêté ?</p>
+          <p><span class="speaker">M. Franklin :</span> Je ne saurais vous le dire, mais les constructeurs pourraient vous donner tout cela.</p>
+          <p><span class="speaker">Sénateur Smith :</span> En répondant à ma question de ce matin concernant les communications télégraphiques et sans fil entre vous et les officiers de votre navire et les officiers d'autres navires et les passagers et l'équipage des autres navires, votre réponse incluait-elle tous les câblogrammes ainsi que les télégrammes et messages sans fil ?</p>
+          <p><span class="speaker">M. Franklin :</span> Nous n'avons envoyé aucun câblogramme demandant des informations ou quoi que ce soit de ce genre, concernant la position d'un navire ou de quiconque à bord d'un navire.</p>
+          <p><span class="speaker">Sénateur Smith :</span> En avez-vous envoyé un relatif à cette affaire ?</p>
+          <p><span class="speaker">M. Franklin :</span> Oui, monsieur.</p>
+          <p><span class="speaker">Sénateur Smith :</span> À qui ?</p>
+          <p><span class="speaker">M. Franklin :</span> Liverpool ; nous leur envoyons divers câbles.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Et vous en avez des copies ?</p>
+          <p><span class="speaker">M. Franklin :</span> Oui, monsieur. Je les déposerai en bloc ou les lirai, comme vous voudrez.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Vous pouvez déposer ces messages auprès du sténographe, à moins qu'il n'y en ait un que vous souhaitiez expliquer.</p>
+          <p><span class="speaker">M. Franklin :</span> Il n'y a rien ici que nous puissions expliquer. Ils ne font que les informer de ce que nous avions ; c'est vraiment tout ce qu'ils sont. Vous pourriez y jeter un coup d'œil et voir si quelque chose vous frappe.</p>
+          <p><span class="speaker">Sénateur Smith :</span> Sénateur Bourne, voulez-vous bien examiner ces documents pour voir s'il s'y trouve quelque chose d'important (remettant les documents au sénateur Bourne). Ce sera tout pour le moment, M. Franklin, et vous pourrez vous tenir à la disposition des ordres de la commission.</p>
+        </div>
+
+        <div class="lang-content" data-lang="es">
+          <h2>Reanudación de la audiencia (22 de abril de 1912, desde las 15:00)</h2>
+          <p><span class="speaker">Senador Smith:</span> Senador Bourne, ¿ha terminado?</p>
+          <p><span class="speaker">Senador Bourne:</span> Sí.</p>
+          <p><span class="speaker">Senador Burton:</span> Sr. Franklin, el <em>Titanic</em> estaba dividido en 15 compartimentos por mamparos transversales, según entiendo.</p>
+          <p><span class="speaker">Sr. Franklin:</span> Correcto.</p>
+          <p><span class="speaker">Senador Burton:</span> ¿Existe alguna forma de saber cuántos de esos distintos compartimentos estancos se abrieron por esta colisión, o cuál es su mejor estimación, si no hay manera de saberlo?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No creo que haya manera de saberlo, por nada de lo que he oído. Al interrogar a los oficiales quizá obtengan alguna información sobre ese asunto, pero dudo que lo logren; y por lo que a mí respecta, no creo que pueda estimarse. Creo – podría ser una conjetura – cinco o seis.</p>
+          <p><span class="speaker">Senador Burton:</span> ¿Esa es su mejor estimación?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Podemos mostrarles el plano general del <em>Olympic</em>, que les mostraría esos compartimentos.</p>
+          <p><span class="speaker">Senador Burton:</span> Sr. Franklin, en los periódicos de la tarde del lunes se le citó diciendo que había un número suficiente de botes salvavidas en el <em>Titanic</em> para llevarse a todos los pasajeros y la tripulación a bordo; ¿hizo usted alguna declaración semejante?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No recuerdo haber hecho una declaración de ese tipo, porque no creo que nadie pensara que había suficientes botes salvavidas para trasladar a toda la dotación del barco, pasajeros y tripulación, al mismo tiempo, para darles cabida a todos. Aquí están los distintos compartimentos (señalando en el plano). Aquí hay un plano del vapor, que muestra los distintos compartimentos. Cuántos de ellos resultaron dañados y cuántos estaban admitiendo agua de inmediato, me es imposible darle la menor información. Cualquier cosa que pudiera decirle sería simplemente una conjetura.</p>
+          <p><span class="speaker">Senador Burton:</span> Eso es todo, señor presidente.</p>
+          <p><span class="speaker">Senador Fletcher:</span> Solo tengo unas pocas preguntas. ¿Cuándo se organizó la International Mercantile Marine Co.?</p>
+          <p><span class="speaker">Sr. Franklin:</span> En 1902, señor.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Una sociedad extranjera?</p>
+          <p><span class="speaker">Sr. Franklin:</span> La International Mercantile Marine Co. es una sociedad de Nueva Jersey.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Ha ocupado usted el cargo de vicepresidente, entonces, desde que se organizó?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No de inmediato. Según recuerdo, unos seis o siete meses después de completarse la organización.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Antes de ese tiempo estuvo vinculado a algún interés naviero?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Estuve vinculado a la Atlantic Transport Line, que es una compañía subsidiaria de la International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Su cargo es el más alto de esa compañía en América?</p>
+          <p><span class="speaker">Sr. Franklin:</span> En América; sí, señor.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Cuál es la relación oficial del Sr. Ismay?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Es presidente de esa compañía.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Es también director gerente [managing director] de la White Star Line?</p>
+          <p><span class="speaker">Sr. Franklin:</span> De la Oceanic Steam Navigation Co., que es la White Star Line.</p>
+          <p><span class="speaker">Senador Fletcher:</span> Ese cargo de director gerente combina en cierto modo tanto los deberes de un presidente como los de un director general de una sociedad, ¿no es así?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Sí, señor; es el jefe de esa sociedad en particular, absolutamente.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿De modo que era el funcionario de mayor rango de esa sociedad a bordo del <em>Titanic</em> cuando se hundió?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Correcto, señor.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Sabía cuándo estaba previsto que el <em>Titanic</em> llegara a Nueva York?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No tenía la menor idea. Nunca recibí avisos sobre cuándo se esperaba que el <em>Titanic</em> llegara a Nueva York.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Su oficina no tuvo entonces ninguna comunicación respecto a la hora en que se esperaba que llegara el <em>Titanic</em>?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No, señor.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿No oyó nada ni de Belfast ni de Southampton?</p>
+          <p><span class="speaker">Sr. Franklin:</span> De nadie.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Sabe si el <em>Titanic</em> informó o no de vez en cuando, durante el transcurso del viaje, a Southampton o Belfast?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Eso no podría decírselo. No tendría ningún conocimiento de ello, en absoluto.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Sería eso habitual?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Podría informar el primer día en alta mar a Southampton o Liverpool dónde se encuentra, por pura formalidad.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Sabe si el <em>Olympic</em>, por ejemplo, informa en un viaje como ese?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Por regla general los vapores no informan salvo al llegar. Después de salir del puerto, por regla general, no hacen más informes. Solo se hace con el fin de poder avisar a los amigos de los pasajeros, y demás, sobre el cruce del barco.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Sabe por qué la comunicación enviada a Cape Race se envió allí en lugar de directamente a su oficina en Nueva York?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Desde hace mucho tiempo estas comunicaciones se envían a las propias compañías telegráficas con el fin de que sea la forma más rápida de difundir esa información a los interesados y reportarla a los periódicos y bolsas marítimas, etc. Un poco más tarde con frecuencia recibimos información; cuando el barco se aproxima a Nantucket, por poner un ejemplo, o a Siasconset. Entonces podemos recibir nosotros mismos un telegrama del capitán diciendo que está en tal o cual posición y espera llegar a Sandy Hook a tal o cual hora, para poder hacer los arreglos para recibirlos en el muelle y avisar a los amigos de los pasajeros. Es pura formalidad; es trabajo de rutina.</p>
+          <p><span class="speaker">Senador Fletcher:</span> Según entiendo, unos 20 minutos antes de las 2 de la madrugada del lunes, el periodista lo llamó y dijo que habían oído que el <em>Titanic</em> se estaba hundiendo, y esa información llegó a través del vapor <em>Virginian</em>?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Eso me fue reportado en ese momento.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Vía Montreal?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Así me fue reportado.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Recuerda cuánto tiempo después de eso tuvo confirmación de ese informe?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Como digo, llamé de inmediato al muelle. Luego llamé enseguida a la Associated Press, que confirmó el informe. Luego llamé a Montreal por teléfono, y diría que en aproximadamente una hora, o tal vez tres cuartos de hora, confirmaron esa información por teléfono.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿A qué línea pertenecía el <em>Olympic</em>?</p>
+          <p><span class="speaker">Sr. Franklin:</span> El <em>Olympic</em> pertenecía a la White Star Line.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Y el <em>Virginian</em>?</p>
+          <p><span class="speaker">Sr. Franklin:</span> El <em>Virginian</em> pertenece a la Allan Line [orig.: Allen Line].</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Es una línea competidora?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Es una línea competidora. Cuando digo «línea competidora», todas las líneas transatlánticas compiten más o menos, pero es una línea que opera entre Canadá e Inglaterra, en términos generales. Algunos vapores van a Boston.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Y el <em>Baltic</em>?</p>
+          <p><span class="speaker">Sr. Franklin:</span> El <em>Baltic</em> es un vapor propiedad de la White Star Line, la misma línea. El <em>Baltic</em> iba rumbo al este y había pasado el lugar del desastre.</p>
+          <p><span class="speaker">Senador Fletcher:</span> Habló esta mañana de su superintendente naval [marine superintendent], pero no dio su nombre ni su dirección. ¿Puede hacerlo?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Eso fue en relación con la inspección del Board of Trade, y el superintendente naval, que habría estado a cargo de la inspección del Board of Trade de este barco, sería el hombre ubicado en Southampton. Su nombre es cap. Steele.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿La oficina central de la White Star Line está aquí?</p>
+          <p><span class="speaker">Sr. Franklin:</span> En Liverpool.</p>
+          <p><span class="speaker">Senador Fletcher:</span> ¿Dónde estaba matriculado el <em>Titanic</em>?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Creo que estaba matriculado en Liverpool.</p>
+          <p><span class="speaker">Senador Fletcher:</span> Eso es todo.</p>
+          <p><span class="speaker">Senador Newlands:</span> Sr. Franklin, ¿cómo se comparaba la velocidad del <em>Titanic</em> con la del <em>Lusitania</em> y el <em>Mauretania</em>?</p>
+          <p><span class="speaker">Sr. Franklin:</span> La velocidad del <em>Titanic</em>, según entiendo, era entre 3 y 4 millas [nudos] menor que la del <em>Mauretania</em> y el <em>Lusitania</em>.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Menor que la velocidad máxima?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Menor que la de algunos de sus viajes promedio, supongo, y nadie pensó nunca que el <em>Titanic</em> igualara en nada la velocidad del <em>Mauretania</em> y el <em>Lusitania</em>; nadie lo esperaba.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿No se le había exigido su velocidad máxima en esa ocasión?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Entiendo que nunca había navegado a su velocidad máxima.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Cuál es la velocidad habitual de estos vapores rápidos al atravesar la niebla?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Eso está enteramente bajo el control y la jurisdicción del capitán, y es la opinión de un hombre contra la de otro. Es lo que el capitán del vapor considera en ese momento una velocidad prudente, teniendo en cuenta la densidad de la niebla, etc., y cualquier otra cosa que lo guíe.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Las compañías navieras no establecen reglas sobre estos asuntos?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Sí; las compañías navieras tienen reglas muy estrictas. Creo que lo más justo es leer la regla de la White Star que cubre precisamente ese punto.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Tienen reglas que cubran la cuestión del hielo así como la de la niebla?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Cubre todo lo que el comandante considere de algún modo peligroso. Es una regla general.</p>
+          <p><span class="speaker">Senador Newlands:</span> Lea la regla.</p>
+          <p><span class="speaker">Sr. Franklin:</span> Es la regla 101, dice el Sr. Burlingham. Dice lo siguiente:</p>
+          <div class="rule-box"><p>Los comandantes deben comprender claramente que la publicación de estas normas no los exime en modo alguno de la responsabilidad de la navegación segura y eficiente de sus respectivos buques, y se les encarece asimismo que recuerden que no deben correr ningún riesgo que pueda, bajo cualquier posibilidad, dar lugar a un accidente de su barco. Es de esperar que tengan siempre presente que la seguridad de las vidas y bienes confiados a su cuidado es el principio rector que debe gobernarlos en la navegación de sus buques y que ninguna supuesta ganancia de rapidez o ahorro de tiempo en el viaje debe comprarse a riesgo de accidentes. La compañía desea mantener para sus buques una reputación de seguridad y solo espera en los distintos viajes la velocidad que sea compatible con una navegación segura y prudente. Se recuerda a los comandantes que los vapores están en gran medida sin asegurar y que su propio sustento, así como el de la compañía, depende de estar libres de accidentes. Ninguna precaución que asegure una navegación segura debe considerarse excesiva.</p></div>
+          <p>Añadiendo a eso, quisiera decir que no creo que haya ninguna compañía que cruce el Atlántico que asuma una proporción tan grande de su propio seguro como las compañías subsidiarias de la International Mercantile Marine Co.</p>
+          <p><span class="speaker">Senador Newlands:</span> No es raro tener niebla durante la mayor parte del cruce del océano, ¿verdad?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Bueno, diría que sería muy raro tenerla durante la mayor parte del trayecto. Pueden tenerla durante uno o dos días.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Durante uno o dos días?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Algo así, o posiblemente más tiempo.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Sabe cuál es la costumbre de estos barcos rápidos al atravesar la niebla?</p>
+          <p><span class="speaker">Sr. Franklin:</span> De nuevo, lo único que puedo decir al respecto es que depende del comandante; depende del hombre mismo y de las condiciones de la niebla. No tengo información exacta sobre ese tema. No es un asunto que caiga bajo nuestra jurisdicción, ni un asunto en el que nosotros, que no somos el personal de operaciones, entremos en detalle. Pero toman todas las precauciones posibles que creen necesarias, y ninguno de nuestros comandantes, estoy seguro, por todas las conversaciones, etc., que he tenido con ellos, ha tenido jamás la idea de que la compañía quiera que se batan récords.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Cuál es su opinión por su experiencia en estos viajes oceánicos?; ¿no es cierto que en estos vapores rápidos cada travesía con niebla implica un riesgo considerable?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Por supuesto no hay duda de que siempre que se está en la niebla hay más o menos riesgo – niebla o tormenta de nieve –, pero sin embargo con las rutas oceánicas que se utilizan, todos los barcos que van en un sentido usando una ruta y todos los que vienen en el otro usando la otra ruta, y con la radio indicando exactamente dónde en el mar están los barcos más grandes, ese riesgo se ha reducido.</p>
+          <p><span class="speaker">Senador Newlands:</span> ¿Los peligros que hay que afrontar son el peligro de colisión y el peligro de icebergs?</p>
+          <p><span class="speaker">Sr. Franklin:</span> El peligro de colisión y el peligro de icebergs.</p>
+          <p><span class="speaker">Senador Newlands:</span> El peligro de icebergs, por supuesto, es la condición más infrecuente.</p>
+          <p><span class="speaker">Sr. Franklin:</span> La más infrecuente, y por supuesto es difícil decirlo, porque puede haber un velero o algo similar cruzando la ruta.</p>
+          <p><span class="speaker">Senador Smith:</span> Esta mañana habló de la firma Ismay & Imrie. ¿Sabe qué firma es esa?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Era la firma gestora de la White Star Line, y cuando se compró el negocio de la White Star Line, el negocio de los señores Ismay & Imrie como gestores también se incluyó en la compra, y ahora podría llamarse un nombre comercial tanto como cualquier otra cosa. Es un cascarón vacío tal como está hoy.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿No hay organización societaria?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No lo creo; creo que es una firma, una sociedad colectiva [copartnership].</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Cuál era su negocio?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Eran los agentes y gestores de la White Star Line.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿Fue alguna vez la White Star Line una sociedad anónima, o ha sido siempre solo un nombre, una denominación?</p>
+          <p><span class="speaker">Sr. Franklin:</span> La White Star Line podría compararse en ese aspecto con el Pennsylvania Railroad. El Pennsylvania Railroad no es más que un nombre comercial –</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿Y la White Star era solo un nombre comercial?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Un nombre comercial; sí.</p>
+          <p><span class="speaker">Senador Bourne:</span> Mencionó usted la ruta hacia el este y la ruta hacia el oeste para los barcos que van hacia el este y hacia el oeste.</p>
+          <p><span class="speaker">Sr. Franklin:</span> Así es.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿Cuál es el ancho en millas de las rutas?</p>
+          <p><span class="speaker">Sr. Franklin:</span> ¿La distancia entre ellas?</p>
+          <p><span class="speaker">Senador Bourne:</span> Sí.</p>
+          <p><span class="speaker">Sr. Franklin:</span> Creo que es de unas 60 millas [aprox. 111 km].</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿Se permiten sesenta millas como ancho de cada ruta?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Las rutas están separadas 60 millas [aprox. 111 km], y se supone que hay que mantenerse en la ruta.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿Eso es por acuerdo entre las distintas compañías?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Fue un asunto que se sometió a todos los expertos de todas las distintas compañías, se consideró por todas las distintas compañías y se acordó tras haber recibido el mejor consejo posible sobre la situación.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿Y el <em>Titanic</em> estaba en su ruta correcta?</p>
+          <p><span class="speaker">Sr. Franklin:</span> El <em>Titanic</em> estaba en su ruta correcta, y el capitán del <em>Carpathia</em> testificó que el <em>Titanic</em> estaba en la posición exacta en la que debía estar en la ruta.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿Ninguno de los transatlánticos lleva reflector?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Nunca he oído hablar de ello.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿No cree que sería una mejora si lo llevaran, dada la experiencia que han tenido?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Bueno, no lo sé. Si dependiera de mí, preferiría pedir el consejo de los técnicos; preferiría preguntar a los superintendentes navales y a los capitanes. No sé exactamente dónde podría ubicarse con ventaja. La idea siempre es no tener la luz apuntando hacia adelante, porque en cada barco, como tenía este barco, hay tres oficiales en el puente, cada uno de los cuales tiene certificado de oficial, certificado de capitán.</p>
+          <p><span class="speaker">Senador Bourne:</span> No podrían penetrar la oscuridad de la niebla.</p>
+          <p><span class="speaker">Sr. Franklin:</span> Digo que habría que tener cuidado sobre dónde ubicar una luz así, para no impedir que los oficiales de guardia vean hacia adelante. Es cuestión de investigación y las personas prácticas deberían decírselo.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿El vapor iba a unos 21 nudos en ese momento?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Todo lo que sé al respecto es lo que he oído. No tengo información alguna sobre eso.</p>
+          <p><span class="speaker">Senador Bourne:</span> Yendo a esa velocidad, ¿tienen alguna prueba sobre el tiempo necesario para detenerse?</p>
+          <p><span class="speaker">Sr. Franklin:</span> La tienen.</p>
+          <p><span class="speaker">Senador Bourne:</span> ¿En qué distancia podría detenerse?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No podría decírselo, pero los constructores podrían darle todo eso.</p>
+          <p><span class="speaker">Senador Smith:</span> Al responder a mi pregunta de esta mañana sobre las comunicaciones telegráficas y radiotelegráficas entre usted y los oficiales de su barco y los oficiales de otros barcos y los pasajeros y tripulación de otros barcos, ¿su respuesta incluyó todos los cables así como los cablegramas y radiomensajes?</p>
+          <p><span class="speaker">Sr. Franklin:</span> No enviamos ningún cable pidiendo información ni nada por el estilo, respecto a la posición de ningún barco ni de nadie en ningún barco.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Enviaron alguno relacionado con este asunto?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Sí, señor.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿A quién?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Liverpool; les enviamos varios cables.</p>
+          <p><span class="speaker">Senador Smith:</span> ¿Y tiene copias de ellos?</p>
+          <p><span class="speaker">Sr. Franklin:</span> Sí, señor. Los presentaré en conjunto o los leeré, como usted prefiera.</p>
+          <p><span class="speaker">Senador Smith:</span> Puede presentar estos mensajes ante el taquígrafo, a menos que haya alguno que desee explicar.</p>
+          <p><span class="speaker">Sr. Franklin:</span> Aquí no hay nada que podamos explicar. Solo les informan de lo que teníamos; eso es realmente todo lo que son. Puede echarles un vistazo y ver si algo le llama la atención.</p>
+          <p><span class="speaker">Senador Smith:</span> Senador Bourne, ¿quiere examinar amablemente esos documentos para ver si hay algo importante en ellos (entregando los documentos al senador Bourne)? Eso será todo por el momento, Sr. Franklin, y puede mantenerse a disposición de las órdenes del comité.</p>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.dataset.lang === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
