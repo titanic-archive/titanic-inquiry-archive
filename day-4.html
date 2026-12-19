@@ -4,154 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tag 4 / Day 4 · US Senate Inquiry | Titanic Inquiry Archive</title>
-  <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="apple-touch-icon" href="/favicon.png">
   <style>
-    :root {
-      --bg-deep: #09111e;
-      --bg-card: #101c2e;
-      --bg-card-hover: #15243b;
-      --gold: #d4b06a;
-      --gold-dim: rgba(212, 176, 106, 0.25);
-      --text-main: #e6ecf5;
-      --text-muted: #93a4bd;
-      --border: #1e2f47;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background-color: var(--bg-deep);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-      padding: 20px 16px 60px;
-    }
-    .container { max-width: 820px; margin: 0 auto; }
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-    .back-link {
-      color: var(--gold);
-      text-decoration: none;
-      font-size: 0.95rem;
-      border: 1px solid var(--gold-dim);
-      padding: 6px 14px;
-      border-radius: 6px;
-      background: var(--bg-card);
-    }
-    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
-    .lang-btn {
-      background: var(--bg-card);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-      padding: 6px 11px;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
-    header {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--gold);
-      border-radius: 10px;
-      padding: 22px 20px;
-      margin-bottom: 24px;
-    }
-    .day-label {
-      color: var(--gold);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 6px;
-    }
-    h1 { font-size: 1.7rem; margin-bottom: 6px; }
-    .subtitle { color: var(--text-muted); font-size: 0.95rem; }
-    .witness-list { display: grid; gap: 12px; }
-    .witness-card {
-      display: block;
-      text-decoration: none;
-      color: var(--text-main);
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px 18px;
-    }
-    .witness-card:hover { background: var(--bg-card-hover); border-color: var(--gold); }
-    .witness-name { color: var(--gold); font-weight: 700; font-size: 1.05rem; }
-    .witness-role { color: var(--text-muted); font-size: 0.92rem; margin-top: 2px; }
-    .lang-content { display: none; }
-    .lang-content.active { display: block; }
+    body { background:#09111e; color:#e6ecf5; font-family:sans-serif; padding:24px; max-width:800px; margin:0 auto; }
+    a { display:block; color:#d4b06a; background:#101c2e; border:1px solid #1e2f47; padding:14px 18px; border-radius:8px; margin-bottom:12px; text-decoration:none; font-weight:700; }
+    a:hover { background:#15243b; }
+    .back { display:inline-block; margin-bottom:20px; font-weight:400; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="top-bar">
-      <a href="index.html" class="back-link">← Start / Home</a>
-      <div class="lang-switcher">
-        <button class="lang-btn active" onclick="setLang('de')">DE</button>
-        <button class="lang-btn" onclick="setLang('it')">IT</button>
-        <button class="lang-btn" onclick="setLang('en')">EN</button>
-        <button class="lang-btn" onclick="setLang('fr')">FR</button>
-        <button class="lang-btn" onclick="setLang('es')">ES</button>
-      </div>
-    </div>
-
-    <header>
-      <div class="day-label">US Senate Inquiry · 23. April 1912</div>
-      <div class="lang-content active" data-lang="de">
-        <h1>Tag 4 – Zeugenvernehmungen</h1>
-        <p class="subtitle">Auswahl der Protokolle für den vierten Verhandlungstag.</p>
-      </div>
-      <div class="lang-content" data-lang="it">
-        <h1>Giorno 4 – Deposizioni</h1>
-        <p class="subtitle">Selezione dei verbali della quarta giornata d'udienza.</p>
-      </div>
-      <div class="lang-content" data-lang="en">
-        <h1>Day 4 – Witness Testimony</h1>
-        <p class="subtitle">Selected transcripts from the fourth day of hearings.</p>
-      </div>
-      <div class="lang-content" data-lang="fr">
-        <h1>Jour 4 – Auditions des témoins</h1>
-        <p class="subtitle">Sélection des procès-verbaux de la quatrième journée.</p>
-      </div>
-      <div class="lang-content" data-lang="es">
-        <h1>Día 4 – Testimonios</h1>
-        <p class="subtitle">Selección de actas de la cuarta jornada de audiencias.</p>
-      </div>
-    </header>
-
-    <main class="witness-list">
-      <a href="day-4-barrett.html" class="witness-card">
-        <div class="witness-name">Frederick Barrett</div>
-        <div class="witness-role">Leading Stoker · RMS Titanic</div>
-      </a>
-      <a href="day-4-lee.html" class="witness-card">
-        <div class="witness-name">Alfred Olliver / Lee</div>
-        <div class="witness-role">Crew Testimony · RMS Titanic</div>
-      </a>
-      <a href="day-4-pitman.html" class="witness-card">
-        <div class="witness-name">Herbert John Pitman</div>
-        <div class="witness-role">Third Officer · RMS Titanic</div>
-      </a>
-    </main>
-  </div>
-
-  <script>
-    function setLang(lang) {
-      document.documentElement.lang = lang;
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
-      });
-      document.querySelectorAll('.lang-content').forEach(el => {
-        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
-      });
-    }
-  </script>
+  <a href="index.html" class="back">← Start / Home</a>
+  <h1>Tag 4 – Zeugenvernehmungen (23. April 1912)</h1>
+  <a href="day-4-barrett.html">Frederick Barrett</a>
+  <a href="day-4-lee.html">Reginald Lee</a>
+  <a href="day-4-pitman.html">Herbert John Pitman</a>
 </body>
 </html>
