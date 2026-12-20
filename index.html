@@ -34,6 +34,8 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
+    html { scroll-behavior: smooth; }
+
     body {
       font-family: Georgia, "Times New Roman", serif;
       background: radial-gradient(circle at top, #0f213d 0%, var(--bg-deep) 70%);
@@ -102,9 +104,27 @@
 
     .subtitle {
       max-width: 680px;
-      margin: 0 auto;
+      margin: 0 auto 1.35rem;
       color: var(--text-muted);
       font-size: 1.05rem;
+    }
+
+    .jump-link {
+      display: inline-block;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.84rem;
+      color: var(--gold);
+      text-decoration: none;
+      border: 1px solid var(--gold-soft);
+      background: rgba(6, 13, 25, 0.72);
+      padding: 0.38rem 0.95rem;
+      border-radius: 999px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .jump-link:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--gold);
     }
 
     main {
@@ -307,6 +327,7 @@
     <p class="subtitle" id="subtitle">
       Vollständiges, chronologisches Archiv der Anhörungen des US-Senats zum Untergang der RMS Titanic – Tag für Tag und Zeuge für Zeuge.
     </p>
+    <a href="#days-section" class="jump-link" id="jumpLink">Direkt zu den Verhandlungstagen ↓</a>
   </header>
 
   <main>
@@ -325,8 +346,10 @@
       </div>
     </section>
 
-    <h2 class="section-title" id="indexTitle">US-Senatsuntersuchung (18 Verhandlungstage)</h2>
-    <div class="days-grid" id="daysGrid"></div>
+    <section id="days-section" aria-labelledby="indexTitle">
+      <h2 class="section-title" id="indexTitle">US-Senatsuntersuchung (18 Verhandlungstage)</h2>
+      <div class="days-grid" id="daysGrid"></div>
+    </section>
   </main>
 
   <footer>
@@ -341,7 +364,7 @@
 
   <script>
     const senators = [
-      { src: "images/Smith.jpg", name: "William A. Smith", role: { de: "(R – Michigan)", it: "(R – Michigan)", en: "(R – Michigan)", fr: "(R – Michigan)", es: "(R – Michigan)" } },
+      { src: "images/Smith.jpg", name: "William A. Smith", role: { de: "(R – Michigan · Vorsitz)", it: "(R – Michigan · Presidente)", en: "(R – Michigan · Chair)", fr: "(R – Michigan · Président)", es: "(R – Michigan · Presidente)" } },
       { src: "images/Bourne.jpg", name: "Jonathan Bourne", role: { de: "(R – Oregon)", it: "(R – Oregon)", en: "(R – Oregon)", fr: "(R – Oregon)", es: "(R – Oregon)" } },
       { src: "images/Burton.jpg", name: "Theodore Burton", role: { de: "(R – Ohio)", it: "(R – Ohio)", en: "(R – Ohio)", fr: "(R – Ohio)", es: "(R – Ohio)" } },
       { src: "images/Fletcher.jpg", name: "Duncan Fletcher", role: { de: "(D – Florida)", it: "(D – Florida)", en: "(D – Florida)", fr: "(D – Florida)", es: "(D – Florida)" } },
@@ -354,6 +377,7 @@
       de: {
         kicker: "RMS Titanic · April – Mai 1912",
         subtitle: "Vollständiges, chronologisches Archiv der Anhörungen des US-Senats zum Untergang der RMS Titanic – Tag für Tag und Zeuge für Zeuge.",
+        jumpLink: "Direkt zu den Verhandlungstagen ↓",
         inquiryTitle: "Die US-Senatsuntersuchung",
         historyP1: "Senator William Alden Smith (R – Michigan), der 1906 mit Kapitän Smith gereist war und ihn persönlich kannte, wollte wissen, warum dieses Schiff untergegangen war. Er telefonierte mit Charles Hilles, dem Sekretär von Präsident Taft, um zu fragen, welche Maßnahmen ergriffen werden sollten. Die Antwort lautete, dass der Präsident nichts zu unternehmen beabsichtige. Am Dienstagmorgen, dem 16. April, setzte er sich hin und begann, einen Entwurf zu tippen.",
         historyP2: "Am folgenden Morgen lag die Nachricht vor, dass es außer den Passagieren an Bord der Carpathia keine Überlebenden der Katastrophe gab. Das volle Ausmaß des Unglücks war nun allen bekannt. Als der Senat an diesem Morgen zusammentrat, wurde das Wort an Senator Smith erteilt, der umgehend die Annahme seiner Resolution beantragte, die den Handelsausschuss ermächtigte, die Katastrophe zu untersuchen. Bei nur sehr geringem Widerstand wurde die Resolution angenommen, und Smith wurde vom Vorsitzenden des Handelsausschusses, Knute Nelson, zum Vorsitzenden des Unterausschusses zur Untersuchung des Titanic-Unglücks ernannt.",
@@ -378,6 +402,7 @@
       it: {
         kicker: "RMS Titanic · Aprile – Maggio 1912",
         subtitle: "Archivio completo e cronologico dei verbali dell'inchiesta del Senato degli Stati Uniti sul naufragio del RMS Titanic – giorno per giorno e testimone per testimone.",
+        jumpLink: "Vai subito alle udienze ↓",
         inquiryTitle: "L'inchiesta del Senato degli Stati Uniti",
         historyP1: "Il senatore William Alden Smith (R – Michigan), che aveva navigato con il comandante Smith nel 1906 e aveva avuto modo di conoscerlo, voleva sapere perché quella nave fosse affondata. Telefonò a Charles Hilles, segretario del presidente Taft, per chiedere quali provvedimenti prendere. La risposta fu che il presidente non intendeva fare nulla. Martedì mattina, 16 aprile, si sedette e iniziò a redigere una bozza.",
         historyP2: "La mattina seguente giunse notizia che non c'erano altri sopravvissuti al disastro, all'infuori di quelli a bordo del Carpathia. La reale portata della tragedia era ormai nota a tutti. Quando il Senato si riunì quella mattina, la parola fu concessa al senatore Smith, che chiese subito l'approvazione della sua risoluzione per autorizzare la Commissione commercio a indagare sul disastro. Con pochissima opposizione la risoluzione fu approvata e Smith fu nominato dal presidente della Commissione commercio, Knute Nelson, presidente della sottocommissione incaricata di indagare sul naufragio del Titanic.",
@@ -402,6 +427,7 @@
       en: {
         kicker: "RMS Titanic · April – May 1912",
         subtitle: "Complete, chronological archive of the 1912 United States Senate Inquiry transcripts into the sinking of the RMS Titanic – day by day, witness by witness.",
+        jumpLink: "Jump to hearing days ↓",
         inquiryTitle: "The U.S. Senate Inquiry",
         historyP1: "Senator William Alden Smith (R – Michigan), who had sailed with Captain Smith in 1906 and had a chance to meet the man, wanted to know why this ship went down. He telephoned Charles Hilles, Secretary to President Taft, to ask what action was to be taken. The reply was that the President intended to do nothing. On Tuesday morning, the 16th, he sat down and began typing out a draft.",
         historyP2: "The following morning, word had been received showing that there were no other survivors of the disaster, apart from those on board the Carpathia. The true scope of the disaster was now completely known to all. As the Senate met that morning, the floor was turned over to Senator Smith, who immediately asked for passage of his resolution which authorized the Committee on Commerce to investigate the disaster. With very little opposition the resolution was carried, and Smith was appointed by the Commerce Committee chairman, Knute Nelson, as chairman of the subcommittee to look into the Titanic disaster.",
@@ -426,6 +452,7 @@
       fr: {
         kicker: "RMS Titanic · Avril – Mai 1912",
         subtitle: "Archive chronologique complète des audiences du Sénat américain de 1912 sur le naufrage du RMS Titanic – jour par jour et témoin par témoin.",
+        jumpLink: "Aller aux jours d'audience ↓",
         inquiryTitle: "L'enquête du Sénat américain",
         historyP1: "Le sénateur William Alden Smith (R – Michigan), qui avait navigué avec le commandant Smith en 1906 et avait eu l'occasion de le rencontrer, voulait savoir pourquoi ce navire avait coulé. Il téléphona à Charles Hilles, secrétaire du président Taft, pour demander quelles mesures devaient être prises. La réponse fut que le président n'avait pas l'intention d'agir. Le mardi matin 16 avril, il s'assit et commença à taper un projet de résolution.",
         historyP2: "Le lendemain matin, la nouvelle parvint qu'il n'y avait aucun autre survivant de la catastrophe en dehors de ceux se trouvant à bord du Carpathia. L'ampleur véritable du drame était désormais connue de tous. Lorsque le Sénat se réunit ce matin-là, la parole fut donnée au sénateur Smith, qui demanda immédiatement l'adoption de sa résolution autorisant la commission du commerce à enquêter sur la catastrophe. Avec très peu d'opposition, la résolution fut adoptée, et Smith fut nommé par le président de la commission du commerce, Knute Nelson, président de la sous-commission chargée d'enquêter sur le naufrage du Titanic.",
@@ -450,6 +477,7 @@
       es: {
         kicker: "RMS Titanic · Abril – Mayo 1912",
         subtitle: "Archivo cronológico completo de las actas de la investigación del Senado de los EE. UU. de 1912 sobre el hundimiento del RMS Titanic – día a día y testigo a testigo.",
+        jumpLink: "Ir a los días de audiencia ↓",
         inquiryTitle: "La investigación del Senado de EE. UU.",
         historyP1: "El senador William Alden Smith (R – Míchigan), que había navegado con el capitán Smith en 1906 y había tenido ocasión de conocerlo, quería saber por qué se hundió aquel barco. Llamó por teléfono a Charles Hilles, secretario del presidente Taft, para preguntar qué medidas debían tomarse. La respuesta fue que el presidente no pensaba hacer nada. El martes por la mañana, día 16, se sentó y comenzó a redactar un borrador.",
         historyP2: "A la mañana siguiente llegó la noticia de que no había otros supervivientes del desastre aparte de los que iban a bordo del Carpathia. La verdadera magnitud de la tragedia era ya conocida por todos. Cuando el Senado se reunió esa mañana, se concedió la palabra al senador Smith, quien pidió de inmediato la aprobación de su resolución para autorizar al Comité de Comercio a investigar el desastre. Con muy poca oposición se aprobó la resolución, y Smith fue designado por el presidente del Comité de Comercio, Knute Nelson, presidente del subcomité encargado de investigar el naufragio del Titanic.",
@@ -527,6 +555,7 @@
       document.documentElement.lang = lang;
       document.getElementById("kicker").textContent = t.kicker;
       document.getElementById("subtitle").textContent = t.subtitle;
+      document.getElementById("jumpLink").textContent = t.jumpLink;
       document.getElementById("inquiryTitle").textContent = t.inquiryTitle;
       document.getElementById("historyP1").textContent = t.historyP1;
       document.getElementById("historyP2").textContent = t.historyP2;
