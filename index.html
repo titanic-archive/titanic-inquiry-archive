@@ -123,6 +123,87 @@
       letter-spacing: 0.03em;
     }
 
+    .history-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem 1.85rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+    }
+
+    .history-card p {
+      color: var(--text-main);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .history-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .senators-gallery {
+      margin-top: 1.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--gold-soft);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .senators-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.35rem;
+      width: 100%;
+    }
+
+    .senator-card {
+      width: 185px;
+      text-align: center;
+      background: rgba(6, 13, 25, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem 0.75rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .senator-card.chair {
+      border-color: var(--gold);
+      width: 210px;
+    }
+
+    .senator-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .senator-portrait {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 4px;
+      border: 1px solid var(--gold-soft);
+      filter: grayscale(100%) contrast(1.06);
+      margin: 0 auto 0.65rem;
+      display: block;
+    }
+
+    .senator-name {
+      font-size: 0.98rem;
+      color: var(--text-main);
+      margin-bottom: 0.2rem;
+    }
+
+    .senator-meta {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.78rem;
+      color: var(--gold);
+    }
+
     .days-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -248,6 +329,17 @@
   </header>
 
   <main>
+    <section aria-labelledby="inquiryTitle">
+      <h2 class="section-title" id="inquiryTitle">Die US-Senatsuntersuchung</h2>
+      <div class="history-card">
+        <p id="historyP1"></p>
+        <p id="historyP2"></p>
+        <p id="historyP3"></p>
+
+        <div class="senators-gallery" id="senatorsGallery"></div>
+      </div>
+    </section>
+
     <h2 class="section-title" id="indexTitle">US-Senatsuntersuchung (18 Verhandlungstage)</h2>
     <div class="days-grid" id="daysGrid"></div>
   </main>
@@ -263,10 +355,24 @@
   </footer>
 
   <script>
+    const senators = [
+      { src: "images/Smith.jpg", name: "William A. Smith", role: { de: "R – Michigan (Vorsitz)", it: "R – Michigan (Presidente)", en: "R – Michigan (Chairman)", fr: "R – Michigan (Président)", es: "R – Michigan (Presidente)" }, chair: true },
+      { src: "images/Bourne.jpg", name: "Jonathan Bourne", role: { de: "R – Oregon", it: "R – Oregon", en: "R – Oregon", fr: "R – Oregon", es: "R – Oregon" } },
+      { src: "images/Burton.jpg", name: "Theodore Burton", role: { de: "R – Ohio", it: "R – Ohio", en: "R – Ohio", fr: "R – Ohio", es: "R – Ohio" } },
+      { src: "images/Fletcher.jpg", name: "Duncan Fletcher", role: { de: "D – Florida", it: "D – Florida", en: "D – Florida", fr: "D – Florida", es: "D – Florida" } },
+      { src: "images/newlands.jpg", name: "Francis G. Newlands", role: { de: "D – Nevada", it: "D – Nevada", en: "D – Nevada", fr: "D – Nevada", es: "D – Nevada" } },
+      { src: "images/perkins.jpg", name: "George C. Perkins", role: { de: "R – Kalifornien", it: "R – California", en: "R – California", fr: "R – Californie", es: "R – California" } },
+      { src: "images/simmons.jpg", name: "Furnifold M. Simmons", role: { de: "D – North Carolina", it: "D – Carolina del Nord", en: "D – North Carolina", fr: "D – Caroline du Nord", es: "D – Carolina del Norte" } }
+    ];
+
     const translations = {
       de: {
         kicker: "RMS Titanic · April – Mai 1912",
         subtitle: "Vollständiges, chronologisches Archiv der Anhörungen des US-Senats zum Untergang der RMS Titanic – Tag für Tag und Zeuge für Zeuge.",
+        inquiryTitle: "Die US-Senatsuntersuchung",
+        historyP1: "Senator William Alden Smith (R – Michigan), der 1906 mit Kapitän Smith gereist war und ihn persönlich kannte, wollte wissen, warum dieses Schiff untergegangen war. Er telefonierte mit Charles Hilles, dem Sekretär von Präsident Taft, um zu fragen, welche Maßnahmen ergriffen werden sollten. Die Antwort lautete, dass der Präsident nichts zu unternehmen beabsichtige. Am Dienstagmorgen, dem 16. April, setzte er sich hin und begann, einen Entwurf zu tippen.",
+        historyP2: "Am folgenden Morgen lag die Nachricht vor, dass es außer den Passagieren an Bord der Carpathia keine Überlebenden der Katastrophe gab. Das volle Ausmaß des Unglücks war nun allen bekannt. Als der Senat an diesem Morgen zusammentrat, wurde das Wort an Senator Smith erteilt, der umgehend die Annahme seiner Resolution beantragte, die den Handelsausschuss ermächtigte, die Katastrophe zu untersuchen. Bei nur sehr geringem Widerstand wurde die Resolution angenommen, und Smith wurde vom Vorsitzenden des Handelsausschusses, Knute Nelson, zum Vorsitzenden des Unterausschusses zur Untersuchung des Titanic-Unglücks ernannt.",
+        historyP3: "Nelson und Smith verbrachten den Rest des Tages damit, das Gremium der Senatoren auszuwählen, das ihn bei der Untersuchung unterstützen sollte. Schließlich wählten sie eine gleiche Anzahl von Republikanern und Demokraten. Die Mitglieder des Unterausschusses waren:",
         indexTitle: "US-Senatsuntersuchung (18 Verhandlungstage)",
         dayLabel: "Tag",
         ready: "Verfügbar",
@@ -286,7 +392,7 @@
           },
           4: {
             date: "Dienstag, 23. April 1912",
-            witnesses: "Herbert John Pitman"
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
           }
         },
         impressum: "Impressum",
@@ -296,6 +402,10 @@
       it: {
         kicker: "RMS Titanic · Aprile – Maggio 1912",
         subtitle: "Archivio completo e cronologico dei verbali dell'inchiesta del Senato degli Stati Uniti sul naufragio del RMS Titanic – giorno per giorno e testimone per testimone.",
+        inquiryTitle: "L'inchiesta del Senato degli Stati Uniti",
+        historyP1: "Il senatore William Alden Smith (R – Michigan), che aveva navigato con il comandante Smith nel 1906 e aveva avuto modo di conoscerlo, voleva sapere perché quella nave fosse affondata. Telefonò a Charles Hilles, segretario del presidente Taft, per chiedere quali provvedimenti prendere. La risposta fu che il presidente non intendeva fare nulla. Martedì mattina, 16 aprile, si sedette e iniziò a redigere una bozza.",
+        historyP2: "La mattina seguente giunse notizia che non c'erano altri sopravvissuti al disastro, all'infuori di quelli a bordo del Carpathia. La reale portata della tragedia era ormai nota a tutti. Quando il Senato si riunì quella mattina, la parola fu concessa al senatore Smith, che chiese subito l'approvazione della sua risoluzione per autorizzare la Commissione commercio a indagare sul disastro. Con pochissima opposizione la risoluzione fu approvata e Smith fu nominato dal presidente della Commissione commercio, Knute Nelson, presidente della sottocommissione incaricata di indagare sul naufragio del Titanic.",
+        historyP3: "Nelson e Smith trascorsero il resto della giornata scegliendo il collegio di senatori che lo avrebbe affiancato nell'inchiesta. Alla fine selezionarono un ugual numero di repubblicani e democratici. I membri della sottocommissione erano:",
         indexTitle: "Inchiesta del Senato USA (18 giorni di udienze)",
         dayLabel: "Giorno",
         ready: "Disponibile",
@@ -315,7 +425,7 @@
           },
           4: {
             date: "Martedì 23 aprile 1912",
-            witnesses: "Herbert John Pitman"
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
           }
         },
         impressum: "Note legali (Impressum)",
@@ -325,6 +435,10 @@
       en: {
         kicker: "RMS Titanic · April – May 1912",
         subtitle: "Complete, chronological archive of the 1912 United States Senate Inquiry transcripts into the sinking of the RMS Titanic – day by day, witness by witness.",
+        inquiryTitle: "The U.S. Senate Inquiry",
+        historyP1: "Senator William Alden Smith (R – Michigan), who had sailed with Captain Smith in 1906 and had a chance to meet the man, wanted to know why this ship went down. He telephoned Charles Hilles, Secretary to President Taft, to ask what action was to be taken. The reply was that the President intended to do nothing. On Tuesday morning, the 16th, he sat down and began typing out a draft.",
+        historyP2: "The following morning, word had been received showing that there were no other survivors of the disaster, apart from those on board the Carpathia. The true scope of the disaster was now completely known to all. As the Senate met that morning, the floor was turned over to Senator Smith, who immediately asked for passage of his resolution which authorized the Committee on Commerce to investigate the disaster. With very little opposition the resolution was carried, and Smith was appointed by the Commerce Committee chairman, Knute Nelson, as chairman of the subcommittee to look into the Titanic disaster.",
+        historyP3: "Nelson and Smith spent the remainder of the day selecting the panel of Senators that would aid him in the inquiry. In the end they selected an equal number of Republicans and Democrats. The members of the Subcommittee were:",
         indexTitle: "US Senate Inquiry (18 Days of Hearings)",
         dayLabel: "Day",
         ready: "Available",
@@ -344,7 +458,7 @@
           },
           4: {
             date: "Tuesday, April 23, 1912",
-            witnesses: "Herbert John Pitman"
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
           }
         },
         impressum: "Legal Notice",
@@ -354,6 +468,10 @@
       fr: {
         kicker: "RMS Titanic · Avril – Mai 1912",
         subtitle: "Archive chronologique complète des audiences du Sénat américain de 1912 sur le naufrage du RMS Titanic – jour par jour et témoin par témoin.",
+        inquiryTitle: "L'enquête du Sénat américain",
+        historyP1: "Le sénateur William Alden Smith (R – Michigan), qui avait navigué avec le commandant Smith en 1906 et avait eu l'occasion de le rencontrer, voulait savoir pourquoi ce navire avait coulé. Il téléphona à Charles Hilles, secrétaire du président Taft, pour demander quelles mesures devaient être prises. La réponse fut que le président n'avait pas l'intention d'agir. Le mardi matin 16 avril, il s'assit et commença à taper un projet de résolution.",
+        historyP2: "Le lendemain matin, la nouvelle parvint qu'il n'y avait aucun autre survivant de la catastrophe en dehors de ceux se trouvant à bord du Carpathia. L'ampleur véritable du drame était désormais connue de tous. Lorsque le Sénat se réunit ce matin-là, la parole fut donnée au sénateur Smith, qui demanda immédiatement l'adoption de sa résolution autorisant la commission du commerce à enquêter sur la catastrophe. Avec très peu d'opposition, la résolution fut adoptée, et Smith fut nommé par le président de la commission du commerce, Knute Nelson, président de la sous-commission chargée d'enquêter sur le naufrage du Titanic.",
+        historyP3: "Nelson et Smith passèrent le reste de la journée à choisir le groupe de sénateurs qui l'assisterait dans l'enquête. Ils finirent par désigner un nombre égal de républicains et de démocrates. Les membres de la sous-commission étaient :",
         indexTitle: "Enquête du Sénat américain (18 jours d'audiences)",
         dayLabel: "Jour",
         ready: "Disponible",
@@ -373,7 +491,7 @@
           },
           4: {
             date: "Mardi 23 avril 1912",
-            witnesses: "Herbert John Pitman"
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
           }
         },
         impressum: "Mentions légales",
@@ -383,6 +501,10 @@
       es: {
         kicker: "RMS Titanic · Abril – Mayo 1912",
         subtitle: "Archivo cronológico completo de las actas de la investigación del Senado de los EE. UU. de 1912 sobre el hundimiento del RMS Titanic – día a día y testigo a testigo.",
+        inquiryTitle: "La investigación del Senado de EE. UU.",
+        historyP1: "El senador William Alden Smith (R – Míchigan), que había navegado con el capitán Smith en 1906 y había tenido ocasión de conocerlo, quería saber por qué se hundió aquel barco. Llamó por teléfono a Charles Hilles, secretario del presidente Taft, para preguntar qué medidas debían tomarse. La respuesta fue que el presidente no pensaba hacer nada. El martes por la mañana, día 16, se sentó y comenzó a redactar un borrador.",
+        historyP2: "A la mañana siguiente llegó la noticia de que no había otros supervivientes del desastre aparte de los que iban a bordo del Carpathia. La verdadera magnitud de la tragedia era ya conocida por todos. Cuando el Senado se reunió esa mañana, se concedió la palabra al senador Smith, quien pidió de inmediato la aprobación de su resolución para autorizar al Comité de Comercio a investigar el desastre. Con muy poca oposición se aprobó la resolución, y Smith fue designado por el presidente del Comité de Comercio, Knute Nelson, presidente del subcomité encargado de investigar el naufragio del Titanic.",
+        historyP3: "Nelson y Smith pasaron el resto del día seleccionando el panel de senadores que lo auxiliaría en la investigación. Al final eligieron un número igual de republicanos y demócratas. Los miembros del subcomité fueron:",
         indexTitle: "Investigación del Senado de EE. UU. (18 días)",
         dayLabel: "Día",
         ready: "Disponible",
@@ -402,7 +524,7 @@
           },
           4: {
             date: "Martes, 23 de abril de 1912",
-            witnesses: "Herbert John Pitman"
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
           }
         },
         impressum: "Aviso legal",
@@ -410,6 +532,29 @@
         footer: "Actas originales de 1912: Dominio público. Traducciones y diseño © Titanic Inquiry Archive."
       }
     };
+
+    function renderSenators(lang) {
+      const gallery = document.getElementById("senatorsGallery");
+      const chair = senators[0];
+      const row1 = senators.slice(1, 4);
+      const row2 = senators.slice(4, 7);
+
+      function cardHTML(s) {
+        return `
+          <div class="senator-card ${s.chair ? "chair" : ""}">
+            <img src="${s.src}" alt="${s.name}" class="senator-portrait" onerror="this.style.display='none'">
+            <div class="senator-name">${s.name}</div>
+            <div class="senator-meta">${s.role[lang]}</div>
+          </div>
+        `;
+      }
+
+      gallery.innerHTML = `
+        <div class="senators-row">${cardHTML(chair)}</div>
+        <div class="senators-row">${row1.map(cardHTML).join("")}</div>
+        <div class="senators-row">${row2.map(cardHTML).join("")}</div>
+      `;
+    }
 
     function renderDays(lang) {
       const t = translations[lang];
@@ -442,6 +587,10 @@
       document.documentElement.lang = lang;
       document.getElementById("kicker").textContent = t.kicker;
       document.getElementById("subtitle").textContent = t.subtitle;
+      document.getElementById("inquiryTitle").textContent = t.inquiryTitle;
+      document.getElementById("historyP1").textContent = t.historyP1;
+      document.getElementById("historyP2").textContent = t.historyP2;
+      document.getElementById("historyP3").textContent = t.historyP3;
       document.getElementById("indexTitle").textContent = t.indexTitle;
       document.getElementById("linkImpressum").textContent = t.impressum;
       document.getElementById("linkPrivacy").textContent = t.privacy;
@@ -451,10 +600,11 @@
         btn.classList.toggle("active", btn.textContent.toLowerCase() === lang);
       });
 
+      renderSenators(lang);
       renderDays(lang);
     }
 
-    renderDays("de");
+    setLang("de");
   </script>
 </body>
 </html>
