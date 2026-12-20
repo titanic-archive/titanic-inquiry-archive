@@ -125,29 +125,13 @@
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 16px 20px;
+      padding: 18px 22px;
       transition: background 0.18s ease, border-color 0.18s ease;
     }
 
     .witness-card:hover {
       background: var(--bg-card-hover);
       border-color: var(--gold-dim);
-    }
-
-    .witness-left {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .witness-thumb {
-      width: 58px;
-      height: 72px;
-      object-fit: cover;
-      border-radius: 6px;
-      border: 1.5px solid var(--gold);
-      filter: grayscale(100%) contrast(1.05);
-      flex-shrink: 0;
     }
 
     .witness-title {
@@ -176,7 +160,7 @@
 <body>
   <div class="container">
     <div class="top-bar">
-      <a href="index.html" class="back-link">← Home / Archiv</a>
+      <a href="index.html" class="back-link">&#8592; Home / Archiv</a>
       <div class="lang-switcher">
         <button class="lang-btn active" onclick="setLang('de')">DE</button>
         <button class="lang-btn" onclick="setLang('it')">IT</button>
@@ -187,39 +171,52 @@
     </div>
 
     <header class="day-hero">
-      <div class="kicker">US Senate Inquiry · Washington, D.C.</div>
+      <div class="kicker">US Senate Inquiry &middot; Washington, D.C.</div>
       <div class="lang-content active" data-lang="de">
-        <h1>Tag 4 – Dienstag, 23. April 1912</h1>
-        <p class="subtitle">Vierter Verhandlungstag – Fortsetzung der Anhörungen vor dem Unterausschuss des US-Senats in Washington, D.C.</p>
+        <h1>Tag 4 &ndash; Dienstag, 23. April 1912</h1>
+        <p class="subtitle">Vierter Verhandlungstag &ndash; Fortsetzung der Anh&ouml;rungen vor dem Unterausschuss des US-Senats in Washington, D.C.</p>
       </div>
       <div class="lang-content" data-lang="it">
-        <h1>Giorno 4 – Martedì 23 aprile 1912</h1>
-        <p class="subtitle">Quarta giornata d'udienza – Prosecuzione delle audizioni davanti alla sottocommissione del Senato degli Stati Uniti a Washington, D.C.</p>
+        <h1>Giorno 4 &ndash; Marted&igrave; 23 aprile 1912</h1>
+        <p class="subtitle">Quarta giornata d'udienza &ndash; Prosecuzione delle audizioni davanti alla sottocommissione del Senato degli Stati Uniti a Washington, D.C.</p>
       </div>
       <div class="lang-content" data-lang="en">
-        <h1>Day 4 – Tuesday, April 23, 1912</h1>
-        <p class="subtitle">Fourth day of hearings – Continuation of testimony before the US Senate Subcommittee in Washington, D.C.</p>
+        <h1>Day 4 &ndash; Tuesday, April 23, 1912</h1>
+        <p class="subtitle">Fourth day of hearings &ndash; Continuation of testimony before the US Senate Subcommittee in Washington, D.C.</p>
       </div>
       <div class="lang-content" data-lang="fr">
-        <h1>Jour 4 – Mardi 23 avril 1912</h1>
-        <p class="subtitle">Quatrième journée d'audience – Suite des auditions devant la sous-commission du Sénat américain à Washington, D.C.</p>
+        <h1>Jour 4 &ndash; Mardi 23 avril 1912</h1>
+        <p class="subtitle">Quatri&egrave;me journ&eacute;e d'audience &ndash; Suite des auditions devant la sous-commission du S&eacute;nat am&eacute;ricain &agrave; Washington, D.C.</p>
       </div>
       <div class="lang-content" data-lang="es">
-        <h1>Día 4 – Martes, 23 de abril de 1912</h1>
-        <p class="subtitle">Cuarta jornada de audiencias – Continuación de los testimonios ante el subcomité del Senado de EE. UU. en Washington, D.C.</p>
+        <h1>D&iacute;a 4 &ndash; Martes, 23 de abril de 1912</h1>
+        <p class="subtitle">Cuarta jornada de audiencias &ndash; Continuaci&oacute;n de los testimonios ante el subcomit&eacute; del Senado de EE. UU. en Washington, D.C.</p>
       </div>
     </header>
 
     <main class="witness-list">
       <a href="day-4-pitman.html" class="witness-card">
-        <div class="witness-left">
-          <img src="images/HerbertPitman.jpeg" alt="Herbert John Pitman" class="witness-thumb">
-          <div>
-            <div class="witness-title">1. Herbert John Pitman</div>
-            <div class="witness-role">Dritter Offizier der RMS Titanic</div>
-          </div>
+        <div>
+          <div class="witness-title">1. Herbert John Pitman</div>
+          <div class="lang-content active" data-lang="de"><div class="witness-role">Dritter Offizier der RMS Titanic</div></div>
+          <div class="lang-content" data-lang="it"><div class="witness-role">Terzo Ufficiale del RMS Titanic</div></div>
+          <div class="lang-content" data-lang="en"><div class="witness-role">Third Officer, RMS Titanic</div></div>
+          <div class="lang-content" data-lang="fr"><div class="witness-role">Troisi&egrave;me officier du RMS Titanic</div></div>
+          <div class="lang-content" data-lang="es"><div class="witness-role">Tercer Oficial del RMS Titanic</div></div>
         </div>
-        <span class="arrow">→</span>
+        <span class="arrow">&#8594;</span>
+      </a>
+
+      <a href="day-4-fleet.html" class="witness-card">
+        <div>
+          <div class="witness-title">2. Frederick Fleet</div>
+          <div class="lang-content active" data-lang="de"><div class="witness-role">Ausguckmann (Lookout) der RMS Titanic</div></div>
+          <div class="lang-content" data-lang="it"><div class="witness-role">Vedetta (Lookout) del RMS Titanic</div></div>
+          <div class="lang-content" data-lang="en"><div class="witness-role">Lookout, RMS Titanic</div></div>
+          <div class="lang-content" data-lang="fr"><div class="witness-role">Vigie (Lookout) du RMS Titanic</div></div>
+          <div class="lang-content" data-lang="es"><div class="witness-role">Vig&iacute;a (Lookout) del RMS Titanic</div></div>
+        </div>
+        <span class="arrow">&#8594;</span>
       </a>
     </main>
   </div>
