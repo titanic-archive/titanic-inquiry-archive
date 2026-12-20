@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titanic Inquiry Archive — 1912 US Senate Investigation</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <meta name="description" content="Complete 1912 US Senate Titanic Inquiry transcripts & witness biographies in 5 languages (EN, DE, IT, FR, ES). Vollständige Vernehmungsprotokolle der Titanic-Untersuchung 1912.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://titanic-inquiry-archive.org/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://titanic-inquiry-archive.org/">
+  <meta property="og:title" content="Titanic Inquiry Archive – 1912 US Senate Investigation">
+  <meta property="og:description" content="Complete 1912 US Senate Titanic Inquiry transcripts and witness biographies in English, German, Italian, French, and Spanish.">
+  <meta property="og:image" content="https://titanic-inquiry-archive.org/images/IMG_1584.jpeg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Titanic Inquiry Archive – 1912 US Senate Investigation">
+  <meta name="twitter:description" content="Complete 1912 US Senate Titanic Inquiry transcripts & witness biographies in 5 languages.">
+  <meta name="twitter:image" content="https://titanic-inquiry-archive.org/images/IMG_1584.jpeg">
+  <style>
+    :root {
+      --bg-deep: #060d19;
+      --bg-card: #0d1b30;
+      --bg-card-hover: #132542;
+      --gold: #c9a66b;
+      --gold-soft: rgba(201, 166, 107, 0.25);
+      --text-main: #e8edf5;
+      --text-muted: #93a3bc;
+      --border: #1d3252;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #0f213d 0%, var(--bg-deep) 70%);
+      color: var(--text-main);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--gold-soft);
+      padding: 3rem 1.25rem 4.5rem;
+      text-align: center;
+      background:
+        linear-gradient(
+          to bottom,
+          rgba(6, 13, 25, 0.25) 0%,
+          rgba(6, 13, 25, 0.55) 55%,
+          rgba(6, 13, 25, 0.98) 100%
+        ),
+        url('images/IMG_1584.jpeg') center 38% / cover no-repeat;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
+    }
+
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .lang-btn {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.8rem;
+      border-radius: 4px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover, .lang-btn.active {
+      color: var(--bg-deep);
+      background: var(--gold);
+      border-color: var(--gold);
+      font-weight: 600;
+    }
+
+    .kicker {
+      font-family: system-ui, -apple-system, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      font-size: 0.78rem;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.75rem;
+    }
+
+    .subtitle {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 400;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-soft);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+      letter-spacing: 0.03em;
+    }
+
+    .history-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem 1.85rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+    }
+
+    .history-card p {
+      color: var(--text-main);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .history-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .senators-gallery {
+      margin-top: 1.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--gold-soft);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .senators-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.35rem;
+      width: 100%;
+    }
+
+    .senator-card {
+      width: 185px;
+      text-align: center;
+      background: rgba(6, 13, 25, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem 0.75rem;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .senator-card.chair {
+      border-color: var(--gold);
+      width: 210px;
+    }
+
+    .senator-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .senator-portrait {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 4px;
+      border: 1px solid var(--gold-soft);
+      filter: grayscale(100%) contrast(1.06);
+      margin: 0 auto 0.65rem;
+      display: block;
+    }
+
+    .senator-name {
+      font-size: 0.98rem;
+      color: var(--text-main);
+      margin-bottom: 0.2rem;
+    }
+
+    .senator-meta {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.78rem;
+      color: var(--gold);
+    }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .day-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.25rem;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .day-card.active {
+      border-color: var(--gold);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .day-card.active:hover {
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+
+    .day-card.pending {
+      opacity: 0.58;
+      cursor: default;
+    }
+
+    .day-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .day-num {
+      font-size: 1.15rem;
+      color: var(--text-main);
+    }
+
+    .badge {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 3px;
+    }
+
+    .badge.ready {
+      background: var(--gold);
+      color: var(--bg-deep);
+      font-weight: 700;
+    }
+
+    .badge.soon {
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .day-date {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+    }
+
+    .day-witnesses {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.25rem;
+      text-align: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      background: rgba(6, 13, 25, 0.85);
+    }
+
+    .footer-links {
+      margin-bottom: 0.8rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="lang-bar" aria-label="Language selector">
+      <button class="lang-btn active" onclick="setLang('de')">DE</button>
+      <button class="lang-btn" onclick="setLang('it')">IT</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" onclick="setLang('fr')">FR</button>
+      <button class="lang-btn" onclick="setLang('es')">ES</button>
+    </nav>
+
+    <div class="kicker" id="kicker">RMS Titanic · April – Mai 1912</div>
+    <h1>Titanic Inquiry Archive</h1>
+    <p class="subtitle" id="subtitle">
+      Vollständiges, chronologisches Archiv der Anhörungen des US-Senats zum Untergang der RMS Titanic – Tag für Tag und Zeuge für Zeuge.
+    </p>
+  </header>
+
+  <main>
+    <section aria-labelledby="inquiryTitle">
+      <h2 class="section-title" id="inquiryTitle">Die US-Senatsuntersuchung</h2>
+      <div class="history-card">
+        <p id="historyP1"></p>
+        <p id="historyP2"></p>
+        <p id="historyP3"></p>
+
+        <div class="senators-gallery" id="senatorsGallery"></div>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="indexTitle">US-Senatsuntersuchung (18 Verhandlungstage)</h2>
+    <div class="days-grid" id="daysGrid"></div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="impressum.html" id="linkImpressum">Impressum</a>
+      <a href="datenschutz.html" id="linkPrivacy">Datenschutz</a>
+    </div>
+    <p id="footerNote">
+      Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen &amp; Gestaltung © Titanic Inquiry Archive.
+    </p>
+  </footer>
+
+  <script>
+    const senators = [
+      { src: "images/Smith.jpg", name: "William A. Smith", role: { de: "R – Michigan (Vorsitz)", it: "R – Michigan (Presidente)", en: "R – Michigan (Chairman)", fr: "R – Michigan (Président)", es: "R – Michigan (Presidente)" }, chair: true },
+      { src: "images/Bourne.jpg", name: "Jonathan Bourne", role: { de: "R – Oregon", it: "R – Oregon", en: "R – Oregon", fr: "R – Oregon", es: "R – Oregon" } },
+      { src: "images/Burton.jpg", name: "Theodore Burton", role: { de: "R – Ohio", it: "R – Ohio", en: "R – Ohio", fr: "R – Ohio", es: "R – Ohio" } },
+      { src: "images/Fletcher.jpg", name: "Duncan Fletcher", role: { de: "D – Florida", it: "D – Florida", en: "D – Florida", fr: "D – Florida", es: "D – Florida" } },
+      { src: "images/newlands.jpg", name: "Francis G. Newlands", role: { de: "D – Nevada", it: "D – Nevada", en: "D – Nevada", fr: "D – Nevada", es: "D – Nevada" } },
+      { src: "images/perkins.jpg", name: "George C. Perkins", role: { de: "R – Kalifornien", it: "R – California", en: "R – California", fr: "R – Californie", es: "R – California" } },
+      { src: "images/simmons.jpg", name: "Furnifold M. Simmons", role: { de: "D – North Carolina", it: "D – Carolina del Nord", en: "D – North Carolina", fr: "D – Caroline du Nord", es: "D – Carolina del Norte" } }
+    ];
+
+    const translations = {
+      de: {
+        kicker: "RMS Titanic · April – Mai 1912",
+        subtitle: "Vollständiges, chronologisches Archiv der Anhörungen des US-Senats zum Untergang der RMS Titanic – Tag für Tag und Zeuge für Zeuge.",
+        inquiryTitle: "Die US-Senatsuntersuchung",
+        historyP1: "Senator William Alden Smith (R – Michigan), der 1906 mit Kapitän Smith gereist war und ihn persönlich kannte, wollte wissen, warum dieses Schiff untergegangen war. Er telefonierte mit Charles Hilles, dem Sekretär von Präsident Taft, um zu fragen, welche Maßnahmen ergriffen werden sollten. Die Antwort lautete, dass der Präsident nichts zu unternehmen beabsichtige. Am Dienstagmorgen, dem 16. April, setzte er sich hin und begann, einen Entwurf zu tippen.",
+        historyP2: "Am folgenden Morgen lag die Nachricht vor, dass es außer den Passagieren an Bord der Carpathia keine Überlebenden der Katastrophe gab. Das volle Ausmaß des Unglücks war nun allen bekannt. Als der Senat an diesem Morgen zusammentrat, wurde das Wort an Senator Smith erteilt, der umgehend die Annahme seiner Resolution beantragte, die den Handelsausschuss ermächtigte, die Katastrophe zu untersuchen. Bei nur sehr geringem Widerstand wurde die Resolution angenommen, und Smith wurde vom Vorsitzenden des Handelsausschusses, Knute Nelson, zum Vorsitzenden des Unterausschusses zur Untersuchung des Titanic-Unglücks ernannt.",
+        historyP3: "Nelson und Smith verbrachten den Rest des Tages damit, das Gremium der Senatoren auszuwählen, das ihn bei der Untersuchung unterstützen sollte. Schließlich wählten sie eine gleiche Anzahl von Republikanern und Demokraten. Die Mitglieder des Unterausschusses waren:",
+        indexTitle: "US-Senatsuntersuchung (18 Verhandlungstage)",
+        dayLabel: "Tag",
+        ready: "Verfügbar",
+        soon: "In Vorbereitung",
+        days: {
+          1: {
+            date: "Freitag, 19. April 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Samstag, 20. April 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin u. a."
+          },
+          3: {
+            date: "Montag, 22. April 1912",
+            witnesses: "Philip A. S. Franklin u. a."
+          },
+          4: {
+            date: "Dienstag, 23. April 1912",
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
+          }
+        },
+        impressum: "Impressum",
+        privacy: "Datenschutz",
+        footer: "Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen & Gestaltung © Titanic Inquiry Archive."
+      },
+      it: {
+        kicker: "RMS Titanic · Aprile – Maggio 1912",
+        subtitle: "Archivio completo e cronologico dei verbali dell'inchiesta del Senato degli Stati Uniti sul naufragio del RMS Titanic – giorno per giorno e testimone per testimone.",
+        inquiryTitle: "L'inchiesta del Senato degli Stati Uniti",
+        historyP1: "Il senatore William Alden Smith (R – Michigan), che aveva navigato con il comandante Smith nel 1906 e aveva avuto modo di conoscerlo, voleva sapere perché quella nave fosse affondata. Telefonò a Charles Hilles, segretario del presidente Taft, per chiedere quali provvedimenti prendere. La risposta fu che il presidente non intendeva fare nulla. Martedì mattina, 16 aprile, si sedette e iniziò a redigere una bozza.",
+        historyP2: "La mattina seguente giunse notizia che non c'erano altri sopravvissuti al disastro, all'infuori di quelli a bordo del Carpathia. La reale portata della tragedia era ormai nota a tutti. Quando il Senato si riunì quella mattina, la parola fu concessa al senatore Smith, che chiese subito l'approvazione della sua risoluzione per autorizzare la Commissione commercio a indagare sul disastro. Con pochissima opposizione la risoluzione fu approvata e Smith fu nominato dal presidente della Commissione commercio, Knute Nelson, presidente della sottocommissione incaricata di indagare sul naufragio del Titanic.",
+        historyP3: "Nelson e Smith trascorsero il resto della giornata scegliendo il collegio di senatori che lo avrebbe affiancato nell'inchiesta. Alla fine selezionarono un ugual numero di repubblicani e democratici. I membri della sottocommissione erano:",
+        indexTitle: "Inchiesta del Senato USA (18 giorni di udienze)",
+        dayLabel: "Giorno",
+        ready: "Disponibile",
+        soon: "In preparazione",
+        days: {
+          1: {
+            date: "Venerdì 19 aprile 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Sabato 20 aprile 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin e altri"
+          },
+          3: {
+            date: "Lunedì 22 aprile 1912",
+            witnesses: "Philip A. S. Franklin e altri"
+          },
+          4: {
+            date: "Martedì 23 aprile 1912",
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
+          }
+        },
+        impressum: "Note legali (Impressum)",
+        privacy: "Privacy",
+        footer: "Verbali originali del 1912: Pubblico Dominio. Traduzioni e design © Titanic Inquiry Archive."
+      },
+      en: {
+        kicker: "RMS Titanic · April – May 1912",
+        subtitle: "Complete, chronological archive of the 1912 United States Senate Inquiry transcripts into the sinking of the RMS Titanic – day by day, witness by witness.",
+        inquiryTitle: "The U.S. Senate Inquiry",
+        historyP1: "Senator William Alden Smith (R – Michigan), who had sailed with Captain Smith in 1906 and had a chance to meet the man, wanted to know why this ship went down. He telephoned Charles Hilles, Secretary to President Taft, to ask what action was to be taken. The reply was that the President intended to do nothing. On Tuesday morning, the 16th, he sat down and began typing out a draft.",
+        historyP2: "The following morning, word had been received showing that there were no other survivors of the disaster, apart from those on board the Carpathia. The true scope of the disaster was now completely known to all. As the Senate met that morning, the floor was turned over to Senator Smith, who immediately asked for passage of his resolution which authorized the Committee on Commerce to investigate the disaster. With very little opposition the resolution was carried, and Smith was appointed by the Commerce Committee chairman, Knute Nelson, as chairman of the subcommittee to look into the Titanic disaster.",
+        historyP3: "Nelson and Smith spent the remainder of the day selecting the panel of Senators that would aid him in the inquiry. In the end they selected an equal number of Republicans and Democrats. The members of the Subcommittee were:",
+        indexTitle: "US Senate Inquiry (18 Days of Hearings)",
+        dayLabel: "Day",
+        ready: "Available",
+        soon: "In preparation",
+        days: {
+          1: {
+            date: "Friday, April 19, 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Saturday, April 20, 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al."
+          },
+          3: {
+            date: "Monday, April 22, 1912",
+            witnesses: "Philip A. S. Franklin et al."
+          },
+          4: {
+            date: "Tuesday, April 23, 1912",
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
+          }
+        },
+        impressum: "Legal Notice",
+        privacy: "Privacy Policy",
+        footer: "Original 1912 transcripts: Public Domain. Translations & design © Titanic Inquiry Archive."
+      },
+      fr: {
+        kicker: "RMS Titanic · Avril – Mai 1912",
+        subtitle: "Archive chronologique complète des audiences du Sénat américain de 1912 sur le naufrage du RMS Titanic – jour par jour et témoin par témoin.",
+        inquiryTitle: "L'enquête du Sénat américain",
+        historyP1: "Le sénateur William Alden Smith (R – Michigan), qui avait navigué avec le commandant Smith en 1906 et avait eu l'occasion de le rencontrer, voulait savoir pourquoi ce navire avait coulé. Il téléphona à Charles Hilles, secrétaire du président Taft, pour demander quelles mesures devaient être prises. La réponse fut que le président n'avait pas l'intention d'agir. Le mardi matin 16 avril, il s'assit et commença à taper un projet de résolution.",
+        historyP2: "Le lendemain matin, la nouvelle parvint qu'il n'y avait aucun autre survivant de la catastrophe en dehors de ceux se trouvant à bord du Carpathia. L'ampleur véritable du drame était désormais connue de tous. Lorsque le Sénat se réunit ce matin-là, la parole fut donnée au sénateur Smith, qui demanda immédiatement l'adoption de sa résolution autorisant la commission du commerce à enquêter sur la catastrophe. Avec très peu d'opposition, la résolution fut adoptée, et Smith fut nommé par le président de la commission du commerce, Knute Nelson, président de la sous-commission chargée d'enquêter sur le naufrage du Titanic.",
+        historyP3: "Nelson et Smith passèrent le reste de la journée à choisir le groupe de sénateurs qui l'assisterait dans l'enquête. Ils finirent par désigner un nombre égal de républicains et de démocrates. Les membres de la sous-commission étaient :",
+        indexTitle: "Enquête du Sénat américain (18 jours d'audiences)",
+        dayLabel: "Jour",
+        ready: "Disponible",
+        soon: "En préparation",
+        days: {
+          1: {
+            date: "Vendredi 19 avril 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Samedi 20 avril 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al."
+          },
+          3: {
+            date: "Lundi 22 avril 1912",
+            witnesses: "Philip A. S. Franklin et al."
+          },
+          4: {
+            date: "Mardi 23 avril 1912",
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
+          }
+        },
+        impressum: "Mentions légales",
+        privacy: "Confidentialité",
+        footer: "Transcriptions originales de 1912 : Domaine public. Traductions et design © Titanic Inquiry Archive."
+      },
+      es: {
+        kicker: "RMS Titanic · Abril – Mayo 1912",
+        subtitle: "Archivo cronológico completo de las actas de la investigación del Senado de los EE. UU. de 1912 sobre el hundimiento del RMS Titanic – día a día y testigo a testigo.",
+        inquiryTitle: "La investigación del Senado de EE. UU.",
+        historyP1: "El senador William Alden Smith (R – Míchigan), que había navegado con el capitán Smith en 1906 y había tenido ocasión de conocerlo, quería saber por qué se hundió aquel barco. Llamó por teléfono a Charles Hilles, secretario del presidente Taft, para preguntar qué medidas debían tomarse. La respuesta fue que el presidente no pensaba hacer nada. El martes por la mañana, día 16, se sentó y comenzó a redactar un borrador.",
+        historyP2: "A la mañana siguiente llegó la noticia de que no había otros supervivientes del desastre aparte de los que iban a bordo del Carpathia. La verdadera magnitud de la tragedia era ya conocida por todos. Cuando el Senado se reunió esa mañana, se concedió la palabra al senador Smith, quien pidió de inmediato la aprobación de su resolución para autorizar al Comité de Comercio a investigar el desastre. Con muy poca oposición se aprobó la resolución, y Smith fue designado por el presidente del Comité de Comercio, Knute Nelson, presidente del subcomité encargado de investigar el naufragio del Titanic.",
+        historyP3: "Nelson y Smith pasaron el resto del día seleccionando el panel de senadores que lo auxiliaría en la investigación. Al final eligieron un número igual de republicanos y demócratas. Los miembros del subcomité fueron:",
+        indexTitle: "Investigación del Senado de EE. UU. (18 días)",
+        dayLabel: "Día",
+        ready: "Disponible",
+        soon: "En preparación",
+        days: {
+          1: {
+            date: "Viernes, 19 de abril de 1912",
+            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
+          },
+          2: {
+            date: "Sábado, 20 de abril de 1912",
+            witnesses: "Charles H. Lightoller, Philip A. S. Franklin y otros"
+          },
+          3: {
+            date: "Lunes, 22 de abril de 1912",
+            witnesses: "Philip A. S. Franklin y otros"
+          },
+          4: {
+            date: "Martes, 23 de abril de 1912",
+            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
+          }
+        },
+        impressum: "Aviso legal",
+        privacy: "Privacidad",
+        footer: "Actas originales de 1912: Dominio público. Traducciones y diseño © Titanic Inquiry Archive."
+      }
+    };
+
+    function renderSenators(lang) {
+      const gallery = document.getElementById("senatorsGallery");
+      const chair = senators[0];
+      const row1 = senators.slice(1, 4);
+      const row2 = senators.slice(4, 7);
+
+      function cardHTML(s) {
+        return `
+          <div class="senator-card ${s.chair ? "chair" : ""}">
+            <img src="${s.src}" alt="${s.name}" class="senator-portrait" onerror="this.style.display='none'">
+            <div class="senator-name">${s.name}</div>
+            <div class="senator-meta">${s.role[lang]}</div>
+          </div>
+        `;
+      }
+
+      gallery.innerHTML = `
+        <div class="senators-row">${cardHTML(chair)}</div>
+        <div class="senators-row">${row1.map(cardHTML).join("")}</div>
+        <div class="senators-row">${row2.map(cardHTML).join("")}</div>
+      `;
+    }
+
+    function renderDays(lang) {
+      const t = translations[lang];
+      const grid = document.getElementById("daysGrid");
+      grid.innerHTML = "";
+
+      for (let i = 1; i <= 18; i++) {
+        const dayInfo = t.days[i];
+        const isReady = Boolean(dayInfo);
+        const card = document.createElement(isReady ? "a" : "div");
+        card.className = "day-card " + (isReady ? "active" : "pending");
+        if (isReady) card.href = `day-${i}.html`;
+
+        card.innerHTML = `
+          <div>
+            <div class="day-header">
+              <span class="day-num">${t.dayLabel} ${i}</span>
+              <span class="badge ${isReady ? "ready" : "soon"}">${isReady ? t.ready : t.soon}</span>
+            </div>
+            ${isReady ? `<div class="day-date">${dayInfo.date}</div>` : ""}
+            ${isReady ? `<p class="day-witnesses">${dayInfo.witnesses}</p>` : ""}
+          </div>
+        `;
+        grid.appendChild(card);
+      }
+    }
+
+    function setLang(lang) {
+      const t = translations[lang];
+      document.documentElement.lang = lang;
+      document.getElementById("kicker").textContent = t.kicker;
+      document.getElementById("subtitle").textContent = t.subtitle;
+      document.getElementById("inquiryTitle").textContent = t.inquiryTitle;
+      document.getElementById("historyP1").textContent = t.historyP1;
+      document.getElementById("historyP2").textContent = t.historyP2;
+      document.getElementById("historyP3").textContent = t.historyP3;
+      document.getElementById("indexTitle").textContent = t.indexTitle;
+      document.getElementById("linkImpressum").textContent = t.impressum;
+      document.getElementById("linkPrivacy").textContent = t.privacy;
+      document.getElementById("footerNote").textContent = t.footer;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.textContent.toLowerCase() === lang);
+      });
+
+      renderSenators(lang);
+      renderDays(lang);
+    }
+
+    setLang("de");
+  </script>
+</body>
+</html>
