@@ -38,7 +38,7 @@
       font-family: Georgia, "Times New Roman", serif;
       background: radial-gradient(circle at top, #0f213d 0%, var(--bg-deep) 70%);
       color: var(--text-main);
-      line-height: 1.65;
+      line-height: 1.7;
       min-height: 100vh;
     }
 
@@ -119,89 +119,65 @@
       color: var(--gold);
       border-bottom: 1px solid var(--gold-soft);
       padding-bottom: 0.5rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.35rem;
       letter-spacing: 0.03em;
+      text-align: center;
     }
 
-    .history-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.75rem 1.85rem;
-      margin-bottom: 2.5rem;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+    .history-flow {
+      max-width: 780px;
+      margin: 0 auto 3rem;
     }
 
-    .history-card p {
+    .history-flow p {
       color: var(--text-main);
-      font-size: 1rem;
+      font-size: 0.98rem;
       margin-bottom: 1rem;
     }
 
-    .history-card p:last-child {
-      margin-bottom: 0;
-    }
-
+    /* Freistehende 1-3-3 Senator-Galerie wie im Screenshot */
     .senators-gallery {
-      margin-top: 1.75rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--gold-soft);
+      margin: 1.75rem 0;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 1.5rem;
+      gap: 1.2rem;
     }
 
     .senators-row {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 1.35rem;
-      width: 100%;
+      gap: 1.1rem;
     }
 
-    .senator-card {
-      width: 185px;
+    .senator-item {
+      width: 146px;
       text-align: center;
-      background: rgba(6, 13, 25, 0.55);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.85rem 0.75rem;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .senator-card.chair {
-      border-color: var(--gold);
-      width: 210px;
-    }
-
-    .senator-card:hover {
-      border-color: var(--gold);
-      transform: translateY(-2px);
     }
 
     .senator-portrait {
-      width: 120px;
-      height: 150px;
+      width: 126px;
+      height: 156px;
       object-fit: cover;
       object-position: top center;
-      border-radius: 4px;
-      border: 1px solid var(--gold-soft);
-      filter: grayscale(100%) contrast(1.06);
-      margin: 0 auto 0.65rem;
       display: block;
+      margin: 0 auto 0.45rem;
+      filter: grayscale(100%) contrast(1.08);
+      border-bottom: 2px solid var(--gold-soft);
     }
 
     .senator-name {
-      font-size: 0.98rem;
+      font-size: 0.88rem;
       color: var(--text-main);
-      margin-bottom: 0.2rem;
+      line-height: 1.25;
     }
 
     .senator-meta {
       font-family: system-ui, -apple-system, sans-serif;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       color: var(--gold);
+      line-height: 1.25;
     }
 
     .days-grid {
@@ -308,6 +284,11 @@
     .footer-links a:hover {
       text-decoration: underline;
     }
+
+    @media (max-width: 520px) {
+      .senator-item { width: 105px; }
+      .senator-portrait { width: 96px; height: 120px; }
+    }
   </style>
 </head>
 <body>
@@ -331,12 +312,16 @@
   <main>
     <section aria-labelledby="inquiryTitle">
       <h2 class="section-title" id="inquiryTitle">Die US-Senatsuntersuchung</h2>
-      <div class="history-card">
+      <div class="history-flow">
         <p id="historyP1"></p>
         <p id="historyP2"></p>
         <p id="historyP3"></p>
 
         <div class="senators-gallery" id="senatorsGallery"></div>
+
+        <p id="historyP4"></p>
+        <p id="historyP5"></p>
+        <p id="historyP6"></p>
       </div>
     </section>
 
@@ -356,13 +341,13 @@
 
   <script>
     const senators = [
-      { src: "images/Smith.jpg", name: "William A. Smith", role: { de: "R – Michigan (Vorsitz)", it: "R – Michigan (Presidente)", en: "R – Michigan (Chairman)", fr: "R – Michigan (Président)", es: "R – Michigan (Presidente)" }, chair: true },
-      { src: "images/Bourne.jpg", name: "Jonathan Bourne", role: { de: "R – Oregon", it: "R – Oregon", en: "R – Oregon", fr: "R – Oregon", es: "R – Oregon" } },
-      { src: "images/Burton.jpg", name: "Theodore Burton", role: { de: "R – Ohio", it: "R – Ohio", en: "R – Ohio", fr: "R – Ohio", es: "R – Ohio" } },
-      { src: "images/Fletcher.jpg", name: "Duncan Fletcher", role: { de: "D – Florida", it: "D – Florida", en: "D – Florida", fr: "D – Florida", es: "D – Florida" } },
-      { src: "images/newlands.jpg", name: "Francis G. Newlands", role: { de: "D – Nevada", it: "D – Nevada", en: "D – Nevada", fr: "D – Nevada", es: "D – Nevada" } },
-      { src: "images/perkins.jpg", name: "George C. Perkins", role: { de: "R – Kalifornien", it: "R – California", en: "R – California", fr: "R – Californie", es: "R – California" } },
-      { src: "images/simmons.jpg", name: "Furnifold M. Simmons", role: { de: "D – North Carolina", it: "D – Carolina del Nord", en: "D – North Carolina", fr: "D – Caroline du Nord", es: "D – Carolina del Norte" } }
+      { src: "images/Smith.jpg", name: "William A. Smith", role: { de: "(R – Michigan)", it: "(R – Michigan)", en: "(R – Michigan)", fr: "(R – Michigan)", es: "(R – Michigan)" } },
+      { src: "images/Bourne.jpg", name: "Jonathan Bourne", role: { de: "(R – Oregon)", it: "(R – Oregon)", en: "(R – Oregon)", fr: "(R – Oregon)", es: "(R – Oregon)" } },
+      { src: "images/Burton.jpg", name: "Theodore Burton", role: { de: "(R – Ohio)", it: "(R – Ohio)", en: "(R – Ohio)", fr: "(R – Ohio)", es: "(R – Ohio)" } },
+      { src: "images/Fletcher.jpg", name: "Duncan Fletcher", role: { de: "(D – Florida)", it: "(D – Florida)", en: "(D – Florida)", fr: "(D – Florida)", es: "(D – Florida)" } },
+      { src: "images/newlands.jpg", name: "Francis G. Newlands", role: { de: "(D – Nevada)", it: "(D – Nevada)", en: "(D – Nevada)", fr: "(D – Nevada)", es: "(D – Nevada)" } },
+      { src: "images/perkins.jpg", name: "George C. Perkins", role: { de: "(R – California)", it: "(R – California)", en: "(R – California)", fr: "(R – Californie)", es: "(R – California)" } },
+      { src: "images/simmons.jpg", name: "Furnifold Simmons", role: { de: "(D – North Carolina)", it: "(D – Carolina del Nord)", en: "(D – North Carolina)", fr: "(D – Caroline du Nord)", es: "(D – Carolina del Norte)" } }
     ];
 
     const translations = {
@@ -373,27 +358,18 @@
         historyP1: "Senator William Alden Smith (R – Michigan), der 1906 mit Kapitän Smith gereist war und ihn persönlich kannte, wollte wissen, warum dieses Schiff untergegangen war. Er telefonierte mit Charles Hilles, dem Sekretär von Präsident Taft, um zu fragen, welche Maßnahmen ergriffen werden sollten. Die Antwort lautete, dass der Präsident nichts zu unternehmen beabsichtige. Am Dienstagmorgen, dem 16. April, setzte er sich hin und begann, einen Entwurf zu tippen.",
         historyP2: "Am folgenden Morgen lag die Nachricht vor, dass es außer den Passagieren an Bord der Carpathia keine Überlebenden der Katastrophe gab. Das volle Ausmaß des Unglücks war nun allen bekannt. Als der Senat an diesem Morgen zusammentrat, wurde das Wort an Senator Smith erteilt, der umgehend die Annahme seiner Resolution beantragte, die den Handelsausschuss ermächtigte, die Katastrophe zu untersuchen. Bei nur sehr geringem Widerstand wurde die Resolution angenommen, und Smith wurde vom Vorsitzenden des Handelsausschusses, Knute Nelson, zum Vorsitzenden des Unterausschusses zur Untersuchung des Titanic-Unglücks ernannt.",
         historyP3: "Nelson und Smith verbrachten den Rest des Tages damit, das Gremium der Senatoren auszuwählen, das ihn bei der Untersuchung unterstützen sollte. Schließlich wählten sie eine gleiche Anzahl von Republikanern und Demokraten. Die Mitglieder des Unterausschusses waren:",
+        historyP4: "Am Donnerstag, dem 18., setzte sich das Marineministerium mit Senator Smith in Verbindung und teilte ihm mit, dass mehrere bedeutende Telegramme von J. Bruce Ismay abgefangen worden seien. Diese Telegramme deuteten darauf hin, dass Ismay hoffte, zusammen mit der Crew direkt nach England zurückzukehren, ohne amerikanischen Boden zu betreten. Smith beschloss sofort, die Angelegenheit weiterzuverfolgen, und arrangierte ein Treffen um die Mittagszeit im Weißen Haus.",
+        historyP5: "Während des Treffens fragte Smith nach der Rechtmäßigkeit einer Vorladung britischer Staatsbürger. Taft erklärte nach Rücksprache mit Generalstaatsanwalt George Wickersham, dass es daran keinen Zweifel gebe, solange sie sich in den Vereinigten Staaten befänden.",
+        historyP6: "An diesem Nachmittag fand die erste Sitzung des Untersuchungsausschusses statt, in der die Ismay-Telegramme erörtert wurden. Smith fragte, welche der anderen Senatoren ihn begleiten würden.",
         indexTitle: "US-Senatsuntersuchung (18 Verhandlungstage)",
         dayLabel: "Tag",
         ready: "Verfügbar",
         soon: "In Vorbereitung",
         days: {
-          1: {
-            date: "Freitag, 19. April 1912",
-            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
-          },
-          2: {
-            date: "Samstag, 20. April 1912",
-            witnesses: "Charles H. Lightoller, Philip A. S. Franklin u. a."
-          },
-          3: {
-            date: "Montag, 22. April 1912",
-            witnesses: "Philip A. S. Franklin u. a."
-          },
-          4: {
-            date: "Dienstag, 23. April 1912",
-            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
-          }
+          1: { date: "Freitag, 19. April 1912", witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford" },
+          2: { date: "Samstag, 20. April 1912", witnesses: "Charles H. Lightoller, Philip A. S. Franklin u. a." },
+          3: { date: "Montag, 22. April 1912", witnesses: "Philip A. S. Franklin u. a." },
+          4: { date: "Dienstag, 23. April 1912", witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen" }
         },
         impressum: "Impressum",
         privacy: "Datenschutz",
@@ -406,27 +382,18 @@
         historyP1: "Il senatore William Alden Smith (R – Michigan), che aveva navigato con il comandante Smith nel 1906 e aveva avuto modo di conoscerlo, voleva sapere perché quella nave fosse affondata. Telefonò a Charles Hilles, segretario del presidente Taft, per chiedere quali provvedimenti prendere. La risposta fu che il presidente non intendeva fare nulla. Martedì mattina, 16 aprile, si sedette e iniziò a redigere una bozza.",
         historyP2: "La mattina seguente giunse notizia che non c'erano altri sopravvissuti al disastro, all'infuori di quelli a bordo del Carpathia. La reale portata della tragedia era ormai nota a tutti. Quando il Senato si riunì quella mattina, la parola fu concessa al senatore Smith, che chiese subito l'approvazione della sua risoluzione per autorizzare la Commissione commercio a indagare sul disastro. Con pochissima opposizione la risoluzione fu approvata e Smith fu nominato dal presidente della Commissione commercio, Knute Nelson, presidente della sottocommissione incaricata di indagare sul naufragio del Titanic.",
         historyP3: "Nelson e Smith trascorsero il resto della giornata scegliendo il collegio di senatori che lo avrebbe affiancato nell'inchiesta. Alla fine selezionarono un ugual numero di repubblicani e democratici. I membri della sottocommissione erano:",
+        historyP4: "Giovedì 18, il Dipartimento della Marina contattò il senatore Smith avvisandolo che erano stati intercettati diversi messaggi significativi inviati da J. Bruce Ismay. Quei telegrammi lasciavano intendere che Ismay sperasse di tornare direttamente in Inghilterra insieme all'equipaggio, senza mettere piede sul suolo americano. Smith decise subito di approfondire la questione e organizzò un incontro a mezzogiorno alla Casa Bianca.",
+        historyP5: "Durante l'incontro Smith chiese informazioni sulla legittimità di convocare cittadini britannici. Taft, dopo aver consultato il procuratore generale George Wickersham, disse che non vi erano dubbi finché si trovavano negli Stati Uniti.",
+        historyP6: "Quel pomeriggio si tenne la prima riunione della sottocommissione d'inchiesta, durante la quale furono discussi i messaggi di Ismay. Smith chiese quali altri senatori lo avrebbero accompagnato.",
         indexTitle: "Inchiesta del Senato USA (18 giorni di udienze)",
         dayLabel: "Giorno",
         ready: "Disponibile",
         soon: "In preparazione",
         days: {
-          1: {
-            date: "Venerdì 19 aprile 1912",
-            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
-          },
-          2: {
-            date: "Sabato 20 aprile 1912",
-            witnesses: "Charles H. Lightoller, Philip A. S. Franklin e altri"
-          },
-          3: {
-            date: "Lunedì 22 aprile 1912",
-            witnesses: "Philip A. S. Franklin e altri"
-          },
-          4: {
-            date: "Martedì 23 aprile 1912",
-            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
-          }
+          1: { date: "Venerdì 19 aprile 1912", witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford" },
+          2: { date: "Sabato 20 aprile 1912", witnesses: "Charles H. Lightoller, Philip A. S. Franklin e altri" },
+          3: { date: "Lunedì 22 aprile 1912", witnesses: "Philip A. S. Franklin e altri" },
+          4: { date: "Martedì 23 aprile 1912", witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen" }
         },
         impressum: "Note legali (Impressum)",
         privacy: "Privacy",
@@ -439,27 +406,18 @@
         historyP1: "Senator William Alden Smith (R – Michigan), who had sailed with Captain Smith in 1906 and had a chance to meet the man, wanted to know why this ship went down. He telephoned Charles Hilles, Secretary to President Taft, to ask what action was to be taken. The reply was that the President intended to do nothing. On Tuesday morning, the 16th, he sat down and began typing out a draft.",
         historyP2: "The following morning, word had been received showing that there were no other survivors of the disaster, apart from those on board the Carpathia. The true scope of the disaster was now completely known to all. As the Senate met that morning, the floor was turned over to Senator Smith, who immediately asked for passage of his resolution which authorized the Committee on Commerce to investigate the disaster. With very little opposition the resolution was carried, and Smith was appointed by the Commerce Committee chairman, Knute Nelson, as chairman of the subcommittee to look into the Titanic disaster.",
         historyP3: "Nelson and Smith spent the remainder of the day selecting the panel of Senators that would aid him in the inquiry. In the end they selected an equal number of Republicans and Democrats. The members of the Subcommittee were:",
+        historyP4: "On Thursday the 18th, the Department of the Navy contacted Senator Smith, advising him that they had intercepted several significant messages sent by J. Bruce Ismay. These telegrams intimated that Ismay was hoping to go directly back to England, along with the crew, without setting foot on American soil. Smith immediately decided to press the issue and arranged a noon meeting at the White House.",
+        historyP5: "During the meeting, Smith asked about the legalities of subpoenaing British citizens. Taft, after checking with Attorney-General George Wickersham, said there was no question so long as they were in the United States.",
+        historyP6: "That afternoon, the first meeting of the investigative subcommittee was held, during which the Ismay messages were discussed. Smith asked which of the other Senators would accompany him.",
         indexTitle: "US Senate Inquiry (18 Days of Hearings)",
         dayLabel: "Day",
         ready: "Available",
         soon: "In preparation",
         days: {
-          1: {
-            date: "Friday, April 19, 1912",
-            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
-          },
-          2: {
-            date: "Saturday, April 20, 1912",
-            witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al."
-          },
-          3: {
-            date: "Monday, April 22, 1912",
-            witnesses: "Philip A. S. Franklin et al."
-          },
-          4: {
-            date: "Tuesday, April 23, 1912",
-            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
-          }
+          1: { date: "Friday, April 19, 1912", witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford" },
+          2: { date: "Saturday, April 20, 1912", witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al." },
+          3: { date: "Monday, April 22, 1912", witnesses: "Philip A. S. Franklin et al." },
+          4: { date: "Tuesday, April 23, 1912", witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen" }
         },
         impressum: "Legal Notice",
         privacy: "Privacy Policy",
@@ -472,27 +430,18 @@
         historyP1: "Le sénateur William Alden Smith (R – Michigan), qui avait navigué avec le commandant Smith en 1906 et avait eu l'occasion de le rencontrer, voulait savoir pourquoi ce navire avait coulé. Il téléphona à Charles Hilles, secrétaire du président Taft, pour demander quelles mesures devaient être prises. La réponse fut que le président n'avait pas l'intention d'agir. Le mardi matin 16 avril, il s'assit et commença à taper un projet de résolution.",
         historyP2: "Le lendemain matin, la nouvelle parvint qu'il n'y avait aucun autre survivant de la catastrophe en dehors de ceux se trouvant à bord du Carpathia. L'ampleur véritable du drame était désormais connue de tous. Lorsque le Sénat se réunit ce matin-là, la parole fut donnée au sénateur Smith, qui demanda immédiatement l'adoption de sa résolution autorisant la commission du commerce à enquêter sur la catastrophe. Avec très peu d'opposition, la résolution fut adoptée, et Smith fut nommé par le président de la commission du commerce, Knute Nelson, président de la sous-commission chargée d'enquêter sur le naufrage du Titanic.",
         historyP3: "Nelson et Smith passèrent le reste de la journée à choisir le groupe de sénateurs qui l'assisterait dans l'enquête. Ils finirent par désigner un nombre égal de républicains et de démocrates. Les membres de la sous-commission étaient :",
+        historyP4: "Le jeudi 18, le département de la Marine contacta le sénateur Smith pour l'informer qu'il avait intercepté plusieurs messages importants envoyés par J. Bruce Ismay. Ces télégrammes laissaient entendre qu'Ismay espérait rentrer directement en Angleterre avec l'équipage, sans poser le pied sur le sol américain. Smith décida aussitôt d'insister et organisa une réunion à midi à la Maison-Blanche.",
+        historyP5: "Au cours de la réunion, Smith s'enquit de la légalité d'assigner des citoyens britanniques. Taft, après avoir consulté le procureur général George Wickersham, déclara que cela ne posait aucun problème tant qu'ils se trouvaient aux États-Unis.",
+        historyP6: "Cet après-midi-là se tint la première réunion de la sous-commission d'enquête, au cours de laquelle les messages d'Ismay furent examinés. Smith demanda quels autres sénateurs l'accompagneraient.",
         indexTitle: "Enquête du Sénat américain (18 jours d'audiences)",
         dayLabel: "Jour",
         ready: "Disponible",
         soon: "En préparation",
         days: {
-          1: {
-            date: "Vendredi 19 avril 1912",
-            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
-          },
-          2: {
-            date: "Samedi 20 avril 1912",
-            witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al."
-          },
-          3: {
-            date: "Lundi 22 avril 1912",
-            witnesses: "Philip A. S. Franklin et al."
-          },
-          4: {
-            date: "Mardi 23 avril 1912",
-            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
-          }
+          1: { date: "Vendredi 19 avril 1912", witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford" },
+          2: { date: "Samedi 20 avril 1912", witnesses: "Charles H. Lightoller, Philip A. S. Franklin et al." },
+          3: { date: "Lundi 22 avril 1912", witnesses: "Philip A. S. Franklin et al." },
+          4: { date: "Mardi 23 avril 1912", witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen" }
         },
         impressum: "Mentions légales",
         privacy: "Confidentialité",
@@ -505,27 +454,18 @@
         historyP1: "El senador William Alden Smith (R – Míchigan), que había navegado con el capitán Smith en 1906 y había tenido ocasión de conocerlo, quería saber por qué se hundió aquel barco. Llamó por teléfono a Charles Hilles, secretario del presidente Taft, para preguntar qué medidas debían tomarse. La respuesta fue que el presidente no pensaba hacer nada. El martes por la mañana, día 16, se sentó y comenzó a redactar un borrador.",
         historyP2: "A la mañana siguiente llegó la noticia de que no había otros supervivientes del desastre aparte de los que iban a bordo del Carpathia. La verdadera magnitud de la tragedia era ya conocida por todos. Cuando el Senado se reunió esa mañana, se concedió la palabra al senador Smith, quien pidió de inmediato la aprobación de su resolución para autorizar al Comité de Comercio a investigar el desastre. Con muy poca oposición se aprobó la resolución, y Smith fue designado por el presidente del Comité de Comercio, Knute Nelson, presidente del subcomité encargado de investigar el naufragio del Titanic.",
         historyP3: "Nelson y Smith pasaron el resto del día seleccionando el panel de senadores que lo auxiliaría en la investigación. Al final eligieron un número igual de republicanos y demócratas. Los miembros del subcomité fueron:",
+        historyP4: "El jueves 18, el Departamento de la Marina se puso en contacto con el senador Smith para advertirle de que había interceptado varios mensajes significativos enviados por J. Bruce Ismay. Aquellos telegramas daban a entender que Ismay esperaba regresar directamente a Inglaterra, junto con la tripulación, sin pisar suelo estadounidense. Smith decidió de inmediato impulsar el asunto y concertó una reunión al mediodía en la Casa Blanca.",
+        historyP5: "Durante la reunión, Smith preguntó por la legalidad de citar a ciudadanos británicos. Taft, tras consultar con el fiscal general George Wickersham, dijo que no había duda mientras estuvieran en Estados Unidos.",
+        historyP6: "Aquella tarde se celebró la primera reunión del subcomité investigador, en la que se debatieron los mensajes de Ismay. Smith preguntó qué otros senadores lo acompañarían.",
         indexTitle: "Investigación del Senado de EE. UU. (18 días)",
         dayLabel: "Día",
         ready: "Disponible",
         soon: "En preparación",
         days: {
-          1: {
-            date: "Viernes, 19 de abril de 1912",
-            witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford"
-          },
-          2: {
-            date: "Sábado, 20 de abril de 1912",
-            witnesses: "Charles H. Lightoller, Philip A. S. Franklin y otros"
-          },
-          3: {
-            date: "Lunes, 22 de abril de 1912",
-            witnesses: "Philip A. S. Franklin y otros"
-          },
-          4: {
-            date: "Martes, 23 de abril de 1912",
-            witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen"
-          }
+          1: { date: "Viernes, 19 de abril de 1912", witnesses: "J. Bruce Ismay, Arthur H. Rostron, Guglielmo Marconi, Charles H. Lightoller, Harold T. Cottam, Alfred Crawford" },
+          2: { date: "Sábado, 20 de abril de 1912", witnesses: "Charles H. Lightoller, Philip A. S. Franklin y otros" },
+          3: { date: "Lunes, 22 de abril de 1912", witnesses: "Philip A. S. Franklin y otros" },
+          4: { date: "Martes, 23 de abril de 1912", witnesses: "Herbert John Pitman, Frederick Fleet, Arthur Godfrey Peuchen" }
         },
         impressum: "Aviso legal",
         privacy: "Privacidad",
@@ -539,9 +479,9 @@
       const row1 = senators.slice(1, 4);
       const row2 = senators.slice(4, 7);
 
-      function cardHTML(s) {
+      function itemHTML(s) {
         return `
-          <div class="senator-card ${s.chair ? "chair" : ""}">
+          <div class="senator-item">
             <img src="${s.src}" alt="${s.name}" class="senator-portrait" onerror="this.style.display='none'">
             <div class="senator-name">${s.name}</div>
             <div class="senator-meta">${s.role[lang]}</div>
@@ -550,9 +490,9 @@
       }
 
       gallery.innerHTML = `
-        <div class="senators-row">${cardHTML(chair)}</div>
-        <div class="senators-row">${row1.map(cardHTML).join("")}</div>
-        <div class="senators-row">${row2.map(cardHTML).join("")}</div>
+        <div class="senators-row">${itemHTML(chair)}</div>
+        <div class="senators-row">${row1.map(itemHTML).join("")}</div>
+        <div class="senators-row">${row2.map(itemHTML).join("")}</div>
       `;
     }
 
@@ -591,6 +531,9 @@
       document.getElementById("historyP1").textContent = t.historyP1;
       document.getElementById("historyP2").textContent = t.historyP2;
       document.getElementById("historyP3").textContent = t.historyP3;
+      document.getElementById("historyP4").textContent = t.historyP4;
+      document.getElementById("historyP5").textContent = t.historyP5;
+      document.getElementById("historyP6").textContent = t.historyP6;
       document.getElementById("indexTitle").textContent = t.indexTitle;
       document.getElementById("linkImpressum").textContent = t.impressum;
       document.getElementById("linkPrivacy").textContent = t.privacy;
