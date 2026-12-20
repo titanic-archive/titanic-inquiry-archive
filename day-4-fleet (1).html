@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frederick Fleet – Tag 4 (23. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+
+    .back-link:hover {
+      background: var(--bg-card-hover);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+
+    header.witness-hero {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 22px;
+    }
+
+    .hero-inner {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      text-align: left;
+    }
+
+    .portrait {
+      width: 84px;
+      height: 108px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1.5px solid var(--gold);
+      filter: grayscale(100%) contrast(1.05);
+      flex-shrink: 0;
+    }
+
+    .kicker {
+      color: var(--gold);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.9rem;
+      font-weight: 400;
+      margin-bottom: 4px;
+    }
+
+    .role {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    section.card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--gold);
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+
+    .meta-list {
+      list-style: none;
+      margin-bottom: 14px;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    .meta-list li {
+      margin-bottom: 4px;
+    }
+
+    .meta-list strong {
+      color: var(--text-main);
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text-main);
+      font-size: 0.96rem;
+    }
+
+    .stage-note {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    .qa-item {
+      margin-bottom: 10px;
+    }
+
+    .question .speaker {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .answer .speaker {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+
+    @media (max-width: 560px) {
+      .hero-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-4.html" class="back-link">&#8592; Tag 4 / Day 4</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <div class="hero-inner">
+        <img src="images/FrederickFleet.jpeg" alt="Frederick Fleet" class="portrait" onerror="this.style.display='none'">
+        <div>
+          <div class="kicker">US Senate Inquiry &middot; 23. April 1912 &middot; Washington, D.C.</div>
+          <h1>Frederick Fleet</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Ausguckmann (Lookout) der RMS Titanic</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Vedetta (Lookout) del RMS Titanic</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">Lookout, RMS Titanic</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Vigie (Lookout) du RMS Titanic</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Vigia (Lookout) del RMS Titanic</p></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <ul class="meta-list">
+          <li><strong>Geboren:</strong> 15. Oktober 1887, Liverpool, England</li>
+          <li><strong>Gestorben:</strong> 10. Januar 1965, Southampton, England (Alter: 77)</li>
+          <li><strong>Funktion 1912:</strong> Ausguckmann (Lookout) im Krähennest der RMS Titanic (Rettungsboot Nr. 6)</li>
+        </ul>
+        <p>Frederick Fleet fuhr ab 1903 zur See und arbeitete vor seinem Dienst auf der Titanic jahrelang als Ausguck auf der RMS Oceanic. In der Nacht vom 14. auf den 15. April 1912 meldete er gemeinsam mit Reginald Lee den Eisberg an die Brücke und überlebte den Untergang in Rettungsboot Nr. 6.</p>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <ul class="meta-list">
+          <li><strong>Nato:</strong> 15 ottobre 1887, Liverpool, Inghilterra</li>
+          <li><strong>Morto:</strong> 10 gennaio 1965, Southampton, Inghilterra (età: 77)</li>
+          <li><strong>Ruolo nel 1912:</strong> Vedetta nella coffa del RMS Titanic (scialuppa n. 6)</li>
+        </ul>
+        <p>Imbarcato dal 1903, Fleet prestò servizio per anni come vedetta sul RMS Oceanic prima del Titanic. La notte del 14-15 aprile 1912 segnalò l'iceberg al ponte insieme a Reginald Lee e sopravvisse al naufragio nella scialuppa n. 6.</p>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <ul class="meta-list">
+          <li><strong>Born:</strong> October 15, 1887, Liverpool, England</li>
+          <li><strong>Died:</strong> January 10, 1965, Southampton, England (aged 77)</li>
+          <li><strong>Role in 1912:</strong> Crow's nest lookout, RMS Titanic (Lifeboat No. 6)</li>
+        </ul>
+        <p>A merchant seaman from 1903 who previously served as a lookout on the RMS Oceanic, Fleet was on watch in the crow's nest with Reginald Lee on the night of April 14-15, 1912, when the iceberg was sighted. He survived in Lifeboat No. 6.</p>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <ul class="meta-list">
+          <li><strong>Naissance :</strong> 15 octobre 1887, Liverpool, Angleterre</li>
+          <li><strong>Décès :</strong> 10 janvier 1965, Southampton, Angleterre (77 ans)</li>
+          <li><strong>Fonction en 1912 :</strong> Vigie dans le nid-de-pie du RMS Titanic (canot n&deg; 6)</li>
+        </ul>
+        <p>Marin depuis 1903 et ancien guetteur sur le RMS Oceanic, Fleet assurait le quart dans le nid-de-pie avec Reginald Lee dans la nuit du 14 au 15 avril 1912 lors du signalement de l'iceberg. Il a survécu dans le canot n&deg; 6.</p>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biográfica</h2>
+        <ul class="meta-list">
+          <li><strong>Nacimiento:</strong> 15 de octubre de 1887, Liverpool, Inglaterra</li>
+          <li><strong>Fallecimiento:</strong> 10 de enero de 1965, Southampton, Inglaterra (77 años)</li>
+          <li><strong>Cargo en 1912:</strong> Vigía en la cofa del RMS Titanic (bote salvavidas n.&deg; 6)</li>
+        </ul>
+        <p>Navegante desde 1903 y vigía previo en el RMS Oceanic, Fleet estaba de guardia en la cofa junto a Reginald Lee la noche del 14 al 15 de abril de 1912 cuando se avistó el iceberg. Sobrevivió en el bote n.&deg; 6.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de"><h2>Vernehmungsprotokoll (Originaltext EN, 23. April 1912)</h2></div>
+      <div class="lang-content" data-lang="it"><h2>Verbale dell'inchiesta (Testo originale EN, 23 aprile 1912)</h2></div>
+      <div class="lang-content" data-lang="en"><h2>Testimony of Frederick Fleet (April 23, 1912)</h2></div>
+      <div class="lang-content" data-lang="fr"><h2>Procès-verbal d'audience (Texte original EN, 23 avril 1912)</h2></div>
+      <div class="lang-content" data-lang="es"><h2>Acta de la investigación (Texto original EN, 23 de abril de 1912)</h2></div>
+
+      <div class="transcript-body">
+        <p class="stage-note"><em>(The witness was sworn by the chairman.)</em></p>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What is your full name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Frederick Fleet.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where do you reside?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> England?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> England.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How old are you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Twenty-five next October.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What is your business?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Sailor; lookout man.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How much experience have you had in that work?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> About four years. I was four years on the Oceanic, on the lookout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Four years as lookout on the Oceanic, of the White Star Line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Is that all the experience you have had?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Going to sea?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Yes.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Five or six years.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Besides that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> That is all; when I was in the training ship.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Have you ever been lookout on any other ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You were lookout on the Titanic, were you not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And sailed with the Titanic from Southampton, or from Belfast?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I fetched her around from Belfast, on the lookout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And made this voyage from Southampton, to the time of the collision - the accident?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I want to get on the record the place where you were stationed in the performance of your duty.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I was on the lookout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> On the lookout?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> At the time of the collision.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> In the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> At the time of the collision?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Can you tell how high above the boat deck that is?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I have no idea.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Can you tell how high above the crow&#x27;s nest the masthead is?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Do you know how far you were above the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I am no hand at guessing.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I do not want you to guess; but, if you know, I would like to have you tell.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I have no idea.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER.</span> You hardly mean that; you have some idea?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No; I do not.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER.</span> You know whether it was a thousand feet or two hundred?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was there any other officer or employee stationed at a higher point on the Titanic than you were?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You were the lookout?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where are the eyes of the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> The eyes of the ship?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The ship&#x27;s eyes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Forward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> At the extreme bow?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And on the same level as the boat deck or below it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Below it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How far below it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Mr. Fleet, can you tell who was on the forward part of the Titanic Sunday night when you took your position in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There was nobody.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Nobody?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who was on the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> When I went up to relieve the others?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Yes.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Mr. Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Officer Murdoch?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> First officer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who else?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I think it was the third officer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What was his name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> The man that was here, Pitman.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Mr. Pitman, the man who just left the stand?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know the officers on the bridge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You do not recall any more of them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No; I do not know whether he was there or not.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I do not want any confusion if I can help it. I want to get this down right. Was the captain on the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You did not see him?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What time did you take your watch Sunday night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Ten o&#x27;clock.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator NEWLANDS.</span> Whom did you relieve?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Symons and Jewell.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who was with you on the watch?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Lee.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What, if anything, did Symons and Jewell, or either one, say to you when you relieved them of the watch?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> They told us to keep a sharp lookout for small ice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did you say to them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I said &quot;All right.&quot;</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did Lee say?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> He said the same.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And you took your position in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you keep a sharp lookout for ice?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Tell what you did?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Well, I reported an iceberg right ahead, a black mass.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> When did you report that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I could not tell you the time.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> About what time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Just after seven bells.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How long after you had taken your place in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> The watch was nearly over. I had done the best part of the watch up in the nest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How long a watch did you have?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Two hours; but the time was going to be put back - that watch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The time was to be set back?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did that alter your time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We were to get about 2 hours and 20 minutes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How long before the collision or accident did you report ice ahead?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I have no idea.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> About how long?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I could not say, at the rate she was going.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How fast was she going?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I have no idea.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Would you be willing to say that you reported the presence of this iceberg an hour before the collision?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Forty-five minutes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No. sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> A half hour before?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Fifteen minutes before?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Ten minutes before?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How far away was this black mass when you first saw it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I have no idea, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Can you not give us some idea? Did it impress you as serious?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I reported it as soon as ever I seen it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I want a complete record of it, you know. Give me, as nearly as you can, how far away it was when you saw it. You are accustomed to judging distances, are you not, from the crow&#x27;s nest? You are there to look ahead and sight objects, are you not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We are only up there to report anything we see.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> But you are expected to see and report anything in the path of the ship, are you not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Anything we see - a ship, or anything.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Anything you see?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes; anything we see.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Whether it be a field of ice, a &quot;growler,&quot; or an iceberg, or any other substance?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Have you trained yourself so that you can see objects as you approach them with fair accuracy?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know what you mean, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> If there had been a black object ahead of this ship, or a white one, a mile away, or 5 miles a way, 50 feet above the water or 150 feet above the water, would you have been able to see it, from your experience as a seaman?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> When you see these things in the path of the ship, you report them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did you report when you saw this black mass Sunday night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I reported an iceberg right ahead.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> To whom did you report that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I struck three bells first. Then I went straight to the telephone and rang them up on the bridge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You struck three bells and went to the telephone and rang them up on the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you get anyone on the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I got an answer straight away - what did I see, or &quot;What did you see?&quot;</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did the person who was talking to you tell you who he was? [Sixth Officer Moody]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No. He just asked me what did I see. I told him an iceberg right ahead.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did he say then?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> He said: &quot;Thank you.&quot;</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Do you know to whom you were talking?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No; I do not know who it was.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What was the object in sending the three bells?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> That denotes an iceberg right ahead.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> It denotes danger?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No; it just tells them on the bridge that there is something about.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You took both precautions; you gave the three bells, and then you went and telephoned to the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where did you have to go to telephone?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> The telephone is in the nest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The telephone is right in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You turned and communicated with the bridge from the nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you get a prompt response?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I did.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And you made the statement that you have indicated?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Then what did you do?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> After I rang them up?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I kept staring ahead again.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You remained in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I remained in the crow&#x27;s nest until I got relief.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And Lee remained in the nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How long did you stay there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> About a quarter of an hour to 20 minutes after.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> After what?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> After the accident.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And then did you leave this place?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We got relieved by the other two men.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The other two men came?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did they go up?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> They came up in the nest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And you got down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We got down; yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Can you not indicate, in any way, the length of time that elapsed between the time that you first gave this information by telephone and by bell to the bridge officer and the time the boat struck the iceberg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I could not tell you, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You can not say?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You can not say whether it was five minutes or an hour?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I could not say, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I wish you would tell the committee whether you apprehended danger when you sounded these signals and telephoned; whether you thought there was danger?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No; no, sir. That is all we have to do up in the nest; to ring the bell, and if there is any danger ring them up on the telephone.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The fact that you did ring them up on the telephone indicated that you thought there was danger?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You thought there was danger?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Well, it was so close to us. That is why I rang them up.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How large an object was this when you first saw it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> It was not very large when I first saw it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How large was it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I have no idea of distances or spaces.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was it the size of an ordinary house? Was it as large as this room appears to be?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No; no. It did not appear very large at all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was it as large as the table at which I am sitting?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> It would be as large as those two tables put together, when I saw it at first.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> When you first saw it, it appeared about as large as these two tables put together?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did it appear to get larger after you first saw it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes; it kept getting larger as we were getting nearer it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> As it was coming toward you and you were going toward it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How large did it get to be, finally when it struck the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> When we were alongside, it was a little bit higher than the forecastle head.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The forecastle head is how high above the water line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Fifty feet, I should say.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> About 50 feet?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> So that this black mass, when it finally struck the boat, turned out to be about 50 feet above the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> About 50 or 60.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Fifty or sixty feet above the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And when you first saw it it looked no larger than these two tables?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Do you know whether the ship was stopped after you gave that telephone signal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, no; she did not stop at all. She did not stop until she passed the iceberg.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> She did not stop until she passed the iceberg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Do you know whether her engines were reversed?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Well, she started to go to port while I was at the telephone.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> She started to go to port?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes; the wheel was put to starboard.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How do you know that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> My mate saw it and told me. He told me he could see the bow coming around.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> They swung the ship&#x27;s bow away from the object?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes; because we were making straight for it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> But you saw the course altered? And the iceberg struck the ship at what point?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> On the starboard bow, just before the foremast.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How far would that be from the bow&#x27;s end?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> From the stem?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> From the stem.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> About 20 feet.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> About 20 feet back from the stem?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> From the stem to where she hit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> When she struck this obstacle, or this black mass, was there much of a jar to the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was there any?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Just a slight grinding noise.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Not sufficient to disturb you in your position in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did it alarm you seriously when it struck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir; I thought it was a narrow shave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You thought it was a narrow shave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did any of this ice break onto the decks?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes; some on the forecastle light and some on the weather deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How much?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Not much; only where she rubbed up against it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did Lee and you talk over this black object that you saw?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Only up in the nest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did you say about it? What did he say about it to you or what did you say about it to him?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Before I reported, I said, &quot;There is ice ahead,&quot; and then I put my hand over to the bell and rang it three times, and then I went to the phone.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did he say?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> He said nothing much. He just started looking. He was looking ahead while I was at the phone and he seen the ship go port.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did Lee survive this wreck, or was he drowned?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> He is one that survived it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You can not recollect just what he said to you when she struck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Nor when you first sighted this black mass?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who sighted the black mass first; you or Lee?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I did. I say I did, but I think he was just as soon as me.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Were you both looking ahead?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We were looking all over the place, all around.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> All over the sea?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Had you been especially directed to look carefully?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> By whom?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> By the mates we relieved; by the other two lookout men.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Were you told to do so by Officer Murdoch?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir. We got our order from Mr. Lightoller, and passed it on to the lookouts as they get relieved.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Mr. Lightoller gave the order to your mates?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> And they passed it on to us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Is that usual?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir; as we get relieved we pass it on to the other men.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> If any orders come in the meantime to you, you pass them on?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> To the next two lookout men.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Do you know what time it was when you saw that iceberg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I have no idea, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you carry a watch?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You made no record of it in any way?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You went to the lookout at 10 o&#x27;clock?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Whom did you relieve?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Symons and Jewell.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did they tell you they had seen icebergs?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir; they only gave us the orders to look out for them.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> But they did not say they had seen any?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Were you four men the only men that occupied this position in the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There were six.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who were the other two?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Hogg and Evans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did they survive the wreck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> All of the lookouts survived?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where do these last two men live? Do you know?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir; there is one here.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Which one?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Hogg and Symons are here besides me. The other three have gone home.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Lee?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know where Lee is. He got detained in New York.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What is the watch? It is two hours on and -</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> And four hours off.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who was on watch from 8 to 10 that night in the crow&#x27;s nest or lookout?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Symons and Jewell.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who was on watch from 6 to 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Hogg and Evans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did either of these mates of yours say anything about having seen icebergs Sunday or Sunday evening?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Your last watch before 10 o&#x27;clock was from 4 to 6, was it not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> From four to six; Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And from four to six did you see any icebergs?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Up there in the crow&#x27;s nest, are there any indications of the presence of ice off the Grand Banks of Newfoundland?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Does the weather change on the Newfoundland Banks?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir. It is all open in the nest, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was that a cold night - Sunday?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What protection against the weather have you in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We have nothing ahead, and there are just two bits of screen behind us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Canvas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And nothing ahead?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Nothing in front.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> So your view is unobstructed?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Are you given glasses of any kind?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We had none this time. We had nothing at all, only our own eyes, to look out.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> On the Oceanic you had glasses, had you not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Each of you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There is one pair in the nest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> One pair of glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What kind of glasses are they; strong, powerful glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, not always, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What were those on the Oceanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Very poor; you could see about from here to that looking-glass (indicating).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you make any request for glasses on the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We asked them in Southampton, and they said there was none for us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Whom did you ask?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> They said there was none intended for us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Whom did you ask?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We asked Mr. Lightoller, the second officer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you make the request yourself?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No; the station lookout men did, Hogg and Evans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How do you know they made it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Because they told us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where did they tell you; after leaving Southampton?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> In Southampton, and afterwards.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You expected glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We had a pair from Belfast to Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You had a pair of glasses from Belfast to Southampton?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir; but none from Southampton to New York.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where did those go that you had from Belfast to Southampton?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We do not know that. We only know we never got a pair.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And you had none from Southampton to the place of this accident?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Suppose you had had glasses such as you had on the Oceanic, or such as you had between Belfast and Southampton, could you have seen this black object a greater distance?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We could have seen it a bit sooner.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How much sooner?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Well, enough to get out of the way.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you and your mates discuss with one another the fact that you had no glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We discussed it all together, between us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you express surprise or regret that you had none?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know what you mean.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Were you disappointed that you had no glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Do you know whether the officer on the bridge had glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you see him using them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who was on the bow of that boat, if anyone, Sunday evening, forward of the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There was nobody forward of it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Nobody forward of the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir; we were the only ones that were forward - up in the nest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And there was no one else?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What time did you have your supper that night; Sunday night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> What? Tea?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Yes.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Five o&#x27;clock.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> In the mess?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> In the mess, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You were not in the habit of eating your meals in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Oh, no, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you have any other business in the crow&#x27;s nest, you and your mates, except to keep a sharp lookout ahead?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And that was your business?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And has been your business how long ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> For the last four years and a half. I went straight from the Oceanic to the Titanic.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What wages do you receive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Five pounds a month, and five shillings lookout money.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What is the lookout money for?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> It is what we get from the company. It has nothing to do with the pay. It is just £5 a month, and then 5 shillings for the lookout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> That lookout money means for your special service?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Is that paid to you at the end of each month?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Each voyage.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did all of the lookout men on the Titanic get the same pay?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Are you a married or a single man?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Single.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Tell the committee what you did after you left the crow&#x27;s nest that night.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I went down below and I found there was nobody down there, and the quartermaster come down and said we were all wanted on the bridge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you go up to the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I went up on the boat deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did they say to you up there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I did not see anyone there; I seen them all at the boats, getting them ready and putting them out.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The lifeboats?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What did you do?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I helped to get the port boat out.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> The fourth one?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> The port-side lifeboat. I got No. 6 out.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How many of those boats did you help lower?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I lowered No. 6 to the rail.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How many sailors or men of the crew were put into No. 6?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There was me and one quartermaster.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Yourself and one quartermaster?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was that all of the crew or officers that were in that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> That is all. No officers; just us two.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You and the quartermaster?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Me and Quartermaster Hichens.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did he survive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir; he is staying in New York.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> After lowering the lifeboat to the boat deck, did he get in first or you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I was told by Mr. Lightoller to get in the boat and help the women in.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You got in by direction of the second officer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And helped the women in?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How many men were in that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Five.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who were they?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Three men passengers and two of the crew.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who were the passengers?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know. There was one steerage and two first.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You do not know who they were?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Have you ever seen them since?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How many women or children were there in the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There was no children. They were all women. I could not tell how many because I did not count them.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was the boat full?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> It was full up, but it could have took a few more forward, where I was.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How many do you think you had in it all together?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> About 30.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was it the regular lifeboat, the large size?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> One of the wooden lifeboats.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You got about 30 people in there, and then it was lowered to the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And what did you do then?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We got the oars and pulled for the light that was on the port bow.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you see it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What happened there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We could not get up to it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Why not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There were only two of us pulling.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You could not get up to it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How close could you get to it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> She was getting away off.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> At that time were there any persons in the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you hear any cries of distress?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> When you found you could not get up to it, what did you do?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We kept on pulling; that is all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> In that direction; away from the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Away from the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Away from the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you keep right on pulling away?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We kept on pulling.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And did not stop?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Toward what did you pull?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We thought we could get up to this light, but we could not. It seemed to be getting away from us all the time.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What light was it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> It was a light on the port bow. She seemed to be abreast of us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Are you now talking of the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Abreast of the Titanic.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> From the time you started to pull away from the Titanic’s side, did anyone try to get into your boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did anyone try to get out of it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did anyone step into your boat, man or woman, and then step out of it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir. There was just one passenger, when we was lowering away, come in the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who was that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> One of the men passengers.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Who was it; do you know?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> I do not know who he was, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> When you were lowering away?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How far had you gotten below the boat deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> It was not very far; just about the length of the table down. He got over the life lanyard and swung in and come down the fall.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You took no other persons aboard this lifeboat from that time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And landed all of your occupants of that boat alongside of the Carpathia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> During the time you were waiting for the Carpathia, were you rowing the boat away or lying on your oars?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> We pulled until we were clear of the suction of the Titanic.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Pulled away from the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Assuming there would be suction when she went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Was there any?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir; we were too far off.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you see her go down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Why not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> The lights were out, and we were too far away.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You could not see her when she disappeared?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where were you picked up by the Carpathia, near the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> When we sighted the lights of the Carpathia, we pulled toward her again.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> And were picked up by her?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir; right alongside.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> After getting alongside the Carpathia you did not take your lifeboat back to the scene of the wreck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You got aboard the Carpathia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Were there lights of any other vessels in sight when you came down from the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> There was no lights at all when we was up in the crow&#x27;s nest. This is after we was down and on the boats; then I seen the light.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Where did you see it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> On the port bow. The other lookout reported it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How far ahead?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> It was not ahead; it was on the bow, about four points.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I am not speaking of that. I wanted to know whether you saw ahead, while you were on the watch, on the lookout, Sunday night, after the collision occurred or before, any lights of any other ship.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> You saw no lights at all?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you see any rockets fired from the deck of the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir; when we were in the boat and when we were on the deck before I went in the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> But you saw no lights ahead that indicated the presence of another vessel?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Or while you were in the crow&#x27;s nest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Nor any other object except the one you have described?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Did you see any other icebergs; field ice, or growlers while you were in the crow&#x27;s nest Sunday or Sunday night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Only the one I reported right ahead.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> Only that one?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> That is all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I think that is all at this time, and if I want you again I will send you word. Will you just remain subject to the committee&#x27;s call?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator NEWLANDS.</span> I want to ask just one question. Can you see with glasses at night as well as during the day?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> What color were the lights toward which you were pulling when you were on the lifeboat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> A bright light.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> White -</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET. (interrupting)</span> White; yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> White, green, or what?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> A white light.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> How many were there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FLEET.</span> One.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH.</span> I wish you would return at half past 3, Mr. Fleet, and I would like also to have Maj. Peuchen present at 3.30 as well.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+    }
+  </script>
+</body>
+</html>
