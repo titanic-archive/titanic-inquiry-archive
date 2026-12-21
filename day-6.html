@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tag 6 – 25. April 1912 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 24px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.95rem; font-weight: 400; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.98rem; }
+    .witness-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    a.witness-card { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--text-main); background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    a.witness-card:hover { border-color: var(--gold); background: var(--bg-card-hover); }
+    .portrait { width: 68px; height: 86px; object-fit: cover; border-radius: 6px; border: 1.5px solid var(--gold); filter: grayscale(100%) contrast(1.05); flex-shrink: 0; }
+    .w-name { font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; color: var(--gold); margin-bottom: 4px; }
+    .w-role { font-size: 0.9rem; color: var(--text-muted); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="index.html" class="back-link">&#8592; Archive / Startseite</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="kicker">US Senate Inquiry &middot; 25. April 1912 &middot; Washington, D.C.</div>
+      <div class="lang-content active" data-lang="de"><h1>Tag 6 – 25. April 1912</h1><p class="subtitle">Rückbefragung von Guglielmo Marconi und Vernehmung von Harold Cottam.</p></div>
+      <div class="lang-content" data-lang="it"><h1>Giorno 6 – 25 aprile 1912</h1><p class="subtitle">Nuova audizione di Guglielmo Marconi e deposizione di Harold Cottam.</p></div>
+      <div class="lang-content" data-lang="en"><h1>Day 6 – April 25, 1912</h1><p class="subtitle">Recalled testimony of Guglielmo Marconi and testimony of Harold Cottam.</p></div>
+      <div class="lang-content" data-lang="fr"><h1>Jour 6 – 25 avril 1912</h1><p class="subtitle">Nouvelle audition de Guglielmo Marconi et témoignage de Harold Cottam.</p></div>
+      <div class="lang-content" data-lang="es"><h1>Día 6 – 25 de abril de 1912</h1><p class="subtitle">Comparecencia de Guglielmo Marconi y declaración de Harold Cottam.</p></div>
+    </header>
+
+    <div class="witness-grid">
+      <a href="day-6-marconi.html" class="witness-card">
+        <img src="images/Guglielmo%20Marconi.jpg" alt="Guglielmo Marconi" class="portrait" onerror="this.style.display='none'">
+        <div>
+          <div class="w-name">Guglielmo Marconi</div>
+          <div class="w-role">Chefingenieur &amp; Vorsitzender &middot; Marconi's Wireless Telegraph Co.</div>
+        </div>
+      </a>
+      <a href="day-6-cottam.html" class="witness-card">
+        <img src="images/Harold%20Cottam.jpeg" alt="Harold Cottam" class="portrait" onerror="this.style.display='none'">
+        <div>
+          <div class="w-name">Harold Cottam</div>
+          <div class="w-role">Funker (Wireless Operator) &middot; RMS Carpathia</div>
+        </div>
+      </a>
+    </div>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+    }
+  </script>
+</body>
+</html>
