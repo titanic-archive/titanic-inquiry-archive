@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gruppenvernehmung Symons &amp; Hogg – Tag 7 (25. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.witness-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .hero-inner { display: flex; align-items: center; gap: 20px; text-align: left; }
+    .portrait-pair { display: flex; gap: 10px; flex-shrink: 0; }
+    .portrait { width: 72px; height: 96px; object-fit: cover; border-radius: 6px; border: 1.5px solid var(--gold); filter: grayscale(100%) contrast(1.05); flex-shrink: 0; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.8rem; font-weight: 400; margin-bottom: 4px; }
+    .role { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-top: 14px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    h2:first-child { margin-top: 0; }
+    .meta-list { list-style: none; margin-bottom: 14px; font-size: 0.93rem; color: var(--text-muted); }
+    .meta-list li { margin-bottom: 4px; }
+    .meta-list strong { color: var(--text-main); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    .qa-item { margin-bottom: 10px; }
+    .question .speaker { color: var(--gold); font-weight: 600; }
+    .answer .speaker { color: var(--text-main); font-weight: 600; }
+    .attestation { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.92rem; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 560px) { .hero-inner { flex-direction: column; align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <div class="hero-inner">
+        <div class="portrait-pair">
+          <img src="images/georgesymons.jpeg" alt="George Symons" class="portrait" onerror="this.style.display='none'">
+          <img src="images/georgehogg.jpeg" alt="George Hogg" class="portrait" onerror="this.style.display='none'">
+        </div>
+        <div>
+          <div class="kicker">US Senate Inquiry &middot; Tag 7 (Senator Perkins) &middot; Washington, D.C.</div>
+          <h1>George Symons &amp; George Hogg</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Gruppenvernehmung der Ausguckmänner (RMS Titanic)</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Deposizione collettiva delle vedette (RMS Titanic)</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">Group Testimony of the Lookouts (RMS Titanic)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Audition collective des guetteurs (RMS Titanic)</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Declaraci&oacute;n conjunta de los vig&iacute;as (RMS Titanic)</p></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Hinweise zur Gruppenvernehmung</h2>
+        <ul class="meta-list">
+          <li><strong>Zeugen:</strong> George Symons &amp; George Hogg</li>
+          <li><strong>Vernehmung:</strong> Senator Perkins (mit Zwischenfrage von Senator Smith)</li>
+          <li><strong>Schwerpunkte:</strong> Nachtgläser, Glockensignale, Sehtests, Rettungsboote, Alkoholverbot</li>
+        </ul>
+        <p>Gemeinsame Nachbefragung der Ausguckmänner zu Ausrüstung im Krähennest, Rettungsmaßnahmen und Heimreise.</p>
+        <h2>Vernehmungsprotokoll (Gruppenvernehmung)</h2>
+        <div class="qa-item"><p class="answer"><em>(Fortgesetzte Vernehmung durch Senator Perkins – Gruppenvernehmung.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Hat sonst noch jemand von Ihnen einen Schiffbruch erlebt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ich hatte eine Kollision, Senator, aber ohne Todesopfer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Sahen Sie als Ausguck im Krähennest Eis?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nein, Sir; bei der Ablösung sah ich kein Eis.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Wurden Ihnen Anweisungen für scharfen Ausguck erteilt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Bei der Ablösung um 00.00 Uhr erhielt ich Anweisungen von meinem Vorgänger.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Sind Nachtgläser üblich?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Wir hatten nie Nachtgläser.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Nur mit bloßem Auge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nur mit bloßem Auge. Bei White Star hatte ich sonst Nachtgläser; bis Southampton da, danach nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Sofortige Meldung an die Brücke?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nein, Sir; ich habe mehrmals nach den Gläsern gefragt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Anweisungen des Offiziers fürs Krähennest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Keine; mein Ablöser sagte: „Scharf nach Eis Ausschau halten.“</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Bei Eis voraus drei Schläge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Die letzte Wache 18.00–20.00 Uhr war meine.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Die letzte Hundewache.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Warnung wegen Eis erhalten und bestätigt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Eis entdeckt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Keines, Sir; es war bitterkalt, ich sagte, hier müsse viel Eis sein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Abstand Fockmast zur Brücke?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Entfernungen schätzen liegt mir nicht, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Etwa abschätzbar? Hier vielleicht 30 Fuß [ca. 9 m] – so weit wie Tür zum Fenster?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Beschwören kann ich es nicht; ich denke etwa 50 Fuß [ca. 15 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Telefon vom Krähennest zur Brücke?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Stets funktionsfähig?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir, es funktionierte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Ohne Telefon gerufen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nein, Sir; Glocke geläutet. Telefon nur bei Hafenmanövern oder Ernstfällen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Halbstündlich geläutet?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja; Schiffe: 1 Backbord, 2 Steuerbord, 3 voraus.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Verständliches Signal an die Brücke?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir; Zeichen für eine Sichtung.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Ja. Vorschläge zur Vermeidung oder mehr Rettung?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nein, Sir; nur die Gläser – vielleicht hätten wir den Eisberg früher gesehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Offiziere auf der Brücke hatten Gläser?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Gläser im Krähennest sind üblich.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Brauch der White Star Line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Ja; 3 Jahre 5 Monate auf der Oceanic, immer mit Gläsern.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Gehört zur White Star Line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Auch bei anderen Schiffen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Soweit ich hörte, auf allen anderen Schiffen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Sehtest gemacht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Letzten September neuer Board-of-Trade-Test.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Zeugnis als Ausguck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Bei beiden gleich?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja; vor etwa zwei Monaten Sehtest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Mit bloßem Auge besser als mit Gläsern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Zweck der Gläser ist das Ansprechen von Schiffen am Horizont.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Sofort Signal an die Brücke?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir; Glocke. Gläser klären Schiff, Wolke oder Stern.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Bei Auffälligem sofort Meldung an die Brücke?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Durchaus.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Und er hatte Gläser?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Weitere Maßnahmen zur Rettung?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Mehr kann ich nicht vorschlagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Mit Flößen mehr Gerettete?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Mit mehr Booten gewiss viele mehr.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Allgemeine Meinung zur Seetüchtigkeit?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Dachte nie, sie sinkt; 20 min nach dem Stoß abgelöst.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Vertrauen auf Sicherheit?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Und unsinkbar?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir, unsinkbar.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Danke; sonst noch etwas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nur dies: Alle Frauen verdienen eine Goldmedaille; Gott segne sie.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Aus welchem Land?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Amerikanerinnen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Gerudert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir; ich ruderte durch, eine steuerte, eine half rudern.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Boot nahm Leute von gekentertem Faltboot B auf?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nicht gesehen, glaube aber ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Keine Boje, nur Rettungswesten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Das ist alles.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Weitere Empfehlungen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Das ist alles, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Danke; morgen früh weiter, dann wohl Heimreise nach England – einverstanden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir; wir sind alle verheiratet und wollen heim.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Verheiratet, Mr. Symons?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Nein, Sir; aber meine Eltern warten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Verheiratet, Mr. Hogg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Frau und Kinder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Wie viele Kinder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Zwei, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Heimat auch in Hull?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Familie dort, Frau in Southampton; jetzt dort zu Hause.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Danke für Ihre Aussage. Alle mäßig? Trunkenheit in der Crew?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Überhaupt keine, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Trinker in der Crew?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> An Bord nie ausgeschenkt, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Kein Alkohol erlaubt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Weder im Vorschiff noch in der Messe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Niemand angetrunken auf der Fahrt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nein, Sir; wüsste nicht, woher.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Nichts erlaubt an Bord?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Einer nahm 8 auf, der andere niemanden – warum nicht ebenso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Wollte helfen, bekam aber Anweisung zur Carpathia zu fahren.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Wer gab diese Anweisung?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Jemand im Boot sagte, wir hätten das Beste getan.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Keine gegenteiligen Befehle für Mr. Symons?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Nein, Sir; in meiner Nähe war niemand mehr.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Gleiche Größe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Gleiche Größe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Eines voller; Mr. Symons ruderte weg und nahm beim Rückkehren alle auf.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Zeugen entlassen.)</em></p></div>
+        <div class="attestation">SYMONS &amp; HOGG &middot; Zeugen entlassen (Senator Perkins, Tag 7).</div>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Note sulla deposizione collettiva</h2>
+        <ul class="meta-list">
+          <li><strong>Testimoni:</strong> George Symons &amp; George Hogg</li>
+          <li><strong>Esame:</strong> Senatore Perkins (con intervento del senatore Smith)</li>
+          <li><strong>Temi:</strong> Binocoli notturni, segnali a campana, test visivi, lance, divieto alcol</li>
+        </ul>
+        <p>Ulteriore esame congiunto delle vedette su dotazioni nella coffa, soccorsi e rientro.</p>
+        <h2>Verbale dell'inchiesta (deposizione collettiva)</h2>
+        <div class="qa-item"><p class="answer"><em>(Ulteriore esame del senatore Perkins – deposizione congiunta.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Qualcun altro di voi ha subito un naufragio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Ho avuto una collisione, senatore, ma senza vittime.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Di vedetta nella coffa vide del ghiaccio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> No, signore; al cambio non vidi ghiaccio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Vi diedero istruzioni per una stretta sorveglianza ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Al cambio delle 00.00 ebbi istruzioni dal mio cambio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> È consuetudine fornire binocoli notturni ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Non abbiamo mai avuto binocoli notturni.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Solo a occhio nudo ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Solo a occhio nudo. Sulla White Star li avevo; fino a Southampton sì, poi no.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Segnalazione immediata al ponte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> No, signore; ho chiesto i binocoli più volte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Istruzioni dell'ufficiale per la coffa ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Nessuna; il cambio disse: «Occhi aperti per il ghiaccio».</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Con ghiaccio avanti tre rintocchi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> L'ultima guardia 18.00–20.00 era la mia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> L'ultimo turno ridotto.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Avviso per il ghiaccio e confermato.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Avvistato ghiaccio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Nessuno, signore; freddissimo, dissi che c'era molto ghiaccio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Distanza trinchetto–ponte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Non so stimare bene le distanze, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Circa? Qui ~30 piedi [ca. 9 m] – come dalla porta alla finestra ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Non giurerei; credo circa 50 piedi [ca. 15 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Telefono dalla coffa al ponte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Sempre funzionante ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore, funzionava.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Senza telefono chiamavate ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> No, signore; campana. Telefono solo in porto o casi gravi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Campana ogni mezz'ora ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì; navi: 1 sinistra, 2 dritta, 3 avanti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Segnale chiaro al ponte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore; segnale di avvistamento.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Sì. Suggerimenti per evitare o salvare di più ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> No, signore; solo i binocoli, forse avremmo visto prima.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Ufficiali sul ponte avevano binocoli ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> Binocoli nella coffa sono d'uso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Uso della White Star Line ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> Sì; 3 anni e 5 mesi sull'Oceanic, sempre binocoli.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Era della White Star Line ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Anche su altre navi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> Per quanto sentito, su tutte le altre navi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Vista controllata ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> A settembre scorso nuovo test Board of Trade.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Certificato di idoneità ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Uguale per entrambi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì; circa due mesi fa test della vista.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> A occhio nudo meglio che con lenti ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Scopo dei binocoli è distinguere navi all'orizzonte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Subito segnale al ponte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore; campana. Binocoli chiariscono nave, nube o stella.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Segnalazione immediata di anomalie ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Esatto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> E lui aveva binocoli ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Altro per salvare quelle persone ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> È tutto ciò che posso suggerire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Con zattere più salvati ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Con più lance certamente molti di più.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Opinione generale sulla tenuta ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Mai pensato affondasse; cambio 20 min dopo l'urto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Fiducia nella sicurezza ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> E inaffondabile ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore, inaffondabile.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Grazie; altro da aggiungere ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Solo questo: tutte le donne meritano una medaglia d'oro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Di quale nazionalità ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Americane.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Hanno remato ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore; io ai remi, una al timone, una aiutò.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Lancia raccolse persone dal pieghevole B capovolto ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Non visto, ma credo di sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Nessuna boa, solo salvagenti ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> È tutto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Altre raccomandazioni ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> È tutto, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Grazie; domattina si prosegue, poi Inghilterra ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore; siamo tutti sposati e vogliamo tornare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Sposato, Mr. Symons ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> No, signore; attendono i miei genitori.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Sposato, Mr. Hogg ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Moglie e figli ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Quanti figli ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Due, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Casa anche a Hull ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Famiglia lì, moglie a Southampton; ora lì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Grazie. Tutti sobri ? Ubriachezza nell'equipaggio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> Nessuna, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Bevitori nell'equipaggio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> Mai servito a bordo, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Nessun alcolico consentito ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Né a prua né in mensa ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Nessuno brillo durante il viaggio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> No, signore; non saprei dove prenderlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Nulla consentito a bordo ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Uno 8, l'altro nessuno – perché non lo stesso ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Volevo aiutare, ma ordine di andare al Carpathia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Chi diede l'ordine ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Qualcuno sulla lancia disse che avevamo fatto il possibile.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Nessun ordine contrario per Mr. Symons ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. SYMONS:</span> No, signore; intorno a me non c'era più nessuno.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Stesse dimensioni ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HOGG:</span> Stesse dimensioni.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore PERKINS:</span> Una più carica; Mr. Symons si allontanò e al rientro raccolse tutti.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Testimoni congedati.)</em></p></div>
+        <div class="attestation">SYMONS &amp; HOGG &middot; Testimoni congedati (Senatore Perkins, Giorno 7).</div>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Group Testimony Notes</h2>
+        <ul class="meta-list">
+          <li><strong>Witnesses:</strong> George Symons &amp; George Hogg</li>
+          <li><strong>Examined by:</strong> Senator Perkins (with Senator Smith)</li>
+          <li><strong>Topics:</strong> Night glasses, bell signals, eyesight tests, lifeboats, sobriety</li>
+        </ul>
+        <p>Further joint examination of the lookouts regarding crow's nest equipment, rescue efforts, and return home.</p>
+        <h2>Testimony Transcript (Group Examination)</h2>
+        <div class="qa-item"><p class="answer"><em>(Further examined by Senator Perkins - Testimony taken as a group.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Is there any other one of you who has been in a shipwreck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> I have been in a collision, Senator, but with no loss of life.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> On the lookout in the crow's nest did you see any ice?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> No, sir; I never seen any ice when I relieved that lookout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Were instructions given you to keep a sharp lookout?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> When I relieved the lookout at 12 o'clock that night I had instructions from my relief.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You men have all had experience, more or less, as lookouts. Is it customary to furnish you with night glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> We never had night glasses.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Just the naked eye?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Just the naked eye. I have always had night glasses in the White Star boats. I asked for the glasses, and I did not see why I should not have them. I had them from Belfast to Southampton; but from Southampton to where the accident occurred we never had them.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You were instructed to report immediately to the officer on the bridge anything that occurred or any object on the horizon?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> No, sir. I asked for the glasses several times.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> What were your instructions when you went into the crow's nest, given to you by the officer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> None; but my opposite member gave me instructions, "Keep a sharp lookout for ice."</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> When you saw the ice ahead, you struck three bells?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> The last lookout, the 6 to 8, was my lookout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> That is the last dog watch.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> I got a warning, then, to keep a sharp lookout for ice, and I said, "Very good."</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Did you discover any ice?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> None, sir. It was very, very cold, and I said "There is plenty of ice about here, because it is so cold." That is what I said to my mate.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> How far is the foremast, that the crow's nest is on, from the bridge? What is the distance.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> I am not good at judging distances, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You know pretty nearly? This room, perhaps, is 30 feet long. Was it as far as from this door to that window (indicating)?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> I could not swear to that. I should think, however, that it was about 50 feet. That is what I should think about it. I could not swear to it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> There was a telephone from the crow's nest to the officer on the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Was the telephone always in working order?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> The telephone was in working order; yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> And where they had no telephone, then you hailed, with calls to the bridge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> No, sir; we struck a bell. We never used the phone, only in going into harbors, or into ports, or in the case of anything serious.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> And you struck the bell every half hour?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes. And for reporting ships you struck one, port; two, starboard; and three, right ahead.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> That is your signal to the bridge, which is understood, of course?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir; that is the signal that you have seen something.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Yes. Can either one of you men suggest anything by which this accident could have been avoided, or by which more lives could have been saved? You are all good sailormen, and have had large experience. Could anything have been done to save more lives than were saved?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> No, sir. The only thing I can suggest is in regard to the glasses. If we had had the glasses, we might have seen the berg before?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> The officers on the bridge had glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> They had, yes, sir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> It is always customary to have glasses in the crow's nest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> That has been the custom of the White Star Line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Yes. I served three years and five months on the Oceanic, and they had glasses all the time.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Did she belong to the White Star Line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Also in regard to other ships, do you know?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> As far as I have heard from other people, they have glasses in all the other ships.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Your eyes were tested, were they?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Last September they were tested by the board of trade by the new test, the latest test out.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> They gave you a certificate that you were qualified as a good lookout?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> And it was the same way with both of you men?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes; about two months ago, I think, my eyes were tested.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> In an ordinary way, can you not see better with your plain eyes than you can with artificial glasses?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> But the idea of the glasses, sir, is that if you happen to see something on the horizon you can pick your ship out, if it is a ship, for instance.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> As soon as you see anything, you signal the officer on the bridge, do you not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir; you would strike the bell. But you would make sure, if you had the glasses that it was a vessel and not a piece of cloud on the horizon. On a very nice night, with the stars shining, sometimes you might think it was a ship when it was a star on the horizon. If you had glasses, you could soon find out whether it was a ship or not.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> As soon as you discover anything unusual, however, you call the attention of the officer on the bridge to it, do you not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Quite so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> And he had glasses, of course?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> He has glasses, sir; yes sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Is there anything that you want to state the could have been done to save these people, aside from that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> That is all that I can suggest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> If you had had life rafts on board more could have been saved, could they not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> If we had had more boats I dare say that we could have got away with a lot more.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> The general feeling, though, you said, was that the ship was safe, and that she was not going to sink. What was the general opinion that prevailed as to the seaworthiness of the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> I should say that I never thought she was going to sink. I went to relieve the lookout 20 minutes after accident. I thought she was not going down.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> There was a general feeling of confidence among the sailormen that she was perfectly secure?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> And unsinkable?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir; that she was unsinkable.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Unless you have something more to state that you think will throw light on this subject, that will be all; and we thank you for what you have said.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> That is all I have to say, except this: I think all the women ought to have a gold medal on their breasts. God bless them. I will always raise my hat to a woman, after what I saw.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> What country women were they?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> They were American women that I had in mind. They were all Americans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Did they man the oars? Did they take the oars and pull?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir. I took the oar all the time, myself, and one lady steered. Then I got another lady to steer, and she gave me a hand on the oar, to keep herself warm.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> One of the boats picked up a lot of people that were on the upturned collapsible boat? [Collapsible B]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> I did not see that. I believe that is so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You people had no buoy, nor anything but the life preservers that you picked up?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> That is all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Is there anything else that you can think of, any recommendation or suggestion that you have to make? If so, we would like to have you do so.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> That is all, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> I say that because you are good practical men, and have had a great deal of experience. I thank you very much. We will excuse you now. That is all. Tomorrow morning we will take up this matter, and probably you can go home. You want to go home to England, all of you, do you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir; we are all married men, waiting to get back home.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Are you a married man, Mr. Symons?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> No, sir; but I have my mother and father waiting for me.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You are a married man, Mr. Hogg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> And you have a wife and children?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> How many children?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Two, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You home is in Hull, also?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> All my people are there, but my wife is in Southampton. I make Southampton my home now. I married a Hampshire woman.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> I think you very much for your statement. There is one other thing I wanted to ask. Are you all temperate men? I want to ask whether there was any drunkenness among any of the crew?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> None whatever, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You are personally acquainted with the habits of the crew. Were there any drinking men among them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> We never allowed it to be served on board the ship, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> No liquor whatever was allowed to be served to them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> There was none in the forecastle or in the mess room with you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> You never saw a man under the influence of liquor on the voyage?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> No, sir; I do not see where they could get it from.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> None was permitted or allowed on board?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> One of you has stated that his boat picked up eight people and the other that he did not pick up any. Could you not have picked up some people just as well as this other man? Could you not have done it just as well as this other man?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> I wanted to assist in picking up people, but I had an order from the boat: "We have done our best; go on to the Carpathia; we have picked up all we can find;" and I said "Very good."</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Who gave you that order?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> Somebody in the boat - I do not know who it was - said not to take any more, that we had done our best.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> I merely asked the question because of the natural thought that if one boat picked up eight persons, the other boat might have been able to do so. You did not get any orders, Mr. Symons, not to pick up any more people?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. SYMONS:</span> No, sir; there were no more around about where I was.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> Were those two boats the same size?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HOGG:</span> They were the same size.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator PERKINS:</span> As I understand, one of the boats had more packed into it than the other. As I understand it, Mr. Symons pulled away from the ship; and then, when he came back there, they picked up all the people there were around.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Witnesses Excused.)</em></p></div>
+        <div class="attestation">SYMONS &amp; HOGG &middot; Witnesses excused (Senator Perkins, Day 7).</div>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notes sur l'audition collective</h2>
+        <ul class="meta-list">
+          <li><strong>T&eacute;moins:</strong> George Symons &amp; George Hogg</li>
+          <li><strong>Audition:</strong> S&eacute;nateur Perkins (avec intervention du s&eacute;nateur Smith)</li>
+          <li><strong>Th&egrave;mes:</strong> Jumelles de nuit, cloche, tests de vue, canots, sobri&eacute;t&eacute;</li>
+        </ul>
+        <p>Compl&eacute;ment d'audition collectif sur l'&eacute;quipement du nid-de-pie, le sauvetage et le retour.</p>
+        <h2>Proc&egrave;s-verbal d'audience (audition collective)</h2>
+        <div class="qa-item"><p class="answer"><em>(Suite de l'audition par le sénateur Perkins – déposition collective.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Quelqu'un d'autre parmi vous a-t-il connu un naufrage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> J'ai connu une collision, sénateur, mais sans perte de vies.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> En vigie dans le nid-de-pie, avez-vous vu de la glace ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Non, monsieur ; à la relève je n'ai pas vu de glace.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Avez-vous reçu des instructions de veille attentive ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> À la relève de 00 h 00, j'ai reçu des instructions de ma relève.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Est-il d'usage de fournir des jumelles de nuit ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Nous n'avons jamais eu de jumelles de nuit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> À l'œil nu seulement ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> À l'œil nu. Chez White Star j'en avais ; jusqu'à Southampton oui, ensuite non.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Signalement immédiat à la passerelle ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Non, monsieur ; j'ai demandé les jumelles plusieurs fois.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Instructions de l'officier pour le nid-de-pie ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Aucune ; ma relève a dit : « Veille attentive aux glaces ».</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Glace devant, trois coups ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Le dernier quart 18 h 00–20 h 00 était le mien.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Le dernier quart réduit.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Avertissement pour la glace et confirmé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Glace repérée ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Aucun, monsieur ; très froid, j'ai dit qu'il y avait de la glace.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Distance mât de misaine–passerelle ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> J'évalue mal les distances, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Environ ? Ici ~30 pieds [env. 9 m] – porte à fenêtre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Sans le jurer ; environ 50 pieds [env. 15 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Téléphone du nid-de-pie à la passerelle ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Toujours en état ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur, il fonctionnait.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Sans téléphone, appels ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Non, monsieur ; cloche. Téléphone au port ou urgences.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Cloche toutes les demi-heures ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui ; navires : 1 bâbord, 2 tribord, 3 devant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Signal clair à la passerelle ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur ; signal de veille.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Oui. Suggestions pour éviter ou sauver plus ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Non, monsieur ; juste les jumelles, peut-être plus tôt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Officiers à la passerelle avaient des jumelles ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Jumelles dans le nid-de-pie sont d'usage.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Usage de la White Star Line ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Oui ; 3 ans et 5 mois sur l'Oceanic, toujours.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> De la White Star Line ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Sur d'autres navires ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> D'après d'autres, sur tous les navires.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Vue contrôlée ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> En septembre dernier, nouveau test Board of Trade.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Certificat d'aptitude ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Pareil pour vous deux ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui ; test de vue il y a ~2 mois.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> À l'œil nu mieux qu'avec verres ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> But des jumelles : identifier un navire à l'horizon.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Signal immédiat à la passerelle ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur ; cloche. Jumelles distinguent navire, nuage ou étoile.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Alerte immédiate en cas d'anomalie ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Tout à fait.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Et il avait des jumelles ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Autre moyen de sauver ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> C'est tout ce que je suggère.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Avec radeaux, plus de sauvés ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Avec plus de canots, bien davantage.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Opinion générale sur la tenue ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG:</span> Jamais cru qu'il coulerait ; relève 20 min après.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Confiance dans la sécurité ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Et insubmersible ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur, insubmersible.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Merci ; rien d'autre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Seulement ceci : médaille d'or pour toutes les femmes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> De quel pays ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Américaines.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Ont-elles ramé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur ; moi aux rames, une à la barre, une a aidé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Canot a recueilli des gens du pliant B retourné ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Pas vu, mais je le crois.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Pas de bouée, seulement gilets ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> C'est tout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Autres recommandations ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> C'est tout, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Merci ; suite demain matin, retour en Angleterre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur ; tous mariés, pressés de rentrer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Marié, M. Symons ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Non, monsieur ; mes parents m'attendent.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Marié, M. Hogg ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Femme et enfants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Combien d'enfants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Deux, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Maison aussi à Hull ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Famille là-bas, femme à Southampton ; foyer là-bas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Merci. Tous sobres ? Ivresse dans l'équipage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Aucune, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Buveurs dans l'équipage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Jamais servi à bord, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Aucun alcool autorisé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Ni à l'avant ni au carré ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Personne ivre durant le voyage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Non, monsieur ; d'où viendrait-il ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Rien autorisé à bord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Un 8, l'autre personne – pourquoi pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Voulu aider, mais ordre d'aller au Carpathia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Qui a donné cet ordre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Quelqu'un dans le canot a dit que c'était fait.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Pas d'ordre contraire pour M. Symons ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. SYMONS :</span> Non, monsieur ; plus personne autour de moi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Mêmes dimensions ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HOGG :</span> Mêmes dimensions.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur PERKINS :</span> Un plus chargé ; M. Symons s'est éloigné et a recueilli tous les présents.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Témoins libérés.)</em></p></div>
+        <div class="attestation">SYMONS &amp; HOGG &middot; T&eacute;moins lib&eacute;r&eacute;s (S&eacute;nateur Perkins, Jour 7).</div>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Notas de la declaraci&oacute;n conjunta</h2>
+        <ul class="meta-list">
+          <li><strong>Testigos:</strong> George Symons &amp; George Hogg</li>
+          <li><strong>Interrogatorio:</strong> Senador Perkins (con intervenci&oacute;n del senador Smith)</li>
+          <li><strong>Temas:</strong> Prism&aacute;ticos nocturnos, campana, pruebas de vista, botes, sobriedad</li>
+        </ul>
+        <p>Nuevo interrogatorio conjunto sobre el equipo de la cofa, el rescate y el regreso.</p>
+        <h2>Acta de la investigaci&oacute;n (declaraci&oacute;n conjunta)</h2>
+        <div class="qa-item"><p class="answer"><em>(Nuevo interrogatorio del senador Perkins – declaración conjunta.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Alguno más de ustedes ha sufrido un naufragio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Tuve una colisión, senador, pero sin víctimas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿De vigía en la cofa vio hielo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No, señor; al relevo no vi hielo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Les dieron instrucciones de vigilar atentamente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Al relevo de las 00.00 recibí instrucciones de mi relevo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Es costumbre dar prismáticos nocturnos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Nunca tuvimos prismáticos nocturnos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Solo a simple vista?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> A simple vista. En White Star los tenía; hasta Southampton sí, luego no.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Aviso inmediato al puente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No, señor; pedí los prismáticos varias veces.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Instrucciones del oficial para la cofa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Ninguna; el relevo dijo: «Atentos al hielo».</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Hielo al frente, tres campanadas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> La última guardia 18.00–20.00 era la mía.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> La última guardia reducida.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Aviso por hielo y confirmado.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Hielo avistado?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Ninguno, señor; helado, dije que habría hielo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Distancia trinquete–puente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No calculo bien distancias, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Aprox.? Aquí ~30 pies [aprox. 9 m] – puerta a ventana?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sin jurarlo; unos 50 pies [aprox. 15 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Teléfono de la cofa al puente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Siempre operativo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor, funcionaba.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Sin teléfono, avisaban?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No, señor; campana. Teléfono en puerto o emergencias.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Campana cada media hora?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí; barcos: 1 babor, 2 estribor, 3 al frente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Señal clara al puente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor; señal de avistamiento.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> Sí. ¿Sugerencias para evitar o salvar más?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No, señor; solo prismáticos, quizá antes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Oficiales en el puente tenían prismáticos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> Prismáticos en la cofa son habituales.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Costumbre de White Star Line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> Sí; 3 años y 5 meses en el Oceanic, siempre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿De White Star Line?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿En otros barcos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> Según otros, en todos los barcos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Vista revisada?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> En septiembre pasado, nuevo test Board of Trade.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Certificado de aptitud?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Igual para ambos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí; test de vista hace ~2 meses.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿A simple vista mejor que con lentes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Fin de prismáticos: distinguir barcos en horizonte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Señal inmediata al puente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor; campana. Prismáticos aclaran barco, nube o estrella.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Aviso inmediato ante anomalía?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Exacto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Y tenía prismáticos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Algo más para salvar?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Es todo lo que sugiero.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Con balsas, más salvados?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Con más botes, muchos más.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Opinión general sobre el buque?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Nunca creí que se hundiera; relevo 20 min tras choque.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Confianza en la seguridad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Y insumergible?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor, insumergible.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> Gracias; ¿algo más?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Solo esto: medalla de oro para todas las mujeres.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿De qué país?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Americanas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Remaron?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor; yo a remos, una al timón, una ayudó.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Bote recogió gente del plegable B volcado?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No lo vi, pero lo creo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Sin boya, solo chalecos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Eso es todo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Otras recomendaciones?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Es todo, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> Gracias; mañana seguimos, ¿regreso a Inglaterra?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor; todos casados, con ganas de volver.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Casado, Sr. Symons?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> No, señor; esperan mis padres.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Casado, Sr. Hogg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Esposa e hijos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Cuántos hijos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Dos, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Hogar también en Hull?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Familia allí, esposa en Southampton; hogar allí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> Gracias. ¿Todos sobrios? ¿Embriaguez?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> Ninguna, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Bebedores en la tripulación?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> Nunca servido a bordo, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Sin alcohol permitido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Ni en proa ni en cámara?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Nadie ebrio en el viaje?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No, señor; no sé de dónde.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Nada permitido a bordo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Uno 8, otro nadie – por qué no?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Quise ayudar, pero orden de ir al Carpathia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Quién dio esa orden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Alguien en el bote dijo que ya bastaba.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Sin orden contraria para Sr. Symons?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. SYMONS:</span> No, señor; no había nadie cerca.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> ¿Mismo tamaño?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HOGG:</span> Mismo tamaño.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador PERKINS:</span> Uno más cargado; Sr. Symons se alejó y al volver recogió a todos.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Testigos retirados.)</em></p></div>
+        <div class="attestation">SYMONS &amp; HOGG &middot; Testigos retirados (Senador Perkins, D&iacute;a 7).</div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Quelle: US-Senatsuntersuchung zum Untergang der RMS Titanic &middot; Tag 7 (Gruppenvernehmung) &middot; 114 Eintr&auml;ge.</div>
+      <div class="lang-content" data-lang="it">Fonte: Inchiesta del Senato USA sul naufragio del RMS Titanic &middot; Giorno 7 (deposizione collettiva) &middot; 114 interventi.</div>
+      <div class="lang-content" data-lang="en">Source: U.S. Senate Inquiry into the Sinking of the RMS Titanic &middot; Day 7 (Group Testimony) &middot; 114 turns.</div>
+      <div class="lang-content" data-lang="fr">Source : Enqu&ecirc;te du S&eacute;nat am&eacute;ricain sur le naufrage du RMS Titanic &middot; Jour 7 (audition collective) &middot; 114 interventions.</div>
+      <div class="lang-content" data-lang="es">Fuente: Investigaci&oacute;n del Senado de EE. UU. sobre el hundimiento del RMS Titanic &middot; D&iacute;a 7 (declaraci&oacute;n conjunta) &middot; 114 intervenciones.</div>
+    </footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+    }
+  </script>
+</body>
+</html>
+```[cite: 5]
+
+Damit hast du die Datei direkt zum Kopieren und Speichern als **`day-7-group.html`** – inklusive der Porträts `images/georgesymons.jpeg` und `images/georgehogg.jpeg`.
