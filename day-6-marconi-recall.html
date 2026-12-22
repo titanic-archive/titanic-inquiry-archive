@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guglielmo Marconi – Zweite Vernehmung · Tag 6 (25. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.witness-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .hero-inner { display: flex; align-items: center; gap: 20px; text-align: left; }
+    .portrait { width: 84px; height: 108px; object-fit: cover; border-radius: 6px; border: 1.5px solid var(--gold); filter: grayscale(100%) contrast(1.05); flex-shrink: 0; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 4px; }
+    .role { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    .meta-list { list-style: none; margin-bottom: 14px; font-size: 0.93rem; color: var(--text-muted); }
+    .meta-list li { margin-bottom: 4px; }
+    .meta-list strong { color: var(--text-main); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    .qa-item { margin-bottom: 10px; }
+    .question .speaker { color: var(--gold); font-weight: 600; }
+    .answer .speaker { color: var(--text-main); font-weight: 600; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 560px) { .hero-inner { flex-direction: column; align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-6.html" class="back-link">&#8592; Tag 6 / Day 6</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <div class="hero-inner">
+        <img src="images/Guglielmo%20Marconi.jpg" alt="Guglielmo Marconi" class="portrait" onerror="this.style.display='none'">
+        <div>
+          <div class="kicker">US Senate Inquiry &middot; 25. April 1912 (2. Vernehmung) &middot; Washington, D.C.</div>
+          <h1>Guglielmo Marconi</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Chefingenieur und Vorsitzender der Marconi's Wireless Telegraph Co. (Ltd.)</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Ingegnere capo e presidente della Marconi's Wireless Telegraph Co. (Ltd.)</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">Chief Engineer and Chairman, Marconi's Wireless Telegraph Co. (Ltd.)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Ing&eacute;nieur en chef et pr&eacute;sident de la Marconi's Wireless Telegraph Co. (Ltd.)</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Ingeniero jefe y presidente de Marconi's Wireless Telegraph Co. (Ltd.)</p></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Kontext der zweiten Vernehmung</h2>
+        <ul class="meta-list">
+          <li><strong>Datum:</strong> 25. April 1912 (Tag 6, Nachbefragung)</li>
+          <li><strong>Thema:</strong> Mögliche Ersuchen um Funkverzögerung, Schweigepflicht oder Sonderanweisungen</li>
+        </ul>
+        <p>In dieser kurzen Nachbefragung klärt Senator Smith mit Guglielmo Marconi ausdrücklich, ob zwischen dem 14. April 1912 und dem Tag der Anhörung jemand von der White Star Line oder der International Mercantile Marine Co. – oder ein Mitarbeiter der Marconi-Gesellschaft – eine Verzögerung, Funkstille oder Geheimhaltung für die Funker Harold Bride (<em>Titanic</em>) und Harold Cottam (<em>Carpathia</em>) verlangt hat.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Contesto della seconda deposizione</h2>
+        <ul class="meta-list">
+          <li><strong>Data:</strong> 25 aprile 1912 (Giorno 6, nuovo esame)</li>
+          <li><strong>Oggetto:</strong> Eventuali richieste di ritardo, silenzio radio o istruzioni speciali</li>
+        </ul>
+        <p>In questo breve nuovo esame, il senatore Smith chiarisce espressamente con Guglielmo Marconi se, tra il 14 aprile 1912 e il giorno dell'audizione, qualcuno della White Star Line o della International Mercantile Marine Co. — o un dipendente della società Marconi — abbia richiesto ritardi, silenzio o segretezza per gli operatori Harold Bride (<em>Titanic</em>) e Harold Cottam (<em>Carpathia</em>).</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Context of Recall Examination</h2>
+        <ul class="meta-list">
+          <li><strong>Date:</strong> April 25, 1912 (Day 6, Recall)</li>
+          <li><strong>Subject:</strong> Alleged requests for delay, silence messages, or special directions</li>
+        </ul>
+        <p>In this brief recall examination, Senator Smith asks Guglielmo Marconi specifically whether, between April 14, 1912 and the date of the hearing, anyone from the White Star Line or the International Mercantile Marine Co. — or any Marconi company officer or employee — requested any delay, silence, or secrecy involving wireless operators Harold Bride (<em>Titanic</em>) and Harold Cottam (<em>Carpathia</em>).</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Contexte de la seconde audition</h2>
+        <ul class="meta-list">
+          <li><strong>Date :</strong> 25 avril 1912 (Jour 6, rappel)</li>
+          <li><strong>Objet :</strong> Demandes &eacute;ventuelles de retard, de silence radio ou de directives sp&eacute;ciales</li>
+        </ul>
+        <p>Dans cette br&egrave;ve audition de rappel, le s&eacute;nateur Smith demande express&eacute;ment &agrave; Guglielmo Marconi si, entre le 14 avril 1912 et le jour de l'audition, un membre de la White Star Line ou de l'International Mercantile Marine Co. — ou un employ&eacute; de la compagnie Marconi — a demand&eacute; un retard, le silence ou le secret concernant les op&eacute;rateurs Harold Bride (<em>Titanic</em>) et Harold Cottam (<em>Carpathia</em>).</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Contexto de la segunda declaraci&oacute;n</h2>
+        <ul class="meta-list">
+          <li><strong>Fecha:</strong> 25 de abril de 1912 (D&iacute;a 6, nueva comparecencia)</li>
+          <li><strong>Asunto:</strong> Posibles solicitudes de retraso, silencio o instrucciones especiales</li>
+        </ul>
+        <p>En esta breve comparecencia adicional, el senador Smith pregunta expresamente a Guglielmo Marconi si, entre el 14 de abril de 1912 y la fecha de la audiencia, alguien de la White Star Line o de la International Mercantile Marine Co. —o algún empleado de la compañía Marconi— solicitó retrasos, silencio o secreto respecto a los operadores Harold Bride (<em>Titanic</em>) y Harold Cottam (<em>Carpathia</em>).</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Vernehmungsprotokoll (2. Vernehmung · 25. April 1912)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Mr. Marconi, ich möchte Ihnen eine Frage stellen. Bei meiner Vernehmung heute Morgen habe ich es versäumt, Sie ausdrücklich zu fragen, ob zwischen dem Tag der Kollision, Sonntagabend, dem 14. April, und dem heutigen Zeitpunkt ein leitender Angestellter, Direktor oder Mitarbeiter der White Star Line oder der International Mercantile Marine Co. Sie oder – soweit Ihnen bekannt – jemand anderen, der mit Ihnen verbunden ist, darum ersucht hat, irgendeine Nachricht zu verzögern oder eine Funkstille-Nachricht zu senden oder eine Nachricht, die dem Funker der Titanic, Bride, oder dem Funker der Carpathia, Cottam, Schweigen auferlegt, in Bezug auf den Zeitpunkt und die Art und Weise, in der und mit der der Unfall der Titanic in irgendeiner Weise zusammenhing?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Nein; ich bin absolut sicher, dass ich kein derartiges Ersuchen erhalten habe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Oder ein leitender Angestellter oder Mitarbeiter Ihrer Gesellschaft, ohne unser Wissen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Ja. Sie können das als Teil meiner Antwort hinzufügen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Und diese Antwort bezieht sich auf Ihre Funker, die Manager Ihrer Gesellschaft oder die leitenden Angestellten Ihrer Gesellschaft in jedem Teil der Welt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Ja; selbstverständlich, soweit ich weiß.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Genau. Das Funkstille-Signal, auf das ich mich beziehe, ist in der drahtlosen Telegrafie anerkannt, nicht wahr?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Nein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Dann füge ich die Worte „irgendeine Verpflichtung zur Geheimhaltung“ hinzu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Ja; ich verstehe. Nein; es ist keinerlei Ersuchen eingegangen, und es wurden keine Anweisungen erteilt, irgendeine Nachricht zu beschränken, zu kontrollieren, zu unterdrücken oder aufzuhalten, die der Funker oder die Funker an irgendjemanden zu senden für richtig gehalten haben mögen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Schloss dies irgendwelche besonderen Anweisungen bezüglich der Übermittlung von Nachrichten ein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Es wurden keinerlei Anweisungen erteilt, soweit ich weiß. Anweisungen wurden in jeder Art und Weise erteilt, von der man annahm, dass sie die Kommunikation beschleunigen oder erleichtern würde.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Das ist alles.</p></div>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Verbale dell'inchiesta (2ª deposizione · 25 aprile 1912)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Signor Marconi, vorrei rivolgerle una domanda. Nel mio interrogatorio di questa mattina ho omesso di chiederle specificamente se, tra la data della collisione, domenica sera 14 aprile, e il momento attuale, qualche funzionario, amministratore o dipendente della White Star Line, o della International Mercantile Marine Co., abbia chiesto a lei o a qualcuno a lei associato, per quanto ne sappia, di ritardare qualche messaggio, o di inviare un messaggio di silenzio, o un messaggio che ingiungesse il silenzio da parte dell'operatore del Titanic, Bride, o dell'operatore del Carpathia, Cottam, in riferimento ai tempi e ai modi in cui e ai quali l'incidente del Titanic fosse in qualche modo collegato?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. MARCONI:</span> No; sono assolutamente certo di non aver ricevuto alcuna richiesta del genere.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> O qualche funzionario o dipendente della sua società, a nostra insaputa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. MARCONI:</span> Sì. Può aggiungere ciò come parte della mia risposta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> E questa risposta si riferisce ai suoi operatori, ai direttori della sua società o ai funzionari della sua società, in qualsiasi parte del mondo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. MARCONI:</span> Sì; naturalmente, per quanto ne so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Esattamente. Il segnale di silenzio a cui mi riferisco è riconosciuto nella telegrafia senza fili, non è vero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. MARCONI:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Allora aggiungerò le parole «qualsiasi ingiunzione di segretezza»?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. MARCONI:</span> Sì; capisco. No; non è stata ricevuta alcuna richiesta di alcun tipo, e non sono state impartite istruzioni per limitare, controllare, sopprimere o fermare alcun messaggio che l'operatore o gli operatori abbiano ritenuto opportuno inviare a chiunque.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Ciò includeva qualche direttiva speciale riguardo alla trasmissione dei messaggi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. MARCONI:</span> Non è stata impartita alcuna istruzione di alcun tipo, per quanto ne so. Sono state impartite istruzioni in ogni modo e maniera che si ritenesse potesse accelerare o facilitare la comunicazione.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> È tutto.</p></div>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Recall Testimony of Guglielmo Marconi (April 25, 1912)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Mr. Marconi, I would like to ask you one question. In my examination this morning I failed to ask you specifically whether between the date of the collision, Sunday evening, April 14, and the present time, any officer, director, or employee of the White Star Line, or of the International Mercantile Marine Co., had requested you or anyone associated with you, to your knowledge, to delay any message, or send any silence message, or message enjoining silence on the part of the Titanic's operator, Bride, or the Carpathia's operator, Cottam, with reference to the time and manner in which and to which the Titanic accident was in any way related?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> No; I am absolutely certain that I have received no such request.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Or any officer or employee of your company, without our knowledge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Yes. You may add those as part of my answer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And this answer refers to your operators, the managers of your company, or the officers of your company, in any part of the world?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Yes; of course, in so far as I know.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Exactly. The silence signal which I refer to is one recognized in wireless telegraphy, is it not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Then I will add the words "any injunction of secrecy"?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> Yes; I understand. No; no request whatever has been received, and no instructions were given, to limit or control or suppress or stop any message which the operator or the operators may have thought fit to send to anyone.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did this include any special directions regarding the transmission of messages?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. MARCONI:</span> No instructions whatever were given so far as I know. Instructions were given in every way and manner which it was thought would expedite or facilitate communication.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> That is all.</p></div>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Proc&egrave;s-verbal d'audience (2e audition · 25 avril 1912)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> M. Marconi, je voudrais vous poser une question. Lors de mon interrogatoire de ce matin, j'ai omis de vous demander expressément si, entre la date de la collision, le dimanche soir 14 avril, et le moment présent, un dirigeant, un administrateur ou un employé de la White Star Line ou de l'International Mercantile Marine Co. vous avait demandé, ou à quiconque associé à vous à votre connaissance, de retarder un message, d'envoyer un message de silence ou un message enjoignant le silence à l'opérateur du Titanic, Bride, ou à l'opérateur du Carpathia, Cottam, en ce qui concerne le moment et la manière dont l'accident du Titanic était lié de quelque façon que ce soit ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. MARCONI :</span> Non ; je suis absolument certain de n'avoir reçu aucune demande de ce genre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Ou un dirigeant ou employé de votre compagnie, à notre insu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. MARCONI :</span> Oui. Vous pouvez ajouter cela à ma réponse.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Et cette réponse concerne vos opérateurs, les directeurs de votre compagnie ou les dirigeants de votre compagnie, dans n'importe quelle partie du monde ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. MARCONI :</span> Oui ; bien entendu, pour autant que je le sache.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Exactement. Le signal de silence auquel je fais référence est reconnu dans la télégraphie sans fil, n'est-ce pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. MARCONI :</span> Non.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Alors j'ajouterai les mots « toute injonction de secret » ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. MARCONI :</span> Oui ; je comprends. Non ; aucune demande quelle qu'elle soit n'a été reçue, et aucune instruction n'a été donnée pour limiter, contrôler, supprimer ou arrêter un message que l'opérateur ou les opérateurs auraient jugé bon d'envoyer à qui que ce soit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Cela incluait-il des directives particulières concernant la transmission des messages ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. MARCONI :</span> Aucune instruction quelle qu'elle soit n'a été donnée pour autant que je le sache. Des instructions ont été données de toutes les manières jugées propres à accélérer ou à faciliter la communication.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> C'est tout.</p></div>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Acta de la investigaci&oacute;n (2.ª declaraci&oacute;n · 25 de abril de 1912)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> Sr. Marconi, quisiera hacerle una pregunta. En mi interrogatorio de esta mañana omití preguntarle específicamente si, entre la fecha de la colisión, el domingo por la noche, 14 de abril, y el momento actual, algún directivo, consejero o empleado de la White Star Line, o de la International Mercantile Marine Co., le había solicitado a usted o a alguien asociado con usted, a su entender, retrasar algún mensaje, o enviar algún mensaje de silencio, o un mensaje que impusiera silencio al operador del Titanic, Bride, o al operador del Carpathia, Cottam, en relación con el momento y la forma en que el accidente del Titanic guardaba relación de algún modo.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. MARCONI:</span> No; estoy absolutamente seguro de que no he recibido ninguna petición de ese tipo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿O algún directivo o empleado de su compañía, sin nuestro conocimiento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. MARCONI:</span> Sí. Puede añadir eso como parte de mi respuesta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Y esta respuesta se refiere a sus operadores, a los gerentes de su compañía o a los directivos de su compañía, en cualquier parte del mundo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. MARCONI:</span> Sí; por supuesto, en la medida en que lo sé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> Exactamente. La señal de silencio a la que me refiero es reconocida en la telegrafía inalámbrica, ¿no es así?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. MARCONI:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Entonces añadiré las palabras «cualquier orden de secreto»?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. MARCONI:</span> Sí; entiendo. No; no se ha recibido petición alguna, ni se dieron instrucciones para limitar, controlar, suprimir o detener ningún mensaje que el operador o los operadores hubieran considerado oportuno enviar a alguien.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Incluía esto alguna instrucción especial respecto a la transmisión de mensajes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. MARCONI:</span> No se dio instrucción alguna hasta donde yo sé. Se dieron instrucciones de todas las formas y maneras que se pensó que acelerarían o facilitarían la comunicación.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> Eso es todo.</p></div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Quelle: US-Senatsuntersuchung zum Untergang der RMS Titanic &middot; Tag 6 (25. April 1912, 2. Vernehmung) &middot; 13 Eintr&auml;ge.</div>
+      <div class="lang-content" data-lang="it">Fonte: Inchiesta del Senato USA sul naufragio del RMS Titanic &middot; Giorno 6 (25 aprile 1912, 2ª deposizione) &middot; 13 interventi.</div>
+      <div class="lang-content" data-lang="en">Source: U.S. Senate Inquiry into the Sinking of the RMS Titanic &middot; Day 6 (April 25, 1912, Recall) &middot; 13 turns.</div>
+      <div class="lang-content" data-lang="fr">Source : Enqu&ecirc;te du S&eacute;nat am&eacute;ricain sur le naufrage du RMS Titanic &middot; Jour 6 (25 avril 1912, 2e audition) &middot; 13 interventions.</div>
+      <div class="lang-content" data-lang="es">Fuente: Investigaci&oacute;n del Senado de EE. UU. sobre el hundimiento del RMS Titanic &middot; D&iacute;a 6 (25 de abril de 1912, 2.ª declaraci&oacute;n) &middot; 13 intervenciones.</div>
+    </footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+    }
+  </script>
+</body>
+</html>
