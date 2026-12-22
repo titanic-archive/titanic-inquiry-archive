@@ -317,15 +317,52 @@
     </footer>
   </div>
   <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    function getInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get('lang') || '').toLowerCase();
+      if (SUPPORTED_LANGS.includes(urlLang)) {
+        try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+        return urlLang;
+      }
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function syncLinks(lang) {
+      document.querySelectorAll('a[href]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+        const [path, hash] = href.split('#');
+        const cleanPath = path.split('?')[0];
+        if (!cleanPath.endsWith('.html')) return;
+        const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+        link.setAttribute('href', nextHref);
+      });
+    }
+
     function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
       document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
       });
       document.querySelectorAll('.lang-content').forEach(el => {
         el.classList.toggle('active', el.getAttribute('data-lang') === lang);
       });
+      syncLinks(lang);
     }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLang(getInitialLang());
+    });
   </script>
 </body>
 </html>
