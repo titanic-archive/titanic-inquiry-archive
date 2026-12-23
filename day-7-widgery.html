@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>James Widgery – Tag 7 (25. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.witness-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .hero-inner { display: flex; align-items: center; gap: 20px; text-align: left; }
+    .portrait-placeholder {
+      width: 84px;
+      height: 108px;
+      border-radius: 6px;
+      border: 1.5px solid var(--gold);
+      background: linear-gradient(145deg, #132238, #0b1525);
+      color: var(--gold);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.65rem;
+      letter-spacing: 0.06em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 4px; }
+    .role { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-top: 14px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    h2:first-child { margin-top: 0; }
+    .meta-list { list-style: none; margin-bottom: 14px; font-size: 0.93rem; color: var(--text-muted); }
+    .meta-list li { margin-bottom: 4px; }
+    .meta-list strong { color: var(--text-main); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    .qa-item { margin-bottom: 10px; }
+    .question .speaker { color: var(--gold); font-weight: 600; }
+    .answer .speaker { color: var(--text-main); font-weight: 600; }
+    .attestation { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.92rem; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 560px) { .hero-inner { flex-direction: column; align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <div class="hero-inner">
+        <div class="portrait-placeholder" aria-label="James Widgery">JW</div>
+        <div>
+          <div class="kicker">US Senate Inquiry &middot; Tag 7 (Senator Fletcher) &middot; Washington, D.C.</div>
+          <h1>James Widgery</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Badewärter 2. Klasse der RMS Titanic (Rettungsboot Nr. 9)</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Addetto ai bagni di 2&ordf; classe del RMS Titanic (lancia n. 9)</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">Second-Class Bath Steward, RMS Titanic (Lifeboat No. 9)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Gar&ccedil;on de bains de 2e classe du RMS Titanic (canot n&deg; 9)</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Encargado de los ba&ntilde;os de 2.&ordf; clase del RMS Titanic (bote n.&deg; 9)</p></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <ul class="meta-list">
+          <li><strong>Wohnort:</strong> 67 Oxford Street, Southampton</li>
+          <li><strong>Position:</strong> Badewärter 2. Klasse (vorderer Bereich von Deck F)</li>
+          <li><strong>Rettungsboot:</strong> Nr. 9 (zugeteilt Nr. 7)</li>
+        </ul>
+        <p>James Widgery war für die Bäder im vorderen Bereich von Deck F (2. Klasse) zuständig, half beim Einsteigen in Rettungsboot Nr. 9, löste im Wasser die Riemen mit seinem Messer und bestätigte die übrige Aussage von William Ward.</p>
+        <h2>Vernehmungsprotokoll (Senator Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(Der Zeuge wurde von Senator Fletcher vereidigt.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie lauten Ihr vollständiger Name und Ihre Adresse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> James Widgery, 67 Oxford Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Welche Position hatten Sie auf der Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> In der zweiten Klasse.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was in der zweiten Klasse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Ich war für die Bäder auf dem vorderen Deck zuständig.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Sie waren für die Bäder zuständig?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Ja; im vorderen Bereich von Deck F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Waren Sie in jener Nacht noch auf?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Ich ging ungefähr um 22.00 Uhr zu Bett. Ich ging gleich nach der Inspektion zu Bett. Ich ging zu Bett und schlief, als das Unglück geschah.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wann erfuhren Sie zuerst von dem Unglück und wie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Als ich das Geräusch hörte, weckte es mich auf. Das war etwa 23.35 Uhr. Ich sah auf die Uhr, die am Bett hing.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Sie meinen 23.35 Uhr?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Schiffszeit?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Das kann ich nicht sagen, Sir. Ich weiß nicht, welche Zeit es war, außer dass es 23.35 Uhr war, als ich auf die Uhr an meinem Bett sah.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was taten Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Es weckte mich auf, und ich fragte mich, was es war, und es kam mir wie ein Schaben vor, Sir. Einer der Männer stand auf und öffnete das Bullauge, und es wehte sehr kalt herein, und wir sagten ihm, er solle es schließen. Wir unterhielten uns noch ein wenig untereinander, und ich hielt es nicht für etwas Großes, drehte mich um und wollte wieder einschlafen. Dann kam der Befehl, dass alle Männer ihre Rettungswesten nehmen und an Deck gehen sollten.<br><br>Ich ging hinunter zu Deck F, und als ich dort ankam, war niemand mehr da außer unserem Kammersteward. Alle Passagiere waren weg. Ich ging an Deck zu meinem Boot, Nr. 7.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Welche Seite?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Die Steuerbordseite. Als ich dort ankam, sollte es gerade gefiert werden. Der Zahlmeister schickte mich weiter zu Nr. 9. Sie hatten die Persenning von Nr. 9 abgenommen und es gefiert, und gerade da kamen Zwiebackkisten vom Lagerverwalter herauf. Ich half ihm, eine der Kisten auf den Boden des Boots zu stellen, und der Zahlmeister fasste mich am Arm und sagte: „Steig ins Boot.“ Er sagte: „Steig ins Boot und hilf dem Bootsmannsmaat, die Damen hineinzureichen.“ Also stieg ich ins Boot, trat an die Seite, und wir reichten die Damen hinein. Wir dachten, wir hätten alle drin, und der Zahlmeister rief: „Sind noch mehr Frauen da?“ Gerade da sagte jemand: „Ja.“ Da kam eine Frau heran, eine eher ältere Dame, und sie hatte Angst und gab mir ihre Hand. Ich nahm die eine Hand und reichte sie dem Bootsmannsmaat, und er fasste die andere Hand, doch sie zog ihre Hand weg, ging zurück zur Tür und wollte nicht einsteigen. Einer von ihnen ging ihr nach, aber sie war bereits die Treppe hinuntergegangen.<br><br>Der Leitende Offizier [gemeint ist der 1. Offizier Murdoch] war dort und rief nach weiteren Frauen, doch es schienen keine mehr da zu sein, und er wies die Männer an einzusteigen, vier oder fünf von ihnen. Damit waren wir ganz voll. Dann begannen sie zu fieren.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Waren dort noch mehr Männer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Nein, Sir; nur die Männer, die zum Rudern ins Boot gesetzt wurden.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Waren noch mehr Männer an Deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Ja, Sir; mehrere Männer oben an Deck, ziemlich viele. Es waren dort keine Frauen mehr. Dann wurden wir ins Wasser gefiert, und kurz bevor wir ablegten, rief der Leitende Offizier dem Bootsmann zu, etwa 100 Yards [ca. 91 m] Abstand zu halten. Wir kamen ins Wasser, und ich schnitt die Riemen los – ich war unter uns der Einzige, der ein Messer hatte –, und wir hielten uns ein Stück entfernt. Natürlich kamen wir mit der Zeit allmählich immer etwas weiter von ihnen weg.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> War das das Boot, in dem Mr. Ward war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Dasselbe Boot; ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Und der gesamte Rest seiner Aussage wäre auch Ihre Aussage?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Ungefähr dasselbe; ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wussten Sie von irgendwelchen Passagieren, die in ihren Kabinen blieben und nicht geweckt oder nicht aufgeschreckt wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Nein, Sir; sie waren alle von diesem Deck weg, bevor ich hinaufging.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Über die anderen Decks wissen Sie nichts?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Nein, Sir; denn das ist ein eigenständiges Deck für sich – der vordere Bereich von F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wissen Sie, ob irgendwo Wasser eindrang?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Nein, Sir; ich sah kein Wasser. Dafür waren wir zu weit oben.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Ich glaube, das ist alles, was ich Sie fragen möchte, Widgery, und das gilt auch für Ward und Hardy. Seien Sie morgen früh um 10.00 Uhr im Verhandlungsraum; der Ausschuss wird zusammentreten und entscheiden, ob wir Sie dann wieder in den Zeugenstand rufen.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Zeuge entlassen.)</em></p></div>
+        <div class="attestation">JAMES WIDGERY &middot; Zeuge entlassen (Senator Fletcher, Tag 7).</div>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <ul class="meta-list">
+          <li><strong>Residenza:</strong> 67 Oxford Street, Southampton</li>
+          <li><strong>Incarico:</strong> Addetto ai bagni di 2&ordf; classe (sezione di prua del ponte F)</li>
+          <li><strong>Lancia:</strong> N. 9 (assegnato n. 7)</li>
+        </ul>
+        <p>James Widgery era addetto ai bagni nella sezione di prua del ponte F (2&ordf; classe), aiut&ograve; a imbarcare le donne nella lancia n. 9, tagli&ograve; le legature dei remi con il suo coltello e conferm&ograve; la restante deposizione di William Ward.</p>
+        <h2>Verbale dell'inchiesta (Senatore Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(Il testimone fu giurato dal senatore Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quali sono il suo nome completo e il suo indirizzo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> James Widgery, 67 Oxford Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Qual era il suo incarico sul Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> In seconda classe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Che cosa in seconda classe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Ero addetto ai bagni sul ponte di prua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Era incaricato dei bagni?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Sì; nella sezione di prua del ponte F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Era ancora alzato quella notte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Andai a letto verso le 22.00. Andai a letto subito dopo l'ispezione. Andai a letto e dormivo quando accadde l'incidente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quando venne a sapere per la prima volta dell'incidente e come?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Quando udii il rumore, mi svegliò. Erano circa le 23.35. Guardai l'orologio appeso al letto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Intende dire le 23.35?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Ora di bordo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Non saprei dirlo, signore. Non so quale fosse, se non che erano le 23.35 quando guardai l'orologio appeso accanto al mio letto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Che cosa fece?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Mi svegliò e mi chiesi cosa fosse, e mi parve come un raschiare, signore. Uno degli uomini si alzò e aprì l'oblò, e soffiava molto freddo, così gli dicemmo di chiuderlo. Parlammo un po' fra di noi, e non pensai fosse granché, così mi girai e ricominciai ad addormentarmi. Poi arrivò l'ordine che tutti gli uomini dovevano prendere i giubbotti di salvataggio e salire sul ponte.<br><br>Scesi al ponte F e, quando arrivai laggiù, non c'era nessuno tranne il nostro steward di cabina. Tutti i passeggeri se n'erano andati. Salii sul ponte alla mia lancia, la n. 7.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quale lato?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Il lato di dritta. Quando arrivai lassù, stava giusto per essere ammainata. Il commissario mi mandò alla n. 9. Avevano tolto il telo dalla n. 9 e l'avevano calata, e proprio allora arrivarono dei biscotti dal magazziniere. Lo aiutai a mettere una delle casse sul fondo della lancia, e il commissario mi prese per un braccio e disse: «Salga sulla lancia.» Disse: «Salga sulla lancia e aiuti il secondo nostromo a far salire le signore.» Così salii sulla lancia, mi misi sul lato e aiutammo le signore a entrare. Pensavamo di averle fatte salire tutte, e il commissario gridò: «Ci sono altre donne?» Proprio allora qualcuno rispose: «Sì.» Arrivò questa donna, una signora piuttosto anziana, ed era spaventata, e mi diede la mano. Le presi una mano e la passai al secondo nostromo, e lui le afferrò l'altra mano, ma lei ritrasse la mano, tornò indietro verso la porta e non volle salire. Uno di loro la seguì, ma era già scesa per le scale.<br><br>Il primo ufficiale [riferendosi al 1° ufficiale Murdoch] era lì e chiamò se ci fossero altre donne, ma sembrava non ce ne fossero, così disse agli uomini di salire, quattro o cinque di loro. Allora eravamo completamente pieni. Poi cominciarono ad ammainare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> C'erano altri uomini lì?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> No, signore; solo gli uomini messi nella lancia per remare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> C'erano altri uomini sul ponte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Sì, signore; diversi uomini sul ponte, parecchi. Non c'erano più donne lì. Poi fummo calati in acqua e, poco prima di allontanarci, il primo ufficiale gridò al nostromo di tenersi a circa 100 iarde [ca. 91 m] di distanza. Arrivati in acqua, tagliai le legature dei remi – ero l'unico tra noi ad avere un coltello – e ci tenemmo un po' discosti. Naturalmente ci allontanammo gradualmente sempre un po' di più da loro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Era la lancia in cui si trovava il sig. Ward?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> La stessa lancia; sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> E tutto il resto della sua dichiarazione sarebbe anche la sua dichiarazione?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> Pressappoco lo stesso; sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Sapeva di passeggeri rimasti nelle loro cabine e non svegliati o non avvertiti?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> No, signore; erano già tutti fuori da quel ponte prima che salissi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Non sa nulla degli altri ponti?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> No, signore; perché quello è un ponte separato a sé stante: la sezione di prua del ponte F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Sa se stesse entrando dell'acqua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WIDGERY:</span> No, signore; non vidi acqua. Eravamo troppo in alto per questo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Credo che sia tutto ciò che desidero chiederle, Widgery, e questo vale anche per Ward e Hardy. Sarà bene che vi troviate nella sala d'udienza alle 10.00 del mattino, e la commissione si riunirà per decidere se sentirvi di nuovo in quel momento.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Testimone congedato.)</em></p></div>
+        <div class="attestation">JAMES WIDGERY &middot; Testimone congedato (Senatore Fletcher, Giorno 7).</div>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <ul class="meta-list">
+          <li><strong>Residence:</strong> 67 Oxford Street, Southampton</li>
+          <li><strong>Position:</strong> Second-class bath steward (forward section of F deck)</li>
+          <li><strong>Lifeboat:</strong> No. 9 (assigned No. 7)</li>
+        </ul>
+        <p>James Widgery had charge of the bath in the forward section of F deck (second class), helped pass ladies into Lifeboat No. 9, cut loose the oars with his knife once afloat, and endorsed the remainder of William Ward's statement.</p>
+        <h2>Testimony of James Widgery (Senator Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(The witness was sworn by Senator Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What is your full name and address?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> James Widgery, 67 Oxford Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What was your position on the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> In the second class.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Second class what?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> I had charge of the bath on the forward deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You were in charge of the bath?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Yes; on the forward section of F deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were you up that night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> I went to bed about 10 o'clock. I went to bed right after inspection. I went to bed and was asleep when the accident happened.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> When did you first know of the accident, and how?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> When I heard the noise, it woke me up. That was about 25 of 12. I looked at the clock hanging on the bed.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You mean 25 minutes of 12?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Ship's time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> I could not say that, sir. I do not know what it was, except it was 20 and 5 of 12 when I looked at the clock hanging by my bed.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What did you do?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> It woke me up, and I wondered what it was, and it seemed to me like a grating, sir. One of the men got up and opened the port, and it was blowing very cold and we told him to shut it. We were talking amongst ourselves for a little while, and I did not think it was much and turned over and started to go to sleep again. An order came up that all men had to take their lifebelts and go up on deck.<br><br>I went down to F deck, and when I got down there, there was nobody there but our bedroom steward. All the passengers had gone. I went up on deck to my boat, No. 7.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Which side?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> The starboard side. When I got up there, it was just about to be lowered. The purser sent me along to No. 9. They had taken the canvas off of No. 9 and lowered it, and just then some biscuits came up from the storekeeper. I helped him put one of the boxes into the bottom of the boat, and the purser took hold of my arm and said, "Get in the boat." He said, "Get in the boat and help the boatswain's mate pass the ladies in." So I got in the boat, and stepped on the side, and we passed the ladies in. We thought we had them all in, and the purser called out, "Are there any more women?" Just then some one said, "Yes." This woman came along, rather an oldish lady, and she was frightened, and she gave me her hand. I took one hand, and gave it to the boatswain's mate, and he caught hold of the other hand, and she pulled her hand away, and went back to the door and would not get in. One of them went after her, but she had gone down the stairs.<br><br>The chief officer [referring to First Officer Murdoch] was there and called out for any more women, and there seemed to be none, and he told the men to get in, four or five of them. We were filled right up then. Then they started to lower away.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were there any more men there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> No, sir; only the men that were put in the boat to row.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were there any more men on the deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> Yes, sir; several men up on the deck, quite a lot. There were no more women there. Then we were lowered down to the water, and just before we went away the chief officer called out to the boatswain to keep about 100 yards off. We got into the water, and I cut loose the oars - I was the only one that had a knife amongst us - and we stood off a little ways. Of course, we gradually got a little farther away from them all the time.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> That was the boat Mr. Ward was in?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> The same boat; yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> And all the balance of his statement would be your statement?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> About the same; yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you know about any passengers being in their cabins and not awakened or not aroused?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> No, sir; they were all out of that deck before I went up.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You do not know about the other decks?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> No, sir; because that is a separate deck of itself - the forward section of F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Do you know whether any water was coming in?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WIDGERY:</span> No, sir; I saw no water. We were too far up for that.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> I believe that is all I want to ask you, Widgery, and that would apply also to Ward and Hardy. You had better be in the hearing room at 10 o'clock in the morning, and the committee will meet and determine whether we will put you on the stand at that time.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Witness Excused.)</em></p></div>
+        <div class="attestation">JAMES WIDGERY &middot; Witness excused (Senator Fletcher, Day 7).</div>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <ul class="meta-list">
+          <li><strong>R&eacute;sidence:</strong> 67 Oxford Street, Southampton</li>
+          <li><strong>Poste:</strong> Gar&ccedil;on de bains de 2e classe (section avant du pont F)</li>
+          <li><strong>Canot:</strong> N&deg; 9 (affect&eacute; n&deg; 7)</li>
+        </ul>
+        <p>James Widgery &eacute;tait charg&eacute; des bains dans la section avant du pont F (2e classe), aida les dames &agrave; monter dans le canot n&deg; 9, coupa les saisines des avirons avec son couteau et confirma le reste de la d&eacute;position de William Ward.</p>
+        <h2>Proc&egrave;s-verbal d'audience (S&eacute;nateur Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(Le témoin a prêté serment devant le sénateur Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quels sont votre nom complet et votre adresse ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> James Widgery, 67 Oxford Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quel était votre poste sur le Titanic ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> En deuxième classe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quoi en deuxième classe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> J'étais chargé des bains sur le pont avant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Vous étiez chargé des bains ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Oui ; dans la section avant du pont F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Étiez-vous debout cette nuit-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Je suis allé me coucher vers 22 h 00. Je me suis couché juste après l'inspection. J'étais couché et je dormais quand l'accident s'est produit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quand avez-vous eu connaissance de l'accident pour la première fois, et comment ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Quand j'ai entendu le bruit, cela m'a réveillé. Il était environ 23 h 35. J'ai regardé l'horloge accrochée au lit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Vous voulez dire 23 h 35 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Heure du bord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Je ne saurais le dire, monsieur. Je ne sais pas ce que c'était, sauf qu'il était 23 h 35 quand j'ai regardé l'horloge accrochée près de mon lit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qu'avez-vous fait ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Cela m'a réveillé, et je me suis demandé ce que c'était ; il m'a semblé entendre un raclement, monsieur. L'un des hommes s'est levé et a ouvert le hublot ; il soufflait un vent glacial et nous lui avons dit de le fermer. Nous avons discuté un moment entre nous, et je n'ai pas pensé que ce fût grave ; je me suis retourné et j'ai commencé à me rendormir. Puis l'ordre est arrivé que tous les hommes devaient prendre leur gilet de sauvetage et monter sur le pont.<br><br>Je suis descendu au pont F et, en arrivant là, il n'y avait personne d'autre que notre steward de cabine. Tous les passagers étaient partis. Je suis monté sur le pont à mon canot, le n° 7.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quel côté ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Le côté tribord. Quand je suis arrivé là-haut, il était juste sur le point d'être affalé. Le commissaire m'a envoyé au n° 9. Ils avaient retiré la bâche du n° 9 et l'avaient descendu, et juste à ce moment-là le magasinier a apporté des biscuits. Je l'ai aidé à poser l'une des caisses au fond du canot, et le commissaire m'a pris par le bras en disant : « Montez dans le canot. » Il a dit : « Montez dans le canot et aidez le second maître à faire embarquer les dames. » Je suis donc monté dans le canot, je me suis placé sur le côté, et nous avons aidé les dames à entrer. Nous pensions les avoir toutes fait monter, et le commissaire a crié : « Y a-t-il encore des femmes ? » À cet instant quelqu'un a répondu : « Oui. » Cette femme est arrivée, une dame assez âgée ; elle avait peur et elle m'a tendu la main. J'ai pris une main et l'ai passée au second maître, et il a saisi l'autre main, mais elle a retiré sa main, est retournée vers la porte et n'a pas voulu monter. L'un d'eux l'a suivie, mais elle était déjà descendue par l'escalier.<br><br>Le premier officier [faisant référence au 1er officier Murdoch] était là et a appelé s'il y avait encore des femmes, et il semblait qu'il n'y en avait plus ; alors il a dit aux hommes de monter, quatre ou cinq d'entre eux. Nous étions alors complètement pleins. Puis ils ont commencé à affaler.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Y avait-il encore des hommes là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Non, monsieur ; seulement les hommes mis dans le canot pour ramer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Y avait-il encore des hommes sur le pont ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Oui, monsieur ; plusieurs hommes sur le pont, pas mal même. Il n'y avait plus de femmes là. Puis nous avons été affalés jusqu'à l'eau et, juste avant de partir, le premier officier a crié au maître d'équipage de rester à environ 100 yards [env. 91 m]. Une fois dans l'eau, j'ai coupé les saisines des avirons — j'étais le seul parmi nous à avoir un couteau — et nous nous sommes tenus un peu à l'écart. Bien sûr, nous nous sommes peu à peu éloignés davantage d'eux tout le temps.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> C'était le canot dans lequel se trouvait M. Ward ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Le même canot ; oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Et tout le reste de sa déposition correspondrait à la vôtre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> À peu près la même chose ; oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Savez-vous si des passagers sont restés dans leurs cabines sans être réveillés ni alertés ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Non, monsieur ; ils étaient tous sortis de ce pont avant que je monte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Vous ne savez pas pour les autres ponts ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Non, monsieur ; parce que c'est un pont séparé en soi — la section avant du pont F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Savez-vous si de l'eau entrait ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WIDGERY :</span> Non, monsieur ; je n'ai pas vu d'eau. Nous étions trop haut pour cela.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Je crois que c'est tout ce que je voulais vous demander, Widgery, et cela vaut également pour Ward et Hardy. Vous feriez bien d'être dans la salle d'audience à 10 h 00 du matin, et la commission se réunira pour déterminer si nous vous entendrons à ce moment-là.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Témoin libéré.)</em></p></div>
+        <div class="attestation">JAMES WIDGERY &middot; T&eacute;moin lib&eacute;r&eacute; (S&eacute;nateur Fletcher, Jour 7).</div>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biogr&aacute;fica</h2>
+        <ul class="meta-list">
+          <li><strong>Residencia:</strong> 67 Oxford Street, Southampton</li>
+          <li><strong>Puesto:</strong> Encargado de los ba&ntilde;os de 2.&ordf; clase (secci&oacute;n de proa de la cubierta F)</li>
+          <li><strong>Bote:</strong> N.&deg; 9 (asignado n.&deg; 7)</li>
+        </ul>
+        <p>James Widgery estaba a cargo de los ba&ntilde;os en la secci&oacute;n de proa de la cubierta F (2.&ordf; clase), ayud&oacute; a pasar a las damas al bote n.&deg; 9, cort&oacute; las ataduras de los remos con su cuchillo y confirm&oacute; el resto de la declaraci&oacute;n de William Ward.</p>
+        <h2>Acta de la investigaci&oacute;n (Senador Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(El testigo prestó juramento ante el senador Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuáles son su nombre completo y su dirección?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> James Widgery, 67 Oxford Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuál era su puesto en el Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> En segunda clase.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué en segunda clase?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Estaba a cargo de los baños en la cubierta de proa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Estaba usted a cargo de los baños?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Sí; en la sección de proa de la cubierta F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Estaba usted levantado esa noche?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Me acosté hacia las 22.00. Me acosté justo después de la inspección. Me acosté y estaba dormido cuando ocurrió el accidente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuándo supo por primera vez del accidente y cómo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Cuando oí el ruido, me despertó. Eran hacia las 23.35. Miré el reloj colgado de la cama.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quiere decir las 23.35?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Hora del barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> No sabría decirlo, señor. No sé qué hora sería, salvo que eran las 23.35 cuando miré el reloj colgado junto a mi cama.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué hizo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Me despertó y me pregunté qué era, y me pareció como un chirrido o roce, señor. Uno de los hombres se levantó y abrió el portillo, pero entraba un aire muy frío y le dijimos que lo cerrara. Estuvimos hablando entre nosotros un momento y no pensé que fuera mucho, así que me di la vuelta y empecé a dormirme de nuevo. Luego llegó la orden de que todos los hombres debían coger sus chalecos salvavidas y subir a cubierta.<br><br>Bajé a la cubierta F y, cuando llegué allí, no había nadie más que nuestro camarero de cabina. Todos los pasajeros se habían ido. Subí a cubierta a mi bote, el n.º 7.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué lado?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> El lado de estribor. Cuando llegué allí, estaba justo a punto de ser arriado. El contador me envió al n.º 9. Habían quitado la lona al n.º 9 y lo habían bajado, y en ese preciso momento trajo unas galletas el pañolero. Le ayudé a poner una de las cajas en el fondo del bote, y el contador me agarró del brazo y dijo: «Suba al bote.» Dijo: «Suba al bote y ayude al segundo contramaestre a pasar a las damas.» Así que subí al bote, me puse a un lado y pasamos a las damas dentro. Creímos que ya las teníamos a todas dentro, y el contador gritó: «¿Hay más mujeres?» En ese momento alguien dijo: «Sí.» Llegó esta mujer, una señora bastante mayor, y estaba asustada y me dio la mano. Le tomé una mano y se la pasé al segundo contramaestre, y él le agarró la otra mano, pero ella retiró la mano, volvió hacia la puerta y no quiso subir. Uno de ellos fue tras ella, pero ya había bajado por las escaleras.<br><br>El primer oficial [refiriéndose al primer oficial Murdoch] estaba allí y preguntó a gritos si había más mujeres, y parecía que no había ninguna, así que dijo a los hombres que subieran, cuatro o cinco de ellos. Entonces quedamos completamente llenos. Luego empezaron a arriar.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Había más hombres allí?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> No, señor; solo los hombres que fueron puestos en el bote para remar.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Había más hombres en cubierta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Sí, señor; varios hombres en cubierta, bastantes. Ya no había más mujeres allí. Luego nos arriaron hasta el agua y, justo antes de alejarnos, el primer oficial gritó al contramaestre que se mantuviera a unas 100 yardas [aprox. 91 m]. Llegamos al agua y corté las ataduras de los remos —yo era el único entre nosotros que llevaba cuchillo— y nos mantuvimos un poco apartados. Por supuesto, poco a poco nos fuimos alejando cada vez más de ellos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Era el bote en el que iba el Sr. Ward?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> El mismo bote; sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Y todo el resto de su declaración sería también la suya?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> Más o menos lo mismo; sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Supo de algún pasajero que se quedara en su camarote sin ser despertado o avisado?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> No, señor; todos habían salido de esa cubierta antes de que yo subiera.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿No sabe nada de las otras cubiertas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> No, señor; porque esa es una cubierta aparte en sí misma: la sección de proa de la F.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Sabe si estaba entrando agua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WIDGERY:</span> No, señor; no vi agua. Estábamos demasiado arriba para eso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> Creo que eso es todo lo que quiero preguntarle, Widgery, y eso se aplica también a Ward y Hardy. Será mejor que estén en la sala de audiencias a las 10.00 de la mañana, y el comité se reunirá y decidirá si los llamamos a declarar en ese momento.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Testigo retirado.)</em></p></div>
+        <div class="attestation">JAMES WIDGERY &middot; Testigo retirado (Senador Fletcher, D&iacute;a 7).</div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Quelle: US-Senatsuntersuchung zum Untergang der RMS Titanic &middot; Tag 7 (Senator Fletcher) &middot; 35 Eintr&auml;ge.</div>
+      <div class="lang-content" data-lang="it">Fonte: Inchiesta del Senato USA sul naufragio del RMS Titanic &middot; Giorno 7 (Senatore Fletcher) &middot; 35 interventi.</div>
+      <div class="lang-content" data-lang="en">Source: U.S. Senate Inquiry into the Sinking of the RMS Titanic &middot; Day 7 (Senator Fletcher) &middot; 35 turns.</div>
+      <div class="lang-content" data-lang="fr">Source : Enqu&ecirc;te du S&eacute;nat am&eacute;ricain sur le naufrage du RMS Titanic &middot; Jour 7 (S&eacute;nateur Fletcher) &middot; 35 interventions.</div>
+      <div class="lang-content" data-lang="es">Fuente: Investigaci&oacute;n del Senado de EE. UU. sobre el hundimiento del RMS Titanic &middot; D&iacute;a 7 (Senador Fletcher) &middot; 35 intervenciones.</div>
+    </footer>
+  </div>
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    function getInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get('lang') || '').toLowerCase();
+      if (SUPPORTED_LANGS.includes(urlLang)) {
+        try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+        return urlLang;
+      }
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function syncLinks(lang) {
+      document.querySelectorAll('a[href]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+        const [path, hash] = href.split('#');
+        const cleanPath = path.split('?')[0];
+        if (!cleanPath.endsWith('.html')) return;
+        const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+        link.setAttribute('href', nextHref);
+      });
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+      syncLinks(lang);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLang(getInitialLang());
+    });
+  </script>
+</body>
+</html>
