@@ -29,6 +29,14 @@
     .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
     .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
     .back-link:hover { background: var(--bg-card-hover); }
+    a.ship-link {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--gold-dim);
+    }
+    a.ship-link:hover {
+      border-bottom-style: solid;
+    }
     .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
     .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
     .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
@@ -71,11 +79,11 @@
 
     <header class="hero">
       <div class="kicker">US Senate Inquiry &middot; Day 7 &middot; Washington, D.C.</div>
-      <div class="lang-content active" data-lang="de"><h1>Tag 7 – Vernehmungen (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle">Aussagen der Besatzung der RMS Titanic vor den Senatoren Burton, Newlands, Perkins, Fletcher, Bourne und Smith.</p></div>
-      <div class="lang-content" data-lang="it"><h1>Giorno 7 – Deposizioni (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle">Testimonianze dell'equipaggio del RMS Titanic davanti ai senatori Burton, Newlands, Perkins, Fletcher, Bourne e Smith.</p></div>
-      <div class="lang-content" data-lang="en"><h1>Day 7 – Testimonies (Senators Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle">RMS Titanic crew testimonies examined by Senators Burton, Newlands, Perkins, Fletcher, Bourne, and Smith.</p></div>
-      <div class="lang-content" data-lang="fr"><h1>Jour 7 – Auditions (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle">T&eacute;moignages de l'&eacute;quipage du RMS Titanic devant les s&eacute;nateurs Burton, Newlands, Perkins, Fletcher, Bourne et Smith.</p></div>
-      <div class="lang-content" data-lang="es"><h1>D&iacute;a 7 – Declaraciones (Burton, Newlands, Perkins, Fletcher, Bourne y Smith)</h1><p class="subtitle">Testimonios de la tripulaci&oacute;n del RMS Titanic ante los senadores Burton, Newlands, Perkins, Fletcher, Bourne y Smith.</p></div>
+      <div class="lang-content active" data-lang="de"><h1>Tag 7 – Vernehmungen (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle">Aussagen der Besatzung der <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> vor den Senatoren Burton, Newlands, Perkins, Fletcher, Bourne und Smith.</p></div>
+      <div class="lang-content" data-lang="it"><h1>Giorno 7 – Deposizioni (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle">Testimonianze dell'equipaggio del <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> davanti ai senatori Burton, Newlands, Perkins, Fletcher, Bourne e Smith.</p></div>
+      <div class="lang-content" data-lang="en"><h1>Day 7 – Testimonies (Senators Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle"><a href="ship-titanic.html" class="ship-link">RMS Titanic</a> crew testimonies examined by Senators Burton, Newlands, Perkins, Fletcher, Bourne, and Smith.</p></div>
+      <div class="lang-content" data-lang="fr"><h1>Jour 7 – Auditions (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith)</h1><p class="subtitle">T&eacute;moignages de l'&eacute;quipage du <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> devant les s&eacute;nateurs Burton, Newlands, Perkins, Fletcher, Bourne et Smith.</p></div>
+      <div class="lang-content" data-lang="es"><h1>D&iacute;a 7 – Declaraciones (Burton, Newlands, Perkins, Fletcher, Bourne y Smith)</h1><p class="subtitle">Testimonios de la tripulaci&oacute;n del <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> ante los senadores Burton, Newlands, Perkins, Fletcher, Bourne y Smith.</p></div>
     </header>
 
     <div class="section-label">
@@ -550,11 +558,11 @@
     </div>
 
     <footer class="footer-note">
-      <div class="lang-content active" data-lang="de">US-Senatsuntersuchung zum Untergang der RMS Titanic &middot; Tag 7 (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith).</div>
-      <div class="lang-content" data-lang="it">Inchiesta del Senato USA sul naufragio del RMS Titanic &middot; Giorno 7 (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith).</div>
-      <div class="lang-content" data-lang="en">U.S. Senate Inquiry into the Sinking of the RMS Titanic &middot; Day 7 (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith).</div>
-      <div class="lang-content" data-lang="fr">Enqu&ecirc;te du S&eacute;nat am&eacute;ricain sur le naufrage du RMS Titanic &middot; Jour 7 (Burton, Newlands, Perkins, Fletcher, Bourne et Smith).</div>
-      <div class="lang-content" data-lang="es">Investigaci&oacute;n del Senado de EE. UU. sobre el hundimiento del RMS Titanic &middot; D&iacute;a 7 (Burton, Newlands, Perkins, Fletcher, Bourne y Smith).</div>
+      <div class="lang-content active" data-lang="de">US-Senatsuntersuchung zum Untergang der <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Tag 7 (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith).</div>
+      <div class="lang-content" data-lang="it">Inchiesta del Senato USA sul naufragio del <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Giorno 7 (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith).</div>
+      <div class="lang-content" data-lang="en">U.S. Senate Inquiry into the Sinking of the <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Day 7 (Burton, Newlands, Perkins, Fletcher, Bourne &amp; Smith).</div>
+      <div class="lang-content" data-lang="fr">Enqu&ecirc;te du S&eacute;nat am&eacute;ricain sur le naufrage du <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Jour 7 (Burton, Newlands, Perkins, Fletcher, Bourne et Smith).</div>
+      <div class="lang-content" data-lang="es">Investigaci&oacute;n del Senado de EE. UU. sobre el hundimiento del <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; D&iacute;a 7 (Burton, Newlands, Perkins, Fletcher, Bourne y Smith).</div>
     </footer>
   </div>
   <script>
