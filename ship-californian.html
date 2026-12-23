@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SS Californian – Schiffsprofil &amp; Technische Daten | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.ship-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; overflow: hidden; margin-bottom: 22px; }
+    .ship-photo-wrap { position: relative; background: #070d17; border-bottom: 1px solid var(--gold-dim); }
+    .ship-photo { width: 100%; max-height: 380px; object-fit: cover; display: block; filter: grayscale(100%) contrast(1.06); }
+    .photo-caption { padding: 10px 18px; font-size: 0.84rem; color: var(--text-muted); border-top: 1px solid var(--border); background: rgba(9, 17, 30, 0.72); }
+    .hero-body { padding: 22px 24px; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2rem; font-weight: 400; margin-bottom: 4px; }
+    .subtitle { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    table.specs { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+    table.specs th, table.specs td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    table.specs th { color: var(--text-muted); font-weight: 600; width: 38%; }
+    table.specs td { color: var(--text-main); }
+    .timeline-list { list-style: none; font-size: 0.93rem; }
+    .timeline-list li { padding: 7px 0; border-bottom: 1px solid var(--border); display: flex; gap: 14px; }
+    .timeline-list li:last-child { border-bottom: none; }
+    .tl-date { color: var(--gold); font-weight: 600; min-width: 122px; flex-shrink: 0; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 580px) { .timeline-list li { flex-direction: column; gap: 2px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="ship-hero">
+      <div class="ship-photo-wrap">
+        <img src="images/californian.jpeg" alt="SS Californian" class="ship-photo" onerror="this.style.display='none'">
+        <div class="photo-caption">
+          <div class="lang-content active" data-lang="de">Archivbild: SS Californian (<code>images/californian.jpeg</code>) &middot; Leyland Line</div>
+          <div class="lang-content" data-lang="it">Immagine d'archivio: SS Californian (<code>images/californian.jpeg</code>) &middot; Leyland Line</div>
+          <div class="lang-content" data-lang="en">Archive image: SS Californian (<code>images/californian.jpeg</code>) &middot; Leyland Line</div>
+          <div class="lang-content" data-lang="fr">Image d'archives : SS Californian (<code>images/californian.jpeg</code>) &middot; Leyland Line</div>
+          <div class="lang-content" data-lang="es">Imagen de archivo: SS Californian (<code>images/californian.jpeg</code>) &middot; Leyland Line</div>
+        </div>
+      </div>
+      <div class="hero-body">
+        <div class="kicker">Schiffsprofil &middot; Leyland Line &middot; Fracht- &amp; Passagierdampfer</div>
+        <h1>SS Californian</h1>
+          <div class="lang-content active" data-lang="de"><p class="subtitle">Britischer Dampfer der Leyland Line &middot; Bauwerft Caledon Shipbuilding &amp; Engineering</p></div>
+          <div class="lang-content" data-lang="it"><p class="subtitle">Piroscafo della Leyland Line &middot; Caledon Shipbuilding &amp; Engineering</p></div>
+          <div class="lang-content" data-lang="en"><p class="subtitle">Leyland Line steamer &middot; Caledon Shipbuilding &amp; Engineering</p></div>
+          <div class="lang-content" data-lang="fr"><p class="subtitle">Paquebot de la Leyland Line &middot; Caledon Shipbuilding &amp; Engineering</p></div>
+          <div class="lang-content" data-lang="es"><p class="subtitle">Vapor de la Leyland Line &middot; Caledon Shipbuilding &amp; Engineering</p></div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <p>Die SS Californian war ein Dampfer der Leyland Line, der in der Nacht des 14. April 1912 wegen Packeises im Nordatlantik stoppte.</p>
+        <p>Ihre Rolle und Funkbereitschaft in jener Nacht waren Gegenstand sowohl der US-Senatsuntersuchung als auch der britischen Untersuchung.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <p>Il SS Californian fu un piroscafo della Leyland Line che nella notte del 14 aprile 1912 si fermò tra i ghiacci dell'Atlantico settentrionale.</p>
+        <p>Il suo ruolo quella notte fu ampiamente esaminato sia dall'inchiesta del Senato USA sia da quella britannica.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <p>SS Californian was a Leyland Line steamer that stopped in North Atlantic pack ice on the night of 14 April 1912.</p>
+        <p>Her actions and radio watch that night were examined by both the U.S. Senate and British inquiries.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <p>Le SS Californian était un paquebot de la Leyland Line qui s'arrêta dans les glaces de l'Atlantique Nord dans la nuit du 14 avril 1912.</p>
+        <p>Son rôle cette nuit-là fut examiné par l'enquête du Sénat américain et par l'enquête britannique.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biogr&aacute;fica</h2>
+        <p>El SS Californian fue un vapor de la Leyland Line que se detuvo entre el hielo del Atlántico Norte en la noche del 14 de abril de 1912.</p>
+        <p>Su papel aquella noche fue analizado tanto por el Senado de EE. UU. como por la investigación británica.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Technische Daten (metrisch)</h2>
+        <table class="specs">
+            <tr><th>Reederei / Flagge</th><td>Leyland Line &middot; Vereinigtes Königreich (Liverpool)</td></tr>
+            <tr><th>Vermessung</th><td>6.223 BRT</td></tr>
+            <tr><th>Abmessungen</th><td>Länge 136,2 m &middot; Breite 15,9 m &middot; Tiefgang 8,1 m</td></tr>
+            <tr><th>Antrieb</th><td>Dreifach-Expansions-Dampfmaschine &middot; Einschrauber</td></tr>
+            <tr><th>Dienstgeschwindigkeit</th><td>ca. 12–13 Knoten (ca. 22–24 km/h)</td></tr>
+            <tr><th>Rufzeichen</th><td>MWL</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Dati tecnici (metrici)</h2>
+        <table class="specs">
+            <tr><th>Compagnia / bandiera</th><td>Leyland Line &middot; Regno Unito (Liverpool)</td></tr>
+            <tr><th>Stazza</th><td>6.223 TSL</td></tr>
+            <tr><th>Dimensioni</th><td>Lunghezza 136,2 m &middot; Larghezza 15,9 m &middot; Pescaggio 8,1 m</td></tr>
+            <tr><th>Propulsione</th><td>Macchina a triplice espansione &middot; Monoelica</td></tr>
+            <tr><th>Velocità di esercizio</th><td>circa 12–13 nodi (circa 22–24 km/h)</td></tr>
+            <tr><th>Segnale</th><td>MWL</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Technical Specifications (Metric)</h2>
+        <table class="specs">
+            <tr><th>Operator / Flag</th><td>Leyland Line &middot; United Kingdom (Liverpool)</td></tr>
+            <tr><th>Tonnage</th><td>6,223 GRT</td></tr>
+            <tr><th>Dimensions</th><td>Length 136.2 m &middot; Beam 15.9 m &middot; Draught 8.1 m</td></tr>
+            <tr><th>Machinery</th><td>Triple-expansion steam engine &middot; Single screw</td></tr>
+            <tr><th>Service Speed</th><td>approx. 12–13 knots (approx. 22–24 km/h)</td></tr>
+            <tr><th>Call Sign</th><td>MWL</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Caract&eacute;ristiques techniques (m&eacute;triques)</h2>
+        <table class="specs">
+            <tr><th>Compagnie / pavillon</th><td>Leyland Line &middot; Royaume-Uni (Liverpool)</td></tr>
+            <tr><th>Jauge</th><td>6 223 TJB</td></tr>
+            <tr><th>Dimensions</th><td>Longueur 136,2 m &middot; Largeur 15,9 m &middot; Tirant d'eau 8,1 m</td></tr>
+            <tr><th>Propulsion</th><td>Machine à triple expansion &middot; Monohélice</td></tr>
+            <tr><th>Vitesse de croisière</th><td>env. 12–13 nœuds (env. 22–24 km/h)</td></tr>
+            <tr><th>Indicatif</th><td>MWL</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Datos t&eacute;cnicos (m&eacute;tricos)</h2>
+        <table class="specs">
+            <tr><th>Naviera / bandera</th><td>Leyland Line &middot; Reino Unido (Liverpool)</td></tr>
+            <tr><th>Arqueo</th><td>6.223 TRB</td></tr>
+            <tr><th>Dimensiones</th><td>Eslora 136,2 m &middot; Manga 15,9 m &middot; Calado 8,1 m</td></tr>
+            <tr><th>Propulsión</th><td>Máquina de triple expansión &middot; Monohélice</td></tr>
+            <tr><th>Velocidad de servicio</th><td>aprox. 12–13 nudos (aprox. 22–24 km/h)</td></tr>
+            <tr><th>Distintivo</th><td>MWL</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Meilensteine (24-Stunden-Format)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">1902</span><span>Indienststellung bei der Leyland Line.</span></li>
+          <li><span class="tl-date">14.04.1912</span><span>Stopp im Eisfeld des Nordatlantiks am späten Abend.</span></li>
+          <li><span class="tl-date">09.11.1915</span><span>Torpedierung und Untergang im Mittelmeer.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Cronologia (formato 24 ore)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">1902</span><span>Entrata in servizio con la Leyland Line.</span></li>
+          <li><span class="tl-date">14.04.1912</span><span>Arresto nel campo di ghiaccio a tarda sera.</span></li>
+          <li><span class="tl-date">09.11.1915</span><span>Siluramento e affondamento nel Mediterraneo.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Milestones (24-Hour Format)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">1902</span><span>Entered service with Leyland Line.</span></li>
+          <li><span class="tl-date">14.04.1912</span><span>Stopped in North Atlantic pack ice late evening.</span></li>
+          <li><span class="tl-date">09.11.1915</span><span>Torpedoed and sunk in the Mediterranean.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Rep&egrave;res chronologiques (format 24 h)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">1902</span><span>Mise en service à la Leyland Line.</span></li>
+          <li><span class="tl-date">14.04.1912</span><span>Arrêt dans les glaces en fin de soirée.</span></li>
+          <li><span class="tl-date">09.11.1915</span><span>Torpillage et naufrage en Méditerranée.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Hitos (formato 24 horas)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">1902</span><span>Entrada en servicio en la Leyland Line.</span></li>
+          <li><span class="tl-date">14.04.1912</span><span>Detención en el hielo a última hora de la tarde.</span></li>
+          <li><span class="tl-date">09.11.1915</span><span>Torpedeado y hundido en el Mediterráneo.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Schiffsprofil SS Californian.</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Scheda nave SS Californian.</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Ship Profile SS Californian.</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Fiche navire SS Californian.</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; Ficha del buque SS Californian.</div>
+    </footer>
+  </div>
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    function getInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get('lang') || '').toLowerCase();
+      if (SUPPORTED_LANGS.includes(urlLang)) {
+        try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+        return urlLang;
+      }
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function syncLinks(lang) {
+      document.querySelectorAll('a[href]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+        const [path, hash] = href.split('#');
+        const cleanPath = path.split('?')[0];
+        if (!cleanPath.endsWith('.html')) return;
+        const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+        link.setAttribute('href', nextHref);
+      });
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+      syncLinks(lang);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLang(getInitialLang());
+    });
+  </script>
+</body>
+</html>
