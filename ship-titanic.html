@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RMS Titanic – Schiffsprofil &amp; Technische Daten | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.ship-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; overflow: hidden; margin-bottom: 22px; }
+    .ship-photo-wrap { position: relative; background: #070d17; border-bottom: 1px solid var(--gold-dim); }
+    .ship-photo { width: 100%; max-height: 380px; object-fit: cover; display: block; filter: grayscale(100%) contrast(1.06); }
+    .photo-caption { padding: 10px 18px; font-size: 0.84rem; color: var(--text-muted); border-top: 1px solid var(--border); background: rgba(9, 17, 30, 0.72); }
+    .hero-body { padding: 22px 24px; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2rem; font-weight: 400; margin-bottom: 4px; }
+    .subtitle { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    table.specs { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+    table.specs th, table.specs td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    table.specs th { color: var(--text-muted); font-weight: 600; width: 38%; }
+    table.specs td { color: var(--text-main); }
+    .timeline-list { list-style: none; font-size: 0.93rem; }
+    .timeline-list li { padding: 7px 0; border-bottom: 1px solid var(--border); display: flex; gap: 14px; }
+    .timeline-list li:last-child { border-bottom: none; }
+    .tl-date { color: var(--gold); font-weight: 600; min-width: 122px; flex-shrink: 0; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 580px) { .timeline-list li { flex-direction: column; gap: 2px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="ship-hero">
+      <div class="ship-photo-wrap">
+        <img src="images/titanic.jpeg" alt="RMS Titanic" class="ship-photo" onerror="this.style.display='none'">
+        <div class="photo-caption">
+          <div class="lang-content active" data-lang="de">Archivbild: RMS Titanic (<code>images/titanic.jpeg</code>) &middot; White Star Line, Olympic-Klasse</div>
+          <div class="lang-content" data-lang="it">Immagine d'archivio: RMS Titanic (<code>images/titanic.jpeg</code>) &middot; White Star Line</div>
+          <div class="lang-content" data-lang="en">Archive image: RMS Titanic (<code>images/titanic.jpeg</code>) &middot; White Star Line</div>
+          <div class="lang-content" data-lang="fr">Image d'archives : RMS Titanic (<code>images/titanic.jpeg</code>) &middot; White Star Line</div>
+          <div class="lang-content" data-lang="es">Imagen de archivo: RMS Titanic (<code>images/titanic.jpeg</code>) &middot; White Star Line</div>
+        </div>
+      </div>
+      <div class="hero-body">
+        <div class="kicker">Schiffsprofil &middot; White Star Line &middot; Olympic-Klasse</div>
+        <h1>RMS Titanic</h1>
+          <div class="lang-content active" data-lang="de"><p class="subtitle">Britischer Transatlantik-Passagierdampfer &middot; Bauwerft Harland &amp; Wolff (Baunummer 401)</p></div>
+          <div class="lang-content" data-lang="it"><p class="subtitle">Piroscafo transatlantico britannico &middot; Harland &amp; Wolff (scafo n. 401)</p></div>
+          <div class="lang-content" data-lang="en"><p class="subtitle">British transatlantic ocean liner &middot; Harland &amp; Wolff (Yard No. 401)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="subtitle">Paquebot transatlantique britannique &middot; Harland &amp; Wolff (coque n&deg; 401)</p></div>
+          <div class="lang-content" data-lang="es"><p class="subtitle">Transatl&aacute;ntico brit&aacute;nico &middot; Harland &amp; Wolff (casco n.&deg; 401)</p></div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <p>Die RMS Titanic war das zweite Schiff der Olympic-Klasse der White Star Line und bei ihrer Fertigstellung im Frühjahr 1912 das größte Passagierschiff der Welt. Am 10. April 1912 lief sie von Southampton zu ihrer Jungfernfahrt nach New York aus.</p>
+        <p>In der Nacht vom 14. auf den 15. April 1912 kollidierte sie im Nordatlantik mit einem Eisberg und sank nach rund 2 Stunden und 40 Minuten. In den Senatsanhörungen von Tag 7 berichten Besatzungsmitglieder über Ausstieg, Bootsmanöver und Bergung.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <p>Il RMS Titanic fu la seconda nave della classe Olympic della White Star Line e il più grande transatlantico al completamento nella primavera del 1912. Salpò da Southampton il 10 aprile 1912 per il viaggio inaugurale.</p>
+        <p>Nella notte tra il 14 e il 15 aprile 1912 urtò un iceberg nell'Atlantico settentrionale e affondò in circa 2 ore e 40 minuti.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <p>RMS Titanic was the second White Star Line Olympic-class liner and the largest passenger ship afloat when completed in spring 1912. She sailed from Southampton on 10 April 1912 on her maiden voyage.</p>
+        <p>On the night of 14–15 April 1912 she struck an iceberg in the North Atlantic and sank in about 2 hours and 40 minutes.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <p>Le RMS Titanic était le deuxième paquebot de la classe Olympic de la White Star Line et le plus grand navire à passagers au monde au printemps 1912. Il quitta Southampton le 10 avril 1912.</p>
+        <p>Dans la nuit du 14 au 15 avril 1912, il heurta un iceberg dans l'Atlantique Nord et sombra en environ 2 heures et 40 minutes.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biogr&aacute;fica</h2>
+        <p>El RMS Titanic fue el segundo buque de la clase Olympic de la White Star Line y el mayor barco de pasajeros del mundo en 1912. Zarpó de Southampton el 10 de abril de 1912.</p>
+        <p>En la noche del 14 al 15 de abril de 1912 chocó contra un iceberg en el Atlántico Norte y se hundió en unas 2 horas y 40 minutos.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Technische Daten (metrisch)</h2>
+        <table class="specs">
+            <tr><th>Reederei / Flagge</th><td>White Star Line &middot; Vereinigtes Königreich (Liverpool)</td></tr>
+            <tr><th>Vermessung / Verdrängung</th><td>46.329 BRT / 21.831 NRT &middot; Verdrängung 52.310 t</td></tr>
+            <tr><th>Abmessungen</th><td>Länge 269,1 m &middot; Breite 28,2 m &middot; Höhe 53,3 m &middot; Tiefgang 10,5 m</td></tr>
+            <tr><th>Antrieb &amp; Kessel</th><td>2 Dreifach-Expansions-Maschinen + 1 Abdampfturbine (ca. 46.000 PS) &middot; 29 Kessel &middot; 3 Schrauben</td></tr>
+            <tr><th>Dienstgeschwindigkeit</th><td>22 Knoten (ca. 41 km/h)</td></tr>
+            <tr><th>Rufzeichen / Boote</th><td>MGY &middot; Offizielle Nr. 131428 &middot; 20 Rettungsboote</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Dati tecnici (metrici)</h2>
+        <table class="specs">
+            <tr><th>Compagnia / bandiera</th><td>White Star Line &middot; Regno Unito (Liverpool)</td></tr>
+            <tr><th>Stazza / dislocamento</th><td>46.329 TSL / 21.831 TSN &middot; Dislocamento 52.310 t</td></tr>
+            <tr><th>Dimensioni</th><td>Lunghezza 269,1 m &middot; Larghezza 28,2 m &middot; Altezza 53,3 m &middot; Pescaggio 10,5 m</td></tr>
+            <tr><th>Propulsione e caldaie</th><td>2 motrici a triplice espansione + 1 turbina (ca. 46.000 CV) &middot; 29 caldaie &middot; 3 eliche</td></tr>
+            <tr><th>Velocità di esercizio</th><td>22 nodi (circa 41 km/h)</td></tr>
+            <tr><th>Segnale / lance</th><td>MGY &middot; N. ufficiale 131428 &middot; 20 lance</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Technical Specifications (Metric)</h2>
+        <table class="specs">
+            <tr><th>Operator / Flag</th><td>White Star Line &middot; United Kingdom (Liverpool)</td></tr>
+            <tr><th>Tonnage / Displacement</th><td>46,329 GRT / 21,831 NRT &middot; Displacement 52,310 t</td></tr>
+            <tr><th>Dimensions</th><td>Length 269.1 m &middot; Beam 28.2 m &middot; Height 53.3 m &middot; Draught 10.5 m</td></tr>
+            <tr><th>Machinery &amp; Boilers</th><td>2 triple-expansion engines + 1 low-pressure turbine (approx. 46,000 HP) &middot; 29 boilers &middot; 3 propellers</td></tr>
+            <tr><th>Service Speed</th><td>22 knots (approx. 41 km/h)</td></tr>
+            <tr><th>Call Sign / Boats</th><td>MGY &middot; Official No. 131428 &middot; 20 lifeboats</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Caract&eacute;ristiques techniques (m&eacute;triques)</h2>
+        <table class="specs">
+            <tr><th>Compagnie / pavillon</th><td>White Star Line &middot; Royaume-Uni (Liverpool)</td></tr>
+            <tr><th>Jauge / déplacement</th><td>46 329 TJB / 21 831 TJN &middot; Déplacement 52 310 t</td></tr>
+            <tr><th>Dimensions</th><td>Longueur 269,1 m &middot; Largeur 28,2 m &middot; Hauteur 53,3 m &middot; Tirant d'eau 10,5 m</td></tr>
+            <tr><th>Propulsion et chaudières</th><td>2 machines à triple expansion + 1 turbine (env. 46 000 ch) &middot; 29 chaudières &middot; 3 hélices</td></tr>
+            <tr><th>Vitesse de croisière</th><td>22 nœuds (env. 41 km/h)</td></tr>
+            <tr><th>Indicatif / canots</th><td>MGY &middot; N° officiel 131428 &middot; 20 canots</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Datos t&eacute;cnicos (m&eacute;tricos)</h2>
+        <table class="specs">
+            <tr><th>Naviera / bandera</th><td>White Star Line &middot; Reino Unido (Liverpool)</td></tr>
+            <tr><th>Arqueo / desplazamiento</th><td>46.329 TRB / 21.831 TRN &middot; Desplazamiento 52.310 t</td></tr>
+            <tr><th>Dimensiones</th><td>Eslora 269,1 m &middot; Manga 28,2 m &middot; Altura 53,3 m &middot; Calado 10,5 m</td></tr>
+            <tr><th>Propulsión y calderas</th><td>2 máquinas de triple expansión + 1 turbina (aprox. 46.000 CV) &middot; 29 calderas &middot; 3 hélices</td></tr>
+            <tr><th>Velocidad de servicio</th><td>22 nudos (aprox. 41 km/h)</td></tr>
+            <tr><th>Distintivo / botes</th><td>MGY &middot; N.º oficial 131428 &middot; 20 botes</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Meilensteine (24-Stunden-Format)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">31.03.1909</span><span>Kiellegung bei Harland &amp; Wolff in Belfast (Baunummer 401).</span></li>
+          <li><span class="tl-date">31.05.1911</span><span>Stapellauf in Belfast.</span></li>
+          <li><span class="tl-date">02.04.1912</span><span>Seeprobefahrten und Überfahrt nach Southampton (Ankunft 04.04.1912).</span></li>
+          <li><span class="tl-date">10.04.1912</span><span>Jungfernfahrt ab Southampton; Cherbourg (Ankunft ca. 18:30, Abfahrt 20:10).</span></li>
+          <li><span class="tl-date">15.04.1912</span><span>Untergang im Nordatlantik nach Eisbergkollision (ca. 02:20).</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Cronologia (formato 24 ore)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">31.03.1909</span><span>Impostazione della chiglia a Belfast (scafo n. 401).</span></li>
+          <li><span class="tl-date">31.05.1911</span><span>Varo a Belfast.</span></li>
+          <li><span class="tl-date">02.04.1912</span><span>Prove in mare e trasferimento a Southampton (arrivo 04.04.1912).</span></li>
+          <li><span class="tl-date">10.04.1912</span><span>Viaggio inaugurale da Southampton; Cherbourg (arrivo ca. 18:30, partenza 20:10).</span></li>
+          <li><span class="tl-date">15.04.1912</span><span>Affondamento nell'Atlantico settentrionale (ca. 02:20).</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Milestones (24-Hour Format)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">31.03.1909</span><span>Keel laid at Belfast (Yard No. 401).</span></li>
+          <li><span class="tl-date">31.05.1911</span><span>Launched in Belfast.</span></li>
+          <li><span class="tl-date">02.04.1912</span><span>Sea trials and sailing to Southampton (arrived 04.04.1912).</span></li>
+          <li><span class="tl-date">10.04.1912</span><span>Maiden voyage from Southampton; Cherbourg (arrived ~18:30, departed 20:10).</span></li>
+          <li><span class="tl-date">15.04.1912</span><span>Foundered in the North Atlantic (~02:20).</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Rep&egrave;res chronologiques (format 24 h)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">31.03.1909</span><span>Pose de la quille à Belfast (coque n° 401).</span></li>
+          <li><span class="tl-date">31.05.1911</span><span>Lancement à Belfast.</span></li>
+          <li><span class="tl-date">02.04.1912</span><span>Essais en mer et route vers Southampton (arrivée 04.04.1912).</span></li>
+          <li><span class="tl-date">10.04.1912</span><span>Voyage inaugural depuis Southampton ; Cherbourg (arrivée env. 18 h 30, départ 20 h 10).</span></li>
+          <li><span class="tl-date">15.04.1912</span><span>Naufrage dans l'Atlantique Nord (env. 02 h 20).</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Hitos (formato 24 horas)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">31.03.1909</span><span>Puesta de quilla en Belfast (casco n.º 401).</span></li>
+          <li><span class="tl-date">31.05.1911</span><span>Botadura en Belfast.</span></li>
+          <li><span class="tl-date">02.04.1912</span><span>Pruebas de mar y rumbo a Southampton (llegada 04.04.1912).</span></li>
+          <li><span class="tl-date">10.04.1912</span><span>Viaje inaugural desde Southampton; Cherburgo (llegada aprox. 18:30, salida 20:10).</span></li>
+          <li><span class="tl-date">15.04.1912</span><span>Hundimiento en el Atlántico Norte (aprox. 02:20).</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Schiffsprofil RMS Titanic.</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Scheda nave RMS Titanic.</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Ship Profile RMS Titanic.</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Fiche navire RMS Titanic.</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; Ficha del buque RMS Titanic.</div>
+    </footer>
+  </div>
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    function getInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get('lang') || '').toLowerCase();
+      if (SUPPORTED_LANGS.includes(urlLang)) {
+        try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+        return urlLang;
+      }
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function syncLinks(lang) {
+      document.querySelectorAll('a[href]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+        const [path, hash] = href.split('#');
+        const cleanPath = path.split('?')[0];
+        if (!cleanPath.endsWith('.html')) return;
+        const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+        link.setAttribute('href', nextHref);
+      });
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+      syncLinks(lang);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLang(getInitialLang());
+    });
+  </script>
+</body>
+</html>
