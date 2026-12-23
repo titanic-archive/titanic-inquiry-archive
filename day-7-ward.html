@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>William Ward – Tag 7 (25. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.witness-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .hero-inner { display: flex; align-items: center; gap: 20px; text-align: left; }
+    .portrait { width: 84px; height: 108px; object-fit: cover; border-radius: 6px; border: 1.5px solid var(--gold); filter: grayscale(100%) contrast(1.05); flex-shrink: 0; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 4px; }
+    .role { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-top: 14px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    h2:first-child { margin-top: 0; }
+    .meta-list { list-style: none; margin-bottom: 14px; font-size: 0.93rem; color: var(--text-muted); }
+    .meta-list li { margin-bottom: 4px; }
+    .meta-list strong { color: var(--text-main); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    .qa-item { margin-bottom: 10px; }
+    .question .speaker { color: var(--gold); font-weight: 600; }
+    .answer .speaker { color: var(--text-main); font-weight: 600; }
+    .attestation { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.92rem; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 560px) { .hero-inner { flex-direction: column; align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <div class="hero-inner">
+        <img src="images/williwmward.jpeg" alt="William Ward" class="portrait" onerror="this.style.display='none'">
+        <div>
+          <div class="kicker">US Senate Inquiry &middot; Tag 7 (Senator Fletcher) &middot; Washington, D.C.</div>
+          <h1>William Ward</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Salonsteward der RMS Titanic (Rettungsboot Nr. 9)</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Steward di salone del RMS Titanic (lancia n. 9)</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">Saloon Steward, RMS Titanic (Lifeboat No. 9)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Steward de salon du RMS Titanic (canot n&deg; 9)</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Camarero de sal&oacute;n del RMS Titanic (bote n.&deg; 9)</p></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <ul class="meta-list">
+          <li><strong>Wohnort:</strong> 107 Millbrook Road, Southampton</li>
+          <li><strong>Beruf / Erfahrung:</strong> Salonsteward (20 Jahre auf See)</li>
+          <li><strong>Rettungsboot:</strong> Nr. 9 (zugeteilt Nr. 7)</li>
+        </ul>
+        <p>William Ward diente als Salonsteward auf der RMS Titanic, sammelte Rettungswesten für Deck und ruderte die ganze Nacht in Rettungsboot Nr. 9.</p>
+        <h2>Vernehmungsprotokoll (Senator Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(Der Zeuge wurde von Senator Fletcher vorschriftsmäßig vereidigt.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Nennen Sie bitte Ihren vollständigen Namen.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> William Ward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wo wohnen Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Oak Villa, 107 Millbrook Road, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie viel Erfahrung haben Sie als Seemann?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Zwanzig Jahre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> In welcher Eigenschaft waren Sie auf der Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Als Salonsteward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wer war Ihr unmittelbarer Vorgesetzter?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Der Zweite Steward; Mr. Dodd war der leitende Zweite Steward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wer waren die anderen Zweiten Stewards?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Mr. Hughes und Mr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Haben sie überlebt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Einer von ihnen, Sir: Mr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Waren Sie in der Unglücksnacht im Dienst?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir; ich war unter Deck und legte mich gerade hin, als sie aufprallte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wo lag Ihre Kabine?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Etwa mittschiffs, Sir, an Backbord.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Auf welchem Deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Auf Deck E.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Haben Sie den Stoß gespürt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja, Sir, leicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Stark genug, um das Gleichgewicht zu verlieren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was taten Sie und welche Befehle erhielten Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nach dem Stoß Bullauge geöffnet, bitterkalt, nichts gesehen, wieder hingelegt. Später Eisstücke gezeigt, dachte an Propellerverlust. Nach ~20 min rief Oberkellner Moss alle warm angezogen an Deck; Mr. Dodd schickte uns in den Salon, sieben Rettungswesten gesammelt und an Deck angelegt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> War dort ein großes Gedränge von Passagieren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, alles sehr geordnet, manche nahmen es als Scherz. Mein Boot Nr. 7 war schon auf Deckhöhe gefiert.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Welche Seite?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Steuerbord. Boot Nr. 7 war ausreichend bemannt, daher ging ich achtern zu Boot Nr. 9.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wer leitete das Beladen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> 1. Offizier Murdoch, Zahlmeister McElroy und Mr. Ismay. Bei Boot Nr. 9 Persenning abgenommen; Bootsmannsmaat Haynes wies einen Matrosen aus dem Boot. Viele Frauen und Kinder eingestiegen; eine ältere Dame weigerte sich und ging zurück.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> War sie mit ihrem Mann zusammen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, keinen Mann gesehen. Eine Französin stürzte leicht beim Einsteigen. Der Zahlmeister wies mich an einen Riemen; als keine Frauen mehr kamen, stiegen drei oder vier Männer zu, dann glatt zu Wasser gefiert.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Waren Sie in diesem Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wurden Sie angewiesen einzusteigen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja, Sir, der Zahlmeister.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Er fragte, ob ich etwas davon verstünde; ich bejahte etwas, er sagte: „Steigen Sie ein.“</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wer sagte das?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Zahlmeister McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie viele Ruderer hatten Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Vier von uns ruderten die ganze Nacht; andere Männer hatten keine Seeerfahrung.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie viele Männer insgesamt im Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nicht gezählt, Sir; etwa sieben oder acht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie viele Frauen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Das Boot war voll gedrängt; kaum Platz zum Rudern, genaue Zahl unbekannt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Waren Kinder an Bord?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, keine Kinder.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie viele Boote zuvor gefiert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Weiß ich nicht, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Von einem wissen Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nur von einem, Sir; Gesamtzahl unbekannt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wissen Sie nicht, ob andere an jener Seite gefiert waren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Sahen Sie nachher weitere gefiert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja, Sir: Nr. 11 auf Deck A gefiert, dort stiegen Frauen und Kinder ein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Weitere Frauen und Kinder auf Deck A?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, nicht besonders geachtet.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> War jenes Boot voll?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Unser Boot, Sir?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Boot 11.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Kann ich nicht sagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Blieben Sie nahe bei Nr. 11?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Vor Nr. 11 abgelegt; Riemen schwer zu lösen ohne Messer. Etwa 200 Yards [ca. 180 m] weggerudert, dann auf Riemen gelegen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wer war Haynes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Der Bootsmannsmaat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Hatte er das Kommando?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja, Sir; lagen dort eine Weile.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie lange bis zum Untergang?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Etwa eine Stunde später.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie lange nach dem Anhalten sank sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Etwa eine Stunde, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Blieben Sie im selben Abstand?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja, Sir; aus Angst vor Sog ruderte Haynes auf etwa eine Viertelmeile [ca. 400 m] weg.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Fuhr die Titanic die ganze Zeit?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Sinkend oder vorausfahrend?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Vorausfahrend.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, sie machte keinerlei Fahrt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wann kam sie nach dem Stoß zum Stehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Etwa 10 Minuten nach dem Stoß fast gestoppt; im Dunkeln schwer zu sagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Starke Schlagseite beim Fieren von Nr. 9?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, keine Schlagseite, nur leicht kopflastig.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Gab es beim Untergang Sog?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ein wenig, glaube ich; beschwören kann ich es nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Sank sie allmählich oder kippte sie plötzlich ab?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Zuerst sehr langsam; Bullaugenlichter sichtbar, dachte noch, sie bleibe schwimmfähig und wir kehrten zurück.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Kippte sie dann plötzlich ab?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Plötzlicher Ruck nach vorn und ein paar Knalle wie Gewehrsalven, keine schwere Explosion.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Sahen Sie danach Passagiere auf ihr?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Es war zu dunkel.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Hörten Sie Rufe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nach dem Untergang hörten wir Rufe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Ruderten Sie hin?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, unser Boot war zu voll; zurückzufahren wäre Wahnsinn gewesen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Trafen Sie danach andere Boote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, kamen keinem anderen Boot mehr nahe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Kam die Carpathia zu Ihnen oder ruderten Sie hin?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Teils gerudert, teils kam sie entgegen; im Morgengrauen als viertes oder fünftes Boot aufgenommen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wie weit von der Untergangsstelle aufgenommen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Höchstens etwa eine halbe Meile [ca. 800 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Sahen Sie dort Eisberge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja, Sir, nach Tagesanbruch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Viele?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Viel Feldeis mit mehreren großen Eisbergen und zwei oder drei abseits.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> In Richtung der Untergangsstelle?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Das kann ich nicht beurteilen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Haben Sie in jener Nacht Passagiere geweckt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir; sammelte unterwegs Rettungswesten für Deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wo waren alle Passagiere?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Über die vielen Decks verstreut, schwer zu sagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Trinken bei Crew oder Passagieren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, überhaupt nicht; von Banketten seit Southampton weiß ich nichts.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Von einem Bankett am Sonntagabend hätten Sie gewusst?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Dann hätten einige von uns sicher dort gearbeitet.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Sahen Sie Mr. Ismay bei Boot Nr. 9?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Stieg er in dieses Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> In welches Boot stieg er?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Weiß ich nicht, Sir; er war noch an Deck, als wir ablegten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Gab er Befehle oder Anweisungen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Keine mir bekannten; hörte nur „Ruhig, Jungs“ im Gespräch mit Mr. McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wer rief nach den Frauen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Wohl 1. Offizier Murdoch oder der Zahlmeister; im Dunkeln schwer zu unterscheiden.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Bankett in der Kapitänskabine?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, davon weiß ich nichts.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Welcher Steward hätte dort bedient?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Der Bursche des Kapitäns [James Paintin], Sir; für ein Bankett war dort gar kein Platz.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Hat er überlebt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Ich glaube nicht, Sir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, er überlebte nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Haben Sie den Kapitän in jener Nacht gesehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Nein, Sir, nicht gesehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Haben Sie ihn gesehen, Hardy?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Wo sahen Sie ihn?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> Auf der Brücke, bevor unser Boot ablegte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was tat er?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> Er leitete das Abfeuern der Raketen und rief dem Quartiermeister zu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Das letzte Mal, dass Sie ihn sahen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> Ja, Sir; er ging an Deck und beobachtete das Füllen der Boote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Das ist alles, was ich fragen möchte, Ward.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Zeuge entlassen.)</em></p></div>
+        <div class="attestation">WILLIAM WARD &middot; Zeuge entlassen (Senator Fletcher, Tag 7).</div>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <ul class="meta-list">
+          <li><strong>Residenza:</strong> 107 Millbrook Road, Southampton</li>
+          <li><strong>Professione / esperienza:</strong> Steward di salone (20 anni in mare)</li>
+          <li><strong>Lancia:</strong> N. 9 (assegnato n. 7)</li>
+        </ul>
+        <p>William Ward serv&igrave; come steward di salone sul RMS Titanic, raccolse giubbotti di salvataggio e rem&ograve; tutta la notte sulla lancia n. 9.</p>
+        <h2>Verbale dell'inchiesta (Senatore Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(Il testimone fu regolarmente giurato dal senatore Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Vuole indicare il suo nome completo ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> William Ward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Dove abita ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Oak Villa, 107 Millbrook Road, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Qual è la sua esperienza come marinaio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Vent'anni.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> In che qualità era sul Titanic ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Come steward di salone.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Chi era il suo superiore diretto ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Il secondo steward; Mr. Dodd era il capo dei secondi steward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Chi erano gli altri secondi steward ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Mr. Hughes e Mr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Sono sopravvissuti ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Uno di loro, signore: Mr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Era di servizio la notte dell'incidente ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore; ero sceso e stavo per coricarmi al momento dell'urto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Dov'era situata la sua cabina ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Circa a mezza nave, signore, a sinistra.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Su quale ponte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sul ponte E.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Ha avvertito l'urto della collisione ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì, signore, leggermente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Abbastanza da farle perdere l'equilibrio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Cosa fece e quali ordini ricevette ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Aperto l'oblò, gelido, nulla visto, tornato in cuccetta. Poi pezzi di ghiaccio, pensai all'elica. Dopo ~20 min il capocameriere Moss ci chiamò vestiti caldi sul ponte; Mr. Dodd ci mandò al salone, raccolti sette giubbotti e distribuiti sul ponte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> C'era molta folla di passeggeri lì ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, tutto ordinato, alcuni scherzavano. La mia lancia n. 7 era già a livello ponte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quale lato ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> A dritta. La n. 7 aveva già abbastanza uomini, così andai a poppa alla n. 9.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Chi dirigeva l'imbarco ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Il 1° ufficiale Murdoch, il commissario McElroy e Mr. Ismay. Alla n. 9 tolto il telo; il secondo nostromo Haynes fece scendere un marinaio. Molte donne e bambini salirono; un'anziana rifiutò e rientrò.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Era con il marito ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, non vidi il marito. Una signora francese cadde leggermente. Il commissario mi mise a un remo; senza altre donne salirono tre o quattro uomini, poi ammaino regolare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Era su quella lancia ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Le fu ordinato di salire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì, signore, il commissario.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Chi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Chiese se me ne intendessi; risposi un poco, disse: «Salga».</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Chi lo disse ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Il commissario McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quanti rematori avevate ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> In quattro remammo tutta la notte; altri uomini non avevano esperienza di mare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quanti uomini in tutto sulla lancia ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Non contati, signore; circa sette o otto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quante donne ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Lancia piena zeppa; poco spazio per remare, numero esatto ignoto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> C'erano bambini ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, nessun bambino.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quante lance ammainate prima ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Non lo so, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Ne sa di una ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Solo una, signore; totale ignoto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Non sa se altre su quel lato fossero calate ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Ne vide calare dopo ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì, signore: la n. 11 calata al ponte A per imbarcare donne e bambini.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Altre donne e bambini sul ponte A ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, non notai particolarmente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Era piena quella lancia ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> La nostra lancia, signore ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> La lancia 11.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Non saprei dire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Restaste vicini alla n. 11 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Allontanati prima della n. 11; remi legati senza coltello. Remato ~200 iarde [ca. 180 m], poi fermi sui remi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Chi era Haynes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Il secondo nostromo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Aveva il comando della lancia ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì, signore; restammo lì un po'.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quanto prima dell'affondamento ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Circa un'ora dopo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quanto dopo esservi fermati affondò ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Circa un'ora, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Manteneste la stessa distanza ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì, signore; per timore del risucchio Haynes fece remare a circa un quarto di miglio [ca. 400 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Il Titanic si muoveva sempre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Affondando o avanzando ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Avanzando.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, non aveva abbrivio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quando si fermò dopo l'urto ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Circa 10 minuti dopo l'urto quasi ferma; nel buio difficile dirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Forte sbandamento all'ammaino della n. 9 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, nessuno sbandamento, solo leggermente appruata.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Vi fu risucchio all'affondamento ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Un poco, credo; non potrei giurarlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Affondò gradualmente o si inabissò di colpo ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> All'inizio molto lentamente; luci degli oblò visibili, credevo ancora galleggiasse e tornassimo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Poi si inabissò di colpo ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Brusco scatto in avanti e due scoppi simili a salve di fucileria, non una forte esplosione.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Vide passeggeri dopo esservi allontanati ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Era troppo buio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Udì delle grida ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Dopo l'affondamento udimmo grida.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Andaste verso di loro ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, lancia troppo piena; tornare sarebbe stata follia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Vi riuniste ad altre lance ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, mai più vicino a un'altra lancia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Venne il Carpathia o remaste voi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> In parte remammo, in parte venne incontro; all'alba quarta o quinta lancia raccolta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> A che distanza dal naufragio foste raccolti ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Non più di circa mezzo miglio [ca. 800 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Vide iceberg lì ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì, signore, dopo l'alba.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Molti ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Molta banchisa con grandi iceberg e due o tre separati.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> In direzione del naufragio ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Non sono in grado di giudicare, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Svegliò passeggeri quella notte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore; raccolsi giubbotti per il ponte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Dov'erano tutti i passeggeri ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sparsi sui vari ponti, difficile dirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Alcol tra equipaggio o passeggeri ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, nessuno; nessun banchetto da Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Di un banchetto domenica sera avrebbe saputo ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Alcuni di noi vi avrebbero certo lavorato.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Vide Mr. Ismay alla lancia n. 9 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Salì su quella lancia ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Su quale lancia salì ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Non so, signore; era sul ponte alla partenza.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Dava ordini o istruzioni ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Nessuno che sappia; udii solo «Calma, ragazzi» parlando con Mr. McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Chi chiamò le donne ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Credo Murdoch o il commissario; nel buio difficile distinguerli.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Banchetto nella cabina del comandante ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, non ne so nulla.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Quale steward vi avrebbe servito ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> L'attendente del comandante [James Paintin], signore; impossibile un banchetto lì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> È sopravvissuto ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> Non credo, signore.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, non è sopravvissuto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Vide il comandante quella notte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. WARD:</span> No, signore, non lo vidi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Lo vide lei, Hardy ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HARDY:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Dove lo vide ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HARDY:</span> Sul ponte di comando, prima della partenza.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> Cosa faceva ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HARDY:</span> Dirigeva il lancio dei razzi, chiamando il quartiermastro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> L'ultima volta che lo vide ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. HARDY:</span> Sì, signore; camminava sul ponte osservando le lance.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore FLETCHER:</span> È tutto ciò che desidero chiederle, Ward.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Testimone congedato.)</em></p></div>
+        <div class="attestation">WILLIAM WARD &middot; Testimone congedato (Senatore Fletcher, Giorno 7).</div>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <ul class="meta-list">
+          <li><strong>Residence:</strong> 107 Millbrook Road, Southampton</li>
+          <li><strong>Occupation / experience:</strong> Saloon steward (20 years at sea)</li>
+          <li><strong>Lifeboat:</strong> No. 9 (assigned No. 7)</li>
+        </ul>
+        <p>William Ward served as saloon steward aboard the RMS Titanic, gathered lifebelts for deck, and rowed all night in Lifeboat No. 9.</p>
+        <h2>Testimony of William Ward (Senator Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(The witness was duly sworn by Senator Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Will you state your full name, please?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> William Ward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Where do you live?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Oak Villa, 107 Millbrook Road, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What is your experience as a seaman?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Twenty years.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> In what capacity were you on the Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> As saloon steward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who was your immediate superior?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> The second steward. There were three other stewards. Mr. Dodd was the chief second steward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who were the other second stewards?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Mr. Hughes and Mr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did they survive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> One of them, sir; Mr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were you on duty the night of the accident?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; I had gone below. I was just turning in when she struck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Where was the location of your room?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> About amidships, sir; on the port side.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> On what deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> On E deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you feel the shock of the collision?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir; slightly.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Enough to unbalance you on your feet?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What did you do? What orders did you get, and what did you do?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> When I felt the shock, sir, I got up. I went to the port and opened it. It was very bitterly cold. I looked out and saw nothing. It was very dark. I got back into my bunk again. Presently two or three people came along there where we were all situated and said she had struck an iceberg, and some of them went and brought pieces of ice along in their hands. I thought at first it was the propeller gone, the way she went. I lay there for about 20 minutes, and in the meantime the steerage passengers were coming from forward, coming aft, carrying lifebelts with them. Some of them got their grips and packages and had them with them, and some were wet. Still I did not think it was anything serious, and I lay there for some time, a little while longer, when the head waiter came down - Moss, his name was - and said we were all to go on deck and to put on some warm clothing before we went up, as we were liable to be there some time. With that I think most everybody in the "glory hole," as we call it, got dressed and went on deck. I just put on things to keep me warm, because I did not think it was anything serious. We went up the midship companionway, up to the top deck; and meeting Mr. Dodd on D deck he told us to go forward to the saloon and see if there was anyone about, and if there was to order them up on deck and to collect the lifebelts and to bring them up to the deck cloakroom. I went forward and did not see anyone around there and came back, and I got seven lifebelts on my way up. When I got on deck, I adjusted preservers on people that hadn't got one. I did not take it seriously at all. I put one on myself. Everybody was supplied around there at the time.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was there much of a crowd of passengers around there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; everybody was moving around and in a most orderly manner. There did not seem to be any excitement. In fact, there was a lot of ladies and gentlemen there that were just treating it as a kind of a joke. I went to my boat - I was stationed at No. 7 - and she was already lowered to the same level as the deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Which side?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> On the starboard side. They called for the ladies to get in. Some got in, and there were a few men got into it; quite a few of the crew up there, and they did not want them for that boat. They did not want me for that boat, although I was told off for that boat. They just had sufficient men to man the boat. Then I went aft to No. 9 boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who was superintending this loading?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Mr. Murdoch, the chief officer. Purser McElroy was there, and Mr. Ismay. I do not think any other officers that I saw were there. I went to No. 9 boat and assisted to take the canvas cover off of her. Then we lowered her down to level with the boat deck, and a sailor came along with a bag and threw it in the boat. This man said he had been sent down to take charge of the boat by the captain. The boatswain's mate, Haynes [Haines], was there, and he ordered this man out of the boat, and the man got out again. He stayed there for three or four minutes, and I think the purser - I am not sure on that point - said "Are you all ready?" Haynes answered "Yes" - it was either the purser or Mr. Murdoch - and with that he said: "Pass in the women and children that are here into that boat." There were several men standing around, and they fell back, and there was quite a quantity of women and children helped into the boat; I could not say how many. One old lady made a great fuss about it and absolutely refused to get into the boat. She went back to the companionway and forced her way in and would not get into the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was she with her husband?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; I do not think I saw her husband; I did not see her husband. She would not get in the boat. There were several men in the boat then to assist in getting the women in. One woman had already fallen and hurt herself a little - a French lady. The purser told two more men to get in and assist these women down into the boat. From the rail of the boat it is quite a step down to the bottom of the boat, and in the dark they could not see where they were stepping. Then the purser told me to get into the boat and take an oar. I did so, and we still waited there and asked if there were any more women. There were none coming along. There were no women to be seen on deck at that time. Then they took about three or four men into the boat, and the officers that were standing there thought there was quite sufficient in it to lower away with safety, and we lowered down to the water, everything running very smoothly. We got away -</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were you in that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You were told to go in the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir; the purser put me in that boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who did?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> He asked me if I understood anything about it. I said "I understand a little about it." and he said, "Get in there."</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who said that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Purser McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How many people did you have to row that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> There were four of us rowed all night. There were more men in the boat, but some of them had not been to sea before and did not know the first thing about an oar, or know the bow from the stern.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How many men, all told, were in that boat with you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I did not count them, sir; I could not say. I should say about seven or eight.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How many women?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> We had a full boat. I do not know what women were there. They were pretty thick. We had not room to pull the oars. They had to move their bodies with us when we were rowing, so she was pretty well packed. How many there were I could not say.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were there any children?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; there were no children in the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How many boats had been lowered before that, so far as you know?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I do not know, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You know of one?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> One is all I know of, sir. I do not know how many altogether.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You do not know whether the other boats on that side had been lowered?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see any lowered after you left?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir. No. 11 was lowered down to deck A, and they were putting women and children into that boat from deck A. We were already down in the water.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see any other women and children upon deck A?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; I did not notice particularly.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was that boat full?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Our boat, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Boat 11.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I could not say.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you stay close to No. 11 after you were both in the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> We got away from the ship's side before No. 11 was in the water, and Haynes gave orders to pull away, and we had some difficulty in unlashing the oars on account of them being lashed up. No one had a knife, for some time. We pulled off about, I should say, a couple of hundred yards, and Haynes gave orders to lay on the oars, which we did.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who was Haynes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> He was the boatswain's mate.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> He was in charge of the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir. We lay there for some time; I could not exactly say how long.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How long was it before the ship went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I suppose about an hour afterwards.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How long after you got out there and stopped rowing was it before the ship went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> About an hour, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you keep about the same distance from her until she went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir; Haynes thought she was going down. He was rather afraid of suction, and he gave orders to pull away, which we did. We pulled as hard as we could and we increased our distance to about a quarter of a mile, or something like that.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was the Titanic moving all the time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> In what way do you mean, sinking or moving ahead?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Moving ahead.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; I do not think she was. She had no way on, whatever.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Do you know when she ceased to move ahead after the collision?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I would not like to say exactly when she stopped, but I suppose about 10 minutes or so after the shock she was slowing down, then, and almost stopping then, I suppose. It being so dark, I really could not tell.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was she listing badly when you lowered boat No. 9?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; she was not listing at all. She was down by the head, but not listing. I could not give you any degree she was down to; a very slight angle, at that time.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was there any suction when she went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir; a little, I think. It seemed to us there was, in the boat. I could not swear that there was.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did she go down gradually after you left her, or did she stay up and then suddenly turn downward?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> She went very gradually for a while. We could just see the ports as she dipped. We could see the light in the ports, and the water seemed to come very slowly up to them. She did not appear to be going fast, and I was of the opinion then that she would not go. I thought we were only out there as a matter of precaution and would certainly go back to the ship. I was still of the opinion she would float.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Then did she suddenly turn down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> She gave a kind of sudden lurch forward, and I heard a couple of reports, reports more like a volley of musketry than anything else. You would not exactly call them a heavy explosion. It did not seem to me like an explosion at all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Could you see any passengers on her after you got away?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> It was too dark.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Could you hear them calling out or anything?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> After she went down we heard them calling.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you make toward them then or not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; our boat was too full. It would have been madness to have gone back.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you assemble with any of the other boats after that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir. We never got near to another boat again.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did the Carpathia come to you or did you go to the Carpathia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> We partially rowed and she partially came some of the way. We saw her at a distance. She was headed our way. She stopped and slued around a little, and we surmised that she was then picking up a boat. It was hardly light enough to see at the time. It was just breaking day at that time, but we could see her lights. Then, of course, we started to pull toward her. I think we were about the fourth or fifth boat to be picked up.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You were picked up about how far from where the Titanic went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I should not think it would be more than about half a mile or so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see any icebergs there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir; after daybreak, but not before.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see many of them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> There was quite a big lot of field ice and several large icebergs in amongst the field that I saw, and there were two or three icebergs separated from the main body of the field there.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were they in the direction of where the Titanic went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I am not competent to say, sir. I am not competent to judge whether they were in that direction or not.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you arouse any of the passengers that night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; there was none of the rooms I went around to at all. I collected lifebelts on my way and brought them on the deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Where were all the passengers?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> They were scattered all over the ship on the different decks, and there were so many decks it is hard to say where they were.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see any drinking among the crew or passengers that night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir; none whatever. Had there been extra dinners or banquets, or the like of that, I certainly should have known it, working in the saloon. There was nothing in the way of banquets since we left Southampton, barring ordinary dinners, that I heard of.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> If there had been a banquet on board the ship that Sunday night, you would have known about it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> If there had been any banquet at all, some of us would certainly have been working for that purpose.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you say you saw Mr. Ismay at boat No. 9?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did he get in that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What boat did he get in, do you know?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I do not know, sir. He was on deck when our boat left.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Was he giving any orders or directions, at all?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> None that I know of. I heard him say, "Steady, boys," or something like that - it was some expression like that - when he was standing talking to Mr. McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who called out for the women that were to get in the boats? Who called for the women?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I think it was Chief Officer Murdoch. I would not be sure whether it was him or the purser. They were both tall men, and I would not be sure which one it was. It was dark, you know.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Do you know if there was any banquet on board the ship that night in the captain's room ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir, I do not know of anything in the captain's room at all. I did not know anything at all about it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What steward would serve there, or who would have knowledge of that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> The captain's servant, sir. [James Paintin] There was no room in his room for any banquet. It would be impossible.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did the captain's servant survive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> I do not think so, sir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, he did not.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see the captain that night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. WARD:</span> No, sir, I did not see him that night.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see him, Hardy?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> Yes, sir; I did.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Where did you see him?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> On the bridge, before our boat left.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What was he doing?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> He was superintending the rockets, calling out to the quartermaster about the rockets.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> That is the last you saw of him?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. HARDY:</span> Yes, sir. He walked on the deck, watching the filling of the boats. That is the last thing I saw of him.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> I believe that is all I care to ask you, Ward.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Witness Excused.)</em></p></div>
+        <div class="attestation">WILLIAM WARD &middot; Witness excused (Senator Fletcher, Day 7).</div>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <ul class="meta-list">
+          <li><strong>R&eacute;sidence:</strong> 107 Millbrook Road, Southampton</li>
+          <li><strong>Profession / exp&eacute;rience:</strong> Steward de salon (20 ans en mer)</li>
+          <li><strong>Canot:</strong> N&deg; 9 (affect&eacute; n&deg; 7)</li>
+        </ul>
+        <p>William Ward servit comme steward de salon sur le RMS Titanic, distribua des gilets et rama toute la nuit dans le canot n&deg; 9.</p>
+        <h2>Proc&egrave;s-verbal d'audience (S&eacute;nateur Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(Le témoin a prêté serment devant le sénateur Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Veuillez indiquer votre nom complet.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> William Ward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Où habitez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oak Villa, 107 Millbrook Road, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quelle est votre expérience de marin ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Vingt ans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> En quelle qualité étiez-vous sur le Titanic ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Comme steward de salon.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qui était votre supérieur direct ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Le second steward ; M. Dodd était le chef des seconds stewards.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qui étaient les autres seconds stewards ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> M. Hughes et M. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Ont-ils survécu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> L'un d'eux, monsieur : M. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Étiez-vous de service la nuit de l'accident ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur ; j'étais descendu me coucher au moment du choc.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Où se trouvait votre cabine ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> À peu près au milieu, monsieur, à bâbord.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Sur quel pont ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Sur le pont E.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous ressenti le choc ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui, monsieur, légèrement.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Assez pour perdre l'équilibre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qu'avez-vous fait et quels ordres avez-vous reçus ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Hublot ouvert, glacial, rien vu, recouché. Puis glace apportée, cru à l'hélice. Après ~20 min le maître d'hôtel Moss a appelé sur le pont ; M. Dodd nous envoya au salon, sept gilets récupérés et distribués.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Y avait-il beaucoup de monde ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, très ordonné, certains plaisantaient. Mon canot n° 7 était déjà au niveau du pont.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quel côté ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> À tribord. Le n° 7 avait assez d'hommes, je suis allé à l'arrière au n° 9.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qui dirigeait l'embarquement ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> M. Murdoch, le commissaire McElroy et M. Ismay. Au n° 9 bâche retirée ; le second maître Haynes fit sortir un marin. Femmes et enfants embarqués ; une dame âgée refusa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Était-elle avec son mari ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, pas vu de mari. Une dame française est tombée. Le commissaire m'a mis à l'aviron ; sans autres femmes, trois ou quatre hommes montés, puis affalage sans incident.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Étiez-vous dans ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> On vous a dit d'y monter ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui, monsieur, le commissaire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qui ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Il demanda si je m'y connaissais ; j'ai dit un peu, il a dit : « Montez. »</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qui a dit cela ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Le commissaire McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Combien de rameurs aviez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Nous étions quatre à ramer toute la nuit ; d'autres hommes n'avaient jamais navigué.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Combien d'hommes au total ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Pas comptés, monsieur ; environ sept ou huit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Combien de femmes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Canot bondé ; peu de place pour ramer, nombre exact inconnu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Y avait-il des enfants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, aucun enfant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Combien de canots affalés avant ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Je l'ignore, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Vous en connaissez un ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Un seul, monsieur ; total inconnu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Vous ignorez si d'autres de ce côté étaient affalés ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> En avez-vous vu affaler après ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui, monsieur : le n° 11 affalé au pont A pour embarquer femmes et enfants.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> D'autres femmes et enfants au pont A ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, pas remarqué.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Ce canot était-il plein ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Notre canot, monsieur ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Le canot 11.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Je ne saurais dire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Êtes-vous restés près du n° 11 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Éloignés avant le n° 11 ; avirons saisis sans couteau. Ramé ~200 yards [env. 180 m], puis stoppés.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qui était Haynes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Le second maître.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avait-il le commandement ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui, monsieur ; restés là un moment.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Combien de temps avant le naufrage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Environ une heure après.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Combien de temps après l'arrêt a-t-elle coulé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Environ une heure, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous gardé la même distance ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui, monsieur ; par crainte de l'aspiration, Haynes fit ramer à environ un quart de mille [env. 400 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Le Titanic avançait-il toujours ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> En coulant ou en avançant ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> En avançant.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, aucune erre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quand s'est-il arrêté après le choc ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Environ 10 minutes après le choc presque arrêté ; difficile à dire dans le noir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Forte gîte à l'affalage du n° 9 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, pas de gîte, seulement légèrement sur l'avant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Y eut-il aspiration au naufrage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Un peu, je crois ; je ne saurais le jurer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> A-t-il coulé progressivement ou brusquement ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Très lentement d'abord ; hublots visibles, je croyais encore qu'il flotterait et que nous reviendrions.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Puis a-t-il basculé brusquement ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Brusque secousse vers l'avant et détonations comme une salve, pas une forte explosion.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous vu des passagers après ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Il faisait trop sombre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Entendiez-vous des cris ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Après le naufrage nous avons entendu des cris.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Êtes-vous allés vers eux ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, canot trop plein ; revenir aurait été de la folie.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous rejoint d'autres canots ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, jamais plus près d'un autre canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Le Carpathia est-il venu ou avez-vous ramé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> En partie ramé, en partie venue ; à l'aube, quatrième ou cinquième canot recueilli.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> À quelle distance du naufrage recueillis ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Pas plus d'un demi-mille [env. 800 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous vu des icebergs ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui, monsieur, après le jour.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Beaucoup ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Beaucoup de banquise avec grands icebergs et deux ou trois isolés.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> En direction du naufrage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Je ne saurais en juger, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous réveillé des passagers ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur ; ramassé des gilets pour le pont.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Où étaient tous les passagers ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Dispersés sur les nombreux ponts.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Alcool chez l'équipage ou passagers ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, aucun ; pas de banquet depuis Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> D'un banquet dimanche soir vous auriez su ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Certains d'entre nous y auraient travaillé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous vu M. Ismay au canot n° 9 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Est-il monté dans ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Dans quel canot est-il monté ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> J'ignore, monsieur ; il était sur le pont au départ.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Donnait-il des ordres ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Aucun à ma connaissance ; juste « Doucement, les gars » avec M. McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Qui a appelé les femmes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> M. Murdoch ou le commissaire ; difficile à distinguer dans le noir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Banquet chez le commandant ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, je n'en sais rien.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Quel steward y aurait servi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> L'ordonnance du commandant [James Paintin], monsieur ; pas de place pour un banquet.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> A-t-il survécu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Je ne crois pas, monsieur.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, il n'a pas survécu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous vu le commandant cette nuit-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. WARD :</span> Non, monsieur, je ne l'ai pas vu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> L'avez-vous vu, Hardy ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HARDY :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Où l'avez-vous vu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HARDY :</span> Sur la passerelle, avant le départ.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> Que faisait-il ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HARDY :</span> Il supervisait les fusées, appelant le quartier-maître.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> La dernière fois que vous l'avez vu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. HARDY :</span> Oui, monsieur ; il marchait sur le pont en observant les canots.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur FLETCHER :</span> C'est tout ce que je voulais vous demander, Ward.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Témoin libéré.)</em></p></div>
+        <div class="attestation">WILLIAM WARD &middot; T&eacute;moin lib&eacute;r&eacute; (S&eacute;nateur Fletcher, Jour 7).</div>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biogr&aacute;fica</h2>
+        <ul class="meta-list">
+          <li><strong>Residencia:</strong> 107 Millbrook Road, Southampton</li>
+          <li><strong>Oficio / experiencia:</strong> Camarero de sal&oacute;n (20 a&ntilde;os en la mar)</li>
+          <li><strong>Bote:</strong> N.&deg; 9 (asignado n.&deg; 7)</li>
+        </ul>
+        <p>William Ward sirvi&oacute; como camarero de sal&oacute;n en el RMS Titanic, recogi&oacute; chalecos y rem&oacute; toda la noche en el bote n.&deg; 9.</p>
+        <h2>Acta de la investigaci&oacute;n (Senador Fletcher)</h2>
+        <div class="qa-item"><p class="answer"><em>(El testigo prestó juramento ante el senador Fletcher.)</em></p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quiere indicar su nombre completo, por favor?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> William Ward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Dónde vive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Oak Villa, 107 Millbrook Road, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué experiencia tiene como marinero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Veinte años.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿En qué calidad estaba en el Titanic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Como camarero de salón.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quién era su superior inmediato?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> El segundo camarero; el Sr. Dodd era el jefe de segundos camareros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quiénes eran los otros segundos camareros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> El Sr. Hughes y el Sr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Sobrevivieron?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Uno de ellos, señor: el Sr. Wheat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Estaba de servicio la noche del accidente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor; había bajado y me acostaba cuando chocó.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Dónde estaba su camarote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Hacia el centro, señor, a babor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿En qué cubierta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> En la cubierta E.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Sintió el golpe de la colisión?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí, señor, levemente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Como para perder el equilibrio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué hizo y qué órdenes recibió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Abrí el portillo, helado, nada visto, volví a litera. Luego hielo, pensé en la hélice. Tras ~20 min el jefe Moss llamó a cubierta abrigados; Sr. Dodd nos envió al salón, siete chalecos recogidos y puestos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Había mucha aglomeración allí?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, todo ordenado, algunos bromeaban. Mi bote n.º 7 ya estaba al nivel de cubierta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué lado?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> A estribor. El n.º 7 tenía suficiente tripulación, así que fui a popa al n.º 9.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quién dirigía el embarque?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> El Sr. Murdoch, el contador McElroy y el Sr. Ismay. En el n.º 9 quitamos la lona; el segundo contramaestre Haynes sacó a un marinero. Subieron mujeres y niños; una anciana se negó.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Estaba con su marido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, no vi a su marido. Una dama francesa cayó levemente. El contador me puso a un remo; sin más mujeres subieron tres o cuatro hombres, luego arriado sin problemas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Estaba en ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Le ordenaron subir?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí, señor, el contador.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quién?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Preguntó si entendía algo; dije un poco, dijo: «Suba».</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quién dijo eso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> El contador McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuántos remeros tenían?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Cuatro remamos toda la noche; otros hombres no tenían experiencia en la mar.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuántos hombres en total?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No los conté, señor; unos siete u ocho.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuántas mujeres?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Bote abarrotado; poco espacio para remar, número exacto desconocido.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Había niños?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, ningún niño.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuántos botes arriados antes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No lo sé, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Sabe de uno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Solo uno, señor; total desconocido.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿No sabe si los demás de ese lado fueron arriados?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Vio arriar alguno después?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí, señor: el n.º 11 arriado a cubierta A para embarcar mujeres y niños.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Otras mujeres y niños en cubierta A?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, no me fijé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Estaba lleno ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> ¿Nuestro bote, señor?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> El bote 11.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No sabría decir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Permanecieron cerca del n.º 11?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Alejados antes del n.º 11; remos trincados sin cuchillo. Remamos ~200 yardas [aprox. 180 m] y paramos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quién era Haynes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> El segundo contramaestre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Tenía el mando?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí, señor; estuvimos allí un tiempo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuánto antes de hundirse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Aproximadamente una hora después.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuánto tras detenerse se hundió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Una hora, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Mantuvieron la misma distancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí, señor; por miedo a la succión Haynes ordenó remar hasta un cuarto de milla [aprox. 400 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Se movía el Titanic todo el tiempo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> ¿Hundiéndose o avanzando?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> Avanzando.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, no llevaba arrancada.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Cuándo se detuvo tras el choque?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Unos 10 minutos tras el choque casi parado; difícil decir en la oscuridad.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Fuerte escora al arriar el n.º 9?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, sin escora, solo ligeramente apopada de proa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Hubo succión al hundirse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Un poco, creo; no podría jurarlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Se hundió gradualmente o de golpe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Muy despacio al principio; portillos visibles, aún creía que flotaría y volveríamos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Luego se hundió de golpe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Brusco cabeceo y un par de estruendos como descargas, no una gran explosión.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Vio pasajeros después?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Estaba demasiado oscuro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Oyó gritos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Tras hundirse oímos gritos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Fueron hacia ellos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, bote muy lleno; volver habría sido una locura.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Se reunieron con otros botes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, nunca más cerca de otro bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Vino el Carpathia o remaron?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Parte remamos, parte vino; al alba, cuarto o quinto bote recogido.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿A qué distancia del naufragio recogidos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No más de media milla [aprox. 800 m].</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Vio icebergs allí?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí, señor, tras amanecer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Muchos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Mucho hielo con grandes icebergs y dos o tres separados.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿En dirección al naufragio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No puedo juzgarlo, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Despertó pasajeros esa noche?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor; recogí chalecos para cubierta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Dónde estaban todos los pasajeros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Dispersos por las cubiertas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Alcohol en tripulación o pasajeros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, ninguno; ningún banquete desde Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿De un banquete el domingo habría sabido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Algunos habríamos trabajado en ello.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Vio al Sr. Ismay en el bote n.º 9?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Subió a ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿A qué bote subió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No sé, señor; estaba en cubierta al partir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Daba órdenes o instrucciones?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Ninguna que sepa; solo «Calma, muchachos» hablando con Sr. McElroy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Quién llamó a las mujeres?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> Creo que Murdoch o el contador; difícil en la oscuridad.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Banquete en el camarote del capitán?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, no sé nada.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué camarero serviría allí?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> El asistente del capitán [James Paintin], señor; imposible un banquete allí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Sobrevivió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No creo, señor.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, no sobrevivió.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Vio al capitán esa noche?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. WARD:</span> No, señor, no lo vi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Lo vio usted, Hardy?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HARDY:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Dónde lo vio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HARDY:</span> En el puente, antes de partir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿Qué hacía?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HARDY:</span> Dirigía los cohetes, llamando al cuartelmaestre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> ¿La última vez que lo vio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. HARDY:</span> Sí, señor; caminaba por cubierta viendo llenar los botes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador FLETCHER:</span> Eso es todo lo que deseo preguntarle, Ward.</p></div>
+        <div class="qa-item"><p class="answer"><em>(Testigo retirado.)</em></p></div>
+        <div class="attestation">WILLIAM WARD &middot; Testigo retirado (Senador Fletcher, D&iacute;a 7).</div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Quelle: US-Senatsuntersuchung zum Untergang der RMS Titanic &middot; Tag 7 (Senator Fletcher) &middot; 144 Eintr&auml;ge.</div>
+      <div class="lang-content" data-lang="it">Fonte: Inchiesta del Senato USA sul naufragio del RMS Titanic &middot; Giorno 7 (Senatore Fletcher) &middot; 144 interventi.</div>
+      <div class="lang-content" data-lang="en">Source: U.S. Senate Inquiry into the Sinking of the RMS Titanic &middot; Day 7 (Senator Fletcher) &middot; 144 turns.</div>
+      <div class="lang-content" data-lang="fr">Source : Enqu&ecirc;te du S&eacute;nat am&eacute;ricain sur le naufrage du RMS Titanic &middot; Jour 7 (S&eacute;nateur Fletcher) &middot; 144 interventions.</div>
+      <div class="lang-content" data-lang="es">Fuente: Investigaci&oacute;n del Senado de EE. UU. sobre el hundimiento del RMS Titanic &middot; D&iacute;a 7 (Senador Fletcher) &middot; 144 intervenciones.</div>
+    </footer>
+  </div>
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    function getInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get('lang') || '').toLowerCase();
+      if (SUPPORTED_LANGS.includes(urlLang)) {
+        try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+        return urlLang;
+      }
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function syncLinks(lang) {
+      document.querySelectorAll('a[href]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+        const [path, hash] = href.split('#');
+        const cleanPath = path.split('?')[0];
+        if (!cleanPath.endsWith('.html')) return;
+        const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+        link.setAttribute('href', nextHref);
+      });
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+      syncLinks(lang);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLang(getInitialLang());
+    });
+  </script>
+</body>
+</html>
