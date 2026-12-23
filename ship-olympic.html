@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RMS Olympic – Schiffsprofil &amp; Technische Daten | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.ship-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; overflow: hidden; margin-bottom: 22px; }
+    .ship-photo-wrap { position: relative; background: #070d17; border-bottom: 1px solid var(--gold-dim); }
+    .ship-photo { width: 100%; max-height: 380px; object-fit: cover; display: block; filter: grayscale(100%) contrast(1.06); }
+    .photo-caption { padding: 10px 18px; font-size: 0.84rem; color: var(--text-muted); border-top: 1px solid var(--border); background: rgba(9, 17, 30, 0.72); }
+    .hero-body { padding: 22px 24px; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2rem; font-weight: 400; margin-bottom: 4px; }
+    .subtitle { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    table.specs { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+    table.specs th, table.specs td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    table.specs th { color: var(--text-muted); font-weight: 600; width: 38%; }
+    table.specs td { color: var(--text-main); }
+    .timeline-list { list-style: none; font-size: 0.93rem; }
+    .timeline-list li { padding: 7px 0; border-bottom: 1px solid var(--border); display: flex; gap: 14px; }
+    .timeline-list li:last-child { border-bottom: none; }
+    .tl-date { color: var(--gold); font-weight: 600; min-width: 122px; flex-shrink: 0; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 580px) { .timeline-list li { flex-direction: column; gap: 2px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" onclick="setLang('it')">IT</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="ship-hero">
+      <div class="ship-photo-wrap">
+        <img src="images/olympic.jpeg" alt="RMS Olympic" class="ship-photo" onerror="this.style.display='none'">
+        <div class="photo-caption">
+          <div class="lang-content active" data-lang="de">Archivbild: RMS Olympic (<code>images/olympic.jpeg</code>) &middot; White Star Line, Olympic-Klasse</div>
+          <div class="lang-content" data-lang="it">Immagine d'archivio: RMS Olympic (<code>images/olympic.jpeg</code>) &middot; White Star Line</div>
+          <div class="lang-content" data-lang="en">Archive image: RMS Olympic (<code>images/olympic.jpeg</code>) &middot; White Star Line</div>
+          <div class="lang-content" data-lang="fr">Image d'archives : RMS Olympic (<code>images/olympic.jpeg</code>) &middot; White Star Line</div>
+          <div class="lang-content" data-lang="es">Imagen de archivo: RMS Olympic (<code>images/olympic.jpeg</code>) &middot; White Star Line</div>
+        </div>
+      </div>
+      <div class="hero-body">
+        <div class="kicker">Schiffsprofil &middot; White Star Line &middot; Olympic-Klasse</div>
+        <h1>RMS Olympic</h1>
+          <div class="lang-content active" data-lang="de"><p class="subtitle">Typschiff der Olympic-Klasse &middot; Bauwerft Harland &amp; Wolff (Baunummer 400)</p></div>
+          <div class="lang-content" data-lang="it"><p class="subtitle">Nave capoclasse Olympic &middot; Harland &amp; Wolff (scafo n. 400)</p></div>
+          <div class="lang-content" data-lang="en"><p class="subtitle">Lead ship of the Olympic class &middot; Harland &amp; Wolff (Yard No. 400)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="subtitle">Navire de tête de la classe Olympic &middot; Harland &amp; Wolff (coque n&deg; 400)</p></div>
+          <div class="lang-content" data-lang="es"><p class="subtitle">Buque insignia de la clase Olympic &middot; Harland &amp; Wolff (casco n.&deg; 400)</p></div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <p>Die RMS Olympic war das Typschiff der Olympic-Klasse der White Star Line und das Schwesterschiff der Titanic. Viele Besatzungsmitglieder der Titanic – darunter mehrere Zeugen von Tag 7 – hatten zuvor auf der Olympic gedient.</p>
+        <p>Nach dem Titanic-Untergang wurde sie umgebaut, diente im Ersten Weltkrieg als Truppentransporter und blieb bis 1935 im Liniendienst.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <p>Il RMS Olympic fu la nave capoclasse Olympic della White Star Line e gemella del Titanic. Molti membri dell'equipaggio del Titanic avevano già servito a bordo.</p>
+        <p>Dopo il 1912 fu modificato, prestò servizio bellico e restò in linea fino al 1935.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <p>RMS Olympic was the lead ship of the White Star Line Olympic class and sister ship to Titanic. Many Titanic crew members had previously sailed aboard her.</p>
+        <p>Following 1912 she was refitted, served in World War I, and remained in service until 1935.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <p>Le RMS Olympic était le navire de tête de la classe Olympic de la White Star Line et le jumeau du Titanic. De nombreux membres d'équipage du Titanic y avaient déjà navigué.</p>
+        <p>Après 1912, il fut transformé, servit pendant la Première Guerre mondiale et resta en service jusqu'en 1935.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biogr&aacute;fica</h2>
+        <p>El RMS Olympic fue el buque insignia de la clase Olympic de la White Star Line y gemelo del Titanic. Muchos tripulantes del Titanic habían servido antes en él.</p>
+        <p>Tras 1912 fue reformado, sirvió en la Primera Guerra Mundial y permaneció en activo hasta 1935.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Technische Daten (metrisch)</h2>
+        <table class="specs">
+            <tr><th>Reederei / Flagge</th><td>White Star Line &middot; Vereinigtes Königreich (Liverpool)</td></tr>
+            <tr><th>Vermessung</th><td>45.324 BRT (später 46.439 BRT nach Umbauten)</td></tr>
+            <tr><th>Abmessungen</th><td>Länge 269,1 m &middot; Breite 28,2 m &middot; Tiefgang 10,5 m</td></tr>
+            <tr><th>Antrieb &amp; Kessel</th><td>2 Dreifach-Expansions-Maschinen + 1 Abdampfturbine &middot; 29 Kessel &middot; 3 Schrauben</td></tr>
+            <tr><th>Dienstgeschwindigkeit</th><td>ca. 21–22 Knoten (ca. 39–41 km/h)</td></tr>
+            <tr><th>Rufzeichen / Kennung</th><td>MKC &middot; Offizielle Nr. 131346</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Dati tecnici (metrici)</h2>
+        <table class="specs">
+            <tr><th>Compagnia / bandiera</th><td>White Star Line &middot; Regno Unito (Liverpool)</td></tr>
+            <tr><th>Stazza</th><td>45.324 TSL (poi 46.439 TSL)</td></tr>
+            <tr><th>Dimensioni</th><td>Lunghezza 269,1 m &middot; Larghezza 28,2 m &middot; Pescaggio 10,5 m</td></tr>
+            <tr><th>Propulsione e caldaie</th><td>2 motrici a triplice espansione + 1 turbina &middot; 29 caldaie &middot; 3 eliche</td></tr>
+            <tr><th>Velocità di esercizio</th><td>circa 21–22 nodi (circa 39–41 km/h)</td></tr>
+            <tr><th>Segnale / identificativo</th><td>MKC &middot; N. ufficiale 131346</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Technical Specifications (Metric)</h2>
+        <table class="specs">
+            <tr><th>Operator / Flag</th><td>White Star Line &middot; United Kingdom (Liverpool)</td></tr>
+            <tr><th>Tonnage</th><td>45,324 GRT (later 46,439 GRT after refits)</td></tr>
+            <tr><th>Dimensions</th><td>Length 269.1 m &middot; Beam 28.2 m &middot; Draught 10.5 m</td></tr>
+            <tr><th>Machinery &amp; Boilers</th><td>2 triple-expansion engines + 1 low-pressure turbine &middot; 29 boilers &middot; 3 propellers</td></tr>
+            <tr><th>Service Speed</th><td>approx. 21–22 knots (approx. 39–41 km/h)</td></tr>
+            <tr><th>Call Sign / ID</th><td>MKC &middot; Official No. 131346</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Caract&eacute;ristiques techniques (m&eacute;triques)</h2>
+        <table class="specs">
+            <tr><th>Compagnie / pavillon</th><td>White Star Line &middot; Royaume-Uni (Liverpool)</td></tr>
+            <tr><th>Jauge</th><td>45 324 TJB (puis 46 439 TJB)</td></tr>
+            <tr><th>Dimensions</th><td>Longueur 269,1 m &middot; Largeur 28,2 m &middot; Tirant d'eau 10,5 m</td></tr>
+            <tr><th>Propulsion et chaudières</th><td>2 machines à triple expansion + 1 turbine &middot; 29 chaudières &middot; 3 hélices</td></tr>
+            <tr><th>Vitesse de croisière</th><td>env. 21–22 nœuds (env. 39–41 km/h)</td></tr>
+            <tr><th>Indicatif / immatriculation</th><td>MKC &middot; N° officiel 131346</td></tr>
+        </table>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Datos t&eacute;cnicos (m&eacute;tricos)</h2>
+        <table class="specs">
+            <tr><th>Naviera / bandera</th><td>White Star Line &middot; Reino Unido (Liverpool)</td></tr>
+            <tr><th>Arqueo</th><td>45.324 TRB (luego 46.439 TRB)</td></tr>
+            <tr><th>Dimensiones</th><td>Eslora 269,1 m &middot; Manga 28,2 m &middot; Calado 10,5 m</td></tr>
+            <tr><th>Propulsión y calderas</th><td>2 máquinas de triple expansión + 1 turbina &middot; 29 calderas &middot; 3 hélices</td></tr>
+            <tr><th>Velocidad de servicio</th><td>aprox. 21–22 nudos (aprox. 39–41 km/h)</td></tr>
+            <tr><th>Distintivo / matrícula</th><td>MKC &middot; N.º oficial 131346</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Meilensteine (24-Stunden-Format)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">16.12.1908</span><span>Kiellegung bei Harland &amp; Wolff in Belfast (Baunummer 400).</span></li>
+          <li><span class="tl-date">20.10.1910</span><span>Stapellauf in Belfast.</span></li>
+          <li><span class="tl-date">14.06.1911</span><span>Jungfernfahrt ab Southampton nach New York.</span></li>
+          <li><span class="tl-date">1935</span><span>Außerdienststellung nach über 24 Jahren im Atlantikdienst.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Cronologia (formato 24 ore)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">16.12.1908</span><span>Impostazione della chiglia a Belfast (scafo n. 400).</span></li>
+          <li><span class="tl-date">20.10.1910</span><span>Varo a Belfast.</span></li>
+          <li><span class="tl-date">14.06.1911</span><span>Viaggio inaugurale da Southampton a New York.</span></li>
+          <li><span class="tl-date">1935</span><span>Disarmo dopo oltre 24 anni di servizio.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Milestones (24-Hour Format)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">16.12.1908</span><span>Keel laid at Belfast (Yard No. 400).</span></li>
+          <li><span class="tl-date">20.10.1910</span><span>Launched in Belfast.</span></li>
+          <li><span class="tl-date">14.06.1911</span><span>Maiden voyage from Southampton to New York.</span></li>
+          <li><span class="tl-date">1935</span><span>Retired after more than 24 years of service.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Rep&egrave;res chronologiques (format 24 h)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">16.12.1908</span><span>Pose de la quille à Belfast (coque n° 400).</span></li>
+          <li><span class="tl-date">20.10.1910</span><span>Lancement à Belfast.</span></li>
+          <li><span class="tl-date">14.06.1911</span><span>Voyage inaugural de Southampton à New York.</span></li>
+          <li><span class="tl-date">1935</span><span>Retrait du service après plus de 24 ans.</span></li>
+        </ul>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Hitos (formato 24 horas)</h2>
+        <ul class="timeline-list">
+          <li><span class="tl-date">16.12.1908</span><span>Puesta de quilla en Belfast (casco n.º 400).</span></li>
+          <li><span class="tl-date">20.10.1910</span><span>Botadura en Belfast.</span></li>
+          <li><span class="tl-date">14.06.1911</span><span>Viaje inaugural de Southampton a Nueva York.</span></li>
+          <li><span class="tl-date">1935</span><span>Retiro tras más de 24 años de servicio.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Schiffsprofil RMS Olympic.</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Scheda nave RMS Olympic.</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Ship Profile RMS Olympic.</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Fiche navire RMS Olympic.</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; Ficha del buque RMS Olympic.</div>
+    </footer>
+  </div>
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    function getInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get('lang') || '').toLowerCase();
+      if (SUPPORTED_LANGS.includes(urlLang)) {
+        try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+        return urlLang;
+      }
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function syncLinks(lang) {
+      document.querySelectorAll('a[href]').forEach(link => {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+        const [path, hash] = href.split('#');
+        const cleanPath = path.split('?')[0];
+        if (!cleanPath.endsWith('.html')) return;
+        const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+        link.setAttribute('href', nextHref);
+      });
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+      });
+      syncLinks(lang);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setLang(getInitialLang());
+    });
+  </script>
+</body>
+</html>
