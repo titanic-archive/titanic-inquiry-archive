@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ernest Gill &ndash; Tag 8 (26. April 1912) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    a.ship-link { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold-dim); }
+    a.ship-link:hover { border-bottom-style: solid; }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.witness-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .hero-inner { display: flex; align-items: center; gap: 20px; text-align: left; }
+    .portrait { width: 84px; height: 108px; object-fit: cover; border-radius: 6px; border: 1.5px solid var(--gold); filter: grayscale(100%) contrast(1.05); flex-shrink: 0; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 4px; }
+    .role { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-top: 14px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    h2:first-child { margin-top: 0; }
+    .meta-list { list-style: none; margin-bottom: 14px; font-size: 0.93rem; color: var(--text-muted); }
+    .meta-list li { margin-bottom: 4px; }
+    .meta-list strong { color: var(--text-main); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    .sworn { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 14px; }
+    .qa-item { margin-bottom: 10px; }
+    .question .speaker, .fletcher .speaker { color: var(--gold); font-weight: 600; }
+    .answer .speaker { color: var(--text-main); font-weight: 600; }
+    .stage .speaker { color: var(--text-muted); font-weight: 600; }
+    .attestation { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.92rem; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    @media (max-width: 560px) { .hero-inner { flex-direction: column; align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-8.html" class="back-link">&#8592; Tag 8 / Day 8</a>
+      <div class="lang-switcher">
+        <button type="button" data-lang="de" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <div class="hero-inner">
+        <img src="images/ernestgill.jpeg" alt="Ernest Gill" class="portrait" onerror="this.style.display='none'">
+        <div>
+          <div class="kicker">US Senate Inquiry &middot; Tag 8 (Senator Smith) &middot; Washington, D.C.</div>
+          <h1>Ernest Gill</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Zweiter Hilfsmaschinist (Donkeyman), SS <a href="ship-californian.html" class="ship-link">Californian</a> (<a href="day-8.html" class="ship-link">Tag 8</a>)</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Secondo fuochista ausiliario, SS <a href="ship-californian.html" class="ship-link">Californian</a> (<a href="day-8.html" class="ship-link">Giorno 8</a>)</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">Second Donkeyman, SS <a href="ship-californian.html" class="ship-link">Californian</a> (<a href="day-8.html" class="ship-link">Day 8</a>)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Second donkeyman, SS <a href="ship-californian.html" class="ship-link">Californian</a> (<a href="day-8.html" class="ship-link">Jour 8</a>)</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Segundo donkeyman, SS <a href="ship-californian.html" class="ship-link">Californian</a> (<a href="day-8.html" class="ship-link">Día 8</a>)</p></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <ul class="meta-list">
+          <li><strong>Wohnort:</strong> Liverpool, England (gebürtig aus Yorkshire)</li>
+          <li><strong>Alter / Beruf:</strong> 29 Jahre &middot; Zweiter Hilfsmaschinist (Donkeyman) auf der <a href="ship-californian.html" class="ship-link">Californian</a></li>
+          <li><strong>Verhandlungstag:</strong> Tag 8 (Freitag, 26. April 1912) &middot; 86 Einträge</li>
+        </ul>
+        <p>Ernest Gill sagte vor dem Senatsausschuss über weiße Raketen, Schiffslichter und die Diskussionen an Bord der <a href="ship-californian.html" class="ship-link">Californian</a> in der Nacht des 14. April 1912 aus.</p>
+        <h2>Vernehmungsprotokoll (Senator Smith &amp; Senator Fletcher)</h2>
+        <p class="sworn"><em>(Der Zeuge wurde von Senator Smith ordnungsgemäß vereidigt.)</em></p>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Wie lautet Ihr vollständiger Name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ernest Gill.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Wo wohnen Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Liverpool, England.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Wie alt sind Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Neunundzwanzig.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was ist Ihr Beruf?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Zweiter Hilfsmaschinist (Donkeyman) auf dem Dampfer <a href="ship-californian.html" class="ship-link">Californian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Ich möchte Ihnen die folgende Erklärung vorlesen und Sie fragen, ob sie wahr ist:<br><br>Ich, der Unterzeichnete Ernest Gill, beschäftigt als zweiter Hilfsmaschinist (Donkeyman) auf dem Dampfer <a href="ship-californian.html" class="ship-link">Californian</a>, Kapt. Lloyd [Lord], gebe die folgende Darstellung der Ereignisse der Nacht von Sonntag, dem 14. April: Ich bin 29 Jahre alt, gebürtig aus Yorkshire, ledig. Ich unternahm meine erste Reise auf der <a href="ship-californian.html" class="ship-link">Californian</a>. In der Nacht des 14. April hatte ich von 20 Uhr bis Mitternacht Dienst im Maschinenraum. Um 23:56 Uhr kam ich an Deck. Die Sterne leuchteten hell. Es war sehr klar und ich konnte weit sehen. Die Maschinen des Schiffes waren seit 22:30 Uhr gestoppt, und es trieb inmitten von Treibeis. Ich blickte über die Reling an Steuerbord und sah die Lichter eines sehr großen Dampfers in etwa 10 Meilen (ca. 16,1 km) Entfernung. Ich konnte seine Breitseitenlichter erkennen. Ich beobachtete ihn eine volle Minute lang. Man hätte ihn von der Brücke und vom Ausguck aus unbedingt sehen müssen. Es war nun Mitternacht, und ich ging in meine Kammer. Ich weckte meinen Kameraden William Thomas. Er hörte das Eis an der Bordwand knirschen und fragte: „Sind wir im Eis?“ Ich antwortete: „Ja, aber an Steuerbord muss es frei sein, denn ich sah ein großes Schiff mit voller Fahrt vorbeifahren. Es sah aus, als könnte es ein großer Deutscher sein.“ Ich legte mich hin, konnte aber nicht schlafen. Eine halbe Stunde später stand ich auf, um eine Zigarette zu rauchen. Wegen der Ladung durfte ich nicht im Zwischendeck rauchen, also ging ich wieder an Deck.<br><br>Ich war etwa 10 Minuten an Deck, als ich an Steuerbord in rund 10 Meilen (ca. 16,1 km) Entfernung eine weiße Rakete sah. Ich dachte, es müsse eine Sternschnuppe sein. Nach sieben oder acht Minuten sah ich an derselben Stelle deutlich eine zweite Rakete und sagte mir: „Das muss ein Schiff in Seenot sein.“<br><br>Es war nicht meine Aufgabe, die Brücke oder die Ausguckposten zu benachrichtigen; aber sie hätten sie unbedingt sehen müssen. Ich legte mich sofort danach wieder hin in der Annahme, das Schiff werde auf die Raketen reagieren. Ich wusste nichts mehr, bis ich um 6:40 Uhr vom Leitenden Ingenieur geweckt wurde, der sagte: „Aufstehen, um Hilfe zu leisten. Die <a href="ship-titanic.html" class="ship-link">Titanic</a> ist untergegangen.“<br><br>Ich rief aus und sprang aus meiner Koje. Ich ging an Deck und stellte fest, dass das Schiff in Fahrt war und mit voller Kraft lief. Es war aus dem Packeis heraus, aber es gab viele Eisberge in der Nähe.<br><br>Ich ging auf Wache und hörte den Zweiten und den Vierten Ingenieur im Gespräch. Mr. J. C. Evans ist der Zweite und Mr. Wooten ist der Vierte. Der Zweite erzählte dem Vierten, dass der Dritte Offizier während seiner Wache Raketen gemeldet habe. Da wusste ich, dass es die <a href="ship-titanic.html" class="ship-link">Titanic</a> gewesen sein musste, die ich gesehen hatte.<br><br>Der Zweite Ingenieur fügte hinzu, dass der Kapitän von dem Kadettenoffizier – dessen Name, glaube ich, Gibson ist – über die Raketen informiert worden sei. Der Kapitän habe ihm befohlen, das Schiff in Seenot anzumorsen. Mr. Stone, der Zweite Navigationsoffizier, sei damals auf der Brücke gewesen, sagte Mr. Evans.<br><br>Ich hörte Mr. Evans sagen, dass weitere Lichter gezeigt worden und weitere Raketen aufgestiegen seien. Danach sei Mr. Gibson laut Mr. Evans wieder zum Kapitän gegangen und habe weitere Raketen gemeldet. Der Kapitän habe ihm gesagt, er solle weiter morsen, bis er eine Antwort erhalte. Es ging keine Antwort ein.<br><br>Die nächste Bemerkung, die ich vom Zweiten hörte, war: „Warum zum Teufel haben sie den Funker nicht geweckt?“ Die gesamte Besatzung des Dampfers hat unter sich über die Missachtung der Raketen gesprochen. Ich persönlich drängte mehrere, sich mir bei einem Protest gegen das Verhalten des Kapitäns anzuschließen, aber sie lehnten ab, weil sie fürchteten, ihre Stellen zu verlieren.<br><br>Ein oder zwei Tage bevor das Schiff den Hafen erreichte, rief der Kapitän den Quartiermeister, der beim Abschuss der Raketen Dienst hatte, in seine Kabine. Sie unterhielten sich etwa drei Viertelstunden. Der Quartiermeister erklärte, er habe die Raketen nicht gesehen.<br><br>Ich bin ganz sicher, dass die <a href="ship-californian.html" class="ship-link">Californian</a> weniger als 20 Meilen (ca. 32,2 km) von der <a href="ship-titanic.html" class="ship-link">Titanic</a> entfernt war, was die Offiziere als unsere Position angeben. Ich hätte sie nicht sehen können, wenn sie mehr als 10 Meilen (ca. 16,1 km) entfernt gewesen wäre, und ich habe sie sehr deutlich gesehen.<br><br>Ich hege keinen Groll gegen den Kapitän oder einen Offizier des Schiffes, und durch diese Erklärung verliere ich eine einträgliche Stellung. Mich leitet der Wunsch, dass kein Kapitän, der einem Schiff in Seenot Hilfe verweigert oder unterlässt, die Mannschaft zum Schweigen bringen kann.<br><br>ERNEST GILL<br><br>Beeidigt und unterzeichnet vor mir am 24. April 1912. [SIEGEL.] SAMUEL PUTNAM, Notar.<br><br>Ich frage Sie, Zeuge, ob diese Erklärung wahr ist?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir; das ist richtig.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> In welcher Richtung fuhr die <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Wir steuerten Boston an, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> In welcher Richtung befanden sich die Raketen von der <a href="ship-californian.html" class="ship-link">Californian</a> aus, als Sie sie zuerst sahen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> An Steuerbord, voraus.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Wurde die <a href="ship-californian.html" class="ship-link">Californian</a> von der <a href="ship-titanic.html" class="ship-link">Titanic</a> überholt, da ihr Kurs derselbe war wie ursprünglich der der <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ich glaube, sie muss die <a href="ship-titanic.html" class="ship-link">Titanic</a> passiert haben. Die <a href="ship-titanic.html" class="ship-link">Titanic</a> muss uns zuerst passiert haben, weil wir trieben, und das hätte uns weit vom Weg abgebracht. Wir waren ein langsameres Schiff.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Nachdem die <a href="ship-titanic.html" class="ship-link">Titanic</a> den Eisberg gerammt hatte, fuhr die <a href="ship-californian.html" class="ship-link">Californian</a> an der <a href="ship-titanic.html" class="ship-link">Titanic</a> vorbei?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ich kann mir das nur so erklären: Wir lagen gestoppt auf dem Ozean, und es ist nicht natürlich, dass ein Schiff seinen Bug ständig hält. Sie muss getrieben sein.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Wie lange nach dem Abschießen der Raketen dauerte es, bis die <a href="ship-californian.html" class="ship-link">Californian</a> Dampf aufmachte und weiterfuhr?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ich weiß nicht, um welche Zeit sie in Fahrt kam, Sir. Es war irgendwann gegen 5 Uhr oder in der Nähe von 5 Uhr.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> War das etwa bei Tageslicht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Bis etwa zu diesem Zeitpunkt trieb die <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir; mit abgestellten Maschinen.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Und Sie sahen die Raketen gegen 2 Uhr oder vor 2 Uhr?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Etwa um 0:30 Uhr; bei einem Glas, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Gegen 0:30 Uhr begannen Sie erstmals, die Raketen zu sehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir; am Anfang, als ich es sah, war es nicht sehr deutlich.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Draußen an Ihrem Steuerbordbug?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Was für Raketen waren es? Wie sahen sie aus?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Sie sahen für mich blassblau oder weiß aus.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Welche, blassblau oder weiß?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Es dürfte ein sehr klares Blau gewesen sein; ich erwischte sie, als sie verglühten. Den genauen Farbton habe ich nicht erkannt, aber ich schätze, es war Weiß.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Sah es so aus, als sei die Rakete hochgeschossen worden, in der Luft explodiert und die Sterne seien auseinandergestoben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir; die Sterne stoben auseinander. Über die Sterne kann ich nichts Genaues sagen. Ich sage, ich erwischte das Ende der Rakete.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Sahen Sie irgendwelche Lichter an dem Dampfer, von dem die Raketen abgeschossen wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir; zu diesem Zeitpunkt kein Anzeichen des Dampfers.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Sie konnten überhaupt keine Lichter sehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Sie sahen kein Morsen von diesem Dampfer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Hörten Sie ein Geräusch; ausströmenden Dampf oder etwas Ähnliches?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Es war zu diesem Zeitpunkt nicht viel Lärm auf der <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir; nicht viel Lärm auf dem Schiff.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Was für eine Nacht war es?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Es war eine schöne Nacht.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Kein Nebel?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir; eine klare Nacht; eine sehr klare Nacht.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Sie schätzen, dass die Raketen höchstens 20 Meilen (ca. 32,2 km) von der <a href="ship-californian.html" class="ship-link">Californian</a> entfernt aufstiegen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Es konnten keine 20 Meilen (ca. 32,2 km) sein, Sir. Ich konnte nicht 20 Meilen (ca. 32,2 km) weit sehen. Ich habe das Schiff gesehen, und es hatte keine Zeit gehabt, bis ich wieder an Deck kam, 20 Meilen (ca. 32,2 km) wegzukommen.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Wie ich verstehe, haben Sie das Schiff nie gesehen, stimmt das?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir; abgesehen von dem einen, das ich gesehen habe, dem großen Schiff, von dem ich meinem Kameraden sagte, es sei ein deutsches Schiff – abgesehen davon, dass es sich um das fragliche Schiff, die <a href="ship-titanic.html" class="ship-link">Titanic</a>, handelte.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Sie glauben, es könnte die <a href="ship-titanic.html" class="ship-link">Titanic</a> gewesen sein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir. Ich teile die allgemeine Meinung der Besatzung, dass es die <a href="ship-titanic.html" class="ship-link">Titanic</a> war.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Wann haben Sie sie zuerst gesehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Um genau 0:04 Uhr.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Woher wissen Sie das?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Weil ich um 23:55 Uhr mit dem Vierten Ingenieur an einer Pumpe arbeitete, die schlug und nicht laufen wollte, und während wir in unsere Arbeit vertieft waren, vergaßen wir die Zeit; ich schaute auf und sagte: „Es ist fünf vor zwölf. Ich habe meinen Kameraden Mr. Wooten noch nicht gerufen. Ich gehe ihn rufen.“ Und ich gelangte zur Leiter, um aus dem Maschinenraum an Deck zu klettern. Das dauerte eine Minute, bis ich oben war.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Bewegte sich dieses Schiff zu diesem Zeitpunkt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ich habe nicht besonders darauf geachtet, Sir, weil ich es eilig hatte, meinen Kameraden zu rufen. Ich ging das Deck entlang. Etwa eine Minute dauerte mein Weg über das Deck bis zu der Luke, durch die ich hinunter musste, und ich konnte es im Gehen sehen. Nehmen wir an, ich gehe jetzt nach vorn; ich konnte es dort drüben sehen (zeigt an), ein großes Schiff und ein paar Reihen Lichter; so wusste ich, dass es kein kleines Fahrzeug war. Es war kein Trampdampfer. Ich nahm nicht an, dass es ein „Star“-Schiff wäre. Ich schätzte, es musste ein deutsches Schiff sein. Also tauchte ich in die Luke hinab, und als ich mich in der Luke umdrehte, konnte ich es nicht mehr sehen, also können Sie sich die Lage denken, in der es sich befand. Als ich an der Luke stand, mit dem Rücken zugewandt, sah ich das Schiff nicht. Dann ging ich und rief meinen Kameraden, und das war das Letzte, was ich davon sah.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Wie lange danach war es, bis Sie die Raketen aufsteigen sahen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Etwa 35 Minuten, Sir; etwas mehr als eine halbe Stunde.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Beobachteten Sie die Raketen in der Richtung, in der dieses Schiff lag, als Sie es zuerst sahen, von der Position der <a href="ship-californian.html" class="ship-link">Californian</a> aus?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Es war eher querab, Sir; mehr breitseits des Schiffes.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> In der Zwischenzeit trieb die <a href="ship-californian.html" class="ship-link">Californian</a>, wie ich verstehe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Sie war überhaupt nicht in Fahrt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> War das Schiff zu weit entfernt, als Sie die Raketen aufsteigen sahen, um seine Lichter zu erkennen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ja, Sir; kein Anzeichen des Schiffes.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Wie spät war es, als Sie diese Offiziere über die in dieser Erklärung erwähnte Angelegenheit sprechen hörten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> 8:20 Uhr am Montagmorgen.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Wurden Sie von der <a href="ship-californian.html" class="ship-link">Californian</a> entlassen oder abgemustert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir. Ich gehöre jetzt zum Schiff.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Mr. Gill, haben Sie jemals das Schiff <a href="ship-frankfurt.html" class="ship-link">Frankfurt</a> des Norddeutschen Lloyd gesehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Sie haben es in jener Nacht oder am Tag nicht gesehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was ließ Sie glauben, dass dieses Schiff, das Sie sahen oder zu sehen glaubten, ein deutsches Schiff war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Weil das deutsche Schiff etwa zu dieser Zeit nach New York unterwegs sein müsste.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Auf dem Weg nach New York?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Oder von New York kommend. In dieser Gegend begegnen wir diesen Schiffen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Ich glaube, das ist alles. Sie können entlassen werden; halten Sie sich aber zur Verfügung des Ausschusses.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Zeuge entlassen.)</p></div>
+        <div class="attestation">ERNEST GILL &middot; Zeuge entlassen (Senator Smith, Tag 8).</div>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <ul class="meta-list">
+          <li><strong>Residenza:</strong> Liverpool, Inghilterra (originario dello Yorkshire)</li>
+          <li><strong>Età / professione:</strong> 29 anni &middot; secondo fuochista ausiliario sul <a href="ship-californian.html" class="ship-link">Californian</a></li>
+          <li><strong>Giorno d'udienza:</strong> Giorno 8 (venerdì 26 aprile 1912) &middot; 86 interventi</li>
+        </ul>
+        <p>Ernest Gill riferì alla commissione del Senato sui razzi bianchi, sulle luci avvistate e sulle discussioni a bordo del <a href="ship-californian.html" class="ship-link">Californian</a> la notte del 14 aprile 1912.</p>
+        <h2>Verbale dell'inchiesta (Senatore Smith e Senatore Fletcher)</h2>
+        <p class="sworn"><em>(Il testimone prestò regolare giuramento davanti al senatore Smith.)</em></p>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Qual è il suo nome completo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Ernest Gill.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Dove abita?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Liverpool, Inghilterra.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Quanti anni ha?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Ventinove anni.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Qual è la sua occupazione?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Secondo fuochista ausiliario (donkeyman) sul piroscafo <a href="ship-californian.html" class="ship-link">Californian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Desidero leggerle la seguente dichiarazione e chiederle se corrisponde al vero:<br><br>Io sottoscritto Ernest Gill, impiegato come secondo fuochista ausiliario (donkeyman) sul piroscafo <a href="ship-californian.html" class="ship-link">Californian</a>, cap. Lloyd [Lord], rilascio la seguente dichiarazione sugli avvenimenti della notte di domenica 14 aprile: ho 29 anni, nativo dello Yorkshire, celibe. Stavo compiendo il mio primo viaggio sul <a href="ship-californian.html" class="ship-link">Californian</a>. La notte del 14 aprile ero di guardia dalle 20 alle 24 in sala macchine. Alle 23:56 salii in coperta. Le stelle brillavano luminose. Era molto limpido e si vedeva a grande distanza. Le macchine della nave erano ferme dalle 22:30 ed essa andava alla deriva in mezzo al ghiaccio galleggiante. Guardai oltre il parapetto sul lato di dritta e vidi le luci di un piroscafo molto grande a circa 10 miglia (circa 16,1 km) di distanza. Riuscivo a vedere le luci del suo fianco. Lo osservai per un minuto intero. Dal ponte di comando e dalla coffa di vedetta non avrebbero potuto non vederlo. Erano ormai le 24 e andai nella mia cabina. Svegliai il mio compagno, William Thomas. Sentì il ghiaccio scricchiolare lungo la murata e chiese: «Siamo nel ghiaccio?» Risposi: «Sì, ma a dritta dev'essere libero, perché ho visto una grande nave procedere a tutta forza. Sembrava potesse essere una grande tedesca.» Mi coricai ma non riuscii a dormire. Mezz'ora dopo mi alzai pensando di fumare una sigaretta. A causa del carico non potevo fumare nell'interponte, così tornai in coperta.<br><br>Ero in coperta da circa 10 minuti quando vidi un razzo bianco a circa 10 miglia (circa 16,1 km) sul lato di dritta. Pensai dovesse essere una stella cadente. Dopo sette o otto minuti vidi distintamente un secondo razzo nello stesso punto e mi dissi: «Quella dev'essere una nave in pericolo.»<br><br>Non era compito mio avvisare il ponte di comando o le vedette, ma non avrebbero potuto non vederli. Mi coricai subito dopo, supponendo che la nave avrebbe prestato attenzione ai razzi. Non seppi più nulla finché alle 6:40 fui svegliato dal direttore di macchina, che disse: «Fuori a prestare soccorso. Il <a href="ship-titanic.html" class="ship-link">Titanic</a> è affondato.»<br><br>Esclamai e balzai dalla cuccetta. Salii in coperta e trovai la nave in moto a tutta forza. Era fuori dalla banchisa, ma c'erano molti iceberg nei paraggi.<br><br>Scesi di guardia e sentii il secondo e il quarto ingegnere conversare. Il sig. J. C. Evans è il secondo e il sig. Wooten è il quarto. Il secondo diceva al quarto che il terzo ufficiale aveva riferito che durante il suo turno erano stati lanciati dei razzi. Compresi allora che doveva essere il <a href="ship-titanic.html" class="ship-link">Titanic</a> quello che avevo visto.<br><br>Il secondo ingegnere aggiunse che il comandante era stato avvisato dei razzi dall'allievo ufficiale, il cui nome credo sia Gibson. Il comandante gli aveva detto di trasmettere in Morse alla nave in pericolo. Il sig. Stone, secondo ufficiale di rotta, era sul ponte in quel momento, disse il sig. Evans.<br><br>Sentii il sig. Evans dire che erano state mostrate altre luci ed erano partiti altri razzi. Poi, secondo il sig. Evans, il sig. Gibson tornò dal comandante e segnalò altri razzi. Il comandante gli disse di continuare a trasmettere in Morse finché non avesse ricevuto risposta. Non arrivò alcuna risposta.<br><br>L'osservazione successiva che sentii fare dal secondo fu: «Perché diavolo non hanno svegliato il marconista?» L'intero equipaggio del piroscafo ha discusso tra sé dell'inosservanza dei razzi. Io personalmente esortai diversi colleghi a unirsi a me nel protestare contro la condotta del comandante, ma rifiutarono per timore di perdere il posto.<br><br>Uno o due giorni prima che la nave arrivasse in porto il comandante chiamò nella sua cabina il quartiermastro di guardia al momento del lancio dei razzi. Conversarono per circa tre quarti d'ora. Il quartiermastro dichiarò di non aver visto i razzi.<br><br>Sono abbastanza sicuro che il <a href="ship-californian.html" class="ship-link">Californian</a> fosse a meno di 20 miglia (circa 32,2 km) dal <a href="ship-titanic.html" class="ship-link">Titanic</a>, che gli ufficiali indicano come nostra posizione. Non avrei potuto vederla se fosse stata a più di 10 miglia (circa 16,1 km) di distanza, e invece la vidi benissimo.<br><br>Non nutro rancore verso il comandante o alcun ufficiale della nave, e con questa dichiarazione perdo un imbarco redditizio. Mi muove il desiderio che nessun comandante che rifiuti o trascuri di soccorrere una nave in pericolo possa mettere a tacere gli uomini.<br><br>ERNEST GILL<br><br>Giurato e sottoscritto davanti a me questo 24 aprile 1912. [SIGILLO.] SAMUEL PUTNAM, notaio pubblico.<br><br>Le chiedo, testimone, se questa dichiarazione è vera?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore; è esatto.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> In quale direzione stava andando il <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Eravamo diretti a Boston, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> In che direzione erano i razzi rispetto al <a href="ship-californian.html" class="ship-link">Californian</a> quando li vide per la prima volta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sul lato di dritta, a prua.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Il <a href="ship-californian.html" class="ship-link">Californian</a> fu superato dal <a href="ship-titanic.html" class="ship-link">Titanic</a>, essendo la sua rotta la stessa di quella originaria del <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Credo che debba aver superato il <a href="ship-titanic.html" class="ship-link">Titanic</a>. Il <a href="ship-titanic.html" class="ship-link">Titanic</a> deve averci superato prima, perché eravamo fermi alla deriva e questo ci avrebbe fatto perdere molta strada. Eravamo una nave più lenta.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Dopo che il <a href="ship-titanic.html" class="ship-link">Titanic</a> colpì l'iceberg, il <a href="ship-californian.html" class="ship-link">Californian</a> passò accanto al <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> L'unico modo in cui posso spiegarlo è che eravamo fermi nell'oceano, e non è naturale che una nave mantenga la prua sempre nello stesso punto. Deve essere andata alla deriva.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Quanto tempo dopo il lancio dei razzi il <a href="ship-californian.html" class="ship-link">Californian</a> riprese la pressione e ripartì?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Non so a che ora si sia rimessa in moto, signore. Era verso le 5, o intorno alle 5.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Era quasi giorno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Fino a quel momento il <a href="ship-californian.html" class="ship-link">Californian</a> andava alla deriva?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore; con le macchine ferme.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> E vide i razzi verso le 2, o prima delle 2?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Verso le 0:30; a un colpo di campana, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Verso le 0:30 iniziò a vedere i razzi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore; all'inizio, quando lo vidi, non era molto chiaro.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Fuori dal vostro mascone di dritta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Che tipo di razzi erano? Come apparivano?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Mi sembravano azzurro pallido o bianchi.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Quali, azzurro pallido o bianchi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Doveva essere un azzurro molto chiaro; li coglievo quando stavano spegnendosi. Non ho colto la tinta esatta, ma credo fosse bianco.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Sembrava che il razzo fosse stato lanciato, fosse esploso in aria e le stelle si fossero disperse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore; le stelle si dispersero. Non saprei dire riguardo alle stelle. Dico che ho colto la coda del razzo.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Vide luci sul piroscafo da cui furono lanciati i razzi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore; nessun segno del piroscafo in quel momento.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Non riusciva a vedere alcuna luce?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Non vide segnali Morse da quel piroscafo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Sentì rumore; vapore che sfiatava o qualcosa del genere?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Non c'era molto rumore sul <a href="ship-californian.html" class="ship-link">Californian</a> in quel momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore; non molto rumore sulla nave.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Che tipo di notte era?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Era una bella notte.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Niente nebbia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore; una notte limpida; una notte molto limpida.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Stima che i razzi siano partiti a non più di 20 miglia (circa 32,2 km) dal <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Non potevano essere 20 miglia (circa 32,2 km), signore. Non potevo vedere a 20 miglia (circa 32,2 km). Ho visto la nave, e non aveva avuto il tempo di allontanarsi di 20 miglia (circa 32,2 km) quando sono tornato in coperta.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> A quanto capisco, non ha mai visto la nave, giusto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore; a parte quella che ho visto, la grande nave che dissi al mio compagno fosse tedesca, a meno che non fosse proprio la nave in questione, il <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Pensa che possa essere stato il <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore. Condivido l'opinione generale dell'equipaggio, che fosse il <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Quando la vide per la prima volta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Alle 0:04 in punto.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Come lo sa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Perché alle 23:55 stavo lavorando con il quarto ingegnere a una pompa che batteva e non funzionava, e presi dal lavoro dimenticammo l'ora; alzai lo sguardo e dissi: «Sono le 23:55. Non ho ancora chiamato il mio compagno, Mr. Wooten. Vado a chiamarlo.» E arrivai alla scala per risalire dalla sala macchine in coperta. Ci misi un minuto per arrivare lassù.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Quella nave si stava muovendo in quel momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Non ci feci particolare attenzione, signore, con la fretta di chiamare il mio compagno. Percorsi il ponte. Ci misi circa un minuto lungo il ponte per raggiungere il boccaporto da cui dovevo scendere, e potevo vederla camminando. Supponiamo che io stia andando a prua, ora; potevo vederla laggiù (indica), una grande nave e un paio di file di luci; così capii che non era una piccola imbarcazione. Non era una carretta. Non supponevo fosse una nave «Star». Calcolai che dovesse essere una nave tedesca. Così mi infilai nel boccaporto e, voltandomi nel boccaporto, non potevo più vederla, quindi può immaginare in che posizione si trovasse. Mentre ero sul boccaporto, con le spalle voltate, non vedevo la nave. Poi andai a chiamare il mio compagno, e fu l'ultima volta che la vidi.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Quanto tempo dopo vide salire i razzi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Circa 35 minuti, signore; poco più di mezz'ora.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Osservò i razzi nella direzione in cui si trovava quella nave quando la vide per la prima volta, dalla posizione del <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Era più al traverso, signore; più sul fianco della nave.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Nel frattempo il <a href="ship-californian.html" class="ship-link">Californian</a>, a quanto capisco, era alla deriva?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Non era affatto in moto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> La nave era troppo lontana, quando vide salire i razzi, per vederne le luci?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Sì, signore; nessun segno della nave.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> Che ora era quando sentì quegli ufficiali discutere della questione menzionata in questa dichiarazione?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Le 8:20 di lunedì mattina.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senatore FLETCHER:</span> È stato licenziato o sbarcato dal <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore. Ora appartengo alla nave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Sig. Gill, ha mai visto la nave <a href="ship-frankfurt.html" class="ship-link">Frankfurt</a> del Norddeutscher Lloyd?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Non lo vide né quella notte né quel giorno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Cosa le fece pensare che la nave che vide, o che pensò di vedere, fosse una nave tedesca?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> Perché la nave tedesca doveva essere diretta a New York più o meno a quell'ora.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Diretta a New York?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. GILL:</span> O da New York. È in quelle acque che incontriamo quelle navi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore SMITH:</span> Credo sia tutto. Può essere congedato, ma resti a disposizione della commissione.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Testimone congedato.)</p></div>
+        <div class="attestation">ERNEST GILL &middot; Testimone congedato (Senatore Smith, Giorno 8).</div>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <ul class="meta-list">
+          <li><strong>Residence:</strong> Liverpool, England (native of Yorkshire)</li>
+          <li><strong>Age / occupation:</strong> 29 years old &middot; second donkeyman aboard <a href="ship-californian.html" class="ship-link">Californian</a></li>
+          <li><strong>Hearing Day:</strong> Day 8 (Friday, April 26, 1912) &middot; 86 turns</li>
+        </ul>
+        <p>Ernest Gill testified regarding white rockets, vessel lights, and crew discussions aboard <a href="ship-californian.html" class="ship-link">Californian</a> on the night of April 14, 1912.</p>
+        <h2>Testimony of Ernest Gill (Senator Smith &amp; Senator Fletcher)</h2>
+        <p class="sworn"><em>(The witness was duly sworn by Senator Smith.)</em></p>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What is your full name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Ernest Gill.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Where do you live?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Liverpool, England.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How old are you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Twenty-nine.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What is your business?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Second donkeyman on the steamship <a href="ship-californian.html" class="ship-link">Californian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I want to read to you the following statement and ask you whether it is true:<br><br>I, the undersigned, Ernest Gill, being employed as second donkeyman on the steamer <a href="ship-californian.html" class="ship-link">Californian</a>, Capt. Lloyd [Lord], give the following statement of the incidents of the night of Sunday, April 14: I am 29 years of age; native of Yorkshire, single. I was making my first voyage on the <a href="ship-californian.html" class="ship-link">Californian</a>. On the night of April 14 I was on duty from 8 p. m. until 12 in the engine room. At 11.56 I came on deck. The stars were shining brightly. It was very clear and I could see for a long distance. The ship's engines had been stopped since 10.30 and she was drifting amid floe ice. I looked over the rail on the starboard side and saw the lights of a very large steamer about 10 miles away. I could see her broadside lights. I watched her for fully a minute. They could not have helped but see her from the bridge and lookout. It was now 12 o'clock and I went to my cabin. I woke my mate, William Thomas. He heard the ice crunching alongside the ship and asked, "Are we in the ice?" I replied, "Yes, but it must be clear off to the starboard, for I saw a big vessel going along full speed. She looked as if she might be a big German." I turned in but could not sleep. In half an hour I turned out, thinking to smoke a cigarette. Because of the cargo I could not smoke 'tween decks, so I went on deck again.<br><br>I had been on deck about 10 minutes when I saw a white rocket about 10 miles away on the starboard side. I thought it must be a shooting star. In seven or eight minutes I saw distinctly a second rocket in the same place, and I said to myself, "That must be a vessel in distress."<br><br>It was not my business to notify the bridge or the lookouts; but they could not have helped but see them. I turned in immediately after, supposing that the ship would pay attention to the rockets. I knew no more until I was awakened at 6.40 by the chief engineer, who said, "Turn out to render assistance. The <a href="ship-titanic.html" class="ship-link">Titanic</a> has gone down."<br><br>I exclaimed and leaped from my bunk. I went on deck and found the vessel under way and proceeding full speed. She was clear of the field ice, but there were plenty of bergs about.<br><br>I went down on watch and heard the second and fourth engineers in conversation. Mr. J. C. Evans is the second and Mr. Wooten is the fourth. The second was telling the fourth that the third officer had reported rockets had gone up in his watch. I knew then that it must have been the <a href="ship-titanic.html" class="ship-link">Titanic</a> I had seen.<br><br>The second engineer added that the captain had been notified by the apprentice officer whose name, I think, is Gibson, of the rockets. The skipper had told him to Morse to the vessel in distress. Mr. Stone, the second navigating officer, was on the bridge at the time, said Mr. Evans.<br><br>I overheard Mr. Evans say that more lights had been shown and more rockets went up. Then, according to Mr. Evans, Mr. Gibson went to the captain again and reported more rockets. The skipper told him to continue to Morse until he got a reply. No reply was received.<br><br>The next remark I heard the second pass was, "Why in the devil they didn't wake the wireless man up?" The entire crew of the steamer have been talking among themselves about the disregard of the rockets. I personally urged several to join me in protesting against the conduct of the captain, but they refused, because they feared to lose their jobs.<br><br>A day or two before the ship reached port the skipper called the quartermaster, who was on duty at the time the rockets were discharged, into his cabin. They were in conversation about three-quarters of an hour. The quartermaster declared that he did not see the rockets.<br><br>I am quite sure that the <a href="ship-californian.html" class="ship-link">Californian</a> was less than 20 miles from the <a href="ship-titanic.html" class="ship-link">Titanic</a>, which the officers report to have been our position. I could not have seen her if she had been more than 10 miles distant and I saw her very plainly.<br><br>I have no ill will toward the captain or any officer of the ship, and I am losing a profitable berth by making this statement. I am actuated by the desire that no captain who refuses or neglects to give aid to a vessel in distress should be able to hush up the men.<br><br>ERNEST GILL<br><br>Sworn and subscribed to before me this 24th day of April, 1912. [SEAL.] SAMUEL PUTNAM, Notary Public.<br><br>I will ask you, witness, whether this statement is true?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir; that is correct.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> What direction was the <a href="ship-californian.html" class="ship-link">Californian</a> going?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> We were headed for Boston, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> In what direction were the rockets from the <a href="ship-californian.html" class="ship-link">Californian</a> when you first saw them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> On the starboard side, forward.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Was the <a href="ship-californian.html" class="ship-link">Californian</a> passed by the <a href="ship-titanic.html" class="ship-link">Titanic</a>, her course being the same as the <a href="ship-titanic.html" class="ship-link">Titanic</a>'s course was originally?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> I think she must have passed the <a href="ship-titanic.html" class="ship-link">Titanic</a>. The <a href="ship-titanic.html" class="ship-link">Titanic</a> must have passed us first, because we were floating, and that would take a lot out of our way. We were a slower boat.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> After the <a href="ship-titanic.html" class="ship-link">Titanic</a> struck the iceberg did the <a href="ship-californian.html" class="ship-link">Californian</a> pass by the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> The only way I can account for this, we were stopped in the ocean, and it is not natural for a ship to keep her head all the time. She must have been drifting.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> How long after the rockets were sent up was it before the <a href="ship-californian.html" class="ship-link">Californian</a> got under steam and proceeded?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> I do not know what time she got under way, sir. It was somewhere about 5 o'clock, or in the vicinity of 5 o'clock.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Was that about daylight?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Up to about that time the <a href="ship-californian.html" class="ship-link">Californian</a> was drifting?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir; with her engines stopped.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> And you saw the rockets along about 2 o'clock, or before 2?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> About 12.30; at one bell, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> About 12.30 you began first to see the rockets?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir; at first, when I saw it was not very plain.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Off on your starboard bow?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> What kind of rockets were they? What did they look like?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> They looked to me to be pale blue, or white.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Which, pale blue or white?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> It would be apt to be a very clear blue; I would catch it when it was dying. I did not catch the exact tint, but I reckon it was white.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Did it look as if the rocket had been sent up and the explosion had taken place in the air and the stars spangled out?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir; the stars spangled out. I could not say about the stars. I say, I caught the tail end of the rocket.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Did you see any lights on the steamer where the rockets were sent up?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir; no sign of the steamer at the time.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> You could not see any lights at all?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> You did not see any Morsing from that steamer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Did you hear any noise; escaping steam or anything of that sort?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> There was not much noise on the <a href="ship-californian.html" class="ship-link">Californian</a> at that time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir; not much noise on the ship.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> What sort of a night was it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> It was a fine night.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> No fog?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir; a clear night; a very clear night.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> You estimate that the rockets went up not over 20 miles away from the <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> It could not be 20 miles away, sir. I could not see 20 miles away. I seen the ship, and she had not had time to get 20 miles away by the time I got on deck again.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> As I understand, you never did see the ship, did you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir; not without the one I seen, the big ship, that I told my mate was a German boat - not without that was the ship in question, the <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> You think it may have been the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir. I am of the general opinion that the crew is, that she was the <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> When did you first see her?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> At four minutes after 12, exactly.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> How do you know that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Because at five minutes to 12 I was working with the fourth engineer at a pump that kicked, that would not work, and while we were interested in our work we forgot the time; and I looked up, and I said, "It is five minutes to 12. I haven't called my mate, Mr. Wooten. I will go call him." And I got to the ladder to climb out of the engine room and get on deck. That taken me one minute, to get up there.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Was this ship moving at that time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> I did not take particular notice of it, sir, with the rushing to call my mate. I went along the deck. It taken me about a minute going along the deck, to get to the hatch I had to go down, and I could see her as I walked along the deck. Suppose I am going forward, now; I could see her over there (indicating), a big ship, and a couple of rows of lights; so that I knew it was not any small craft. It was no tramp. I did not suppose it would be a "Star" boat. I reckoned she must be a German boat. So I dived down the hatch, and as I turned around in the hatch I could not see her, so you can guess the latitude she was in. As I stood on the hatch, with my back turned, I could not see the ship. Then I went and called my mate, and that is the last I saw of it.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> How long after that was it before you saw the rockets go up?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> About 35 minutes, sir; a little over half an hour.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Did you observe the rockets go up in the direction this ship was as you first saw her, from where the <a href="ship-californian.html" class="ship-link">Californian</a> was?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> It was more abeam, sir; more broadside of the ship.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> In the meantime the <a href="ship-californian.html" class="ship-link">Californian</a>, as I understand, was drifting?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> She was not under way at all?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Was the ship too far away when you saw the rockets going up, for you to see the lights on her?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Yes, sir; no sign of the ship.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> What time was it when you heard these officers discussing this matter that was mentioned in this statement?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Twenty minutes past 8 on Monday morning.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senator FLETCHER:</span> Have you been discharged or dismissed by the <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir. I belong to the ship now.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Mr. Gill, did you ever see the North German-Lloyd ship <a href="ship-frankfurt.html" class="ship-link">Frankfurt</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You did not see it that night or day?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What made you think that this ship you saw, or thought you saw, was a German ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Because the German ship would be heading to New York at about that time.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Heading for New York?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. GILL:</span> Or from New York. It is in that vicinity we meet those boats.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I think that is all. You may be excused; but hold yourself subject to the committee's orders.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (Witness Excused.)</p></div>
+        <div class="attestation">ERNEST GILL &middot; Witness excused (Senator Smith, Day 8).</div>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <ul class="meta-list">
+          <li><strong>Résidence:</strong> Liverpool, Angleterre (originaire du Yorkshire)</li>
+          <li><strong>Âge / profession:</strong> 29 ans &middot; second donkeyman sur le <a href="ship-californian.html" class="ship-link">Californian</a></li>
+          <li><strong>Jour d'audience:</strong> Jour 8 (vendredi 26 avril 1912) &middot; 86 interventions</li>
+        </ul>
+        <p>Ernest Gill témoigna au sujet des fusées blanches, des feux aperçus et des discussions à bord du <a href="ship-californian.html" class="ship-link">Californian</a> dans la nuit du 14 avril 1912.</p>
+        <h2>Procès-verbal d'audience (Sénateur Smith et Sénateur Fletcher)</h2>
+        <p class="sworn"><em>(Le témoin a prêté serment devant le sénateur Smith.)</em></p>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Quel est votre nom complet ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Ernest Gill.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Où habitez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Liverpool, Angleterre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Quel âge avez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Vingt-neuf ans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Quelle est votre profession ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Second chauffeur de chaudière auxiliaire (donkeyman) sur le vapeur <a href="ship-californian.html" class="ship-link">Californian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Je souhaite vous lire la déclaration suivante et vous demander si elle est exacte :<br><br>Je soussigné, Ernest Gill, employé comme second chauffeur de chaudière auxiliaire (donkeyman) sur le vapeur <a href="ship-californian.html" class="ship-link">Californian</a>, cap. Lloyd [Lord], fais la déclaration suivante sur les événements de la nuit du dimanche 14 avril : j'ai 29 ans, originaire du Yorkshire, célibataire. J'effectuais mon premier voyage sur le <a href="ship-californian.html" class="ship-link">Californian</a>. Dans la nuit du 14 avril, j'étais de service de 20 h à minuit dans la salle des machines. À 23 h 56, je suis monté sur le pont. Les étoiles brillaient vivement. Le temps était très clair et je pouvais voir très loin. Les machines du navire étaient stoppées depuis 22 h 30 et il dérivait au milieu de la glace flottante. J'ai regardé par-dessus le bastingage à tribord et aperçu les feux d'un très grand paquebot à environ 10 milles (env. 16,1 km). Je distinguais ses feux de côté. Je l'ai observé pendant une bonne minute. De la passerelle et de la vigie, on n'avait pas pu manquer de le voir. Il était alors minuit et je suis rentré dans ma cabine. J'ai réveillé mon camarade William Thomas. Il a entendu la glace crisser le long du bord et a demandé : « Sommes-nous dans la glace ? » J'ai répondu : « Oui, mais à tribord cela doit être dégagé, car j'ai vu un grand navire filer à toute allure. On aurait dit un grand paquebot allemand. » Je me suis couché, mais je n'ai pas pu dormir. Une demi-heure plus tard, je me suis levé pour fumer une cigarette. À cause de la cargaison, je ne pouvais pas fumer dans l'entrepont, alors je suis remonté sur le pont.<br><br>J'étais sur le pont depuis environ 10 minutes lorsque j'ai vu une fusée blanche à environ 10 milles (env. 16,1 km) à tribord. J'ai pensé que c'était une étoile filante. Sept ou huit minutes plus tard, j'ai vu distinctement une seconde fusée au même endroit et je me suis dit : « Ce doit être un navire en détresse. »<br><br>Il ne m'appartenait pas de prévenir la passerelle ni les vigies, mais ils n'avaient pas pu manquer de les voir. Je me suis recouché aussitôt après, supposant que le navire tiendrait compte des fusées. Je n'ai plus rien su jusqu'à ce que le chef mécanicien me réveille à 6 h 40 en disant : « Debout pour porter secours. Le <a href="ship-titanic.html" class="ship-link">Titanic</a> a coulé. »<br><br>Je me suis exclamé et j'ai bondi de ma couchette. Je suis monté sur le pont et j'ai trouvé le navire en marche à toute vitesse. Il était sorti de la banquise, mais il y avait beaucoup d'icebergs alentour.<br><br>Je suis descendu prendre le quart et j'ai entendu le deuxième et le quatrième mécaniciens converser. M. J. C. Evans est le deuxième et M. Wooten est le quatrième. Le deuxième disait au quatrième que le troisième officier avait signalé des fusées pendant son quart. J'ai alors compris que c'était le <a href="ship-titanic.html" class="ship-link">Titanic</a> que j'avais vu.<br><br>Le deuxième mécanicien a ajouté que le capitaine avait été prévenu des fusées par l'officier élève dont le nom, je crois, est Gibson. Le capitaine lui avait dit de faire du morse vers le navire en détresse. M. Stone, le deuxième officier de navigation, était sur la passerelle à ce moment-là, a dit M. Evans.<br><br>J'ai entendu M. Evans dire que d'autres feux avaient été montrés et que d'autres fusées étaient parties. Puis, selon M. Evans, M. Gibson est retourné voir le capitaine pour signaler d'autres fusées. Le capitaine lui a dit de continuer le morse jusqu'à obtenir une réponse. Aucune réponse n'a été reçue.<br><br>La remarque suivante que j'ai entendue de la bouche du deuxième fut : « Pourquoi diable n'ont-ils pas réveillé le télégraphiste ? » Tout l'équipage du vapeur a parlé entre soi de l'indifférence face aux fusées. J'ai personnellement pressé plusieurs hommes de se joindre à moi pour protester contre la conduite du capitaine, mais ils ont refusé par crainte de perdre leur emploi.<br><br>Un ou deux jours avant l'arrivée au port, le capitaine a appelé dans sa cabine le quartier-maître qui était de service au moment du lancement des fusées. Ils ont conversé environ trois quarts d'heure. Le quartier-maître a déclaré ne pas avoir vu les fusées.<br><br>Je suis tout à fait certain que le <a href="ship-californian.html" class="ship-link">Californian</a> se trouvait à moins de 20 milles (env. 32,2 km) du <a href="ship-titanic.html" class="ship-link">Titanic</a>, alors que les officiers indiquent cette distance pour notre position. Je n'aurais pas pu le voir s'il avait été à plus de 10 milles (env. 16,1 km), or je l'ai vu très clairement.<br><br>Je n'ai aucune rancune envers le capitaine ni aucun officier du navire, et je perds un poste lucratif en faisant cette déclaration. Je suis animé par le désir qu'aucun capitaine qui refuse ou néglige de porter secours à un navire en détresse ne puisse réduire les hommes au silence.<br><br>ERNEST GILL<br><br>Assermenté et signé devant moi ce 24 avril 1912. [SCEAU.] SAMUEL PUTNAM, notaire public.<br><br>Je vous demande, témoin, si cette déclaration est vraie ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur ; c'est exact.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Dans quelle direction allait le <a href="ship-californian.html" class="ship-link">Californian</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Nous faisions route sur Boston, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Dans quelle direction se trouvaient les fusées par rapport au <a href="ship-californian.html" class="ship-link">Californian</a> lorsque vous les avez vues pour la première fois ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> À tribord, sur l'avant.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Le <a href="ship-californian.html" class="ship-link">Californian</a> a-t-il été dépassé par le <a href="ship-titanic.html" class="ship-link">Titanic</a>, sa route étant la même que celle du <a href="ship-titanic.html" class="ship-link">Titanic</a> à l'origine ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Je pense qu'elle a dû dépasser le <a href="ship-titanic.html" class="ship-link">Titanic</a>. Le <a href="ship-titanic.html" class="ship-link">Titanic</a> a dû nous dépasser d'abord, parce que nous flottions, et cela nous aurait fait perdre beaucoup de chemin. Nous étions un bateau plus lent.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Après que le <a href="ship-titanic.html" class="ship-link">Titanic</a> a heurté l'iceberg, le <a href="ship-californian.html" class="ship-link">Californian</a> est-il passé devant le <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> La seule façon dont je peux l'expliquer, c'est que nous étions arrêtés en pleine mer, et il n'est pas naturel qu'un navire garde toujours le cap. Il a dû dériver.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Combien de temps après le lancement des fusées le <a href="ship-californian.html" class="ship-link">Californian</a> a-t-il repris la pression et fait route ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Je ne sais pas à quelle heure elle a repris sa route, monsieur. C'était vers 5 heures, ou aux environs de 5 heures.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Était-ce vers le lever du jour ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Jusqu'à ce moment-là, le <a href="ship-californian.html" class="ship-link">Californian</a> dérivait ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur ; machines stoppées.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Et vous avez vu les fusées vers 2 heures, ou avant 2 heures ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Vers 0 h 30 ; à un coup de cloche, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Vers 0 h 30, vous avez commencé à voir les fusées ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur ; au début, quand je l'ai vu, ce n'était pas très net.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Sur votre avant tribord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Quel genre de fusées était-ce ? À quoi ressemblaient-elles ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Ils me semblaient bleu pâle ou blancs.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Lesquels, bleu pâle ou blancs ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Ce devait être un bleu très clair ; je les apercevais en train de s'éteindre. Je n'ai pas saisi la teinte exacte, mais je pense que c'était blanc.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Avait-on l'impression que la fusée avait été lancée, qu'elle avait explosé en l'air et que les étoiles s'étaient dispersées ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur ; les étoiles se sont dispersées. Je ne saurais dire pour les étoiles. Je dis que j'ai aperçu la fin de la fusée.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous vu des feux sur le vapeur d'où les fusées ont été lancées ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur ; aucun signe du vapeur à ce moment-là.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Vous ne pouviez voir aucun feu du tout ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Vous n'avez pas vu de signaux Morse venant de ce vapeur ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous entendu du bruit ; de la vapeur qui s'échappe ou quelque chose de ce genre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Il n'y avait pas beaucoup de bruit sur le <a href="ship-californian.html" class="ship-link">Californian</a> à ce moment-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur ; pas beaucoup de bruit sur le navire.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Quel genre de nuit était-ce ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> C'était une belle nuit.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Pas de brouillard ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur ; une nuit claire ; une nuit très claire.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Vous estimez que les fusées sont montées à pas plus de 20 milles (env. 32,2 km) du <a href="ship-californian.html" class="ship-link">Californian</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Ce ne pouvait pas être à 20 milles (env. 32,2 km), monsieur. Je ne pouvais pas voir à 20 milles (env. 32,2 km). J'ai vu le navire, et il n'avait pas eu le temps de s'éloigner de 20 milles (env. 32,2 km) au moment où je suis remonté sur le pont.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Si je comprends bien, vous n'avez jamais vu le navire, n'est-ce pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur ; sauf celui que j'ai vu, le grand navire dont j'ai dit à mon camarade que c'était un bateau allemand, à moins que ce ne fût le navire en question, le <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Vous pensez que c'était peut-être le <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur. Je partage l'avis général de l'équipage selon lequel c'était le <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Quand l'avez-vous vue pour la première fois ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> À minuit quatre précises.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Comment le savez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Parce qu'à 23 h 55 je travaillais avec le quatrième mécanicien sur une pompe qui cognait et ne voulait pas marcher, et pris par notre travail nous avons oublié l'heure ; j'ai levé les yeux et j'ai dit : « Il est minuit moins cinq. Je n'ai pas appelé mon camarade, M. Wooten. Je vais l'appeler. » Et j'ai rejoint l'échelle pour monter de la salle des machines sur le pont. Il m'a fallu une minute pour arriver là-haut.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Ce navire était-il en mouvement à ce moment-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Je n'y ai pas prêté particulièrement attention, monsieur, pressé d'appeler mon camarade. J'ai longé le pont. Il m'a fallu environ une minute sur le pont pour arriver au panneau par où je devais descendre, et je pouvais le voir en marchant. Supposons que j'aille vers l'avant, là ; je pouvais le voir là-bas (il indique), un grand navire et deux rangées de feux ; je savais donc que ce n'était pas un petit bâtiment. Ce n'était pas un cargo vagabond. Je ne supposais pas que ce fût un navire « Star ». J'ai estimé que c'était un navire allemand. Alors je me suis engouffré dans le panneau et, en me retournant dans le panneau, je ne le voyais plus, donc vous pouvez deviner sa position. Debout sur le panneau, dos tourné, je ne voyais pas le navire. Puis je suis allé appeler mon camarade, et c'est la dernière fois que je l'ai vu.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Combien de temps après cela avez-vous vu monter les fusées ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Environ 35 minutes, monsieur ; un peu plus d'une demi-heure.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous observé les fusées dans la direction où se trouvait ce navire lorsque vous l'avez vu pour la première fois, depuis la position du <a href="ship-californian.html" class="ship-link">Californian</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> C'était plutôt par le travers, monsieur ; davantage sur le flanc du navire.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Pendant ce temps, le <a href="ship-californian.html" class="ship-link">Californian</a>, si je comprends bien, dérivait ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Elle n'était pas du tout en route ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Le navire était-il trop loin, lorsque vous avez vu monter les fusées, pour que vous en voyiez les feux ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Oui, monsieur ; aucun signe du navire.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Quelle heure était-il lorsque vous avez entendu ces officiers discuter de l'affaire mentionnée dans cette déclaration ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Huit heures vingt du matin, lundi.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Sénateur FLETCHER :</span> Avez-vous été licencié ou congédié par le <a href="ship-californian.html" class="ship-link">Californian</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur. J'appartiens au navire maintenant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> M. Gill, avez-vous jamais vu le navire <a href="ship-frankfurt.html" class="ship-link">Frankfurt</a> du Norddeutscher Lloyd ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Vous ne l'avez vu ni cette nuit-là ni ce jour-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Qu'est-ce qui vous a fait penser que ce navire que vous avez vu, ou cru voir, était un navire allemand ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Parce que le navire allemand devait faire route vers New York à peu près à cette heure-là.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> En route vers New York ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. GILL :</span> Ou venant de New York. C'est dans ces parages que nous croisons ces navires.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur SMITH :</span> Je crois que c'est tout. Vous pouvez être libéré, mais restez à la disposition de la commission.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Témoin libéré.)</p></div>
+        <div class="attestation">ERNEST GILL &middot; Témoin libéré (Sénateur Smith, Jour 8).</div>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biográfica</h2>
+        <ul class="meta-list">
+          <li><strong>Residencia:</strong> Liverpool, Inglaterra (natural de Yorkshire)</li>
+          <li><strong>Edad / oficio:</strong> 29 años &middot; segundo donkeyman del <a href="ship-californian.html" class="ship-link">Californian</a></li>
+          <li><strong>Día de audiencia:</strong> Día 8 (viernes, 26 de abril de 1912) &middot; 86 intervenciones</li>
+        </ul>
+        <p>Ernest Gill declaró sobre los cohetes blancos, las luces avistadas y los comentarios a bordo del <a href="ship-californian.html" class="ship-link">Californian</a> la noche del 14 de abril de 1912.</p>
+        <h2>Acta de la investigación (Senador Smith y Senador Fletcher)</h2>
+        <p class="sworn"><em>(El testigo prestó juramento ante el senador Smith.)</em></p>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Cuál es su nombre completo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Ernest Gill.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Dónde vive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Liverpool, Inglaterra.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Qué edad tiene?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Veintinueve años.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Cuál es su oficio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Segundo fogonero auxiliar (donkeyman) del vapor <a href="ship-californian.html" class="ship-link">Californian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> Deseo leerle la siguiente declaración y preguntarle si es cierta:<br><br>Yo, el abajo firmante, Ernest Gill, empleado como segundo fogonero auxiliar (donkeyman) en el vapor <a href="ship-californian.html" class="ship-link">Californian</a>, cap. Lloyd [Lord], presento la siguiente declaración sobre los incidentes de la noche del domingo 14 de abril: tengo 29 años, natural de Yorkshire, soltero. Realizaba mi primer viaje en el <a href="ship-californian.html" class="ship-link">Californian</a>. La noche del 14 de abril estuve de guardia de 20 a 24 horas en la sala de máquinas. A las 23:56 subí a cubierta. Las estrellas brillaban con fuerza. Estaba muy despejado y podía verse a gran distancia. Las máquinas del barco estaban paradas desde las 22:30 y derivaba entre hielo flotante. Miré por la borda de estribor y vi las luces de un vapor muy grande a unas 10 millas (aprox. 16,1 km) de distancia. Podía ver las luces de su costado. Lo observé durante un minuto entero. Desde el puente y la cofa de vigía tenían que haberlo visto. Eran ya las doce y fui a mi camarote. Desperté a mi compañero, William Thomas. Oyó el hielo crujir junto al barco y preguntó: «¿Estamos en el hielo?» Respondí: «Sí, pero por estribor debe de estar libre, porque vi un barco grande pasar a toda máquina. Parecía un gran alemán.» Me acosté, pero no pude dormir. Media hora después me levanté pensando en fumar un cigarrillo. Por la carga no podía fumar en la entrepuente, así que volví a cubierta.<br><br>Llevaba unos 10 minutos en cubierta cuando vi un cohete blanco a unas 10 millas (aprox. 16,1 km) por estribor. Pensé que sería una estrella fugaz. Siete u ocho minutos después vi claramente un segundo cohete en el mismo lugar y me dije: «Ese tiene que ser un barco en apuros.»<br><br>No era asunto mío avisar al puente ni a los vigías, pero tenían que haberlos visto. Me acosté enseguida después, suponiendo que el barco prestaría atención a los cohetes. No supe nada más hasta que a las 6:40 me despertó el jefe de máquinas, que dijo: «Arriba para prestar auxilio. El <a href="ship-titanic.html" class="ship-link">Titanic</a> se ha hundido.»<br><br>Exclamé y salté de la litera. Subí a cubierta y encontré el barco en marcha a toda velocidad. Estaba libre del hielo en masa, pero había muchos témpanos alrededor.<br><br>Bajé de guardia y oí conversar al segundo y al cuarto maquinista. El Sr. J. C. Evans es el segundo y el Sr. Wooten es el cuarto. El segundo le decía al cuarto que el tercer oficial había informado de que subieron cohetes durante su guardia. Supe entonces que tenía que haber sido el <a href="ship-titanic.html" class="ship-link">Titanic</a> el que yo había visto.<br><br>El segundo maquinista añadió que el capitán había sido avisado de los cohetes por el oficial alumno, cuyo nombre creo que es Gibson. El capitán le dijo que hiciera señales Morse al barco en apuros. El Sr. Stone, segundo oficial de navegación, estaba en el puente en ese momento, dijo el Sr. Evans.<br><br>Oí decir al Sr. Evans que se mostraron más luces y subieron más cohetes. Luego, según el Sr. Evans, el Sr. Gibson volvió junto al capitán e informó de más cohetes. El capitán le dijo que siguiera transmitiendo en Morse hasta recibir respuesta. No se recibió ninguna.<br><br>El siguiente comentario que oí decir al segundo fue: «¿Por qué demonios no despertaron al radiotelegrafista?» Toda la tripulación del vapor ha estado comentando entre sí la desatención ante los cohetes. Yo mismo insté a varios a unirse a mí para protestar contra la conducta del capitán, pero se negaron por temor a perder su empleo.<br><br>Uno o dos días antes de que el barco llegara a puerto, el capitán llamó a su camarote al timonel que estaba de guardia cuando se lanzaron los cohetes. Conversaron unos tres cuartos de hora. El timonel declaró que no vio los cohetes.<br><br>Estoy completamente seguro de que el <a href="ship-californian.html" class="ship-link">Californian</a> estaba a menos de 20 millas (aprox. 32,2 km) del <a href="ship-titanic.html" class="ship-link">Titanic</a>, que es la distancia que los oficiales indican para nuestra posición. No habría podido verla si hubiera estado a más de 10 millas (aprox. 16,1 km), y la vi con toda claridad.<br><br>No guardo rencor hacia el capitán ni hacia ningún oficial del barco, y pierdo un buen destino por hacer esta declaración. Me mueve el deseo de que ningún capitán que niegue o descuide auxiliar a un barco en apuros pueda silenciar a los hombres.<br><br>ERNEST GILL<br><br>Jurado y firmado ante mí este 24 de abril de 1912. [SELLO.] SAMUEL PUTNAM, notario público.<br><br>Le pregunto, testigo, ¿es cierta esta declaración?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor; es correcto.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿En qué dirección iba el <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Íbamos rumbo a Boston, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿En qué dirección estaban los cohetes desde el <a href="ship-californian.html" class="ship-link">Californian</a> cuando los vio por primera vez?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Por estribor, a proa.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Fue adelantado el <a href="ship-californian.html" class="ship-link">Californian</a> por el <a href="ship-titanic.html" class="ship-link">Titanic</a>, siendo su rumbo el mismo que el del <a href="ship-titanic.html" class="ship-link">Titanic</a> originalmente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Creo que debió de adelantar al <a href="ship-titanic.html" class="ship-link">Titanic</a>. El <a href="ship-titanic.html" class="ship-link">Titanic</a> debió de adelantarnos primero, porque estábamos a la deriva, y eso nos habría apartado mucho del rumbo. Éramos un barco más lento.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> Después de que el <a href="ship-titanic.html" class="ship-link">Titanic</a> chocara contra el iceberg, ¿pasó el <a href="ship-californian.html" class="ship-link">Californian</a> junto al <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> La única forma en que puedo explicarlo es que estábamos detenidos en el océano, y no es natural que un barco mantenga la proa todo el tiempo. Debió de ir a la deriva.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Cuánto tiempo después de lanzar los cohetes tardó el <a href="ship-californian.html" class="ship-link">Californian</a> en levantar vapor y reanudar la marcha?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No sé a qué hora se puso en marcha, señor. Era alrededor de las 5, o cerca de las 5.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Era cerca del amanecer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Hasta ese momento el <a href="ship-californian.html" class="ship-link">Californian</a> estaba a la deriva?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor; con las máquinas paradas.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Y vio los cohetes hacia las 2, o antes de las 2?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> A eso de las 0:30; a un toque de campana, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Hacia las 0:30 empezó a ver los cohetes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor; al principio, cuando lo vi, no era muy claro.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Por su amura de estribor?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Qué clase de cohetes eran? ¿Cómo se veían?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Me parecieron azul pálido o blancos.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Cuáles, azul pálido o blancos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Debía de ser un azul muy claro; los veía cuando se apagaban. No capté el tono exacto, pero calculo que era blanco.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Parecía que el cohete había sido lanzado, explotó en el aire y las estrellas se esparcieron?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor; las estrellas se esparcieron. No podría decir sobre las estrellas. Digo que vi el final del cohete.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Vio luces en el vapor desde donde se lanzaron los cohetes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor; ningún indicio del vapor en ese momento.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿No podía ver ninguna luz en absoluto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿No vio señales Morse desde ese vapor?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Oyó algún ruido; vapor escapando o algo parecido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿No había mucho ruido en el <a href="ship-californian.html" class="ship-link">Californian</a> en ese momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor; no mucho ruido en el barco.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Qué clase de noche era?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Era una noche hermosa.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Sin niebla?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor; una noche clara; una noche muy clara.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Calcula que los cohetes subieron a no más de 20 millas (aprox. 32,2 km) del <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No podían estar a 20 millas (aprox. 32,2 km), señor. No podía ver a 20 millas (aprox. 32,2 km). Vi el barco, y no había tenido tiempo de alejarse 20 millas (aprox. 32,2 km) cuando volví a cubierta.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> Según entiendo, usted nunca llegó a ver el barco, ¿verdad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor; salvo el que vi, el barco grande que le dije a mi compañero que era un barco alemán, a menos que fuera el barco en cuestión, el <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Cree que pudo haber sido el <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor. Comparto la opinión general de la tripulación de que era el <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Cuándo la vio por primera vez?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> A las doce y cuatro en punto.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Cómo lo sabe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Porque a las once y cincuenta y cinco estaba trabajando con el cuarto maquinista en una bomba que golpeaba y no funcionaba, y entretenidos en el trabajo olvidamos la hora; levanté la vista y dije: «Faltan cinco para las doce. No he avisado a mi compañero, el Sr. Wooten. Voy a llamarlo.» Y llegué a la escalera para subir de la sala de máquinas a cubierta. Me llevó un minuto subir.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Se movía ese barco en ese momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No me fijé especialmente, señor, con la prisa por llamar a mi compañero. Recorrí la cubierta. Me llevó un minuto ir por cubierta hasta la escotilla por la que tenía que bajar, y podía verlo mientras caminaba. Suponga que voy hacia proa, ahora; podía verlo allí (indica), un barco grande y un par de hileras de luces; así que supe que no era una embarcación pequeña. No era un carguero tramp. No supuse que fuera un barco «Star». Calculé que tenía que ser un barco alemán. Así que bajé por la escotilla y, al girar en ella, ya no podía verlo, así que puede imaginar su situación. De pie en la escotilla, de espaldas, no veía el barco. Luego fui a llamar a mi compañero, y eso fue lo último que vi de él.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Cuánto tiempo después de eso vio subir los cohetes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Unos 35 minutos, señor; poco más de media hora.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Observó los cohetes en la dirección en que estaba ese barco cuando lo vio por primera vez, desde donde estaba el <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Estaba más por el través, señor; más de costado respecto al barco.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> Mientras tanto, el <a href="ship-californian.html" class="ship-link">Californian</a>, según entiendo, estaba a la deriva?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿No estaba en marcha en absoluto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Estaba el barco demasiado lejos cuando vio subir los cohetes como para ver sus luces?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Sí, señor; ningún indicio del barco.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Qué hora era cuando oyó a esos oficiales comentar el asunto mencionado en esta declaración?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Las ocho y veinte de la mañana del lunes.</p></div>
+        <div class="qa-item"><p class="fletcher"><span class="speaker">Senador FLETCHER:</span> ¿Ha sido despedido o dado de baja por el <a href="ship-californian.html" class="ship-link">Californian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor. Ahora pertenezco al barco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> Sr. Gill, ¿vio alguna vez el buque <a href="ship-frankfurt.html" class="ship-link">Frankfurt</a> del Norddeutscher Lloyd?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿No lo vio esa noche ni ese día?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Qué le hizo pensar que ese barco que vio, o creyó ver, era un barco alemán?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> Porque el barco alemán iría rumbo a Nueva York más o menos a esa hora.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> ¿Rumbo a Nueva York?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. GILL:</span> O desde Nueva York. Es en esa zona donde nos cruzamos con esos barcos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador SMITH:</span> Creo que eso es todo. Puede retirarse, pero permanezca a disposición del comité.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (Testigo retirado.)</p></div>
+        <div class="attestation">ERNEST GILL &middot; Testigo retirado (Senador Smith, Día 8).</div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Quelle: US-Senatsuntersuchung zum Untergang der <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Tag 8 (Senator Smith &amp; Senator Fletcher) &middot; 86 Eintr&auml;ge.</div>
+      <div class="lang-content" data-lang="it">Fonte: Inchiesta del Senato USA sul naufragio del <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Giorno 8 (Senatore Smith e Senatore Fletcher) &middot; 86 interventi.</div>
+      <div class="lang-content" data-lang="en">Source: U.S. Senate Inquiry into the Sinking of the <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Day 8 (Senator Smith &amp; Senator Fletcher) &middot; 86 turns.</div>
+      <div class="lang-content" data-lang="fr">Source : Enqu&ecirc;te du S&eacute;nat am&eacute;ricain sur le naufrage du <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; Jour 8 (S&eacute;nateur Smith et S&eacute;nateur Fletcher) &middot; 86 interventions.</div>
+      <div class="lang-content" data-lang="es">Fuente: Investigaci&oacute;n del Senado de EE. UU. sobre el hundimiento del <a href="ship-titanic.html" class="ship-link">RMS Titanic</a> &middot; D&iacute;a 8 (Senador Smith y Senador Fletcher) &middot; 86 intervenciones.</div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          btn.classList.toggle('active', btnLang === lang);
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const m = (btn.getAttribute('onclick') || '').match(/setLang\(['"]([a-z]{2})['"]\)/i);
+          const lang = (btn.getAttribute('data-lang') || (m && m[1]) || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
