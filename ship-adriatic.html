@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RMS Adriatic (1906) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    a.ship-link { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold-dim); }
+    a.ship-link:hover { border-bottom-style: solid; }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.ship-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .hero-img-wrap { margin-bottom: 18px; border-radius: 8px; overflow: hidden; border: 1px solid var(--gold-dim); background: #070d17; }
+    .hero-img { width: 100%; max-height: 360px; object-fit: cover; display: block; filter: grayscale(25%) contrast(1.04); }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 4px; }
+    .role { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-top: 14px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    h2:first-child { margin-top: 0; }
+    .meta-list { list-style: none; margin-bottom: 18px; font-size: 0.95rem; color: var(--text-muted); }
+    .meta-list li { margin-bottom: 6px; }
+    .meta-list strong { color: var(--text-main); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button type="button" data-lang="de" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="ship-hero">
+      <div class="hero-img-wrap">
+        <img src="images/adriatic.jpeg" alt="RMS Adriatic" class="hero-img" onerror="this.parentElement.style.display='none'">
+      </div>
+      <div class="kicker">White Star Line &middot; Ship Profile &middot; 1906</div>
+      <h1>RMS Adriatic</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Transatlantikliner der White Star Line &middot; &bdquo;Big Four&ldquo;-Klasse (1906&ndash;1935)</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Transatlantico della White Star Line &middot; Classe &laquo;Big Four&raquo; (1906&ndash;1935)</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">White Star Line Ocean Liner &middot; &ldquo;Big Four&rdquo; Class (1906&ndash;1935)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Paquebot transatlantique de la White Star Line &middot; Classe &laquo; Big Four &raquo; (1906&ndash;1935)</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Transatl&aacute;ntico de la White Star Line &middot; Clase &laquo;Big Four&raquo; (1906&ndash;1935)</p></div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Technische Daten</h2>
+        <ul class="meta-list">
+          <li><strong>Reederei:</strong> White Star Line</li>
+          <li><strong>Bauwerft:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Stapellauf / Jungfernfahrt:</strong> 20. September 1906 / 8. Mai 1907 (Liverpool &ndash; New York)</li>
+          <li><strong>Vermessung:</strong> 24.541 BRT</li>
+          <li><strong>L&auml;nge / Breite:</strong> 221,3 m (725,9 Fu&szlig;) / 23,0 m (75,5 Fu&szlig;)</li>
+          <li><strong>Geschwindigkeit:</strong> ca. 17&ndash;18 Knoten (ca. 31&ndash;33 km/h)</li>
+          <li><strong>Besonderheit:</strong> Erster Ozeandampfer mit Hallenschwimmbad und T&uuml;rkischem Bad</li>
+          <li><strong>Verbleib:</strong> 1935 in Onomichi (Japan) abgewrackt</li>
+        </ul>
+        <h2>Bedeutung im Kontext der Titanic-Untersuchung</h2>
+        <p>Die <strong>RMS Adriatic</strong> war das gr&ouml;&szlig;te und schnellste Schiff der ber&uuml;hmten &bdquo;Big Four&ldquo;-Klasse der White Star Line. Sie war der direkte Vorl&auml;ufer des Komfortkonzepts, das sp&auml;ter auf der <a href="ship-olympic.html" class="ship-link">Olympic</a> und der <a href="ship-titanic.html" class="ship-link">Titanic</a> weiterentwickelt wurde.</p>
+        <p>Im US-Senatsprotokoll von Tag 7 nennt <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> die Adriatic als eines der White-Star-Schiffe, auf denen er zuvor im Nordatlantik diente. Zudem f&uuml;hrte Kapit&auml;n Edward J. Smith vor der <a href="ship-olympic.html" class="ship-link">Olympic</a> das Kommando auf der Adriatic, und im Mai 1912 brachte sie mehrere &Uuml;berlebende der <a href="ship-titanic.html" class="ship-link">Titanic</a> &ndash; darunter J. Bruce Ismay &ndash; nach Gro&szlig;britannien zur&uuml;ck.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Dati tecnici</h2>
+        <ul class="meta-list">
+          <li><strong>Compagnia:</strong> White Star Line</li>
+          <li><strong>Cantiere:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Varo / viaggio inaugurale:</strong> 20 settembre 1906 / 8 maggio 1907 (Liverpool &ndash; New York)</li>
+          <li><strong>Stazza lorda:</strong> 24.541 TSL</li>
+          <li><strong>Lunghezza / larghezza:</strong> 221,3 m (725,9 piedi) / 23,0 m (75,5 piedi)</li>
+          <li><strong>Velocit&agrave;:</strong> circa 17&ndash;18 nodi (circa 31&ndash;33 km/h)</li>
+          <li><strong>Particolarit&agrave;:</strong> Primo transatlantico con piscina coperta e bagno turco</li>
+          <li><strong>Destino:</strong> Demolito a Onomichi (Giappone) nel 1935</li>
+        </ul>
+        <h2>Ruolo nel contesto dell'inchiesta sul Titanic</h2>
+        <p>Il <strong>RMS Adriatic</strong> fu la nave pi&ugrave; grande e veloce della celebre classe &laquo;Big Four&raquo; della White Star Line e anticip&ograve; lo stile di lusso poi perfezionato sull'<a href="ship-olympic.html" class="ship-link">Olympic</a> e sul <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p>
+        <p>Nel verbale del Senato americano del Giorno 7, <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> cita l'Adriatic tra le navi della White Star su cui aveva prestato servizio nel Nord Atlantico. Inoltre, il comandante Edward J. Smith ne ebbe il comando prima dell'<a href="ship-olympic.html" class="ship-link">Olympic</a>, e nel maggio 1912 l'Adriatic riport&ograve; in Gran Bretagna diversi superstiti del <a href="ship-titanic.html" class="ship-link">Titanic</a>, tra cui J. Bruce Ismay.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Technical Specifications</h2>
+        <ul class="meta-list">
+          <li><strong>Operator:</strong> White Star Line</li>
+          <li><strong>Builder:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Launched / Maiden voyage:</strong> 20 September 1906 / 8 May 1907 (Liverpool &ndash; New York)</li>
+          <li><strong>Tonnage:</strong> 24,541 GRT</li>
+          <li><strong>Length / Beam:</strong> 725.9 ft (221.3 m) / 75.5 ft (23.0 m)</li>
+          <li><strong>Speed:</strong> approx. 17&ndash;18 knots (31&ndash;33 km/h)</li>
+          <li><strong>Notable feature:</strong> First ocean liner with an indoor swimming pool and Turkish bath</li>
+          <li><strong>Fate:</strong> Scrapped at Onomichi, Japan in 1935</li>
+        </ul>
+        <h2>Relevance to the Titanic Inquiry</h2>
+        <p><strong>RMS Adriatic</strong> was the largest and fastest of the White Star Line's famed &ldquo;Big Four&rdquo; liners, introducing the luxury amenities later expanded aboard <a href="ship-olympic.html" class="ship-link">Olympic</a> and <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p>
+        <p>In the Day 7 U.S. Senate Inquiry transcripts, <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> names Adriatic among the White Star vessels on which he had previously sailed the North Atlantic. Captain Edward J. Smith also commanded Adriatic prior to <a href="ship-olympic.html" class="ship-link">Olympic</a>, and in May 1912 she carried several <a href="ship-titanic.html" class="ship-link">Titanic</a> survivors &ndash; including J. Bruce Ismay &ndash; back to Britain.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Caract&eacute;ristiques techniques</h2>
+        <ul class="meta-list">
+          <li><strong>Compagnie:</strong> White Star Line</li>
+          <li><strong>Chantier:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Lancement / voyage inaugural:</strong> 20 septembre 1906 / 8 mai 1907 (Liverpool &ndash; New York)</li>
+          <li><strong>Tonnage:</strong> 24 541 tonneaux de jauge brute</li>
+          <li><strong>Longueur / largeur:</strong> 221,3 m (725,9 pieds) / 23,0 m (75,5 pieds)</li>
+          <li><strong>Vitesse:</strong> env. 17&ndash;18 n&oelig;uds (env. 31&ndash;33 km/h)</li>
+          <li><strong>Particularit&eacute;:</strong> Premier paquebot dot&eacute; d'une piscine int&eacute;rieure et de bains turcs</li>
+          <li><strong>Sort:</strong> D&eacute;moli &agrave; Onomichi (Japon) en 1935</li>
+        </ul>
+        <h2>R&ocirc;le dans le contexte de l'enqu&ecirc;te sur le Titanic</h2>
+        <p>Le <strong>RMS Adriatic</strong> &eacute;tait le plus grand et le plus rapide des c&eacute;l&egrave;bres &laquo; Big Four &raquo; de la White Star Line, pr&eacute;figurant le confort ensuite d&eacute;velopp&eacute; sur l'<a href="ship-olympic.html" class="ship-link">Olympic</a> et le <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p>
+        <p>Dans le proc&egrave;s-verbal du Jour 7 du S&eacute;nat am&eacute;ricain, <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> cite l'Adriatic parmi les navires de la White Star sur lesquels il avait servi dans l'Atlantique Nord. Le commandant Edward J. Smith la commanda &eacute;galement avant l'<a href="ship-olympic.html" class="ship-link">Olympic</a>, et en mai 1912 elle ramena en Grande-Bretagne plusieurs rescap&eacute;s du <a href="ship-titanic.html" class="ship-link">Titanic</a>, dont J. Bruce Ismay.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Datos t&eacute;cnicos</h2>
+        <ul class="meta-list">
+          <li><strong>Naviera:</strong> White Star Line</li>
+          <li><strong>Astillero:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Botadura / viaje inaugural:</strong> 20 de septiembre de 1906 / 8 de mayo de 1907 (Liverpool &ndash; Nueva York)</li>
+          <li><strong>Arqueo bruto:</strong> 24.541 TRB</li>
+          <li><strong>Eslora / manga:</strong> 221,3 m (725,9 pies) / 23,0 m (75,5 pies)</li>
+          <li><strong>Velocidad:</strong> aprox. 17&ndash;18 nudos (aprox. 31&ndash;33 km/h)</li>
+          <li><strong>Particularidad:</strong> Primer transatl&aacute;ntico con piscina cubierta y ba&ntilde;o turco</li>
+          <li><strong>Destino:</strong> Desguazado en Onomichi (Jap&oacute;n) en 1935</li>
+        </ul>
+        <h2>Relevancia en la investigaci&oacute;n del Titanic</h2>
+        <p>El <strong>RMS Adriatic</strong> fue el mayor y m&aacute;s r&aacute;pido de los c&eacute;lebres &laquo;Big Four&raquo; de la White Star Line, anticipando el nivel de lujo que m&aacute;s tarde se perfeccion&oacute; en el <a href="ship-olympic.html" class="ship-link">Olympic</a> y el <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p>
+        <p>En las actas del D&iacute;a 7 del Senado estadounidense, <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> menciona al Adriatic entre los buques de la White Star en los que sirvi&oacute; en el Atl&aacute;ntico Norte. Adem&aacute;s, el capit&aacute;n Edward J. Smith estuvo al mando del Adriatic antes del <a href="ship-olympic.html" class="ship-link">Olympic</a>, y en mayo de 1912 llev&oacute; de regreso a Gran Breta&ntilde;a a varios supervivientes del <a href="ship-titanic.html" class="ship-link">Titanic</a>, incluido J. Bruce Ismay.</p>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Schiffsprofil: RMS Adriatic (White Star Line).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Scheda nave: RMS Adriatic (White Star Line).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Ship Profile: RMS Adriatic (White Star Line).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Fiche navire : RMS Adriatic (White Star Line).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; Ficha del buque: RMS Adriatic (White Star Line).</div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          btn.classList.toggle('active', btnLang === lang);
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const m = (btn.getAttribute('onclick') || '').match(/setLang\(['"]([a-z]{2})['"]\)/i);
+          const lang = (btn.getAttribute('data-lang') || (m && m[1]) || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
