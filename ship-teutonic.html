@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RMS Teutonic (1889) | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    a.ship-link { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold-dim); }
+    a.ship-link:hover { border-bottom-style: solid; }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.ship-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .hero-img-wrap { margin-bottom: 18px; border-radius: 8px; overflow: hidden; border: 1px solid var(--gold-dim); background: #070d17; }
+    .hero-img { width: 100%; max-height: 360px; object-fit: cover; display: block; filter: grayscale(25%) contrast(1.04); }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 4px; }
+    .role { color: var(--text-muted); font-size: 0.96rem; }
+    section.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 20px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; font-weight: 400; color: var(--gold); margin-top: 14px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim); }
+    h2:first-child { margin-top: 0; }
+    .meta-list { list-style: none; margin-bottom: 18px; font-size: 0.95rem; color: var(--text-muted); }
+    .meta-list li { margin-bottom: 6px; }
+    .meta-list strong { color: var(--text-main); }
+    p { margin-bottom: 12px; color: var(--text-main); font-size: 0.96rem; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-7.html" class="back-link">&#8592; Tag 7 / Day 7</a>
+      <div class="lang-switcher">
+        <button type="button" data-lang="de" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="ship-hero">
+      <div class="hero-img-wrap">
+        <img src="images/teutonic.jpeg" alt="RMS Teutonic" class="hero-img" onerror="this.parentElement.style.display='none'">
+      </div>
+      <div class="kicker">White Star Line &middot; Ship Profile &middot; 1889</div>
+      <h1>RMS Teutonic</h1>
+          <div class="lang-content active" data-lang="de"><p class="role">Transatlantikliner der White Star Line (1889&ndash;1921)</p></div>
+          <div class="lang-content" data-lang="it"><p class="role">Transatlantico della White Star Line (1889&ndash;1921)</p></div>
+          <div class="lang-content" data-lang="en"><p class="role">White Star Line Ocean Liner (1889&ndash;1921)</p></div>
+          <div class="lang-content" data-lang="fr"><p class="role">Paquebot transatlantique de la White Star Line (1889&ndash;1921)</p></div>
+          <div class="lang-content" data-lang="es"><p class="role">Transatl&aacute;ntico de la White Star Line (1889&ndash;1921)</p></div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Technische Daten</h2>
+        <ul class="meta-list">
+          <li><strong>Reederei:</strong> White Star Line</li>
+          <li><strong>Bauwerft:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Stapellauf / Jungfernfahrt:</strong> 19. Januar 1889 / 7. August 1889 (Liverpool &ndash; New York)</li>
+          <li><strong>Vermessung:</strong> 9.984 BRT</li>
+          <li><strong>L&auml;nge / Breite:</strong> 177,4 m (582 Fu&szlig;) / 17,6 m (57,8 Fu&szlig;)</li>
+          <li><strong>Geschwindigkeit:</strong> ca. 20 Knoten (ca. 37 km/h) &middot; Gewinnerin des Blauen Bandes 1891</li>
+          <li><strong>Schwesterschiff:</strong> RMS Majestic (1889)</li>
+          <li><strong>Verbleib:</strong> Im Ersten Weltkrieg Hilfskreuzer; 1921 in Emden abgewrackt</li>
+        </ul>
+        <h2>Bedeutung im Kontext der Titanic-Untersuchung</h2>
+        <p>Die <strong>RMS Teutonic</strong> geh&ouml;rte zu den ersten modernen Doppelschrauben-Schnelldampfern der White Star Line und wurde als erstes Schiff der Reederei von vornherein so konstruiert, dass es im Kriegsfall als Hilfskreuzer eingesetzt werden konnte.</p>
+        <p>Im US-Senatsprotokoll von Tag 7 wird sie von <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> (Lampenw&auml;rter der <a href="ship-titanic.html" class="ship-link">Titanic</a>) genannt, der vor seinem Dienst auf der <a href="ship-titanic.html" class="ship-link">Titanic</a> mehrere Jahre auf der Teutonic, der <a href="ship-adriatic.html" class="ship-link">Adriatic</a> und der <a href="ship-olympic.html" class="ship-link">Olympic</a> im Nordatlantik gefahren war.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Dati tecnici</h2>
+        <ul class="meta-list">
+          <li><strong>Compagnia:</strong> White Star Line</li>
+          <li><strong>Cantiere:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Varo / viaggio inaugurale:</strong> 19 gennaio 1889 / 7 agosto 1889 (Liverpool &ndash; New York)</li>
+          <li><strong>Stazza lorda:</strong> 9.984 TSL</li>
+          <li><strong>Lunghezza / larghezza:</strong> 177,4 m (582 piedi) / 17,6 m (57,8 piedi)</li>
+          <li><strong>Velocit&agrave;:</strong> circa 20 nodi (circa 37 km/h) &middot; vincitrice del Nastro Azzurro nel 1891</li>
+          <li><strong>Nave gemella:</strong> RMS Majestic (1889)</li>
+          <li><strong>Destino:</strong> Incrociatore ausiliario nella Prima guerra mondiale; demolita a Emden nel 1921</li>
+        </ul>
+        <h2>Ruolo nel contesto dell'inchiesta sul Titanic</h2>
+        <p>Il <strong>RMS Teutonic</strong> fu uno dei primi moderni piroscafi a doppia elica della White Star Line e la prima nave della compagnia progettata fin dall'inizio per poter operare come incrociatore mercantile armato in tempo di guerra.</p>
+        <p>Nel verbale del Senato americano del Giorno 7 viene citato da <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> (fanalista del <a href="ship-titanic.html" class="ship-link">Titanic</a>), che aveva prestato servizio per anni nel Nord Atlantico a bordo del Teutonic, dell'<a href="ship-adriatic.html" class="ship-link">Adriatic</a> e dell'<a href="ship-olympic.html" class="ship-link">Olympic</a>.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Technical Specifications</h2>
+        <ul class="meta-list">
+          <li><strong>Operator:</strong> White Star Line</li>
+          <li><strong>Builder:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Launched / Maiden voyage:</strong> 19 January 1889 / 7 August 1889 (Liverpool &ndash; New York)</li>
+          <li><strong>Tonnage:</strong> 9,984 GRT</li>
+          <li><strong>Length / Beam:</strong> 582 ft (177.4 m) / 57.8 ft (17.6 m)</li>
+          <li><strong>Speed:</strong> approx. 20 knots (37 km/h) &middot; Blue Riband winner in 1891</li>
+          <li><strong>Sister ship:</strong> RMS Majestic (1889)</li>
+          <li><strong>Fate:</strong> Served as an armed merchant cruiser in WWI; scrapped at Emden in 1921</li>
+        </ul>
+        <h2>Relevance to the Titanic Inquiry</h2>
+        <p><strong>RMS Teutonic</strong> was one of the White Star Line's first modern twin-screw express liners and the first designed from the outset to be converted into an armed merchant cruiser in wartime.</p>
+        <p>In the Day 7 U.S. Senate Inquiry transcripts, she is mentioned by <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> (lamp trimmer of <a href="ship-titanic.html" class="ship-link">Titanic</a>), who had previously served on the North Atlantic aboard Teutonic, <a href="ship-adriatic.html" class="ship-link">Adriatic</a>, and <a href="ship-olympic.html" class="ship-link">Olympic</a>.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Caract&eacute;ristiques techniques</h2>
+        <ul class="meta-list">
+          <li><strong>Compagnie:</strong> White Star Line</li>
+          <li><strong>Chantier:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Lancement / voyage inaugural:</strong> 19 janvier 1889 / 7 ao&ucirc;t 1889 (Liverpool &ndash; New York)</li>
+          <li><strong>Tonnage:</strong> 9 984 tonneaux de jauge brute</li>
+          <li><strong>Longueur / largeur:</strong> 177,4 m (582 pieds) / 17,6 m (57,8 pieds)</li>
+          <li><strong>Vitesse:</strong> env. 20 n&oelig;uds (env. 37 km/h) &middot; Ruban bleu en 1891</li>
+          <li><strong>Navire jumeau:</strong> RMS Majestic (1889)</li>
+          <li><strong>Sort:</strong> Croiseur auxiliaire durant la Premi&egrave;re Guerre mondiale ; d&eacute;moli &agrave; Emden en 1921</li>
+        </ul>
+        <h2>R&ocirc;le dans le contexte de l'enqu&ecirc;te sur le Titanic</h2>
+        <p>Le <strong>RMS Teutonic</strong> comptait parmi les premiers paquebots modernes &agrave; double h&eacute;lice de la White Star Line et fut le premier con&ccedil;u d&egrave;s l'origine pour servir de croiseur auxiliaire en temps de guerre.</p>
+        <p>Dans le proc&egrave;s-verbal du Jour 7 du S&eacute;nat am&eacute;ricain, il est cit&eacute; par <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> (lampiste du <a href="ship-titanic.html" class="ship-link">Titanic</a>), qui avait auparavant navigu&eacute; dans l'Atlantique Nord sur le Teutonic, l'<a href="ship-adriatic.html" class="ship-link">Adriatic</a> et l'<a href="ship-olympic.html" class="ship-link">Olympic</a>.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Datos t&eacute;cnicos</h2>
+        <ul class="meta-list">
+          <li><strong>Naviera:</strong> White Star Line</li>
+          <li><strong>Astillero:</strong> Harland &amp; Wolff, Belfast</li>
+          <li><strong>Botadura / viaje inaugural:</strong> 19 de enero de 1889 / 7 de agosto de 1889 (Liverpool &ndash; Nueva York)</li>
+          <li><strong>Arqueo bruto:</strong> 9.984 TRB</li>
+          <li><strong>Eslora / manga:</strong> 177,4 m (582 pies) / 17,6 m (57,8 pies)</li>
+          <li><strong>Velocidad:</strong> aprox. 20 nudos (aprox. 37 km/h) &middot; Banda Azul en 1891</li>
+          <li><strong>Barco gemelo:</strong> RMS Majestic (1889)</li>
+          <li><strong>Destino:</strong> Crucero auxiliar en la Primera Guerra Mundial; desguazado en Emden en 1921</li>
+        </ul>
+        <h2>Relevancia en la investigaci&oacute;n del Titanic</h2>
+        <p>El <strong>RMS Teutonic</strong> fue uno de los primeros transatl&aacute;nticos modernos de doble h&eacute;lice de la White Star Line y el primero dise&ntilde;ado desde el principio para operar como crucero mercante armado en tiempo de guerra.</p>
+        <p>En las actas del D&iacute;a 7 del Senado estadounidense lo menciona <a href="day-7-hemming.html" class="ship-link">Samuel Hemming</a> (pa&ntilde;olero de l&aacute;mparas del <a href="ship-titanic.html" class="ship-link">Titanic</a>), quien hab&iacute;a navegado previamente por el Atl&aacute;ntico Norte a bordo del Teutonic, el <a href="ship-adriatic.html" class="ship-link">Adriatic</a> y el <a href="ship-olympic.html" class="ship-link">Olympic</a>.</p>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Schiffsprofil: RMS Teutonic (White Star Line).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Scheda nave: RMS Teutonic (White Star Line).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Ship Profile: RMS Teutonic (White Star Line).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Fiche navire : RMS Teutonic (White Star Line).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; Ficha del buque: RMS Teutonic (White Star Line).</div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          btn.classList.toggle('active', btnLang === lang);
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const m = (btn.getAttribute('onclick') || '').match(/setLang\(['"]([a-z]{2})['"]\)/i);
+          const lang = (btn.getAttribute('data-lang') || (m && m[1]) || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
