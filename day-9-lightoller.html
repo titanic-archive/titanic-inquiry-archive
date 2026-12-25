@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles H. Lightoller (erneute Vernehmung) – Tag 9 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.68;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.hero { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .portrait { width: 120px; height: 150px; object-fit: cover; object-position: top center; border-radius: 8px; border: 1px solid var(--gold-dim); filter: grayscale(100%) contrast(1.05); flex-shrink: 0; }
+    .hero-text { flex: 1; min-width: 220px; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.96rem; }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .card h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; font-weight: 400; color: var(--gold); margin: 22px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--gold-dim); }
+    .card h2:first-child { margin-top: 0; }
+    .qa-item { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid rgba(30, 47, 71, 0.55); }
+    .qa-item:last-child { border-bottom: none; }
+    .speaker { font-weight: 700; color: var(--gold); margin-right: 4px; }
+    .question { color: var(--text-main); }
+    .answer { color: #d8e2f0; padding-left: 12px; border-left: 2px solid var(--gold-dim); }
+    .stage { color: var(--text-muted); font-style: italic; }
+    .ship-link { color: var(--gold); text-decoration: underline; text-decoration-color: var(--gold-dim); }
+    .ship-link:hover { text-decoration-color: var(--gold); }
+    .attestation { margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--gold-dim); color: var(--gold); font-size: 0.9rem; font-style: italic; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-9.html" class="back-link">&#8592; Tag 9 / Day 9</a>
+      <div class="lang-switcher">
+        <button type="button" data-lang="de" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <img src="images/Charles Lightoller.jpeg" alt="Charles H. Lightoller" class="portrait">
+      <div class="hero-text">
+        <div class="lang-content active" data-lang="de">
+          <div class="kicker">US-Senatsuntersuchung &middot; Tag 9 &middot; 27. April 1912</div>
+          <h1>Charles H. Lightoller (erneute Vernehmung)</h1>
+          <p class="subtitle">Zweiter Offizier der RMS Titanic &middot; &Uuml;berpr&uuml;fung der Besatzungslisten</p>
+        </div>
+        <div class="lang-content" data-lang="it">
+          <div class="kicker">Inchiesta del Senato USA &middot; Giorno 9 &middot; 27 aprile 1912</div>
+          <h1>Charles H. Lightoller (richiamato)</h1>
+          <p class="subtitle">Secondo ufficiale del RMS Titanic &middot; Verifica degli elenchi dell'equipaggio</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <div class="kicker">U.S. Senate Inquiry &middot; Day 9 &middot; April 27, 1912</div>
+          <h1>Charles H. Lightoller (Recalled)</h1>
+          <p class="subtitle">Second Officer, RMS Titanic &middot; Verification of Crew Lists</p>
+        </div>
+        <div class="lang-content" data-lang="fr">
+          <div class="kicker">Enqu&ecirc;te du S&eacute;nat am&eacute;ricain &middot; Jour 9 &middot; 27 avril 1912</div>
+          <h1>Charles H. Lightoller (rappel&eacute;)</h1>
+          <p class="subtitle">Deuxi&egrave;me officier du RMS Titanic &middot; V&eacute;rification des listes d'&eacute;quipage</p>
+        </div>
+        <div class="lang-content" data-lang="es">
+          <div class="kicker">Investigaci&oacute;n del Senado de EE. UU. &middot; D&iacute;a 9 &middot; 27 de abril de 1912</div>
+          <h1>Charles H. Lightoller (recomparecencia)</h1>
+          <p class="subtitle">Segundo oficial del RMS Titanic &middot; Verificaci&oacute;n de las listas de tripulaci&oacute;n</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <p><strong>Charles Herbert Lightoller</strong> (1874 – 1952) war Zweiter Offizier der <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> und der ranghöchste überlebende Offizier des Untergangs. In dieser kurzen erneuten Vernehmung an Tag 9 befragte ihn Senator Smith zur Identität eines angeblichen Überlebenden namens „Luis/Lewis Klein“, zu den Friseuren an Bord der <em>Titanic</em> (darunter der Erste-Klasse-Friseur August Weikman) sowie zur Erstellung und Einreichung einer vollständigen Liste der überlebenden Besatzungsmitglieder.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <p><strong>Charles Herbert Lightoller</strong> (1874 – 1952) era il secondo ufficiale del <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> e l'ufficiale più alto in grado sopravvissuto al naufragio. In questa breve nuova deposizione del Giorno 9, il senatore Smith lo interrogò sull'identità di un presunto superstite di nome «Luis/Lewis Klein», sui barbieri di bordo del <em>Titanic</em> (tra cui il barbiere di prima classe August Weikman) e sulla compilazione e consegna di un elenco completo dei membri sopravvissuti dell'equipaggio.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <p><strong>Charles Herbert Lightoller</strong> (1874 – 1952) was the Second Officer of the <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> and the most senior officer to survive the sinking. In this brief recalled testimony on Day 9, Senator Smith questioned him regarding an alleged survivor claiming to be "Luis/Lewis Klein," the barbers aboard the <em>Titanic</em> (including first-class barber August Weikman), and the compilation and submission of a complete list of surviving crew members.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <p><strong>Charles Herbert Lightoller</strong> (1874 – 1952) était le deuxième officier du <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> et l'officier le plus gradé ayant survécu au naufrage. Lors de cette brève nouvelle audition du Jour 9, le sénateur Smith l'interrogea sur l'identité d'un prétendu survivant nommé « Luis/Lewis Klein », sur les barbiers à bord du <em>Titanic</em> (dont le barbier de première classe August Weikman) ainsi que sur l'établissement et la remise d'une liste complète des membres d'équipage survivants.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biográfica</h2>
+        <p><strong>Charles Herbert Lightoller</strong> (1874 – 1952) fue el segundo oficial del <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> y el oficial de mayor rango que sobrevivió al hundimiento. En esta breve recomparecencia del Día 9, el senador Smith lo interrogó sobre la identidad de un supuesto superviviente llamado «Luis/Lewis Klein», sobre los barberos a bordo del <em>Titanic</em> (incluido el barbero de primera clase August Weikman) y sobre la elaboración y entrega de una lista completa de los tripulantes supervivientes.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Aussage von Charles H. Lightoller (erneute Vernehmung)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Mr. Lightoller, sind Sie mit der Schiffsbesatzung der <a href="ship-titanic.html" class="ship-link">Titanic</a> vertraut, als sie Southampton verließ und zum Zeitpunkt des Unglücks?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Sie sprechen von den Seeleuten, nicht wahr, Sir?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ja.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie jemals Luis Klein gekannt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Nicht unter den Seeleuten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Gab es ein solches Mitglied der Besatzung der <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Mir wurde zu verstehen gegeben, dass es einen Mann namens Klein gab, der Friseur der zweiten Klasse war. Dieser Mann ist mir persönlich bekannt. Er ist der einzige Klein, der an Bord war, soweit ich weiß.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hat er überlebt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Das hat er nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wer war der Friseur? Erinnern Sie sich an seinen Namen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Klein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Nein; den meine ich nicht. Das war der Gehilfe – Klein, der Mann, von dem Sie sprechen. Ich möchte wissen, wer der Friseur war. Wer war der Hauptfriseur auf diesem Schiff?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Der Friseur der ersten Klasse?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ja.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ich habe seinen Namen vergessen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wissen Sie, ob er überlebt hat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Das hat er nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich möchte, dass Sie sich dessen sehr sicher sind, Sir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Wessen, Sir?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Jener letzten Aussage. Würden Sie sich bitte sehr gewiss darüber werden? Ich stehe in Verbindung mit dem Friseur der ersten Klasse, der ein Amerikaner ist, der einzige Amerikaner, glaube ich, der zur Besatzung gehörte, und ich möchte, dass Sie darüber nachdenken, ob es mehr als einen Friseur der ersten Klasse gab, damit wir keinen Widerspruch über diesen Mann haben.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Nach meinem besten Wissen und Gewissen wurde der Friseur der ersten Klasse nicht gerettet, es sei denn, ich wurde falsch informiert. (Nach Einsicht in eine Notiz) Es tut mir sehr leid, Sir; ich sehe, dass der Friseur der ersten Klasse hier ist.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie ist sein Name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Whitman oder Whiteman? [August Weikman]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> W-h-i-t-m-a-n?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Mir wurde soeben von einem überlebenden Passagier eine Notiz überreicht, und er sagt, dieser Friseur sei jetzt in Palmyra, New Jersey. Möchten Sie Ihre Aussage in dieser Hinsicht korrigieren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ja; das möchte ich. Der Friseur der ersten Klasse ist offensichtlich der Überlebende.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Aber Sie sind sicher, dass der einzige Klein in der Besatzung nicht überlebt hat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Er hat nicht überlebt, nach meinem besten Wissen und Gewissen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie diese Woche hier in meinem Büro einen Mann gesehen, der behauptete, Lewis Klein zu sein, ein überlebendes Mitglied der Besatzung der <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ich glaube ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hatten Sie ihn jemals zuvor gesehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Niemals.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Könnte er der blinde Passagier gewesen sein, der in einem der Rettungsboote gefunden wurde?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Das könnte ich wirklich nicht sagen, Sir. Ich kenne den Mann, von dem Senator Smith spricht, als sei er in seinem Büro gewesen, und ich habe ihn ganz sicher nie zuvor gesehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie erinnern sich, dass der blinde Passagier, von dem gesagt wurde, er habe sich mit einem Schal und einem Kleid ins Boot geschlichen, einen gebrochenen Arm hatte? Dieser Mann, den Sie in meinem Büro sahen, hatte keinen gebrochenen Arm, oder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Nicht soweit ich sehen konnte, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wissen Sie, wer die Liste der überlebenden Besatzungsmitglieder erstellt hat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ich erstellte die Liste für die Seeleute, und Hardy, der Hilfssteward der zweiten Klasse, erstellte eine Liste für die Verpflegungsabteilung.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wurde auf der <a href="ship-carpathia.html" class="ship-link">Carpathia</a> eine Liste der Überlebenden der Besatzung erstellt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und Sie haben das Gefühl, eine genaue Liste zu haben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ich habe das Gefühl, dass ich sie habe. Ich bin alle Seeleute und Heizer persönlich durchgegangen. Die Stewards habe ich Mr. Hardy zur Identifizierung überlassen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ist Mr. Hardy hier?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Wir können ihn in wenigen Minuten holen. Er ist zu seinem Hotel gegangen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich möchte, dass Mr. Hardy gerufen wird, und ich möchte Sie fragen, ob Sie dem Ausschuss wie gewünscht eine vollständige Liste der überlebenden Besatzungsmitglieder eingereicht haben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Nein, Sir; nicht die vollständige Liste; nicht, dass ich mich erinnerte. Ich habe sie zwei oder drei Leuten gegeben. Ich weiß nicht, ob ich sie dem Ausschuss gegeben habe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Würden Sie dem Ausschuss freundlicherweise eine vollständige Liste zur Verfügung stellen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und ich hätte sie, wenn möglich, im Laufe des Tages.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ich werde das sofort erledigen lassen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich möchte, dass darauf die Tätigkeit jedes Einzelnen angegeben ist.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Genau.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und, wenn möglich, geben Sie den vollständigen Namen jedes Einzelnen an.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und seinen Wohnort.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Zeuge entlassen.)</p></div>
+        <div class="attestation">Ende der erneuten Aussage von Charles H. Lightoller · Tag 9 (vollständig).</div>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <h2>Deposizione di Charles H. Lightoller (richiamato)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Signor Lightoller, conosce bene l'equipaggio del <a href="ship-titanic.html" class="ship-link">Titanic</a> alla partenza da Southampton e al momento dell'incidente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Sta parlando dei marinai, signore?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sì.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ha mai conosciuto Luis Klein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non tra i marinai.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> C'era un membro dell'equipaggio del <a href="ship-titanic.html" class="ship-link">Titanic</a> con quel nome?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Mi è stato riferito che c'era un uomo di nome Klein, che era barbiere di seconda classe. Quell'uomo mi è noto personalmente. È l'unico Klein che fosse a bordo, per quanto ne so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> È sopravvissuto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Chi era il barbiere? Ricorda il suo nome?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Klein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> No; non intendo lui. Quello era l'assistente — Klein, l'uomo di cui parla. Voglio sapere chi era il barbiere. Chi era il barbiere principale su quella nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Il barbiere di prima classe?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sì.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non ricordo il suo nome, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sa se è sopravvissuto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vorrei che ne fosse molto sicuro, signore.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Di cosa, signore?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Di quest'ultima affermazione. Vuole cortesemente accertarsene con sicurezza? Sono in contatto con il barbiere di prima classe, che è un americano, l'unico americano, credo, che facesse parte dell'equipaggio, e vorrei che riflettesse se vi fosse più di un barbiere di prima classe, così da non avere contraddizioni su quest'uomo.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Per quanto ne so e credo, il barbiere di prima classe non si è salvato, a meno che io non sia stato informato male. (Dopo aver consultato un appunto) Mi dispiace molto, signore; vedo che il barbiere di prima classe è qui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Qual è il suo nome?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Whitman o Whiteman? [August Weikman]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> W-h-i-t-m-a-n?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Un passeggero sopravvissuto mi ha appena consegnato un appunto e dice che questo barbiere si trova ora a Palmyra, New Jersey. Desidera correggere la sua dichiarazione a questo riguardo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Sì; lo desidero. Evidentemente il barbiere di prima classe è il sopravvissuto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ma è certo che l'unico Klein dell'equipaggio non sia sopravvissuto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non è sopravvissuto, per quanto ne so e credo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ha visto questa settimana qui nel mio ufficio un uomo che sosteneva di essere Lewis Klein, un membro sopravvissuto dell'equipaggio del <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Credo di sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> L'aveva mai visto prima?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Mai.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Potrebbe essere stato il clandestino trovato in una delle scialuppe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non saprei davvero dirlo, signore. Conosco l'uomo di cui parla il senatore Smith come presente nel suo ufficio, e di certo non l'avevo mai visto prima.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ricorda che il clandestino di cui si è parlato, che si era intrufolato nella barca con uno scialle e un vestito, aveva un braccio rotto? Quest'uomo che ha visto nel mio ufficio non aveva un braccio rotto, vero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non per quanto ho potuto vedere, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sa chi ha compilato l'elenco dei membri sopravvissuti dell'equipaggio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Io ho compilato l'elenco per i marinai e Hardy, l'assistente steward di seconda classe, ha compilato un elenco per il personale di mensa (victualing department).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> È stato compilato qualche elenco sul <a href="ship-carpathia.html" class="ship-link">Carpathia</a> dei sopravvissuti dell'equipaggio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E ritiene di avere un elenco accurato?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Ritengo di sì. Ho passato in rassegna personalmente tutti i marinai e i fuochisti. Gli steward li ho lasciati identificare al signor Hardy.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Il signor Hardy è qui?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Possiamo farlo venire in pochi minuti. È andato al suo albergo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vorrei che il signor Hardy fosse chiamato, e vorrei chiederle se ha depositato presso la commissione un elenco completo dei membri sopravvissuti dell'equipaggio, come richiesto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No, signore; non l'elenco completo; non che io ricordi. L'ho dato a due o tre persone. Non so se l'ho dato alla commissione.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vuole cortesemente fornire alla commissione un elenco completo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E lo vorrei, se possibile, nel corso della giornata.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Lo farò preparare subito.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vorrei che indicasse la mansione di ciascuno.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Esattamente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E, se possibile, indicare il nome completo di ciascuno.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E il suo luogo di residenza.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Il testimone viene congedato.)</p></div>
+        <div class="attestation">Fine della deposizione di Charles H. Lightoller (richiamato) · Giorno 9 (integrale).</div>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <h2>Testimony of Charles H. Lightoller, Recalled</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Mr. Lightoller, are you familiar with the ship's crew of the <a href="ship-titanic.html" class="ship-link">Titanic</a> when she left Southampton, and at the time of the accident?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> You are speaking of the seamen, are you, sir?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Yes.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Have you ever known Luis Klein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Not amongst the seamen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Was there such a member of the crew of the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I am given to understand that there was one man named Klein, who was a second class barber. That man is personally known to me. He is the only Klein who was on board so far as I know.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did he survive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> He did not.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Who was the barber? Do you recall him by name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Klein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> No; I do not mean him. This was the assistant - Klein, the man you speak of. I want to know who the barber was. Who was the principal barber on that ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> The first class barber?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Yes.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I forget his name, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Do you know whether he survived?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> He did not.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> I would like to have you be very sure of that, sir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Of which, sir?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Of that last statement. Will you kindly make yourself very certain of that? I am in communication with the first class barber, who is an American, the only American, I believe, who was in the crew, and I would like to have you think over whether there was more than the one first class barber, so that we have no conflict about this man.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> To the best of my knowledge and belief the first-class barber was not saved unless I have been misinformed. (After consulting memorandum) I am very sorry, sir; I see that the first class barber is here.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> What is his name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Whitman or Whiteman? [August Weikman]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> W-h-i-t-m-a-n?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> I have just been handed by a surviving passenger a memorandum, and he says that this barber is now at Palmyra, N. J. Would you like to correct your statement in that respect?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Yes; I would. The first class barber evidently is the survivor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> But you are positive that the only Klein in the crew did not survive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> He did not survive, to the best of my knowledge and belief.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did you see a man here in my office this week who claimed to be Lewis Klein, a surviving member of the crew of the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I believe that I did, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Had you ever seen him before?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Never.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Could he have been the stowaway who was found in one of the lifeboats?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I really could not say, sir. I know the man that Senator Smith speaks of as being in his office, and I certainly never saw him before.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> You recall that the stowaway referred to as having sneaked into the boat with a shawl and a dress on had a broken arm? This man you saw in my office did not have a broken arm, did he?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Not as far as I could see, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Do you know who made up the list of the surviving members of the crew?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I made up the list for the seamen and Hardy, the assistant second class steward, made up a list for the victualing department.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Was any list made on the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> of the survivors of the crew?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And you feel that you have an accurate list?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I feel that I have. I went through all the seamen and firemen personally. The stewards I left to Mr. Hardy to identify.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Is Mr. Hardy here?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> We can get him in a few minutes. He has gone to his hotel.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> I would like to have Mr. Hardy called, and I would like to ask you if you have filed with the committee a complete list of the surviving members of the crew, as requested?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> No, sir; not the complete list; not that I remember. I have given it to two or three. I do not know whether I gave it to the committee.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Will you kindly supply the committee with a complete list?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And I would like it, if possible, during the day.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I will have it done at once.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> I would like to have it indicate the vocation of each.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Exactly.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And, if possible, give the full name of each.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And his place of residence.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (Witness excused.)</p></div>
+        <div class="attestation">End of testimony of Charles H. Lightoller, recalled · Day 9 (complete).</div>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <h2>Témoignage de Charles H. Lightoller (rappelé)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> M. Lightoller, connaissez-vous bien l'équipage du <a href="ship-titanic.html" class="ship-link">Titanic</a> à son départ de Southampton et au moment de l'accident ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Vous parlez des marins, n'est-ce pas, monsieur ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Oui.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous jamais connu Luis Klein ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Pas parmi les marins.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Y avait-il un tel membre dans l'équipage du <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> On m'a laissé entendre qu'il y avait un homme nommé Klein, qui était barbier de deuxième classe. Cet homme m'est personnellement connu. C'est le seul Klein qui était à bord, pour autant que je sache.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> A-t-il survécu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qui était le barbier ? Vous souvenez-vous de son nom ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Klein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Non ; je ne parle pas de lui. C'était l'assistant — Klein, l'homme dont vous parlez. Je veux savoir qui était le barbier. Qui était le barbier principal sur ce navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Le barbier de première classe ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Oui.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> J'ai oublié son nom, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Savez-vous s'il a survécu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je voudrais que vous en soyez très sûr, monsieur.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> De quoi, monsieur ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> De cette dernière déclaration. Voulez-vous bien vous en assurer avec certitude ? Je suis en communication avec le barbier de première classe, qui est un Américain, le seul Américain, je crois, qui faisait partie de l'équipage, et je voudrais que vous réfléchissiez pour savoir s'il y avait plus d'un barbier de première classe, afin que nous n'ayons aucune contradiction au sujet de cet homme.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> À ma connaissance et selon ma conviction, le barbier de première classe n'a pas été sauvé, à moins que je n'aie été mal informé. (Après avoir consulté une note) Je suis vraiment désolé, monsieur ; je vois que le barbier de première classe est ici.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel est son nom ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Whitman ou Whiteman ? [August Weikman]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> W-h-i-t-m-a-n ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Un passager survivant vient de me remettre une note, et il dit que ce barbier se trouve actuellement à Palmyra, New Jersey. Souhaitez-vous corriger votre déclaration à cet égard ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Oui ; je le souhaite. Le barbier de première classe est manifestement le survivant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Mais vous êtes certain que le seul Klein de l'équipage n'a pas survécu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Il n'a pas survécu, à ma connaissance et selon ma conviction.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous vu cette semaine ici dans mon bureau un homme qui prétendait être Lewis Klein, un membre survivant de l'équipage du <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je crois que oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> L'aviez-vous jamais vu auparavant ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Jamais.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Aurait-il pu être le passager clandestin trouvé dans l'un des canots de sauvetage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je ne saurais vraiment le dire, monsieur. Je connais l'homme dont parle le sénateur Smith comme ayant été dans son bureau, et je ne l'avais certainement jamais vu auparavant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous vous souvenez que le passager clandestin dont on a dit qu'il s'était faufilé dans le canot avec un châle et une robe avait un bras cassé ? Cet homme que vous avez vu dans mon bureau n'avait pas de bras cassé, n'est-ce pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Pas pour autant que j'aie pu le voir, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Savez-vous qui a établi la liste des membres survivants de l'équipage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> J'ai établi la liste pour les marins et Hardy, le steward adjoint de deuxième classe, a établi une liste pour le service de l'intendance (victualing department).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Une liste des survivants de l'équipage a-t-elle été établie sur le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et vous estimez avoir une liste exacte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je l'estime. J'ai passé en revue personnellement tous les marins et chauffeurs. J'ai laissé à M. Hardy le soin d'identifier les stewards.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> M. Hardy est-il ici ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Nous pouvons le faire venir en quelques minutes. Il est retourné à son hôtel.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je voudrais que l'on fasse appeler M. Hardy, et je voudrais vous demander si vous avez remis au comité une liste complète des membres survivants de l'équipage, comme demandé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non, monsieur ; pas la liste complète ; pas que je me souvienne. Je l'ai donnée à deux ou trois personnes. Je ne sais pas si je l'ai donnée au comité.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Voulez-vous bien fournir au comité une liste complète ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et je la voudrais, si possible, dans le courant de la journée.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je vais m'en occuper immédiatement.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je voudrais qu'elle indique la fonction de chacun.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Exactement.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et, si possible, indiquez le nom complet de chacun.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et son lieu de résidence.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Le témoin est libéré.)</p></div>
+        <div class="attestation">Fin du témoignage de Charles H. Lightoller (rappelé) · Jour 9 (intégral).</div>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <h2>Testimonio de Charles H. Lightoller (recomparecencia)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Sr. Lightoller, ¿conoce bien a la tripulación del <a href="ship-titanic.html" class="ship-link">Titanic</a> cuando zarpó de Southampton y en el momento del accidente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Se refiere a los marineros, ¿verdad, señor?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Sí.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Conoció alguna vez a Luis Klein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No entre los marineros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Hubo tal miembro en la tripulación del <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Tengo entendido que había un hombre llamado Klein, que era barbero de segunda clase. Conozco personalmente a ese hombre. Es el único Klein que iba a bordo, por lo que sé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Sobrevivió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Quién era el barbero? ¿Recuerda su nombre?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Klein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> No; no me refiero a él. Ese era el ayudante —Klein, el hombre del que habla—. Quiero saber quién era el barbero. ¿Quién era el barbero principal en ese barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> ¿El barbero de primera clase?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Sí.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Olvido su nombre, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Sabe si sobrevivió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Me gustaría que estuviera muy seguro de eso, señor.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> ¿De qué, señor?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> De esa última afirmación. ¿Podría asegurarse bien de ello? Estoy en comunicación con el barbero de primera clase, que es estadounidense, el único estadounidense, creo, que formaba parte de la tripulación, y me gustaría que pensara si había más de un barbero de primera clase, para que no tengamos contradicciones respecto a este hombre.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Según mi leal saber y entender, el barbero de primera clase no se salvó, a menos que me hayan informado mal. (Tras consultar una nota) Lo siento mucho, señor; veo que el barbero de primera clase está aquí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuál es su nombre?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> ¿Whitman o Whiteman? [August Weikman]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿W-h-i-t-m-a-n?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Un pasajero superviviente acaba de entregarme una nota y dice que este barbero se encuentra ahora en Palmyra, Nueva Jersey. ¿Le gustaría corregir su declaración en ese sentido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Sí; me gustaría. El barbero de primera clase es evidentemente el superviviente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Pero está seguro de que el único Klein de la tripulación no sobrevivió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No sobrevivió, según mi leal saber y entender.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Vio esta semana aquí en mi oficina a un hombre que afirmaba ser Lewis Klein, un miembro superviviente de la tripulación del <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Creo que sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Lo había visto alguna vez antes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Nunca.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Pudo haber sido el polizón que fue encontrado en uno de los botes salvavidas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Realmente no podría decirlo, señor. Conozco al hombre del que habla el senador Smith como presente en su oficina, y ciertamente nunca lo había visto antes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Recuerda que el polizón al que se aludió por haberse colado en el bote con un chal y un vestido tenía un brazo roto? Este hombre que vio en mi oficina no tenía un brazo roto, ¿verdad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No, por lo que pude ver, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Sabe quién elaboró la lista de los miembros supervivientes de la tripulación?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Yo elaboré la lista de los marineros y Hardy, el camarero auxiliar de segunda clase, elaboró una lista del departamento de avituallamiento (victualing department).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Se hizo alguna lista en el <a href="ship-carpathia.html" class="ship-link">Carpathia</a> de los supervivientes de la tripulación?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y considera que tiene una lista exacta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Considero que sí. Revisé personalmente a todos los marineros y fogoneros. A los camareros los dejé al Sr. Hardy para que los identificara.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Está aquí el Sr. Hardy?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Podemos traerlo en unos minutos. Ha ido a su hotel.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Me gustaría que llamaran al Sr. Hardy, y quisiera preguntarle si ha presentado ante el comité una lista completa de los miembros supervivientes de la tripulación, tal como se solicitó.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No, señor; no la lista completa; no que yo recuerde. Se la he dado a dos o tres personas. No sé si se la di al comité.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Tendría la amabilidad de proporcionar al comité una lista completa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Y me gustaría tenerla, si es posible, a lo largo del día.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Haré que se haga de inmediato.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Me gustaría que indicara el oficio de cada uno.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Exactamente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Y, si es posible, que dé el nombre completo de cada uno.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Y su lugar de residencia.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (Testigo retirado.)</p></div>
+        <div class="attestation">Fin del testimonio de Charles H. Lightoller (recomparecencia) · Día 9 (íntegro).</div>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      Titanic Inquiry Archive &middot; U.S. Senate Investigation (1912) &middot; Public Domain
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED = ['de', 'it', 'en', 'fr', 'es'];
+      const params = new URLSearchParams(window.location.search);
+      let initial = (params.get('lang') || '').toLowerCase();
+      if (!SUPPORTED.includes(initial)) {
+        try { initial = (localStorage.getItem(LANG_KEY) || '').toLowerCase(); } catch (e) {}
+      }
+      if (!SUPPORTED.includes(initial)) initial = 'de';
+      window.setLang = function(lang) {
+        if (!SUPPORTED.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+        document.querySelectorAll('.lang-btn').forEach(b => {
+          b.classList.toggle('active', b.dataset.lang === lang);
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.dataset.lang === lang);
+        });
+      };
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
