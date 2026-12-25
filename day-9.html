@@ -54,12 +54,12 @@
   <div class="container">
     <div class="top-bar">
       <a href="index.html" class="back-link">&#8592; Archiv / Archive</a>
-      <div class="lang-switcher">
-        <button type="button" data-lang="de" class="lang-btn active" onclick="setLang('de')">DE</button>
-        <button type="button" data-lang="it" class="lang-btn" onclick="setLang('it')">IT</button>
-        <button type="button" data-lang="en" class="lang-btn" onclick="setLang('en')">EN</button>
-        <button type="button" data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</button>
-        <button type="button" data-lang="es" class="lang-btn" onclick="setLang('es')">ES</button>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="de" class="lang-btn active" aria-pressed="true" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" aria-pressed="false" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" aria-pressed="false" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" aria-pressed="false" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" aria-pressed="false" onclick="setLang('es')">ES</button>
       </div>
     </div>
 
@@ -67,27 +67,27 @@
       <div class="lang-content active" data-lang="de">
         <div class="kicker">US-Senatsuntersuchung &middot; Washington, D.C.</div>
         <h1>Tag 9 &ndash; Samstag, 27. April 1912</h1>
-        <p class="subtitle">Zeugen&uuml;bersicht des neunten Verhandlungstages (11 Zeugen).</p>
+        <p class="subtitle">Zeugen&uuml;bersicht des neunten Verhandlungstages (11 Zeugen &middot; 2 verf&uuml;gbar).</p>
       </div>
       <div class="lang-content" data-lang="it">
         <div class="kicker">Inchiesta del Senato USA &middot; Washington, D.C.</div>
         <h1>Giorno 9 &ndash; Sabato 27 aprile 1912</h1>
-        <p class="subtitle">Elenco dei testimoni della nona giornata di udienze (11 testimoni).</p>
+        <p class="subtitle">Elenco dei testimoni della nona giornata di udienze (11 testimoni &middot; 2 disponibili).</p>
       </div>
       <div class="lang-content" data-lang="en">
         <div class="kicker">U.S. Senate Inquiry &middot; Washington, D.C.</div>
         <h1>Day 9 &ndash; Saturday, April 27, 1912</h1>
-        <p class="subtitle">Witness index for the ninth day of hearings (11 witnesses).</p>
+        <p class="subtitle">Witness index for the ninth day of hearings (11 witnesses &middot; 2 available).</p>
       </div>
       <div class="lang-content" data-lang="fr">
         <div class="kicker">Enqu&ecirc;te du S&eacute;nat am&eacute;ricain &middot; Washington, D.C.</div>
         <h1>Jour 9 &ndash; Samedi 27 avril 1912</h1>
-        <p class="subtitle">Liste des t&eacute;moins de la neuvi&egrave;me journ&eacute;e d'audience (11 t&eacute;moins).</p>
+        <p class="subtitle">Liste des t&eacute;moins de la neuvi&egrave;me journ&eacute;e d'audience (11 t&eacute;moins &middot; 2 disponibles).</p>
       </div>
       <div class="lang-content" data-lang="es">
         <div class="kicker">Investigaci&oacute;n del Senado de EE. UU. &middot; Washington, D.C.</div>
         <h1>D&iacute;a 9 &ndash; S&aacute;bado, 27 de abril de 1912</h1>
-        <p class="subtitle">&Iacute;ndice de testigos de la novena jornada de audiencias (11 testigos).</p>
+        <p class="subtitle">&Iacute;ndice de testigos de la novena jornada de audiencias (11 testigos &middot; 2 disponibles).</p>
       </div>
     </header>
 
@@ -100,7 +100,13 @@
           </div>
           <span class="badge ready">Verf&uuml;gbar</span>
         </a>
-        <div class="witness-card pending"><div><div class="witness-name">2. Zeuge 2</div><div class="witness-role">In Vorbereitung</div></div><span class="badge soon">Ausstehend</span></div>
+        <a href="day-9-moore.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. James Henry Moore</div>
+            <div class="witness-role">Kommandant der SS Mount Temple &middot; Funkverkehr, Eisberge &amp; Suchfahrt (Teile 1&ndash;5)</div>
+          </div>
+          <span class="badge ready">Verf&uuml;gbar</span>
+        </a>
         <div class="witness-card pending"><div><div class="witness-name">3. Zeuge 3</div><div class="witness-role">In Vorbereitung</div></div><span class="badge soon">Ausstehend</span></div>
         <div class="witness-card pending"><div><div class="witness-name">4. Zeuge 4</div><div class="witness-role">In Vorbereitung</div></div><span class="badge soon">Ausstehend</span></div>
         <div class="witness-card pending"><div><div class="witness-name">5. Zeuge 5</div><div class="witness-role">In Vorbereitung</div></div><span class="badge soon">Ausstehend</span></div>
@@ -122,7 +128,13 @@
           </div>
           <span class="badge ready">Disponibile</span>
         </a>
-        <div class="witness-card pending"><div><div class="witness-name">2. Testimone 2</div><div class="witness-role">In preparazione</div></div><span class="badge soon">In attesa</span></div>
+        <a href="day-9-moore.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. James Henry Moore</div>
+            <div class="witness-role">Comandante della SS Mount Temple &middot; Radiocomunicazioni, iceberg e ricerche (parti 1&ndash;5)</div>
+          </div>
+          <span class="badge ready">Disponibile</span>
+        </a>
         <div class="witness-card pending"><div><div class="witness-name">3. Testimone 3</div><div class="witness-role">In preparazione</div></div><span class="badge soon">In attesa</span></div>
         <div class="witness-card pending"><div><div class="witness-name">4. Testimone 4</div><div class="witness-role">In preparazione</div></div><span class="badge soon">In attesa</span></div>
         <div class="witness-card pending"><div><div class="witness-name">5. Testimone 5</div><div class="witness-role">In preparazione</div></div><span class="badge soon">In attesa</span></div>
@@ -144,7 +156,13 @@
           </div>
           <span class="badge ready">Available</span>
         </a>
-        <div class="witness-card pending"><div><div class="witness-name">2. Witness 2</div><div class="witness-role">In preparation</div></div><span class="badge soon">Pending</span></div>
+        <a href="day-9-moore.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. James Henry Moore</div>
+            <div class="witness-role">Master, SS Mount Temple &middot; Wireless, Icebergs &amp; Search Operations (Parts 1&ndash;5)</div>
+          </div>
+          <span class="badge ready">Available</span>
+        </a>
         <div class="witness-card pending"><div><div class="witness-name">3. Witness 3</div><div class="witness-role">In preparation</div></div><span class="badge soon">Pending</span></div>
         <div class="witness-card pending"><div><div class="witness-name">4. Witness 4</div><div class="witness-role">In preparation</div></div><span class="badge soon">Pending</span></div>
         <div class="witness-card pending"><div><div class="witness-name">5. Witness 5</div><div class="witness-role">In preparation</div></div><span class="badge soon">Pending</span></div>
@@ -166,7 +184,13 @@
           </div>
           <span class="badge ready">Disponible</span>
         </a>
-        <div class="witness-card pending"><div><div class="witness-name">2. T&eacute;moin 2</div><div class="witness-role">En pr&eacute;paration</div></div><span class="badge soon">En attente</span></div>
+        <a href="day-9-moore.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. James Henry Moore</div>
+            <div class="witness-role">Commandant du SS Mount Temple &middot; T.S.F., icebergs et recherches (parties 1&ndash;5)</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
         <div class="witness-card pending"><div><div class="witness-name">3. T&eacute;moin 3</div><div class="witness-role">En pr&eacute;paration</div></div><span class="badge soon">En attente</span></div>
         <div class="witness-card pending"><div><div class="witness-name">4. T&eacute;moin 4</div><div class="witness-role">En pr&eacute;paration</div></div><span class="badge soon">En attente</span></div>
         <div class="witness-card pending"><div><div class="witness-name">5. T&eacute;moin 5</div><div class="witness-role">En pr&eacute;paration</div></div><span class="badge soon">En attente</span></div>
@@ -188,7 +212,13 @@
           </div>
           <span class="badge ready">Disponible</span>
         </a>
-        <div class="witness-card pending"><div><div class="witness-name">2. Testigo 2</div><div class="witness-role">En preparaci&oacute;n</div></div><span class="badge soon">Pendiente</span></div>
+        <a href="day-9-moore.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. James Henry Moore</div>
+            <div class="witness-role">Capit&aacute;n del SS Mount Temple &middot; Radio, icebergs y b&uacute;squeda (partes 1&ndash;5)</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
         <div class="witness-card pending"><div><div class="witness-name">3. Testigo 3</div><div class="witness-role">En preparaci&oacute;n</div></div><span class="badge soon">Pendiente</span></div>
         <div class="witness-card pending"><div><div class="witness-name">4. Testigo 4</div><div class="witness-role">En preparaci&oacute;n</div></div><span class="badge soon">Pendiente</span></div>
         <div class="witness-card pending"><div><div class="witness-name">5. Testigo 5</div><div class="witness-role">En preparaci&oacute;n</div></div><span class="badge soon">Pendiente</span></div>
@@ -249,7 +279,9 @@
 
         document.querySelectorAll('.lang-btn').forEach(btn => {
           const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
-          btn.classList.toggle('active', btnLang === lang);
+          const isActive = btnLang === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', String(isActive));
         });
         document.querySelectorAll('.lang-content').forEach(el => {
           el.classList.toggle('active', el.getAttribute('data-lang') === lang);
