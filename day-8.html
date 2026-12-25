@@ -47,4 +47,333 @@
     .badge.soon { border: 1px solid var(--border); color: var(--text-muted); }
     .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--border); }
     .lang-content { display: none; }
-    .lang-content.
+    .lang-content.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="index.html" class="back-link">&#8592; Archiv / Archive</a>
+      <div class="lang-switcher">
+        <button type="button" data-lang="de" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="day-hero">
+      <div class="lang-content active" data-lang="de">
+        <div class="kicker">US-Senatsuntersuchung &middot; Washington, D.C.</div>
+        <h1>Tag 8 &ndash; Freitag, 26. April 1912</h1>
+        <p class="subtitle">Zeugen&uuml;bersicht des achten Verhandlungstages (5 Zeugen).</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <div class="kicker">Inchiesta del Senato USA &middot; Washington, D.C.</div>
+        <h1>Giorno 8 &ndash; Venerd&igrave; 26 aprile 1912</h1>
+        <p class="subtitle">Elenco dei testimoni dell'ottava giornata di udienze (5 testimoni).</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <div class="kicker">U.S. Senate Inquiry &middot; Washington, D.C.</div>
+        <h1>Day 8 &ndash; Friday, April 26, 1912</h1>
+        <p class="subtitle">Witness index for the eighth day of hearings (5 witnesses).</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <div class="kicker">Enqu&ecirc;te du S&eacute;nat am&eacute;ricain &middot; Washington, D.C.</div>
+        <h1>Jour 8 &ndash; Vendredi 26 avril 1912</h1>
+        <p class="subtitle">Liste des t&eacute;moins de la huiti&egrave;me journ&eacute;e d'audience (5 t&eacute;moins).</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <div class="kicker">Investigaci&oacute;n del Senado de EE. UU. &middot; Washington, D.C.</div>
+        <h1>D&iacute;a 8 &ndash; Viernes, 26 de abril de 1912</h1>
+        <p class="subtitle">&Iacute;ndice de testigos de la octava jornada de audiencias (5 testigos).</p>
+      </div>
+    </header>
+
+    <div class="lang-content active" data-lang="de">
+      <div class="witness-list">
+        <a href="day-8-franklin.html" class="witness-card active">
+          <div>
+            <div class="witness-name">1. Philip A. S. Franklin</div>
+            <div class="witness-role">Vizepr&auml;sident der International Mercantile Marine Co. (R&uuml;ckbefragung)</div>
+          </div>
+          <span class="badge ready">Verf&uuml;gbar</span>
+        </a>
+        <a href="day-8-gill.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. Ernest Gill</div>
+            <div class="witness-role">Zeuge an Tag 8 &middot; Portr&auml;t: images/ernestgill.jpeg</div>
+          </div>
+          <span class="badge ready">Verf&uuml;gbar</span>
+        </a>
+        <a href="day-8-lord.html" class="witness-card active">
+          <div>
+            <div class="witness-name">3. Stanley Lord</div>
+            <div class="witness-role">Kapit&auml;n der SS Californian (Teile 1&ndash;3)</div>
+          </div>
+          <span class="badge ready">Verf&uuml;gbar</span>
+        </a>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">4. Zeuge 4</div>
+            <div class="witness-role">In Vorbereitung</div>
+          </div>
+          <span class="badge soon">Ausstehend</span>
+        </div>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">5. Zeuge 5</div>
+            <div class="witness-role">In Vorbereitung</div>
+          </div>
+          <span class="badge soon">Ausstehend</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lang-content" data-lang="it">
+      <div class="witness-list">
+        <a href="day-8-franklin.html" class="witness-card active">
+          <div>
+            <div class="witness-name">1. Philip A. S. Franklin</div>
+            <div class="witness-role">Vicepresidente della International Mercantile Marine Co. (richiamato)</div>
+          </div>
+          <span class="badge ready">Disponibile</span>
+        </a>
+        <a href="day-8-gill.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. Ernest Gill</div>
+            <div class="witness-role">Testimone del Giorno 8 &middot; Ritratto: images/ernestgill.jpeg</div>
+          </div>
+          <span class="badge ready">Disponibile</span>
+        </a>
+        <a href="day-8-lord.html" class="witness-card active">
+          <div>
+            <div class="witness-name">3. Stanley Lord</div>
+            <div class="witness-role">Comandante della SS Californian (parti 1&ndash;3)</div>
+          </div>
+          <span class="badge ready">Disponibile</span>
+        </a>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">4. Testimone 4</div>
+            <div class="witness-role">In preparazione</div>
+          </div>
+          <span class="badge soon">In attesa</span>
+        </div>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">5. Testimone 5</div>
+            <div class="witness-role">In preparazione</div>
+          </div>
+          <span class="badge soon">In attesa</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lang-content" data-lang="en">
+      <div class="witness-list">
+        <a href="day-8-franklin.html" class="witness-card active">
+          <div>
+            <div class="witness-name">1. Philip A. S. Franklin</div>
+            <div class="witness-role">Vice President, International Mercantile Marine Co. (Recalled)</div>
+          </div>
+          <span class="badge ready">Available</span>
+        </a>
+        <a href="day-8-gill.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. Ernest Gill</div>
+            <div class="witness-role">Day 8 Witness &middot; Portrait: images/ernestgill.jpeg</div>
+          </div>
+          <span class="badge ready">Available</span>
+        </a>
+        <a href="day-8-lord.html" class="witness-card active">
+          <div>
+            <div class="witness-name">3. Stanley Lord</div>
+            <div class="witness-role">Master, SS Californian (Parts 1&ndash;3)</div>
+          </div>
+          <span class="badge ready">Available</span>
+        </a>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">4. Witness 4</div>
+            <div class="witness-role">In preparation</div>
+          </div>
+          <span class="badge soon">Pending</span>
+        </div>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">5. Witness 5</div>
+            <div class="witness-role">In preparation</div>
+          </div>
+          <span class="badge soon">Pending</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lang-content" data-lang="fr">
+      <div class="witness-list">
+        <a href="day-8-franklin.html" class="witness-card active">
+          <div>
+            <div class="witness-name">1. Philip A. S. Franklin</div>
+            <div class="witness-role">Vice-pr&eacute;sident de l'International Mercantile Marine Co. (rappel&eacute;)</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
+        <a href="day-8-gill.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. Ernest Gill</div>
+            <div class="witness-role">T&eacute;moin du Jour 8 &middot; Portrait : images/ernestgill.jpeg</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
+        <a href="day-8-lord.html" class="witness-card active">
+          <div>
+            <div class="witness-name">3. Stanley Lord</div>
+            <div class="witness-role">Commandant du SS Californian (parties 1&ndash;3)</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">4. T&eacute;moin 4</div>
+            <div class="witness-role">En pr&eacute;paration</div>
+          </div>
+          <span class="badge soon">En attente</span>
+        </div>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">5. T&eacute;moin 5</div>
+            <div class="witness-role">En pr&eacute;paration</div>
+          </div>
+          <span class="badge soon">En attente</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lang-content" data-lang="es">
+      <div class="witness-list">
+        <a href="day-8-franklin.html" class="witness-card active">
+          <div>
+            <div class="witness-name">1. Philip A. S. Franklin</div>
+            <div class="witness-role">Vicepresidente de la International Mercantile Marine Co. (recomparecencia)</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
+        <a href="day-8-gill.html" class="witness-card active">
+          <div>
+            <div class="witness-name">2. Ernest Gill</div>
+            <div class="witness-role">Testigo del D&iacute;a 8 &middot; Retrato: images/ernestgill.jpeg</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
+        <a href="day-8-lord.html" class="witness-card active">
+          <div>
+            <div class="witness-name">3. Stanley Lord</div>
+            <div class="witness-role">Capit&aacute;n del SS Californian (partes 1&ndash;3)</div>
+          </div>
+          <span class="badge ready">Disponible</span>
+        </a>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">4. Testigo 4</div>
+            <div class="witness-role">En preparaci&oacute;n</div>
+          </div>
+          <span class="badge soon">Pendiente</span>
+        </div>
+        <div class="witness-card pending">
+          <div>
+            <div class="witness-name">5. Testigo 5</div>
+            <div class="witness-role">En preparaci&oacute;n</div>
+          </div>
+          <span class="badge soon">Pendiente</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Tag 8 (26. April 1912).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Giorno 8 (26 aprile 1912).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Day 8 (April 26, 1912).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Jour 8 (26 avril 1912).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; D&iacute;a 8 (26 de abril de 1912).</div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          btn.classList.toggle('active', btnLang === lang);
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const m = (btn.getAttribute('onclick') || '').match(/setLang\(['"]([a-z]{2})['"]\)/i);
+          const lang = (btn.getAttribute('data-lang') || (m && m[1]) || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
