@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frank O. Evans (erneute Vernehmung) – Tag 8 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.68;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
+    .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+    header.hero { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .portrait { width: 120px; height: 150px; object-fit: cover; object-position: top center; border-radius: 8px; border: 1px solid var(--gold-dim); filter: grayscale(100%) contrast(1.05); flex-shrink: 0; }
+    .hero-text { flex: 1; min-width: 220px; }
+    .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.96rem; }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 24px; margin-bottom: 22px; }
+    .card h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; font-weight: 400; color: var(--gold); margin: 22px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--gold-dim); }
+    .card h2:first-child { margin-top: 0; }
+    .qa-item { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid rgba(30, 47, 71, 0.55); }
+    .qa-item:last-child { border-bottom: none; }
+    .speaker { font-weight: 700; color: var(--gold); margin-right: 4px; }
+    .question { color: var(--text-main); }
+    .answer { color: #d8e2f0; padding-left: 12px; border-left: 2px solid var(--gold-dim); }
+    .ship-link { color: var(--gold); text-decoration: underline; text-decoration-color: var(--gold-dim); }
+    .ship-link:hover { text-decoration-color: var(--gold); }
+    .attestation { margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--gold-dim); color: var(--gold); font-size: 0.9rem; font-style: italic; }
+    .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-8.html" class="back-link">&#8592; Tag 8 / Day 8</a>
+      <div class="lang-switcher">
+        <button type="button" data-lang="de" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <img src="images/frankevans.jpeg" alt="Frank O. Evans" class="portrait">
+      <div class="hero-text">
+        <div class="lang-content active" data-lang="de">
+          <div class="kicker">US-Senatsuntersuchung &middot; Tag 8 &middot; 26. April 1912</div>
+          <h1>Frank O. Evans (erneute Vernehmung)</h1>
+          <p class="subtitle">Vollmatrose (Able Seaman) der RMS Titanic &middot; Rettungsboot Nr. 10 &amp; Nr. 14</p>
+        </div>
+        <div class="lang-content" data-lang="it">
+          <div class="kicker">Inchiesta del Senato USA &middot; Giorno 8 &middot; 26 aprile 1912</div>
+          <h1>Frank O. Evans (richiamato)</h1>
+          <p class="subtitle">Marinaio scelto (Able Seaman) del RMS Titanic &middot; Scialuppe n. 10 e n. 14</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <div class="kicker">U.S. Senate Inquiry &middot; Day 8 &middot; April 26, 1912</div>
+          <h1>Frank O. Evans (Recalled)</h1>
+          <p class="subtitle">Able Seaman, RMS Titanic &middot; Lifeboats No. 10 &amp; No. 14</p>
+        </div>
+        <div class="lang-content" data-lang="fr">
+          <div class="kicker">Enqu&ecirc;te du S&eacute;nat am&eacute;ricain &middot; Jour 8 &middot; 26 avril 1912</div>
+          <h1>Frank O. Evans (rappel&eacute;)</h1>
+          <p class="subtitle">Matelot brevet&eacute; (Able Seaman) du RMS Titanic &middot; Canots n&deg; 10 et n&deg; 14</p>
+        </div>
+        <div class="lang-content" data-lang="es">
+          <div class="kicker">Investigaci&oacute;n del Senado de EE. UU. &middot; D&iacute;a 8 &middot; 26 de abril de 1912</div>
+          <h1>Frank O. Evans (recomparecencia)</h1>
+          <p class="subtitle">Marinero preferente (Able Seaman) del RMS Titanic &middot; Botes salvavidas n.&ordm; 10 y n.&ordm; 14</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Biografische Notiz</h2>
+        <p><strong>Frank Osman Evans</strong> (1875 – 1958) war Vollmatrose (Able Seaman) der <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> und hatte vor seinem Dienst bei der White Star Line neun Jahre in der Royal Navy verbracht. In der Nacht des Untergangs half er zunächst beim Beladen der Rettungsboote, verließ das Schiff in Rettungsboot Nr. 10 und wechselte später auf Befehl von Offizier Harold Lowe in Rettungsboot Nr. 14, das zum vollgeschlagenen Faltboot D fuhr. In dieser erneuten Vernehmung bekräftigte er seine Schilderung der Warnschüsse Lowes, der Bergung Überlebender und des Auseinanderbrechens des Schiffs zwischen dem dritten und vierten Schornstein.</p>
+      </div>
+      <div class="lang-content" data-lang="it">
+        <h2>Nota biografica</h2>
+        <p><strong>Frank Osman Evans</strong> (1875 – 1958) era marinaio scelto (Able Seaman) del <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> e prima del servizio con la White Star Line aveva trascorso nove anni nella Royal Navy. La notte del naufragio aiutò inizialmente nell'imbarco sulle scialuppe, lasciò la nave con la scialuppa n. 10 e passò poi, su ordine dell'ufficiale Harold Lowe, alla scialuppa n. 14 diretta al canotto pieghevole D allagato. In questa nuova deposizione confermò il racconto degli spari d'avvertimento di Lowe, del recupero dei superstiti e della rottura dello scafo tra il terzo e il quarto fumaiolo.</p>
+      </div>
+      <div class="lang-content" data-lang="en">
+        <h2>Biographical Note</h2>
+        <p><strong>Frank Osman Evans</strong> (1875 – 1958) was an able seaman aboard the <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> who had served nine years in the Royal Navy prior to joining the White Star Line. On the night of the sinking, he assisted with loading lifeboats, left the ship in Lifeboat No. 10, and later transferred on Officer Harold Lowe's orders to Lifeboat No. 14 to aid the swamped collapsible boat D. In this recalled testimony, he elaborated on Lowe's warning shots, the recovery of survivors, and the breaking of the ship between the third and fourth funnels.</p>
+      </div>
+      <div class="lang-content" data-lang="fr">
+        <h2>Notice biographique</h2>
+        <p><strong>Frank Osman Evans</strong> (1875 – 1958) était matelot breveté (Able Seaman) à bord du <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> et avait servi neuf ans dans la Royal Navy avant d'entrer à la White Star Line. La nuit du naufrage, il participa à l'embarquement des canots, quitta le navire dans le canot n&deg; 10 puis passa, sur ordre de l'officier Harold Lowe, dans le canot n&deg; 14 venu porter secours au canot pliable D envahi par l'eau. Lors de cette nouvelle audition, il précisa les coups de feu d'avertissement de Lowe, le sauvetage des survivants et la rupture de la coque entre la troisième et la quatrième cheminée.</p>
+      </div>
+      <div class="lang-content" data-lang="es">
+        <h2>Nota biográfica</h2>
+        <p><strong>Frank Osman Evans</strong> (1875 – 1958) fue marinero preferente (Able Seaman) del <em>RMS <a href="ship-titanic.html" class="ship-link">Titanic</a></em> y había servido nueve años en la Royal Navy antes de incorporarse a la White Star Line. La noche del hundimiento ayudó a cargar los botes salvavidas, abandonó el barco en el bote n.&ordm; 10 y más tarde pasó, por orden del oficial Harold Lowe, al bote n.&ordm; 14 para auxiliar al bote plegable D anegado. En esta nueva comparecencia amplió su relato sobre los disparos de advertencia de Lowe, el rescate de supervivientes y la fractura del buque entre la tercera y la cuarta chimenea.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="lang-content active" data-lang="de">
+        <h2>Aussage von Frank O. Evans (erneute Vernehmung)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Evans, ich glaube, Sie sagten mir, Sie hätten neun Jahre in der Royal Navy gedient?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wo waren Sie im Rettungsboot –</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS (unterbrechend):</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Einen Moment jetzt. Wo waren Sie im Rettungsboot, als Rettungsboot Nr. 14 unter der Leitung von Offizier Lowe an Ihr Boot festgemacht war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir; er war nicht an uns festgemacht. Er kam zu uns herüber.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wo waren Sie, als er zu Ihnen herüberkam?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Im Bug von Boot Nr. 10.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie stiegen aus Boot Nr. 10 aus und mit Offizier Lowe in Boot Nr. 14 ein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; auf seinen Befehl hin, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie sagten, Sie hätten gehört, wie Offizier Lowe vier Schüsse aus einem Revolver abfeuerte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wo waren Sie zu diesem Zeitpunkt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Auf dem Weg, dem vollgeschlagenen Faltboot zu Hilfe zu kommen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Auf dem Weg von der Stelle, an der Sie zu Offizier Lowe in Boot 14 stießen, zu dem Faltboot, das vollschlug und voller Passagiere war, Männer und Frauen –</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS (unterbrechend):</span> Eine Frau, Sir. [Rhoda Abbott]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie standen bis zu den Knöcheln im Wasser?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; das Boot war bis auf etwa 5 oder 6 Zoll (ca. 13 bis 15 cm) unter den Dollbord, den oberen Rand des Bootes, vollgeschlagen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie hörten Offizier Lowe und sahen, wie er mehrmals seinen Revolver abfeuerte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> In welche Richtung richtete er den Revolver?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> In die Luft, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie ihn gefragt, warum er schoss?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hat er Ihnen gesagt, warum er schoss?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Er sagte den Leuten in diesem Boot, es sei eine Warnung, unser Boot nicht zu stürmen, wenn wir längsseits gingen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie viele Menschen hatten Sie in Ihrem Boot, Nr. 14, bei Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Wir hatten einen Toten und drei Lebende, die wir aus den Trümmern aufgesammelt hatten. Dieser Mann starb unterwegs von den Trümmern, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Dieser Mann war ein großer Mann? [William Hoyt]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ein sehr korpulenter Mann, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Kennen Sie seinen Namen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> War es Mr. Hoyt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das könnte ich nicht sagen; ich kenne seinen Namen nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie seinen Kragen geöffnet?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir; einige der Stewards taten es, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Im Ende Ihres Bootes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Damit er atmen konnte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; damit er atmen konnte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Waren das in diesem Augenblick alle Personen in Rettungsboot Nr. 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; abgesehen von der Besatzung.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und aus wie vielen bestand die Besatzung?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ich würde sagen, etwa acht oder neun, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Dann war in Ihrem Boot zu diesem Zeitpunkt eine Besatzung von acht oder neun Mann, Sie selbst eingeschlossen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Offizier Lowe eingeschlossen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Dieser Mr. Hoyt, den Sie lebend aus dem Wasser holten, war dort?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Er lebte, als wir ihn über die Bordwand des Bootes ins Boot zogen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie holten ihn lebend aus dem Wasser?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und zwei weitere Personen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Drei weitere, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wer waren diese drei anderen Personen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Zwei von ihnen erkannte ich nicht, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Erkannten Sie einen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; den Steward, den jungen Stewart.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Waren die anderen Stewards?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das könnte ich nicht sagen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Oder Heizer (Firemen)?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das könnte ich nicht sagen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Oder Kohlentrimmer (Stokers)?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ich könnte nicht sagen, Sir, welche. Ich kannte sie nicht, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie wissen nicht, ob sie zur Besatzung gehörten oder nicht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie weit war dieses vollgeschlagene Faltboot von Rettungsboot Nr. 14 entfernt, als Sie darauf zusteuerten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Etwa eineinhalb Meilen (ca. 2,4 km), Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie nah waren Sie an dem vollgeschlagenen Boot, als Lowe jene Schüsse abfeuerte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Etwa 150 Yards (ca. 137 m), Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> In Fahrt darauf zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; etwa 150 Yards (ca. 137 m), Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sagte er etwas, als er es tat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir; er erwähnte nur, dass sie das Boot nicht stürmen dürften, da es leicht kentern könne.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hörten Sie Lowe drei Schüsse abfeuern, als er in seinem Rettungsboot vom Schiffsdeck ins Wasser gefiert wurde?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ich habe ihn nie gesehen, Sir, als sein Boot gefiert wurde, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hat Ihr Rettungsboot den Lampenwärter (Lamp Trimmer) aufgenommen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Befanden sich zu dem Zeitpunkt, als Lowe diese Schüsse abfeuerte, viele treibende Leichen um Ihr Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir; keine treibenden Leichen, Sir. Wir waren von ihnen weggekommen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie waren von ihnen weggekommen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir. Sie waren um das Wrack herum.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie viele?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ich schätze zwischen 150 und 200. Wir hatten große Schwierigkeiten, durch sie hindurchzukommen, um das Wrack zu erreichen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Das Faltboot stammte dieser Aussage zufolge von der <a href="ship-titanic.html" class="ship-link">Titanic</a> und war von etwa 12 Uhr oder halb 1 Uhr in jener Nacht bis Tagesanbruch im Wasser gewesen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; es war Tagesanbruch, als wir es sahen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Bei Tagesanbruch sah dieser Mann etwa 20 Menschen auf dem stehen, was er für treibendes Eis hielt, und fuhr zusammen mit Offizier Lowe in Rettungsboot Nr. 14 in diese Richtung. Als sie bis auf 150 Yards (ca. 137 m) herankamen, feuerte Offizier Lowe diese Schüsse ab. Sie fuhren an das Boot heran und holten etwa 25 Passagiere daraus?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Zwischen 20 und 25. Wir ließen 3 Tote zurück.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Etwa 25 lebende Passagiere, darunter eine Frau, und Sie ließen 3 Leichen in dem vollgeschlagenen Boot zurück. Während Sie neben Ihrem Boot standen, das, wie ich glaube, Nr. 12 an der Backbordseite war, mit Offizier Murdoch, sahen Sie, wie er dieses Rettungsboot belud?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Habe ich Sie gestern Abend richtig verstanden, als Sie mir sagten, das Rettungsboot sei etwa 2,5 bis 3 Fuß (ca. 0,76 bis 0,91 m) von der Schiffswand entfernt gewesen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das war Rettungsboot Nr. 10, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und dass Frauen auf Befehl von Mr. Murdoch zögerten, einzusteigen, weil sie es nicht sicher erreichen konnten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Dass eine Frau beim Versuch, hineinzuspringen, über die Seite gegangen war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; und ihr Fuß verfing sich an der Reling, und sie hing in der Luft.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und kleine Kinder hineingeworfen wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hineingeschleudert wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja. Sie hatten sie auf dem Arm und warfen sie hinein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> Sie wurden hineingeworfen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und Nr. 10 war nicht voll, oder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; voll bis zur Kapazität. [Boot 10 wurde tatsächlich mit etwa der Hälfte seiner Kapazität – 30 bis 32 Personen – gefiert.]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Aber Sie hatten einige Schwierigkeiten, die Leute auf diese Weise zum Einsteigen zu bewegen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> Wer fing die Kinder auf, als sie ins Boot geworfen wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das erste Kind wurde herübergereicht, Sir, und ich fing es am Kleid. Es baumelte. Ich musste es schwingen, und eine Frau fing es auf. Die übrigen Kinder – dort war ein Heizer, und mit Hilfe einer jungen Frau fingen sie die Kinder auf, als sie ins Boot hinabgelassen wurden. Keines der Kinder wurde verletzt. Das war der einzige Unfall, mit dieser Frau. Sie schien etwas nervös. Sie wollte zuerst nicht springen, und als sie dann sprang, kam sie nicht weit genug, mit der Folge, dass sie zwischen Schiff und Boot geriet.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> Sie fiel ins Wasser?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir; sie fiel nicht ins Wasser. Ihr Fuß verfing sich an der Reling des nächsten Decks und sie wurde von einigen Männern darunter hineingezogen. Diese Frau ging wieder hinauf auf das Bootsdeck, machte einen weiteren Sprung und landete sicher im Boot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> Wissen Sie, wer sie war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir; ich kenne ihren Namen nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Welches war das letzte Rettungsboot, das das Schiff verließ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das letzte Rettungsboot war Nr. 10. Das war das letzte Boot, das das Schiff verließ, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Edward John Buley war in diesem Boot – ein Vollmatrose?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; mein Kamerad.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie wurden beide in das Boot befohlen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja; von Erstem Offizier Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie viele Männer waren in diesem Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Da waren ich und Buley, ein Heizer, ein Steward und ein Ausländer. Der Rest waren alles Frauen und Kinder.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Hatten Sie genug Männer darin, um es zu rudern und zu führen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wurden die Männer alle hineinbefohlen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; sie wurden von Erstem Offizier Murdoch hineinbefohlen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Welches Boot verließ das Schiff nach diesem?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das könnte ich Ihnen nicht sagen, Sir. Ich fuhr in Nr. 10 weg, und das war das letzte Boot. Das war ein großes Rettungsboot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Halfen Sie beim Beladen von Nr. 12 und Nr. 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir. Da war ich an der Steuerbordseite.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Welche Nummer hatte das Boot, das Nr. 10 vorausging?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das könnte ich Ihnen nicht sagen, Sir. Nr. 10 war das letzte Boot, das große Boot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sahen Sie die <a href="ship-titanic.html" class="ship-link">Titanic</a>, nachdem Sie von ihr weggerudert waren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie weit fuhren Sie weg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Etwa 200 Yards (ca. 183 m).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie viel vom Bug war unter Wasser, als Sie ablegten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Sie war etwa 10 Fuß (ca. 3 m) vom Backbord-Buglicht entfernt, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie weit musste Ihr Boot fahren, um ins Wasser zu gelangen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Das wäre geraten, wenn ich es Ihnen sagte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> So genau Sie es sagen können.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ich würde sagen, etwa 50 Fuß (ca. 15 m). Ich konnte es nicht sagen. Ich achtete so sehr auf –</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Konnten Sie das Schiff gut sehen, nachdem Sie von ihm abgelegt hatten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Man konnte sie sehen, solange die Lichter klar waren, und dann bis zu ihrem endgültigen Eintauchen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Zerbrach das Schiff in Stücke oder entzwei?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Sie teilte sich zwischen dem dritten und dem vierten Schornstein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Was lässt Sie das sagen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Der vorderste Teil war weg, und es schien, als seien die Maschinen alle verschwunden.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie konnten sehen, dass das Vorschiff ganz weg war, und Sie konnten sehen, wie das Heck waagerecht hochkam?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Nachdem das Vorschiff verschwunden war, kam das Heck hoch und lag waagerecht zur Wasseroberfläche?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Und wie viel vom Heck; bis zu welchem Teil des Schiffs; bis zu den Schornsteinen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Vom hinteren Schornstein bis zum Flaggenmast.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Etwa wie viel vom Schiff trieb da noch, nachdem das Vorschiff gesunken war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ich würde sagen, etwa 200 Fuß (ca. 61 m) trieben noch; das heißt, vom Heckteil.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Konnten Sie das klar in den Umrissen erkennen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Man konnte es in den Umrissen erkennen. Dann machte sie einen plötzlichen Sturz, und das Heck ging gerade hoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Dann stürzte sie bugwärts und ging direkt hinunter?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Stürzte bugwärts, senkrecht, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie lange trieb das Heck in dieser waagerechten Lage?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Etwa vier oder fünf Minuten, würde ich schätzen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie waren zu weit entfernt, um zu sehen, ob noch Passagiere auf dem Heck waren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Ja, Sir; ich war zu weit entfernt, um das zu sehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Gab es in diesem Boot, Nr. 10, irgendein Licht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Keine Laterne?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Überhaupt keine Laterne.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> War in Nr. 12 eine, wissen Sie das?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Über Nr. 12 könnte ich nichts sagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Gab es noch andere Vorräte in Nr. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> In Nr. 10, ja, Sir; im vorderen Tank war etwas, und der hintere war mit Zwieback (Biscuits) und Wasserfässchen beladen, mit einem kleinen Trinkbecher.</p></div>
+        <div class="attestation">Ende der erneuten Aussage von Frank O. Evans · Tag 8 (vollständig).</div>
+      </div>
+
+      <div class="lang-content" data-lang="it">
+        <h2>Deposizione di Frank O. Evans (richiamato)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Evans, credo mi abbia detto di aver prestato servizio per nove anni nella Royal Navy?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dov'era nella scialuppa —</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS (interrompendo):</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Un momento, ora. Dov'era nella scialuppa quando la scialuppa n. 14, al comando dell'ufficiale Lowe, era legata alla sua barca?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore; non era legata a noi. È venuto da noi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dov'era quando è venuto da lei?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> A prua della barca n. 10.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> È uscito dalla barca n. 10 ed è salito sulla barca n. 14 con l'ufficiale Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; per suoi ordini, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ha detto di aver sentito l'ufficiale Lowe sparare quattro colpi di rivoltella?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dov'era in quel momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Stavo andando in soccorso del canotto pieghevole che era allagato.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Lungo il tragitto dal punto in cui si è unito all'ufficiale Lowe, sulla barca 14, fino al canotto pieghevole che si stava allagando ed era pieno di passeggeri, uomini e donne —</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS (interrompendo):</span> Una donna, signore. [Rhoda Abbott]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Avevano l'acqua fino alle caviglie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; il canotto era allagato fino a circa 5 o 6 pollici (ca. 13–15 cm) dal bordo, dalla sommità del canotto, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ha sentito l'ufficiale Lowe e l'ha visto sparare con la rivoltella diverse volte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> In che direzione puntava la rivoltella?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> In aria, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Gli ha chiesto perché sparasse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Le ha detto perché sparava?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Disse alle persone su questa barca che era per avvertirli di non assaltare la nostra barca quando ci fossimo affiancati.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quante persone avevate nella vostra barca, la n. 14, con Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Avevamo un morto e tre vivi, raccolti tra i relitti. Quest'uomo morì durante il tragitto dai relitti, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quest'uomo era di corporatura grande? [William Hoyt]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Un uomo molto robusto, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Conosce il suo nome?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era il signor Hoyt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non saprei dire; non conosco il suo nome.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Gli avete slacciato il colletto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore; lo fecero alcuni steward, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> All'estremità della vostra barca?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Affinché potesse respirare?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; affinché potesse respirare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Erano quelle tutte le persone presenti nella scialuppa n. 14 in quel momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; oltre all'equipaggio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E di quanti uomini era composto l'equipaggio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Direi circa otto o nove, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quindi nella vostra barca c'era allora un equipaggio di otto o nove uomini, compreso lei?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Compreso l'ufficiale Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Questo signor Hoyt, che avete raccolto vivo dall'acqua, era lì?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Era vivo quando lo abbiamo issato sopra il bordo della barca, dentro la barca.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Lo avete raccolto vivo dall'acqua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E altre due persone?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Altre tre, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Chi erano queste altre tre persone?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non ne ho riconosciuti due, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ha riconosciuto uno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; lo steward, il giovane Stewart.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Gli altri erano steward?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non saprei dire, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> O fuochisti?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non saprei dire, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> O carbonai?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non saprei dire, signore, quali. Non li conoscevo, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non sa se facessero parte dell'equipaggio o meno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanto distava questo canotto pieghevole allagato dalla scialuppa n. 14 quando avete iniziato a dirigervi verso di esso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Circa un miglio e mezzo (ca. 2,4 km), signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanto eravate vicini al canotto allagato quando Lowe sparò quei colpi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Circa 150 iarde (ca. 137 m), signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Andando verso di esso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; circa 150 iarde (ca. 137 m), signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Disse qualcosa nel momento in cui lo fece?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore; fece solo presente che non dovevano assaltare la barca, poiché rischiava di capovolgerla.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sentì Lowe sparare tre colpi mentre veniva ammainato dal ponte della nave in acqua nella sua scialuppa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non l'ho mai visto, signore, quando la sua barca veniva ammainata, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> La vostra scialuppa raccolse il fanalista?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quando Lowe sparò quei colpi c'erano molti corpi galleggianti attorno alla vostra barca?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore; nessun corpo galleggiante, signore. Ci eravamo allontanati da loro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vi eravate allontanati da loro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore. Erano attorno al relitto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanti?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Direi tra 150 e 200. Abbiamo avuto grandi difficoltà a passarvi in mezzo per raggiungere il relitto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Il canotto pieghevole, secondo questa testimonianza, proveniva dal <a href="ship-titanic.html" class="ship-link">Titanic</a> ed era in acqua dalle 12 circa, o mezzanotte e mezza, di quella notte fino all'alba?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; era giorno fatto quando lo vedemmo, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> All'alba quest'uomo vide circa 20 persone in piedi su quello che supponeva fosse ghiaccio galleggiante, e insieme all'ufficiale Lowe, sulla scialuppa n. 14, andò in quella direzione. Quando arrivarono a 150 iarde (ca. 137 m) l'ufficiale Lowe sparò quei colpi. Si accostarono al canotto e ne prelevarono circa 25 passeggeri?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Tra 20 e 25. Lasciammo 3 morti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Circa 25 passeggeri vivi, compresa una donna, e lasciaste 3 cadaveri nel canotto allagato. Mentre era accanto alla sua barca, che credo fosse la n. 12, sul lato di dritta... cioè sul lato di sinistra (babordo), con l'ufficiale Murdoch, lo vide caricare quella scialuppa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ho capito bene ieri sera quando mi disse che la scialuppa era a circa 2 piedi e mezzo o 3 piedi (ca. 0,76–0,91 m) dal fianco della nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Quella era la scialuppa n. 10, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E che le donne esitavano a salirvi su ordine del signor Murdoch, perché non potevano raggiungerla in sicurezza?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Che una donna, tentando di saltarci dentro, era finita oltre il bordo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; e il piede le si impigliò nella battagliola, restando sospesa in aria.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E che i bambini piccoli venivano gettati dentro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Venivano lanciati dentro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì. Li avevano in braccio e li buttavano dentro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Bourne:</span> Venivano buttati dentro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E la n. 10 non era piena, vero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; piena alla sua capacità. [La barca 10 fu in realtà ammainata con circa metà della capienza: 30–32 persone.]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ma avete avuto qualche difficoltà a far salire le persone in quel modo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Bourne:</span> Chi afferrava i bambini mentre venivano gettati nella barca?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Il primo bambino fu passato, signore, e io lo afferrai per il vestito. Ciondolava. Dovetti farlo oscillare e una donna lo prese. I restanti bambini — c'era un fuochista lì e con l'aiuto di una giovane donna presero i bambini mentre venivano calati nella barca. Nessuno dei bambini si fece male. Quello fu l'unico incidente, con quella donna. Sembrava un po' nervosa. All'inizio non voleva saltare, poi quando saltò non arrivò abbastanza lontano, con la conseguenza che finì tra la nave e la barca.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Bourne:</span> Cadde in acqua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore; non cadde in acqua. Il piede le si impigliò nella battagliola del ponte inferiore e fu tirata dentro da alcuni uomini sotto. Questa donna risalì sul ponte delle scialuppe, fece un altro salto e atterrò sana e salva nella barca.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Bourne:</span> Sa chi fosse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore; non conosco il suo nome.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quale fu l'ultima scialuppa a lasciare la nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> L'ultima scialuppa fu la n. 10. Fu l'ultima barca a lasciare la nave, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Edward John Buley era su quella barca — un marinaio scelto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; il mio compagno.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Riceveste entrambi l'ordine di salire sulla barca?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì; dal primo ufficiale Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quanti uomini c'erano su quella barca?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> C'eravamo io e Buley, un fuochista, uno steward e uno straniero. Il resto erano tutte donne e bambini.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Avevate abbastanza uomini per remare, per governarla?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Gli uomini ricevettero tutti l'ordine di salire?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; ricevettero l'ordine dal primo ufficiale Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quale fu la barca successiva a questa a lasciare la nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non saprei dirglielo, signore. Me ne andai sulla n. 10, ed era l'ultima barca. Era una grande scialuppa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Aiutò a caricare la n. 12 e la n. 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore. Allora ero sul lato di dritta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quale numero aveva la barca che precedeva la n. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non saprei dirglielo, signore. La n. 10 era l'ultima barca, la barca grande.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Vide il <a href="ship-titanic.html" class="ship-link">Titanic</a> dopo essersi allontanato a remi da dov'era?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quanto vi allontanaste?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Circa 200 iarde (ca. 183 m).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quanto della prua era sott'acqua quando partiste?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Era a circa 10 piedi (ca. 3 m) dal fanale di prua di sinistra, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quanto dovette percorrere la vostra barca per arrivare in acqua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Se glielo dicessi sarebbe a intuito.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Più o meno quanto sa dire.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Direi circa 50 piedi (ca. 15 m). Non saprei dire. Ero così concentrato su —</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Riusciva a vedere bene la nave dopo esservene allontanato?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Si vedeva finché le luci erano nitide, e poi fino all'inabissamento finale.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> La nave andò in pezzi o si spezzò in due?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Si divise tra il terzo e il quarto fumaiolo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Cosa glielo fa dire?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> La parte anteriore era sparita e sembrava che le macchine fossero tutte sparite.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Poteva vedere che la prua era tutta sparita e poteva vedere la poppa sollevarsi orizzontalmente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Dopo che la prua era scomparsa, la poppa si alzò ed era orizzontale rispetto alla superficie dell'acqua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> E quanto della poppa; fino a quale parte della nave; fino ai fumaioli?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Dal fumaiolo poppiero fino all'albero della bandiera.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Più o meno quanto della nave galleggiava allora, dopo che la prua era affondata?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Direi che galleggiavano circa 200 piedi (ca. 61 m); cioè della parte poppiera.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Lo vedeva chiaramente nel profilo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Si vedeva nel profilo. Poi fece un tuffo improvviso e la poppa andò dritta in alto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Poi si tuffò in avanti e andò dritta a fondo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Si tuffò in avanti, perpendicolarmente, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Per quanto tempo la poppa restò a galla in quella posizione orizzontale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Circa quattro o cinque minuti, giudicherei.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Era troppo lontano per vedere se ci fossero passeggeri sulla poppa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Sì, signore; ero troppo lontano per vederlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> C'era qualche luce in questa barca, la n. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Nessuna lanterna?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Nessuna lanterna affatto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> C'era qualcosa nella n. 12, lo sa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Non saprei dire per la n. 12.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> C'erano altre provviste nella n. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. EVANS:</span> Nella n. 10, sì, signore; ce n'erano nel gavone di prua, e quello di poppa era carico di gallettone e barili d'acqua, con una piccola tazza.</p></div>
+        <div class="attestation">Fine della deposizione di Frank O. Evans (richiamato) · Giorno 8 (integrale).</div>
+      </div>
+
+      <div class="lang-content" data-lang="en">
+        <h2>Testimony of Frank O. Evans, Recalled</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Evans, I think you told me you had served nine years in the Royal Navy?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Where were you in the lifeboat -</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS (interrupting):</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> One moment, now. Where were you in the lifeboat when lifeboat No. 14, in charge of Officer Lowe, was tied up to your boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir; he was not tied up to us. He came over to us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Where were you when he came over to you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> In the bow of No. 10 boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> You got out of No. 10 boat and got into No. 14 boat with Officer Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; by his orders, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> You said you heard Officer Lowe fire four shots from a revolver?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Where were you at that time?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Going to the assistance of the collapsible boat that was swamped.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> On the way from the place where you joined Officer Lowe, in boat 14, to the collapsible boat that was being swamped and filled with passengers, men and women -</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS (interrupting):</span> One woman, sir. [Rhoda Abbott]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> They were up to their ankles in water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; the boat was swamped within about 5 or 6 inches of the gunwale, the top of the boat, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> You heard Officer Lowe and saw him fire his revolver several times?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> In what direction did he point the revolver?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> In the air, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did you ask him why he fired?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did he tell you why he fired?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> He told people in this boat it was to warn them not to rush our boat when we got alongside.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> How many people did you have in your boat, No. 14, with Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> We had one dead and three alive, that we picked up off the wreckage. This man died on the way from the wreckage, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> This man was a large man? [William Hoyt]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> A very stout man, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Do you know his name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Was it Mr. Hoyt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I could not say; I do not know his name.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did you unfasten his collar?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir; some of the stewards did, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> In the end of your boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> In order that he might breathe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; in order that he might breathe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Were those all the persons in lifeboat No. 14 at that moment?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; besides the crew.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And of how many did the crew consist?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I should say about eight or nine, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Then, in your boat at that time was a crew of eight or nine, which included yourself?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Including Officer Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> This Mr. Hoyt, whom you picked up out of the water alive, was there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> He was alive when we got him over the side of the boat, into the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> You picked him up out of the water alive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And two other persons?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Three others, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Who were these three other persons?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I did not recognize two of them, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did you recognize one?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; the steward, young Stewart.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Were the others stewards?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I could not say, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Or firemen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I could not say, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Or stokers?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I could not say, sir, which. I did not know them, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> You do not know whether they were part of the crew or not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> How far was this swamped collapsible lifeboat from lifeboat No. 14 when you started to it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> About a mile and a half, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> How near were you to the swamped boat when Lowe fired those shots?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> About 150 yards, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Going toward it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; about 150 yards, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did he say anything at the time he did it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir; he just mentioned the fact that they must not rush the boat, as it was liable to capsize her.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did you hear Lowe fire three shots when he was lowering from the ship's deck to the water in his lifeboat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I never seen him, sir, when his boat was being lowered, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did your lifeboat pick up the lamp trimmer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> At the time Lowe fired these shots were there many floating bodies about your boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir; no floating bodies, sir. We had come away from them.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> You had come away from them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir. They were around the wreck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> How many?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I should think between 150 and 200. We had great difficulty in getting through them to get to the wreck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> The collapsible boat, according to this evidence, was from the <a href="ship-titanic.html" class="ship-link">Titanic</a> and had been in the water from about 12 o'clock, or half-past 12, that night, until daylight?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; it was daylight when we seen it, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> At daylight this man saw about 20 people standing upon what he supposed to be floating ice, and in company with Officer Lowe, in lifeboat No. 14, went in that direction. When they got within 150 yards of it Officer Lowe fired these shots. They went up to the boat and took therefrom about 25 passengers?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Between 20 and 25. We left 3 dead ones.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> About 25 passengers living, including one woman, and you left 3 dead bodies in the swamped boat. While you were standing beside your boat, which was, I believe, No. 12, on the port side, with Officer Murdoch, you saw him load that lifeboat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Did I understand you correctly last night when you told me that the lifeboat was about 2 1/2 to 3 feet from the ship's side?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> That was No. 10 lifeboat, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And that women hesitated to get into it at the command of Mr. Murdoch, because they could not reach it safely?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> That one woman, in attempting to jump into it, had gone over the side?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; and her foot caught on the rail, and she was suspended in the air.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And little children were thrown into it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Were pitched into it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes. They had them in their arms, chucking them in.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> They were chucked in?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> And No. 10 was not filled, was it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; full to its capacity. [Boat 10 was actually launched with about half its capacity - 30 to 32 people.]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> But you had some difficulty about getting the people to get in in that way?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> Who caught the children as they were thrown into the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> The first child was passed over, sir, and I caught it by the dress. It was dangling. I had to swing it, and a woman caught it. The remainder of the children - there was a fireman there and with the assistance of a young woman they caught the children as they were dropped into the boat. There were none of the children hurt. That was the only accident, with this woman. She seemed a bit nervous. She did not like to jump, at first, and then when she did jump she did not go far enough, and the consequence was she went between the ship and the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> She fell into the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir; she did not fall into the water. Her foot caught on the rail on the next deck and she was pulled in by some men underneath. This woman went up again on the boat deck and took another jump and landed safely in the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Bourne:</span> Do you know who she was?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir; I do not know her name.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Which was the last lifeboat to leave the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> The last lifeboat was No. 10. That was the last boat to leave the ship, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Edward John Buley was on that boat - an able seaman?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; my mate.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> You were both ordered into the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes; by Chief Officer Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> How many men were in that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> There were me, and Buley, a fireman, a steward, and one foreigner. The remainder was all women and children.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Did you have enough men in to row it, to take care of it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Were the men all ordered in?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; they were ordered in by Chief Officer Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Which was the next boat to this one to leave the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I could not tell you, sir. I went away in No. 10, and that was the last boat. That was a big lifeboat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Did you help to load No. 12 and No. 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir. I was on the starboard side, then.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> The boat that preceded No. 10 was what number?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I could not tell you, sir. No. 10 was the last boat, the big boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Did you see the <a href="ship-titanic.html" class="ship-link">Titanic</a> after you rowed away from where she was?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> How far did you go away?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> About 200 yards.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> How much of the bow was under the water when you left?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> She was about 10 feet from the port bow light, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> How far did your boat have to go to get to the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> It would be guesswork if I told you.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> As near as you can tell.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I should say about 50 feet. I could not tell. I was paying so much attention -</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Could you see the boat well after you pulled away from her?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> You could see her when the lights were clear, and then until she gave the final plunge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Did the boat go to pieces or come in two?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> She parted between the third and fourth funnels.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> What makes you say that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> The foremost part was gone, and it seemed as if the engines were all gone out.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> You could see the forepart was all gone and you could see the stern come up horizontally?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> After the forepart had disappeared the stern came up and was horizontal with the surface of the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> And how much of the stern; up to what part of the ship; to the funnels?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> From the after funnel to the ensign mast.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> About how much of the ship was afloat then, after the forepart had gone down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I should say about 200 feet was afloat; that is, of the stern part.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Could you see that clearly in the outline?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> You could see that in the outline. Then she made a sudden plunge, and the stern went right up.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Then she plunged forward and went right down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Plunged forward, perpendicular, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> How long was the stern afloat in that horizontal position?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> About four or five minutes, I should judge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> You were too far away to see whether there were any passengers on the stern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> Yes, sir; I was too far away to see that.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Was there any light in this boat, No. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> No lantern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> No lantern at all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Was there any in No. 12, do you know?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> I could not say about No. 12.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Were there any other supplies in No. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. EVANS:</span> In No. 10, yes, sir; there was in the tank forward, and the aft one was loaded with biscuits and kegs of water, with a small drinking cup.</p></div>
+        <div class="attestation">End of testimony of Frank O. Evans, recalled · Day 8 (complete).</div>
+      </div>
+
+      <div class="lang-content" data-lang="fr">
+        <h2>Témoignage de Frank O. Evans (rappelé)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Evans, je crois que vous m'avez dit avoir servi neuf ans dans la Royal Navy ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Où étiez-vous dans le canot de sauvetage —</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS (intervenant) :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Un instant. Où étiez-vous dans le canot lorsque le canot n&deg; 14, sous le commandement de l'officier Lowe, était amarré au vôtre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur ; il n'était pas amarré à nous. Il est venu vers nous.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Où étiez-vous lorsqu'il est venu vers vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> À l'avant du canot n&deg; 10.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous êtes sorti du canot n&deg; 10 pour monter dans le canot n&deg; 14 avec l'officier Lowe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; sur ses ordres, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous avez dit avoir entendu l'officier Lowe tirer quatre coups de revolver ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Où étiez-vous à ce moment-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> En route pour porter secours au canot pliable qui était envahi par l'eau.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> En chemin depuis l'endroit où vous avez rejoint l'officier Lowe, dans le canot 14, jusqu'au canot pliable qui s'emplissait d'eau et de passagers, hommes et femmes —</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS (intervenant) :</span> Une femme, monsieur. [Rhoda Abbott]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ils avaient de l'eau jusqu'aux chevilles ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; le canot était rempli d'eau à environ 5 ou 6 pouces (env. 13–15 cm) du plat-bord, le haut du canot, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous avez entendu l'officier Lowe et l'avez vu tirer plusieurs coups de revolver ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Dans quelle direction pointait-il le revolver ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> En l'air, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Lui avez-vous demandé pourquoi il tirait ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous a-t-il dit pourquoi il tirait ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Il a dit aux gens de ce canot que c'était pour les avertir de ne pas se précipiter sur le nôtre lorsque nous accosterions.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Combien de personnes aviez-vous dans votre canot, le n&deg; 14, avec Lowe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Nous avions un mort et trois vivants, recueillis parmi les épaves. Cet homme est mort en chemin depuis les épaves, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Cet homme était de forte corpulence ? [William Hoyt]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Un homme très corpulent, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Connaissez-vous son nom ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Était-ce M. Hoyt ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne saurais le dire ; je ne connais pas son nom.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous déboutonné son col ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur ; certains stewards l'ont fait, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À l'extrémité de votre canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Afin qu'il puisse respirer ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; afin qu'il puisse respirer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Étaient-ce là toutes les personnes se trouvant dans le canot n&deg; 14 à ce moment-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; outre l'équipage.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et de combien d'hommes l'équipage se composait-il ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je dirais environ huit ou neuf, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Il y avait donc alors dans votre canot un équipage de huit ou neuf hommes, vous compris ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Y compris l'officier Lowe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ce M. Hoyt, que vous avez repêché vivant, était là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Il était vivant lorsque nous l'avons hissé par-dessus le bord dans le canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous l'avez repêché vivant ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et deux autres personnes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Trois autres, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qui étaient ces trois autres personnes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je n'en ai reconnu deux, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> En avez-vous reconnu un ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; le steward, le jeune Stewart.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Les autres étaient-ils stewards ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne saurais le dire, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ou chauffeurs ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne saurais le dire, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ou soutiers ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne saurais dire, monsieur, lesquels. Je ne les connaissais pas, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous ne savez pas s'ils faisaient partie de l'équipage ou non ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À quelle distance se trouvait ce canot pliable envahi par l'eau du canot n&deg; 14 lorsque vous avez fait route vers lui ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Environ un mille et demi (env. 2,4 km), monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À quelle distance étiez-vous du canot envahi par l'eau lorsque Lowe a tiré ces coups de feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Environ 150 yards (env. 137 m), monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> En vous dirigeant vers lui ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; environ 150 yards (env. 137 m), monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> A-t-il dit quelque chose au moment où il l'a fait ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur ; il a simplement mentionné qu'ils ne devaient pas se précipiter sur le canot, car cela risquait de le faire chavirer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous entendu Lowe tirer trois coups de feu lorsqu'il était affalé du pont du navire vers l'eau dans son canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne l'ai jamais vu, monsieur, lorsque son canot était affalé, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Votre canot a-t-il recueilli le fanaliste ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Lorsque Lowe a tiré ces coups de feu, y avait-il beaucoup de corps flottants autour de votre canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur ; aucun corps flottant, monsieur. Nous nous en étions éloignés.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous vous en étiez éloignés ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur. Ils étaient autour de l'épave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Combien ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je dirais entre 150 et 200. Nous avons eu grand-peine à les traverser pour atteindre l'épave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Le canot pliable, selon ce témoignage, provenait du <a href="ship-titanic.html" class="ship-link">Titanic</a> et était à l'eau depuis environ minuit ou minuit et demi cette nuit-là jusqu'au jour ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; il faisait jour quand nous l'avons aperçu, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Au lever du jour, cet homme a vu environ 20 personnes debout sur ce qu'il supposait être de la glace flottante et, avec l'officier Lowe, dans le canot n&deg; 14, il s'est dirigé de ce côté. Lorsqu'ils sont arrivés à 150 yards (env. 137 m), l'officier Lowe a tiré ces coups de feu. Ils ont accosté le canot et en ont retiré environ 25 passagers ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Entre 20 et 25. Nous avons laissé 3 morts.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senateur Smith :</span> Environ 25 passagers vivants, dont une femme, et vous avez laissé 3 corps dans le canot envahi par l'eau. Pendant que vous étiez près de votre canot, qui était, je crois, le n&deg; 12, à bâbord, avec l'officier Murdoch, l'avez-vous vu charger ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ai-je bien compris hier soir lorsque vous m'avez dit que le canot était à environ 2 pieds et demi ou 3 pieds (env. 0,76–0,91 m) de la coque ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> C'était le canot n&deg; 10, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et que des femmes hésitaient à y monter sur l'ordre de M. Murdoch, parce qu'elles ne pouvaient pas l'atteindre en sécurité ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qu'une femme, en tentant d'y sauter, était passée par-dessus bord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; et son pied s'est pris dans le bastingage, et elle est restée suspendue dans les airs.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et que de petits enfants étaient jetés dedans ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Lancés dedans ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui. Ils les avaient dans les bras et les balançaient dedans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Bourne :</span> Ils étaient balancés dedans ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et le n&deg; 10 n'était pas plein, n'est-ce pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; plein à sa capacité. [Le canot 10 a en réalité été affalé à environ la moitié de sa capacité : 30 à 32 personnes.]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Mais vous avez eu quelques difficultés à faire monter les gens de cette façon ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Bourne :</span> Qui rattrapait les enfants lorsqu'ils étaient jetés dans le canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Le premier enfant a été passé, monsieur, et je l'ai attrapé par sa robe. Il pendait. J'ai dû le balancer et une femme l'a rattrapé. Pour les autres enfants — il y avait un chauffeur là et, avec l'aide d'une jeune femme, ils ont attrapé les enfants lorsqu'ils étaient lâchés dans le canot. Aucun enfant n'a été blessé. Ce fut le seul accident, avec cette femme. Elle semblait un peu nerveuse. Elle ne voulait pas sauter au début, puis quand elle a sauté elle n'est pas allée assez loin, si bien qu'elle s'est retrouvée entre le navire et le canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Bourne :</span> Elle est tombée à l'eau ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur ; elle n'est pas tombée à l'eau. Son pied s'est pris dans le bastingage du pont inférieur et elle a été tirée à l'intérieur par des hommes en dessous. Cette femme est remontée sur le pont des embarcations, a fait un autre saut et a atterri sainement dans le canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Bourne :</span> Savez-vous qui elle était ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur ; je ne connais pas son nom.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Quel a été le dernier canot de sauvetage à quitter le navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Le dernier canot a été le n&deg; 10. C'est le dernier canot à avoir quitté le navire, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Edward John Buley était sur ce canot — un matelot breveté ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; mon camarade.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous avez tous deux reçu l'ordre d'embarquer ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui ; par le chef de quart Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Combien d'hommes y avait-il dans ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Il y avait moi, Buley, un chauffeur, un steward et un étranger. Le reste n'était que des femmes et des enfants.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Aviez-vous assez d'hommes pour le ramer, pour le manœuvrer ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Les hommes ont-ils tous reçu l'ordre d'embarquer ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; ils ont reçu l'ordre du chef de quart Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Quel canot a quitté le navire après celui-ci ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne saurais vous le dire, monsieur. Je suis parti dans le n&deg; 10, et c'était le dernier canot. C'était un grand canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Avez-vous aidé à charger le n&deg; 12 et le n&deg; 14 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur. J'étais à tribord, alors.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Quel numéro portait le canot qui précédait le n&deg; 10 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne saurais vous le dire, monsieur. Le n&deg; 10 était le dernier canot, le grand canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Avez-vous vu le <a href="ship-titanic.html" class="ship-link">Titanic</a> après vous en être éloigné à la rame ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Jusqu'à quelle distance vous êtes-vous éloigné ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Environ 200 yards (env. 183 m).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Quelle partie de l'étrave était sous l'eau lorsque vous êtes partis ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Elle était à environ 10 pieds (env. 3 m) du feu de position bâbord avant, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Quelle distance votre canot a-t-il dû parcourir pour atteindre l'eau ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Ce serait deviner que de vous le dire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Aussi exactement que possible.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je dirais environ 50 pieds (env. 15 m). Je ne saurais dire. J'étais tellement attentif à —</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Voyiez-vous bien le navire après vous en être éloigné ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> On pouvait le voir tant que les lumières étaient nettes, puis jusqu'à son plongeon final.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Le navire s'est-il brisé en morceaux ou en deux ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Il s'est séparé entre la troisième et la quatrième cheminée.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Qu'est-ce qui vous fait dire cela ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> La partie avant avait disparu, et il semblait que les machines avaient toutes disparu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous pouviez voir que l'avant avait disparu et que l'arrière remontait à l'horizontale ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Après la disparition de l'avant, l'arrière est remonté et était horizontal par rapport à la surface de l'eau ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Et quelle partie de l'arrière ; jusqu'à quelle partie du navire ; jusqu'aux cheminées ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> De la cheminée arrière jusqu'au mât de pavillon.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Quelle longueur du navire flottait alors, après que l'avant eut coulé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je dirais qu'environ 200 pieds (env. 61 m) flottaient ; c'est-à-dire de la partie arrière.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Voyiez-vous cela nettement dans la silhouette ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> On le voyait dans la silhouette. Puis elle a fait un plongeon soudain, et l'arrière est monté droit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Puis elle a plongé vers l'avant et a coulé à pic ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> A plongé vers l'avant, perpendiculairement, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Combien de temps l'arrière est-il resté à flot dans cette position horizontale ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Quatre ou cinq minutes environ, j'estime.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Étiez-vous trop loin pour voir s'il y avait des passagers sur l'arrière ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Oui, monsieur ; j'étais trop loin pour le voir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Y avait-il une lumière dans ce canot, le n&deg; 10 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Pas de lanterne ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Aucune lanterne du tout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Y en avait-il une dans le n&deg; 12, le savez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Je ne saurais le dire pour le n&deg; 12.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Y avait-il d'autres provisions dans le n&deg; 10 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. EVANS :</span> Dans le n&deg; 10, oui, monsieur ; il y en avait dans le caisson avant, et celui de l'arrière était chargé de biscuits et de tonnelets d'eau, avec une petite tasse.</p></div>
+        <div class="attestation">Fin du témoignage de Frank O. Evans (rappelé) · Jour 8 (intégral).</div>
+      </div>
+
+      <div class="lang-content" data-lang="es">
+        <h2>Testimonio de Frank O. Evans (recomparecencia)</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Evans, creo que me dijo que había servido nueve años en la Royal Navy.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Dónde estaba en el bote salvavidas —</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS (interrumpiendo):</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Un momento, ahora. ¿Dónde estaba en el bote salvavidas cuando el bote n.&ordm; 14, al mando del oficial Lowe, estaba amarrado a su bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor; no estaba amarrado a nosotros. Vino hacia nosotros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Dónde estaba cuando vino hacia ustedes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> En la proa del bote n.&ordm; 10.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Salió del bote n.&ordm; 10 y subió al bote n.&ordm; 14 con el oficial Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; por órdenes suyas, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Dijo que oyó al oficial Lowe disparar cuatro tiros de revólver.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Dónde estaba en ese momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Yendo en auxilio del bote plegable que estaba anegado.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> En el camino desde el lugar donde se unió al oficial Lowe, en el bote 14, hasta el bote plegable que se estaba anegando y lleno de pasajeros, hombres y mujeres —</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS (interrumpiendo):</span> Una mujer, señor. [Rhoda Abbott]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Tenían el agua hasta los tobillos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; el bote estaba anegado a unas 5 o 6 pulgadas (aprox. 13–15 cm) de la regala, la parte superior del bote, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Oyó al oficial Lowe y lo vio disparar su revólver varias veces?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿En qué dirección apuntó el revólver?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Al aire, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Le preguntó por qué disparaba?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Le dijo por qué disparaba?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Dijo a la gente de este bote que era para advertirles que no se abalanzaran sobre nuestro bote cuando nos abarloáramos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuántas personas tenían en su bote, el n.&ordm; 14, con Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Teníamos un muerto y tres vivos, que recogimos entre los restos. Este hombre murió en el camino desde los restos, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Este hombre era corpulento? [William Hoyt]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Un hombre muy corpulento, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Conoce su nombre?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Era el Sr. Hoyt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No podría decirlo; no conozco su nombre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Le desabrocharon el cuello?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor; lo hicieron algunos camareros, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿En el extremo de su bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Para que pudiera respirar?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; para que pudiera respirar.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Eran esas todas las personas en el bote salvavidas n.&ordm; 14 en ese momento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; además de la tripulación.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y de cuántos constaba la tripulación?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Diría que unos ocho o nueve, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Entonces, en su bote había en ese momento una tripulación de ocho o nueve, incluyéndolo a usted.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Incluyendo al oficial Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Este Sr. Hoyt, a quien recogieron vivo del agua, estaba allí?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Estaba vivo cuando lo pasamos por encima de la borda del bote, al interior del bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Lo recogieron vivo del agua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y otras dos personas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Otras tres, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Quiénes eran esas otras tres personas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No reconocí a dos de ellas, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Reconoció a uno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; al camarero, el joven Stewart.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Los demás eran camareros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No podría decirlo, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿O fogoneros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No podría decirlo, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿O paleros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No podría decir, señor, cuáles. No los conocía, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿No sabe si formaban parte de la tripulación o no?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿A qué distancia estaba este bote plegable anegado del bote salvavidas n.&ordm; 14 cuando partieron hacia él?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Como a una milla y media (aprox. 2,4 km), señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Qué tan cerca estaban del bote anegado cuando Lowe disparó esos tiros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Como a 150 yardas (aprox. 137 m), señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Yendo hacia él?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; como a 150 yardas (aprox. 137 m), señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Dijo algo en el momento en que lo hizo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor; solo mencionó que no debían abalanzarse sobre el bote, ya que podía volcarlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Oyó a Lowe disparar tres tiros cuando lo arriaban desde la cubierta del barco al agua en su bote salvavidas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Nunca lo vi, señor, cuando arriaban su bote, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Recogió su bote salvavidas al guardafaroles?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Al momento en que Lowe disparó esos tiros, ¿había muchos cuerpos flotando alrededor de su bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor; ningún cuerpo flotante, señor. Nos habíamos alejado de ellos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Se habían alejado de ellos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor. Estaban alrededor de los restos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuántos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Calcularía entre 150 y 200. Tuvimos gran dificultad para abrirnos paso entre ellos para llegar a los restos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> El bote plegable, según este testimonio, era del <a href="ship-titanic.html" class="ship-link">Titanic</a> y había estado en el agua desde las 12 en punto, o las 12:30, de esa noche hasta el amanecer.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; era de día cuando lo vimos, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Al amanecer este hombre vio unas 20 personas de pie sobre lo que supuso que era hielo flotante y, en compañía del oficial Lowe, en el bote salvavidas n.&ordm; 14, fue en esa dirección. Cuando llegaron a 150 yardas (aprox. 137 m) el oficial Lowe disparó esos tiros. Se acercaron al bote y sacaron de él unos 25 pasajeros.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Entre 20 y 25. Dejamos 3 muertos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Unos 25 pasajeros vivos, incluida una mujer, y dejaron 3 cadáveres en el bote anegado. Mientras estaba junto a su bote, que era, creo, el n.&ordm; 12, a babor, con el oficial Murdoch, ¿lo vio cargar ese bote salvavidas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Entendí bien anoche cuando me dijo que el bote salvavidas estaba a unos 2 pies y medio o 3 pies (aprox. 0,76–0,91 m) del costado del barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Ese era el bote salvavidas n.&ordm; 10, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y que las mujeres dudaban en subir a él por orden del Sr. Murdoch porque no podían alcanzarlo con seguridad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Que una mujer, al intentar saltar a él, había caído por el costado?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; y su pie quedó atrapado en la barandilla, y quedó suspendida en el aire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y que se arrojaban niños pequeños dentro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Los lanzaban dentro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí. Los tenían en brazos y los echaban dentro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Bourne:</span> ¿Los echaban dentro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y el n.&ordm; 10 no estaba lleno, verdad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; lleno a su capacidad. [El bote 10 fue en realidad arriado con aproximadamente la mitad de su capacidad: 30 a 32 personas.]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Pero tuvieron alguna dificultad para que la gente subiera de ese modo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Bourne:</span> ¿Quién atrapaba a los niños cuando los arrojaban al bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> El primer niño fue pasado, señor, y lo atrapé por el vestido. Colgaba. Tuve que balancearlo y una mujer lo atrapó. Los demás niños —había un fogonero allí y con la ayuda de una mujer joven atraparon a los niños al soltarlos en el bote—. Ningún niño resultó herido. Ese fue el único accidente, con esta mujer. Parecía un poco nerviosa. Al principio no quería saltar, y luego cuando saltó no llegó lo bastante lejos, con la consecuencia de que quedó entre el barco y el bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Bourne:</span> ¿Cayó al agua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor; no cayó al agua. Su pie quedó atrapado en la barandilla de la cubierta inferior y unos hombres de abajo la metieron dentro. Esta mujer subió de nuevo a la cubierta de botes, dio otro salto y aterrizó sana y salva en el bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Bourne:</span> ¿Sabe quién era?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor; no sé su nombre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Cuál fue el último bote salvavidas en abandonar el barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> El último bote salvavidas fue el n.&ordm; 10. Ese fue el último bote en abandonar el barco, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Edward John Buley iba en ese bote, ¿un marinero preferente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; mi compañero.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Les ordenaron a ambos entrar en el bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí; por orden del primer oficial Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Cuántos hombres había en ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Estábamos yo y Buley, un fogonero, un camarero y un extranjero. El resto eran todo mujeres y niños.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Tenían suficientes hombres para remarlo, para cuidarlo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿A todos los hombres les ordenaron subir?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; les ordenó subir el primer oficial Murdoch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Qué bote abandonó el barco después de este?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No podría decírselo, señor. Me fui en el n.&ordm; 10, y ese fue el último bote. Era un bote salvavidas grande.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Ayudó a cargar el n.&ordm; 12 y el n.&ordm; 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor. Estaba en estribor, entonces.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Qué número tenía el bote que precedió al n.&ordm; 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No podría decírselo, señor. El n.&ordm; 10 era el último bote, el bote grande.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Vio el <a href="ship-titanic.html" class="ship-link">Titanic</a> después de alejarse remando de donde estaba?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Qué tan lejos se alejaron?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Unas 200 yardas (aprox. 183 m).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Qué parte de la proa estaba bajo el agua cuando partieron?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Estaba a unos 10 pies (aprox. 3 m) de la luz de proa de babor, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Qué distancia tuvo que recorrer su bote para llegar al agua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sería adivinar si se lo dijera.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Lo más aproximado que pueda decir.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Diría que unos 50 pies (aprox. 15 m). No podría decirlo. Estaba prestando tanta atención a —</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Podía ver bien el barco después de separarse de él?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Se podía ver cuando las luces estaban claras, y luego hasta que dio la inmersión final.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿El barco se hizo pedazos o se partió en dos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Se partió entre la tercera y la cuarta chimenea.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Qué le hace decir eso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> La parte delantera había desaparecido, y parecía como si las máquinas hubieran desaparecido todas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Podía ver que la parte delantera había desaparecido y que la popa subía horizontalmente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Después de desaparecer la parte delantera, la popa subió y quedó horizontal con la superficie del agua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Y qué parte de la popa; hasta qué parte del barco; hasta las chimeneas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Desde la chimenea de popa hasta el asta de la bandera.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Aproximadamente qué parte del barco estaba a flote entonces, después de que se hundiera la parte delantera?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Diría que unos 200 pies (aprox. 61 m) estaban a flote; es decir, de la parte de popa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Podía ver eso claramente en el contorno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Se veía en el contorno. Luego dio una inmersión repentina y la popa subió recta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Luego se hundió de proa y bajó directamente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Se hundió de proa, perpendicular, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Cuánto tiempo estuvo la popa a flote en esa posición horizontal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Unos cuatro o cinco minutos, calcularía.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Estaba demasiado lejos para ver si había pasajeros en la popa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Sí, señor; estaba demasiado lejos para ver eso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Había alguna luz en este bote, el n.&ordm; 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Ningún farol?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> Ningún farol en absoluto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Había alguno en el n.&ordm; 12, lo sabe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> No podría decirlo sobre el n.&ordm; 12.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Había otros suministros en el n.&ordm; 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. EVANS:</span> En el n.&ordm; 10, sí, señor; había en el tanque de proa, y el de popa estaba cargado con galletas y barriles de agua, con una pequeña taza.</p></div>
+        <div class="attestation">Fin del testimonio de Frank O. Evans (recomparecencia) · Día 8 (íntegro).</div>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      Titanic Inquiry Archive &middot; U.S. Senate Investigation (1912) &middot; Public Domain
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED = ['de', 'it', 'en', 'fr', 'es'];
+      const params = new URLSearchParams(window.location.search);
+      let initial = (params.get('lang') || '').toLowerCase();
+      if (!SUPPORTED.includes(initial)) {
+        try { initial = (localStorage.getItem(LANG_KEY) || '').toLowerCase(); } catch (e) {}
+      }
+      if (!SUPPORTED.includes(initial)) initial = 'de';
+      window.setLang = function(lang) {
+        if (!SUPPORTED.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+        document.querySelectorAll('.lang-btn').forEach(b => {
+          b.classList.toggle('active', b.dataset.lang === lang);
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.dataset.lang === lang);
+        });
+      };
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
