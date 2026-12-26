@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfred Crawford (erneute Vernehmung) – Tag 9 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --bg-question: #132238;
+      --bg-stage: #121e30;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+      --link-color: #7ab4e6;
+      --link-hover: #a6cef0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.68;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active,
+    .lang-btn[aria-pressed="true"] {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+    header.witness-hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 22px;
+    }
+    .witness-portrait {
+      width: 96px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      flex-shrink: 0;
+    }
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--gold);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.75rem; font-weight: 400; margin-bottom: 4px; line-height: 1.25; }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    main.transcript-main {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px 28px;
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .lang-content h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .bio-box {
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .bio-box strong {
+      color: var(--gold);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .qa-item { margin-bottom: 10px; }
+    .qa-item p {
+      padding: 10px 14px;
+      border-radius: 6px;
+      border-left: 3px solid transparent;
+    }
+    .qa-item p.question {
+      background: var(--bg-question);
+      border-left-color: var(--gold);
+    }
+    .qa-item p.answer {
+      background: transparent;
+      border-left-color: var(--border);
+    }
+    .qa-item p.stage {
+      background: var(--bg-stage);
+      border-left-color: var(--gold-dim);
+      font-style: italic;
+      color: var(--text-muted);
+    }
+    .speaker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--gold);
+      margin-right: 6px;
+    }
+    a.ship-link {
+      color: var(--link-color);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a.ship-link:hover { color: var(--link-hover); }
+    .attestation {
+      margin-top: 24px;
+      padding: 12px 16px;
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .footer-note {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header.witness-hero { flex-direction: column; text-align: center; }
+      main.transcript-main { padding: 18px 14px; }
+    }
+    @media print {
+      body { background: #ffffff; color: #000000; padding: 0; }
+      .top-bar { display: none !important; }
+      header.witness-hero, main.transcript-main { background: #ffffff; border: none; padding: 0; }
+      .lang-content { display: none !important; }
+      .lang-content.active { display: block !important; }
+      .qa-item p { background: transparent !important; border-left: 2pt solid #666666; }
+      .speaker, .kicker, .lang-content h2, .bio-box strong { color: #000000; }
+      a.ship-link { color: #000000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-9.html" class="back-link">&#8592; Tag 9 / Day 9</a>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="de" class="lang-btn active" aria-pressed="true" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" aria-pressed="false" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" aria-pressed="false" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" aria-pressed="false" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" aria-pressed="false" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <img src="images/Alfed Crawford.jpeg" alt="Alfred Crawford" class="witness-portrait">
+      <div>
+        <div class="lang-content active" data-lang="de">
+          <div class="kicker">Tag 9 &middot; 27. April 1912 &middot; Zeuge 9</div>
+          <h1>Alfred Crawford (erneute Vernehmung)</h1>
+          <p class="subtitle">Steward 1. Klasse der RMS Titanic &middot; Ehepaar Straus, Rettungsboot Nr. 8 &amp; Geisterschiff-Lichter</p>
+        </div>
+        <div class="lang-content" data-lang="it">
+          <div class="kicker">Giorno 9 &middot; 27 aprile 1912 &middot; Testimone 9</div>
+          <h1>Alfred Crawford (richiamato)</h1>
+          <p class="subtitle">Steward di 1&ordf; classe del RMS Titanic &middot; Coniugi Straus, lancia n. 8 e luci misteriose</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <div class="kicker">Day 9 &middot; April 27, 1912 &middot; Witness 9</div>
+          <h1>Alfred Crawford (Recalled)</h1>
+          <p class="subtitle">First-Class Steward, RMS Titanic &middot; Mr. &amp; Mrs. Straus, Lifeboat No. 8 &amp; Mystery Lights</p>
+        </div>
+        <div class="lang-content" data-lang="fr">
+          <div class="kicker">Jour 9 &middot; 27 avril 1912 &middot; T&eacute;moin 9</div>
+          <h1>Alfred Crawford (rappel&eacute;)</h1>
+          <p class="subtitle">Steward de 1re classe du RMS Titanic &middot; M. et Mme Straus, canot n&deg; 8 et feux myst&eacute;rieux</p>
+        </div>
+        <div class="lang-content" data-lang="es">
+          <div class="kicker">D&iacute;a 9 &middot; 27 de abril de 1912 &middot; Testigo 9</div>
+          <h1>Alfred Crawford (recomparecencia)</h1>
+          <p class="subtitle">Camarero de 1.&ordf; clase del RMS Titanic &middot; Sr. y Sra. Straus, bote n.&ordm; 8 y luces misteriosas</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="transcript-main">
+      <!-- DEUTSCH -->
+      <div class="lang-content active" data-lang="de">
+        <h2>Aussage von Alfred Crawford (erneut aufgerufen)</h2>
+        <div class="bio-box">
+          <strong>Biografische Notiz</strong>
+          Alfred Crawford diente als Steward der Ersten Klasse auf der RMS Titanic und wurde am neunten Verhandlungstag erneut befragt. Nach dem Eisbergkontakt weckte er Passagiere, half beim Anlegen von Rettungswesten und beobachtete beim Beladen von Rettungsboot Nr. 8 auf der Backbordseite den Abschied von Isidor und Ida Straus. Auf Befehl von Kapitän Smith stieg er in Boot Nr. 8 ein, ruderte die Nacht über in Richtung zweier vermeintlicher Topplichter (mit der Countess of Rothes am Ruder) und kehrte erst bei Tagesanbruch zur Rettung durch die Carpathia zurück.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich möchte, dass Sie schildern, was Sie unmittelbar nach dem Aufprall in der Nacht des Unfalls getan haben.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nachdem wir zusammengestoßen waren, ging ich hinaus und sah den Eisberg an der Steuerbordseite vorbeiziehen. Dann ging ich zurück und machte bei allen Kabinen die Runde, um nachzusehen, ob alle Passagiere wach waren, und rief sie alle; und während ich herumging, kamen Mr. und Mrs. Bishop [Dickinson und Helen] heraus und fragten mich, was los sei. Ich sagte, wir seien gegen ein Stück Eis gelaufen. Ich wies sie an, in ihre Kabinen zurückzugehen und sich anzuziehen; so viel Kleidung anzuziehen, wie sie könnten; ich glaube nicht, dass unmittelbare Gefahr bestehe. Danach kam ein Herr – ein Mr. Stewart – herunter und bat mich, ihm beim Anziehen zu helfen und ihm die Schuhe zu binden, was ich tat. Er ging an Deck und kam wieder zurück und sagte mir, es sei ernst; man habe den Passagieren gesagt, sie sollten Rettungswesten anlegen. Ich holte die Rettungswesten herunter und band ihm eine um, ebenso anderen. Ich gab sie anderen Damen und Herren an Deck. Danach, während dieser Zeit, sah ich Mr. Ismay aus seiner Kabine kommen, sowie einen Kabinensteward namens Clark, und sie gingen an Deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Welche Nummer hatte die Kabine von Mr. Ismay, falls Sie es wissen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich würde sagen, es war entweder B-48 oder 50.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Auf welchem Deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> B-Deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Fahren Sie fort.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich machte bei allen Kabinen die Runde und sagte Mrs. Rogers [Elisabeth Robert] und Miss Rogers [Georgette Madill], sie sollten sich anziehen, und ich half ihnen, Rettungswesten umzubinden. Nachdem ich alle Passagiere auf dem Bootsdeck gesehen hatte, ging ich selbst auf das Bootsdeck und begab mich zu Rettungsboot Nr. 5.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> War das Ihre Station?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein. Nr. 8 war meine Station. Ich ging auf der Steuerbordseite zu Boot Nr. 5. Ich sah Mr. Murdoch und Mr. Ismay dabei helfen, die Passagiere hineinzubekommen. Sie riefen und halfen allen Frauen ins Boot. Mr. Ismay hielt Mr. Murdoch davon ab, das Boot ein wenig abzufieren, weil das Achternende hängen blieb. Mr. Murdoch rief dem Mann achtern, der das Fall abfierte, zu, er solle die ganze Zeit weiterfieren, sonst werde er ihn schlagen, und sie fierten das Boot ins Wasser ab.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Gut. Was haben Sie dann getan?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nachdem ich hörte, dass sie die Backbordboote abfierten, ging ich um meine eigentliche Station herum.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Welche war Nr. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Welche war Nr. 8. Mr. Wilde, der Leitende Offizier, war dort. Wir füllten jenes Boot zuerst mit Frauen. Mrs. Isidor Straus und ihr Mann waren dort, und sie versuchte, zuerst ins Boot zu steigen. Sie hatte ihr Dienstmädchen vorher ins Boot gesetzt. Sie reichte ihrem Dienstmädchen eine Decke, trat zurück, klammerte sich an ihren Mann und sagte: „Wir sind all diese Jahre zusammen gewesen. Wohin du gehst, gehe ich.“ Danach kam Kapitän Smith zum Boot und fragte, wie viele Männer im Boot seien. Es waren zwei Matrosen. Er befahl mir, ins Boot zu steigen. Er gab mir den Befehl, die Dollen einzusetzen und auf ein Licht zuzuhalten. Er wies mich auf ein Licht dort drüben. Wir ruderten etwa sechs Stunden lang, würde ich sagen, und es waren vier Männer im Boot und eine Dame die ganze Nacht am Ruder.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wissen Sie, welche Dame das war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich habe es seither erfahren. Es war die Countess of Rothes. Sie war eine Gräfin; ihren genauen Namen weiß ich nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Der Kapitän sagte Ihnen, Sie sollten in jenes Boot steigen und auf das Licht zurudern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja; der Kapitän sagte mir, ich solle ins Boot steigen und auf jenes Licht zurudern. Er sagte uns, wir sollten auf das Licht zurudern, die Leute dort an Land bringen und zum Schiff zurückkehren. Wir ruderten bis Tagesanbruch und konnten das Schiff nicht erreichen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Welches Boot war das, Nr. 5?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nr. 8, auf der Backbordseite.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sahen Sie das Licht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir; es waren zwei Lichter.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie weit entfernt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich würde sagen, nicht weiter als 10 Meilen (ca. 16 km).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Was waren sie; waren es Signale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Es waren feste Topplichter, eines am Fockmast und eines am Großmast. Jeder sah sie – alle Damen im Boot. Sie fragten, ob wir dem Dampfer näher kämen, aber wir schienen keinen Fortschritt zu machen, und als der Tag anbrach, sahen wir einen anderen Dampfer herankommen, der sich als die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> erwies; und dann drehten wir um und kamen zurück. Wir waren das am weitesten entfernte Boot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie waren nicht auf die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> zugerudert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein; wir waren in die andere Richtung gerudert.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Auf dieses andere Licht zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie sagen, Sie ruderten wie lange?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Bis wir das Schiff verließen, weil die Damen uns drängten, auf das Schiff zuzurudern.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Bis Tageslicht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und Sie kamen jenem Licht nicht näher?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wir schienen überhaupt keinen Fortschritt zu machen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sagen Sie dem Ausschuss, was jenes Licht Ihrer Meinung nach war.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich bin sicher, dass es ein Dampfer war, denn ein Segelschiff hätte nicht zwei Topplichter.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie weit war es Ihrer Meinung nach von der <a href="ship-titanic.html" class="ship-link">Titanic</a> entfernt, als der Kapitän Ihnen sagte, Sie sollten darauf zurudern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Kapitän Smith konnte das Licht ganz deutlich sehen, da er in die Richtung zeigte, die wir ansteuern sollten. Wir ruderten auf das Licht zu und konnten es nicht erreichen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie kehrten nie zur Bordwand des Schiffes zurück, nachdem Sie es verlassen hatten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir; nicht nachdem wir abgelegt hatten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie viele Passagiere waren in Boot Nr. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich würde sagen zwischen 35 und 40.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie viele Frauen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Alles Frauen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Alles Frauen außer den vier Männern, die Sie erwähnt haben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Irgendwelche Kinder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Gab es an Rettungsboot Nr. 8 irgendein Licht, irgendeine Lampe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir; der Lampenwärter brachte lange vor dem Abfieren ins Wasser ein Licht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hemming?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Bekamen Sie die Lampe von ihm?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hatte er noch andere Lampen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja; er hatte eine Handvoll Lampen und brachte sie zu allen Booten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Er hatte viele Lampen und verteilte sie an alle Boote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und Sie sahen, wie er das tat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Das tat ich; ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und er übergab Ihnen eine?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Er übergab Boot Nr. 8 eine; ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und war sie in einem Zustand, um zu brennen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wir zündeten sie an und hielten sie brennend. Der Docht sank immer wieder ab, aber wir hoben ihn an und zündeten sie wieder an. In der Lampe war reichlich Öl.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> War das das einzige Boot, bei dessen Beladung Sie halfen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein; ich war in Boot Nr. 5. Ich war dort und half Mr. Ismay, die Falle freizumachen, nachdem sie es abfierten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Auf welcher Seite des Bootes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Auf der Steuerbordseite von Nr. 5. Ich ging erst nach einer ganzen Weile an Deck, weil der Befehl lautete, zuerst die Passagiere aus dem Weg zu bringen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sahen Sie irgendwelche Positionslichter an diesem Schiff, auf das der Kapitän Sie zurudern hieß?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein; ich könnte nicht sagen, dass ich Positionslichter gesehen habe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sahen Sie mehr von jenem Licht, als Sie jetzt beschrieben haben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein. Bei Tagesanbruch schien es zu verschwinden. Wir drehten um und kamen zurück.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sahen Sie irgendwelche Raketen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir; reichlich viele stiegen von der <a href="ship-titanic.html" class="ship-link">Titanic</a> auf, und es wurde Morsecode verwendet.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Auch der Morsecode?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sahen Sie Raketen von einem anderen Schiff?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie lange dauerte es, nachdem Sie von der Bordwand der <a href="ship-titanic.html" class="ship-link">Titanic</a> abgelegt hatten, bis jenes Schiff sank?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Es war einige Zeit, nachdem wir abgelegt hatten; wahrscheinlich eine Stunde oder anderthalb Stunden.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ruderten Sie während jener Zeit auf jenes Licht zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, das taten wir, und einige sagten, wir sollten es nicht tun; aber wir sagten, das sei der Befehl des Kapitäns.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie ruderten geradewegs auf jenes Licht zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Geradewegs auf das Licht zu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und kehrten nicht um?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Bis Sie bei Tageslicht umdrehten, um zur <a href="ship-carpathia.html" class="ship-link">Carpathia</a> zu fahren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Sie sahen zwei Dampferlichter, Mr. Crawford, nicht wahr?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Zwei Lichter; ein Dampferlicht; ein Dampfer mit zwei Lichtern. Ein Dampfer führt zwei Lichter, eines am Fockmast und eines am Großmast.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Das eine war etwas höher als das andere?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir; das hintere Licht war höher als das vordere.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Sie können sich darin nicht täuschen, oder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir; ich bin sicher. Jeder in den Booten war sich darin sicher. Wir alle dachten, sie käme auf uns zu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Schien sie sich dann auf Sie zuzubewegen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein; sie schien eher festzustehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Sie dachten, sie käme auf Sie zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wir dachten, sie käme auf uns zu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Warum dachten Sie, sie käme auf Sie zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Manchmal schien sie näher zu kommen; zu anderen Zeiten schien sie sich von uns zu entfernen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Jene Lichter blieben sichtbar, bis es Tageslicht wurde, nicht wahr?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Burton:</span> Sie sagen, andere im Boot erkannten jene Lichter?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir; alle Damen. Die Dame am Ruder sah es.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie weit entfernt konnten Sie jene Lichter sehen? Haben Sie Erfahrung, die es Ihnen erlaubt zu beurteilen, wie weit jenes Schiff von Ihnen entfernt war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich würde sagen, höchstens 10 Meilen (ca. 16 km); denn da man in einem niedrigen Boot sitzt, kann man nicht so weit sehen, als wenn man hoch oben ist.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Aber Sie konnten die Lichter sehr deutlich sehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Sehr deutlich; ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie kam es, dass Sie, als der Tag anbrach und die Sonne aufging, kein Schiff sehen konnten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Das könnte ich nicht sagen. Wir sahen das andere Schiff auf uns zukommen und drehten dafür um.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Aber Sie konnten nichts im Sinne eines Schiffes oder Fahrzeugs oder irgendetwas sehen, wo diese Lichter waren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Kann man ein Schiff in 10 Meilen (ca. 16 km) Entfernung unter diesen Bedingungen nicht sehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wir suchten nicht nach ihr, nachdem wir die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> herankommen sahen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> In welcher Richtung erschien die <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Sie kam in dieser Richtung herauf (zeigt es), und wir ruderten in jene Richtung.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wissen Sie, auf welchem Kurs Sie Ihr Boot bewegten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein; das könnte ich nicht sagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie könnten es nicht sagen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sahen Sie das Nordlicht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich habe es nicht bemerkt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wissen Sie, ob Sie sich nach Westen bewegten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich kenne den Kompass nicht und könnte es nicht sagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie erinnern sich nicht, das Nordlicht beobachtet zu haben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie konnten nicht an den Sternen erkennen, in welcher Richtung Sie sich bewegten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Bewegten Sie sich in der Richtung, in der sich die <a href="ship-titanic.html" class="ship-link">Titanic</a> bewegte, als sie unterging?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein; wir waren in der anderen Richtung; dorthin (zeigt es).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> In welche Richtung?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Die <a href="ship-titanic.html" class="ship-link">Titanic</a> bewegte sich dorthin; wir waren dorthin (zeigt es).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Angenommen, die <a href="ship-titanic.html" class="ship-link">Titanic</a> fuhr nach Westen; dann gingen Sie nach Nordwesten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wenn die <a href="ship-titanic.html" class="ship-link">Titanic</a> hier entlangkam, gingen wir quer dorthin, geradewegs auf das Licht zu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wenn sich die <a href="ship-titanic.html" class="ship-link">Titanic</a> nach Westen bewegte, bewegten Sie sich nach Südwesten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wahrscheinlich so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Auf das Licht zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Und dann erschien die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> in welcher Richtung?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Sie kam genau dort herauf und begann, die Boote aufzunehmen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie kam also von Nordosten aus Ihrer Sicht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wahrscheinlich so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Angenommen, Sie waren nach Südwesten gefahren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie erschien aus Nordosten. Wie weit war die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> entfernt, als Sie sie sahen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Sahen die Lichter?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Ja.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Der Kapitän sah die Lichter von der Brücke aus.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Ich meine, wie weit war die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> entfernt, als Sie sie zum ersten Mal sahen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Wir wussten nicht, dass es die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> war. Wir sahen einen Dampfer herankommen und konnten sehen, dass er die Boote aufnahm. Dann drehten wir um und steuerten auf sie zu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie weit war sie entfernt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Drei oder vier Meilen (ca. 4,8–6,4 km) entfernt.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Das Erste, was Sie von ihr sahen, war, als sie scheinbar die anderen Boote aufnahm?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Dann ruderten Sie zurück?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ruderten direkt zurück; ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie viele Männer hatten Sie an den Rudern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Vier, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wer waren sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Zwei Matrosen, ein Mann aus der Küche und ich selbst.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Kennen Sie die Namen der Matrosen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich kenne nur einen Mann namens Jones. Die anderen kenne ich nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Das waren die einzigen Männer im Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Das waren die einzigen Männer im Boot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Die übrigen waren alles Frauen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Irgendwelche Kinder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie hatten ungefähr wie viele in jenem Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich würde sagen zwischen 35 und 40, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Erkannten Mr. und Mrs. Straus Sie, als sie zu Ihrem Rettungsboot kamen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Das könnte ich nicht sagen, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Erkannten Sie sie dann?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich erkannte sie; ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Das ist alles.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich danke Ihnen, Sir.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Der Zeuge wird entlassen.)</p></div>
+        <div class="attestation">Ende der erneuten Aussage von Alfred Crawford &middot; Tag 9 (vollständig).</div>
+      </div>
+
+      <!-- ITALIANO -->
+      <div class="lang-content" data-lang="it">
+        <h2>Testimonianza di Alfred Crawford (richiamato)</h2>
+        <div class="bio-box">
+          <strong>Nota biografica</strong>
+          Alfred Crawford prestava servizio come steward di prima classe sul RMS Titanic e fu richiamato a deporre nella nona giornata di udienze. Dopo l'impatto con l'iceberg svegliò i passeggeri, aiutò ad allacciare i giubbotti di salvataggio e, durante il caricamento della lancia n. 8 sul lato di sinistra, assistette all'addio di Isidor e Ida Straus. Su ordine del comandante Smith salì sulla lancia n. 8, remò per tutta la notte verso due presunti fanali di testa d'albero (con la contessa di Rothes al timone) e rientrò solo all'alba per il recupero da parte del Carpathia.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vorrei che riferisse ciò che fece subito dopo l'impatto la notte dell'incidente.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Dopo l'urto uscii e vidi l'iceberg che passava lungo il lato di dritta. Poi rientrai e feci il giro di tutte le cabine per verificare che tutti i passeggeri fossero svegli e li chiamai tutti; mentre facevo il giro, il signor e la signora Bishop [Dickinson e Helen] uscirono e mi chiesero cosa stesse succedendo. Dissi che avevamo urtato un pezzo di ghiaccio. Dissi loro di tornare nelle proprie cabine e vestirsi; di indossare quanti più abiti possibile; che non pensavo vi fosse un pericolo immediato. In seguito scese un signore — un signor Stewart — che mi chiese di aiutarlo a vestirsi e ad allacciargli le scarpe, e così feci. Salì sul ponte e tornò di nuovo dicendomi che era grave; che avevano detto ai passeggeri di indossare i giubbotti di salvataggio. Portai giù i giubbotti e glie ne allacciai uno, così come ad altri. Ne diedi ad altre signore e signori sul ponte. Dopo di ciò, in quel lasso di tempo, vidi uscire dalla sua cabina il signor Ismay, insieme a uno steward di cabina di nome Clark, e salirono sul ponte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Qual era il numero della cabina del signor Ismay, se lo sa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Direi che era la B-48 oppure la 50.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Su quale ponte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Ponte B.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Continui.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Feci il giro di tutte le cabine e dissi alla signora Rogers [Elisabeth Robert] e alla signorina Rogers [Georgette Madill] di vestirsi, e le aiutai ad allacciare i giubbotti di salvataggio. Dopo aver visto tutti i passeggeri sul ponte lance, salii anch'io sul ponte lance e andai alla lancia di salvataggio n. 5.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era quella la sua stazione?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No. La n. 8 era la mia stazione. Andai sul lato di dritta alla lancia n. 5. Vidi il signor Murdoch e il signor Ismay aiutare a far salire i passeggeri. Chiamavano e aiutavano tutte le donne a entrare nella lancia. Il signor Ismay fermò un attimo il signor Murdoch dall'ammainare la lancia perché l'estremità poppiera si stava impigliando. Il signor Murdoch gridò all'uomo a poppa che ammainava il paranco di continuare a calare senza fermarsi, altrimenti lo avrebbe picchiato, e ammainarono la lancia in acqua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Bene. Che cosa fece allora?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Dopo aver sentito che stavano ammainando le lance di sinistra, andai verso la mia postazione corretta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Che era la n. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Che era la n. 8. C'era il signor Wilde, il primo ufficiale. Riempimmo prima quella lancia con donne. C'erano la signora Isidor Straus e suo marito, ed ella provò a salire per prima nella lancia. Aveva fatto sistemare la sua cameriera nella lancia poco prima. Le porse una coperta, fece un passo indietro, si strinse al marito e disse: «Siamo stati insieme tutti questi anni. Dove vai tu, vado anch'io.» Dopo di che venne il comandante Smith alla lancia e chiese quanti uomini ci fossero a bordo. C'erano due marinai. Mi disse di salire nella lancia. Mi ordinò di mettere gli scalmi e di vogare verso un fanale. Mi indicò un fanale laggiù. Remammo per circa sei ore, direi, ed eravamo quattro uomini nella lancia e una signora al timone per tutta la notte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sa chi fosse quella signora?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> L'ho saputo in seguito. Era la contessa di Rothes. Era una contessa; non conosco esattamente il suo nome proprio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Il comandante le disse di salire su quella lancia e di remare verso il fanale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì; il comandante mi disse di salire nella lancia e di remare verso quel fanale. Ci disse di remare verso il fanale, far sbarcare lì le persone e tornare alla nave. Remammo fino all'alba e non riuscimmo a raggiungere la nave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quale lancia era quella, la n. 5?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> La n. 8, sul lato di sinistra.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vide il fanale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore; c'erano due fanali.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> A che distanza?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Direi non più lontano di 10 miglia (ca. 16 km).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Che cos'erano; erano segnali?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Erano fanali fissi di testa d'albero, uno a prora e uno a maestra. Tutti li videro — tutte le signore nella lancia. Chiesero se ci stavamo avvicinando al piroscafo, ma non sembravamo fare alcun progresso, e quando spuntò il giorno vedemmo arrivare un altro piroscafo che si rivelò essere il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>; allora facemmo dietrofront e tornammo indietro. Eravamo la lancia più lontana.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non avevate remato verso il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No; avevamo remato nell'altra direzione.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Verso quell'altro fanale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dice che avete remato per quanto tempo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Finché non lasciammo la nave, perché le signore ci esortavano a remare verso la nave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Fino alla luce del giorno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E non vi avvicinaste a quel fanale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non sembravamo fare alcun progresso, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dica alla commissione cosa pensa che fosse quel fanale.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sono sicuro che fosse un piroscafo, perché un veliero non avrebbe due fanali di testa d'albero.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanto crede che fosse distante dal <a href="ship-titanic.html" class="ship-link">Titanic</a> quando il comandante le disse di remare verso di esso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Il comandante Smith riusciva a vedere il fanale abbastanza chiaramente, poiché indicò la direzione che dovevamo prendere. Remammo verso il fanale e non potemmo raggiungerlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non tornaste mai sottobordo alla nave dopo averla lasciata?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore; non dopo che ci allontanammo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanti passeggeri c'erano nella lancia n. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Direi tra 35 e 40.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quante donne?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Tutte donne.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Tutte donne tranne i quattro uomini a cui ha fatto riferimento?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Qualche bambino?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> C'era qualche luce sulla lancia di salvataggio n. 8, qualche lampada?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore; il lampista portò una luce molto prima che fossimo ammainati in acqua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Hemming?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ricevette la lampada da lui?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Aveva altre lampade?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì; aveva una manciata di lampade e le portava a tutte le lance.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Aveva molte lampade e le distribuiva a tutte le lance?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E lo ha visto farlo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E ne consegnò una a lei?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Ne consegnò una alla lancia n. 8; sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ed era in condizione di bruciare?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> La accendemmo e la tenemmo accesa. Lo stoppino continuava a calare, ma lo alzavamo e la riaccendevamo. C'era molto olio nella lampada.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era quella l'unica lancia che aiutò a caricare?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No; ero nella lancia n. 5. Ero lì ad aiutare il signor Ismay a liberare i paranchi dopo che la stavano ammainando.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Su quale lato della lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sul lato di dritta della n. 5. Non salii sul ponte se non dopo un bel po', perché l'ordine era di far sgombrare prima i passeggeri.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vide fanali laterali su quella nave verso cui il comandante le disse di remare?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No; non potrei dire di aver visto fanali laterali.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vide altro di quel fanale oltre a quanto ha ora descritto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No. All'alba sembrò sparire. Girammo e tornammo indietro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vide dei razzi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore; ne partirono parecchi dal <a href="ship-titanic.html" class="ship-link">Titanic</a>, e fu usato il codice Morse.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Anche il codice Morse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vide razzi da qualche altra nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dopo che vi foste allontanati dalla fiancata del <a href="ship-titanic.html" class="ship-link">Titanic</a>, quanto tempo passò prima che quella nave affondasse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Fu qualche tempo dopo che ci allontanammo; probabilmente un'ora o un'ora e mezza.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Durante quel tempo remavate verso quel fanale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, lo facevamo, e alcuni dicevano di non farlo; ma noi dicevamo che quello era l'ordine del comandante.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Remavate dritto verso quel fanale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Dritto verso il fanale.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E non tornaste indietro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Finché non giraste per andare verso il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, alla luce del giorno?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Ha visto due fanali di piroscafo, signor Crawford, non è vero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Due fanali; un fanale di piroscafo; un piroscafo con due fanali. Un piroscafo porta due fanali, uno a prora e uno a maestra.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Uno era un po' più alto dell'altro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore; il fanale poppiero era più alto di quello prodiero.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Non può essersi sbagliato su questo, vero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore; sono sicuro. Tutti nelle lance ne erano sicuri. Tutti pensavamo che stesse venendo verso di noi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Sembrava allora muoversi verso di voi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No; sembrava piuttosto fermo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Pensavate che stesse venendo verso di voi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Pensavamo che stesse venendo verso di noi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Perché pensavate che stesse venendo verso di voi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> A volte sembrava avvicinarsi; altre volte sembrava allontanarsi da noi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Quei fanali rimasero visibili finché non fece giorno, vero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Burton:</span> Dice che altri nella lancia riconobbero quei fanali?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore; tutte le signore. La signora al timone lo vide.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> A che distanza potevate vedere quei fanali? Ha avuto un'esperienza tale da poter giudicare quanto fosse lontana quella nave da voi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Direi non più di 10 miglia (ca. 16 km) al massimo; perché, stando in una barca bassa, non si può vedere come da un punto elevato.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Ma potevate vedere i fanali molto distintamente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Molto distintamente; sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Com'è che, quando spuntò il giorno e sorse il sole, non potevate vedere alcuna nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non saprei dire. Vedemmo l'altra nave venire verso di noi e ci voltammo per andarle incontro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Ma non potevate vedere nulla che somigliasse a una nave o imbarcazione, o altro, dove c'erano quei fanali?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Non si può vedere una nave a 10 miglia (ca. 16 km) di distanza, in quelle condizioni?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non la cercammo dopo aver visto arrivare il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> In quale direzione apparve il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Veniva su da questa parte (indica), e noi stavamo remando da quella parte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Sa su quale rotta stavate muovendo la vostra lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No; non saprei dirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Non saprebbe dirlo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Vide l'aurora boreale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non ci feci caso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Sa se vi stavate muovendo verso ovest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non conosco la bussola e non saprei dirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Non ricorda di aver osservato l'aurora boreale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Non riusciva a capire dalle stelle in quale direzione vi stavate muovendo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Vi muovevate nella direzione in cui si muoveva il <a href="ship-titanic.html" class="ship-link">Titanic</a> quando affondò?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No; eravamo dall'altra parte; da quella parte (indica).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Da quale parte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Il <a href="ship-titanic.html" class="ship-link">Titanic</a> si muoveva da questa parte; noi eravamo da quella parte (indica).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Supponiamo che il <a href="ship-titanic.html" class="ship-link">Titanic</a> stesse andando a ovest; allora voi andaste a nord-ovest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Se il <a href="ship-titanic.html" class="ship-link">Titanic</a> veniva lungo questa rotta, noi andammo di traverso da quella parte, dritto verso il fanale.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Se il <a href="ship-titanic.html" class="ship-link">Titanic</a> si muoveva verso ovest, voi vi muovevate verso sud-ovest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Probabilmente sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Verso il fanale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> E poi il <a href="ship-carpathia.html" class="ship-link">Carpathia</a> apparve in quale direzione?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Venne proprio da quella parte e iniziò a raccogliere le lance.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Veniva quindi da nord-est rispetto a voi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Probabilmente sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Supponendo che foste andati a sud-ovest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Apparve da nord-est. Quanto era lontano il <a href="ship-carpathia.html" class="ship-link">Carpathia</a> quando lo vedeste?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Vedemmo i fanali?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Sì.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Il comandante vide i fanali dal ponte di comando.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Intendo dire: quanto era lontano il <a href="ship-carpathia.html" class="ship-link">Carpathia</a> quando lo vedeste per la prima volta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non sapevamo che fosse il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>. Vedemmo un piroscafo avvicinarsi e potevamo vedere che stava raccogliendo le lance. Allora facemmo dietrofront e ci dirigemmo verso di lui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quanto era lontano?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Tre o quattro miglia (ca. 4,8–6,4 km) di distanza.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> La prima volta che lo vedeste fu quando sembrò raccogliere le altre lance?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Poi remaste indietro?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Remammo proprio indietro; sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quanti uomini avevate ai remi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Quattro, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Chi erano?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Due marinai, un uomo della cucina e me stesso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Conosce i nomi dei marinai?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Conosco solo un uomo di nome Jones. Gli altri non li conosco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Erano quelli i soli uomini nella lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Erano quelli i soli uomini nella lancia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Gli altri erano tutte donne?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Qualche bambino?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Avevate circa quante persone in quella lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Direi tra 35 e 40, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Il signor e la signora Straus la riconobbero quando vennero alla sua lancia di salvataggio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non saprei dire, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Li riconobbe allora?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Li riconobbi; sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> È tutto.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> La ringrazio, signore.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Il testimone viene congedato.)</p></div>
+        <div class="attestation">Fine della nuova testimonianza di Alfred Crawford &middot; Giorno 9 (integrale).</div>
+      </div>
+      <!-- ENGLISH -->
+      <div class="lang-content" data-lang="en">
+        <h2>Testimony of Alfred Crawford (Recalled)</h2>
+        <div class="bio-box">
+          <strong>Biographical Note</strong>
+          Alfred Crawford served as a First-Class steward aboard the RMS Titanic and was recalled on the ninth day of hearings. After the impact he roused passengers, assisted with lifebelts, and witnessed the farewell of Isidor and Ida Straus during the loading of Lifeboat No. 8 on the port side. Ordered into Boat No. 8 by Captain Smith, he pulled through the night toward two apparent masthead lights (with the Countess of Rothes at the tiller) and returned only at daybreak for rescue by the Carpathia.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I would like you to state what you did just after the impact on the night of the accident.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> After we struck I went out and saw the iceberg passing along the starboard side. Then I went back and went around to all the staterooms to see that all the passengers were up and called all those; and as I was going around Mr. and Mrs. Bishop [Dickinson and Helen] came out and asked me what was the matter. I said we had run into a piece of ice. I told them to go back to their rooms and dress; to put on as much of their clothes as they could; that I did not think there was any immediate danger. Afterwards a gentleman - a Mr. Stewart - came down and asked me to help dress him, and to tie his shoes, and I did so. He went on deck and came back again and told me that it was serious; that they had told passengers to put on lifebelts. I got the lifebelts down and tied one on him, and also one on others. I gave them to other ladies and gentlemen on the deck. After that, during that time, I saw Mr. Ismay come out of his room, and a bedroom steward named Clark, and went on deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What was the number of Mr. Ismay's room, if you know?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I should say it was either B-48 or 50.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> On which deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> B deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Go ahead.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I went around to all the staterooms and told Mrs. Rogers [Elisabeth Robert] and Miss Rogers [Georgette Madill] to dress, and I helped tie lifebelts on them. After I saw all the passengers on the boat deck, I went on the boat deck myself, and I went to No. 5 lifeboat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was that your station?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No. No. 8 was my station. I went on the starboard side to No. 5 boat. I saw Mr. Murdoch and Mr. Ismay helping to get the passengers in. They were calling out and assisting all the women into the boat. Mr. Ismay stopped Mr. Murdoch from lowering the boat a bit because the after-end was getting hung up. Mr. Murdoch called out to the aft man that was lowering the fall to lower away all the time, that he would beat him, and they lowered the boat to the water.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> All right. What did you do then?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> After I heard they were lowering away the port boats, I went around to my proper station.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Which was No. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Which was No. 8. Mr. Wilde, the chief officer, was there. We filled that boat up with women first. Mrs. Isidor Straus and her husband were there, and she made an attempt to get into the boat first. She had placed her maid in the boat previous to that. She handed her maid a rug, and she stepped back and clung to her husband and said "We have been together all these years. Where you go I go." After that Capt. Smith came to the boat and asked how many men were in the boat. There were two sailors. He told me to get into the boat. He gave me orders to ship the row-locks and to pull for a light. He directed me to a light over there. We were pulling for about six hours, I should say, and there were four men in the boat and a lady at the tiller all night.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Do you know what lady that was?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I have found out since. It was the Countess of Rothes. She was a countess; I do not know exactly her proper name.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> The captain told you to get into that boat and row toward the light?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes; the captain told me to get in the boat and row toward that light. He told us to row for the light and to land the people there and come back to the ship. We pulled until daybreak and we could not catch the ship.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What boat was that, No. 5?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No. 8, on the port side.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you see the light?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir; there were two lights.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How far away?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I should say it was not farther than 10 miles (approx. 16 km).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What were they; were they signals?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> They were stationary masthead lights, one on the fore and one on the main. Everybody saw them - all the ladies in the boat. They asked if we were drawing nearer to the steamer, but we could not seem to make any headway, and when day broke we saw another steamer coming up which proved to be the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>; and then we turned around and came back. We were the farthest boat away.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You had not been rowing toward the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No; we had been rowing the other way.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Toward this other light?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You say you rowed how long?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Until we left the ship, because the ladies urged us to pull for the ship.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Until daylight?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And you got no nearer to that light?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> We did not seem to be making any headway at all, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Tell the committee what you think that light was.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I am sure it was a steamer, because a sailing ship would not have two masthead lights.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How far do you think it was away from the <a href="ship-titanic.html" class="ship-link">Titanic</a> when the captain told you to row toward it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Capt. Smith could see the light quite plain, as he pointed in the direction that we were to make for. We pulled toward the light, and we could not reach it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You never returned to the ship's side after you left it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir; not after we left.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How many passengers were in boat No. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I should say between 35 and 40.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How many women?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> All women.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> All women except the four men that you have referred to?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Any children?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was there any light on lifeboat No. 8, was there any lamp?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir; the lamp trimmer brought a light long before we were lowered into the water.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Hemming?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you get the lamp from him?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did he have other lamps?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes; he had a handful of lamps, taking them to all the boats.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> He had a lot of lamps and was distributing them to all the boats?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And you saw him do so?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I did; yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And he handed one to you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> He handed one to No. 8 boat; yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And was it in condition to burn?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> We lighted it and kept it burning. The wick kept falling down, but we kept raising it and lighting it. There was plenty of oil in the lamp.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was that the only boat you assisted in loading?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No; I was in No. 5 boat. I was over there assisting Mr. Ismay to clear the falls after they were lowering it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> On which side of the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> The starboard side of No. 5. I did not go on the deck until quite a while, because the order was to clear the passengers out first.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you see any side lights on this boat that the captain told you to pull for?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No; I could not say I saw any side lights.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you see any more of that light than you have now described?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No. At daybreak it seemed to disappear. We came around and came back.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you see any rockets?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir; plenty of them went up from the <a href="ship-titanic.html" class="ship-link">Titanic</a>, and the Morse code was used.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> The Morse code, also?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you see any rockets from any other ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> After you got away from the side of the <a href="ship-titanic.html" class="ship-link">Titanic</a>, how long was it before that vessel sank?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> It was sometime after we got away; probably an hour or an hour and a half.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> During that time were you pulling toward that light?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes; we were, and some of them said not to do it; but we said that that was the captain's order.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You pulled right for that light?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Right straight for the light.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And did not turn back?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Until you turned to go to the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, at daylight?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> You saw two steamer lights, Mr. Crawford, did you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Two lights; one steamer light; one steamer with two lights. A steamer carries two lights, one on the fore and one on the main.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> One was a little higher than the other?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir; the after light was higher than the foremost.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> You can not be deceived about that, can you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir; I am positive. Everyone in the boats was positive of that. We all thought she was making toward us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> Did she seem then to be moving toward you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No; she seemed more like she was stationary.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> You thought she was coming toward you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> We thought she was coming toward us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> Why did you think she was coming toward you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Sometimes she seemed to get closer; other times she seemed to be getting away from us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> Those lights remained visible until it became daylight, did they?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator BURTON:</span> You say others in the boat recognized those lights?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir; all the ladies. The lady with the tiller saw it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How far away could you see those lights? Have you had any experience to enable you to judge how far that ship was away from you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I should say it would not be any more than 10 miles (approx. 16 km) at the moat; because, being in a low boat, you can not see like being raised high.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> But you could see the lights very distinctly?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Very distinctly; yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How was it that when day broke, and the sun rose, you could not see any ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I could not say. We saw the other ship coming to us, and we turned around for it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> But you could see nothing in the way of a ship or vessel, or anything, where these lights were?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Can you not see a ship 10 miles (approx. 16 km) off, under those conditions?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> We did not look for her after we saw the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> coming up.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> In what direction did the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> appear?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> She came up this way (indicating), and we were pulling over that way.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Do you know on what course you were moving your boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No; I could not say.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You could not tell?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you see the Northern Lights?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I did not notice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Do you know whether you were moving west?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I do not know the compass, and I could not say.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You do not remember observing the Northern Lights?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You could not tell from the stars in which direction you were moving?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did you move in the direction in which the <a href="ship-titanic.html" class="ship-link">Titanic</a> was moving when she went down?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No; we were the other way; that way (indicating).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Which way?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> The <a href="ship-titanic.html" class="ship-link">Titanic</a> was moving this way; we were that way (indicating).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Suppose the <a href="ship-titanic.html" class="ship-link">Titanic</a> was going west; then you went northwest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> If the <a href="ship-titanic.html" class="ship-link">Titanic</a> was coming along this way we went across that way, straight for the light.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> If the <a href="ship-titanic.html" class="ship-link">Titanic</a> was moving west you moved southwest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Probably so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Toward the light?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> And then the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> appeared in what direction?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> She came right up around and started to pick up the boats.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> She came from the northeast from you, then?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Probably so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Assuming you had been going southwest?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> She appeared from the northeast. How far away was the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> when you saw her?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Saw the lights?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Yes.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> The captain saw the lights from the bridge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> I mean, how far away was the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> when you first saw her?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> We did not know it was the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>. We saw a steamer coming up, and we could see she was picking up the boats. Then we turned around and made for her.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How far away was she?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Three or four miles (approx. 4.8–6.4 km) away.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> The first you saw of her was when she appeared to be picking up the other boats?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Then you rowed back?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Pulled right back; yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How many men did you have at the oars?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Four, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Who were they?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Two sailors, a man out of the kitchen, and myself.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Do you know the names of the sailors?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I only know a man named Jones. The others I do not know.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Those were the only men in the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Those were the only men in the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> The others were all women?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Any children?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You had about how many in that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I should say between 35 and 40, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did Mr. and Mrs. Straus recognize you when they came to your lifeboat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I could not say, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you recognize them?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I recognized them; yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> That is all.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I thank you, sir.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (Witness Excused.)</p></div>
+        <div class="attestation">End of recalled testimony of Alfred Crawford &middot; Day 9 (complete).</div>
+      </div>
+
+      <!-- FRANÇAIS -->
+      <div class="lang-content" data-lang="fr">
+        <h2>Témoignage de Alfred Crawford (rappelé)</h2>
+        <div class="bio-box">
+          <strong>Notice biographique</strong>
+          Alfred Crawford servait comme steward de première classe à bord du RMS Titanic et fut rappelé lors de la neuvième journée d'audience. Après le choc, il réveilla des passagers, aida à attacher des gilets de sauvetage et assista, lors du chargement du canot n° 8 à bâbord, aux adieux d'Isidor et Ida Straus. Sur ordre du commandant Smith, il monta dans le canot n° 8, rama toute la nuit en direction de deux feux de tête de mât présumés (avec la comtesse de Rothes à la barre) et ne revint qu'à l'aube pour être recueilli par le Carpathia.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je voudrais que vous déclariez ce que vous avez fait juste après le choc, la nuit de l'accident.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Après l'impact, je suis sorti et j'ai vu l'iceberg longer le côté tribord. Puis je suis retourné faire le tour de toutes les cabines pour m'assurer que tous les passagers étaient debout et je les ai tous appelés ; pendant que je faisais ma ronde, M. et Mme Bishop [Dickinson et Helen] sont sortis et m'ont demandé ce qui se passait. J'ai dit que nous avions heurté un bloc de glace. Je leur ai dit de retourner dans leur cabine et de s'habiller ; de mettre autant de vêtements qu'ils le pouvaient ; que je ne pensais pas qu'il y ait de danger immédiat. Ensuite, un monsieur — un M. Stewart — est descendu et m'a demandé de l'aider à s'habiller et à lacer ses chaussures, ce que j'ai fait. Il est monté sur le pont et est revenu me dire que c'était grave ; qu'on avait dit aux passagers de mettre des gilets de sauvetage. J'ai descendu les gilets de sauvetage et lui en ai attaché un, ainsi qu'à d'autres. J'en ai donné à d'autres dames et messieurs sur le pont. Après cela, durant ce laps de temps, j'ai vu M. Ismay sortir de sa cabine, ainsi qu'un steward de cabine nommé Clark, et ils sont montés sur le pont.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel était le numéro de la cabine de M. Ismay, si vous le savez ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je dirais que c'était soit B-48, soit 50.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Sur quel pont ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Le pont B.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Poursuivez.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> J'ai fait le tour de toutes les cabines et j'ai dit à Mme Rogers [Elisabeth Robert] et à Mlle Rogers [Georgette Madill] de s'habiller, et je les ai aidées à attacher des gilets de sauvetage. Après avoir vu tous les passagers sur le pont des embarcations, je suis monté moi-même sur le pont des embarcations et je suis allé au canot de sauvetage n° 5.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Était-ce votre poste ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non. Le n° 8 était mon poste. Je suis allé du côté tribord au canot n° 5. J'ai vu M. Murdoch et M. Ismay aider à faire monter les passagers. Ils appelaient et aidaient toutes les femmes à entrer dans le canot. M. Ismay a empêché M. Murdoch d'amener le canot un peu parce que l'arrière restait accroché. M. Murdoch a crié à l'homme à l'arrière qui amenait le garant de continuer à descendre sans arrêt, sinon il le frapperait, et ils ont amené le canot à l'eau.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Très bien. Qu'avez-vous fait ensuite ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Après avoir entendu qu'ils amenaient les canots de bâbord, je suis allé vers mon poste réglementaire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qui était le n° 8 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Qui était le n° 8. M. Wilde, le commandant en second, était là. Nous avons d'abord rempli ce canot de femmes. Mme Isidor Straus et son mari étaient là, et elle a tenté de monter dans le canot en premier. Elle avait installé sa femme de chambre dans le canot auparavant. Elle a tendu à sa femme de chambre une couverture, puis elle a reculé, s'est accrochée à son mari et a dit : « Nous avons été ensemble toutes ces années. Où tu iras, j'irai. » Après cela, le commandant Smith est venu au canot et a demandé combien d'hommes s'y trouvaient. Il y avait deux marins. Il m'a dit de monter dans le canot. Il m'a donné l'ordre de mettre les dames de nage et de ramer vers un feu. Il m'a indiqué un feu là-bas. Nous avons ramé pendant environ six heures, dirais-je, et il y avait quatre hommes dans le canot et une dame à la barre toute la nuit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Savez-vous quelle était cette dame ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je l'ai appris depuis. C'était la comtesse de Rothes. C'était une comtesse ; je ne connais pas exactement son prénom.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Le commandant vous a dit de monter dans ce canot et de ramer vers le feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui ; le commandant m'a dit de monter dans le canot et de ramer vers ce feu. Il nous a dit de ramer vers le feu, d'y déposer les gens et de revenir au navire. Nous avons ramé jusqu'à l'aube et nous n'avons pas pu rattraper le navire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel canot était-ce, le n° 5 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Le n° 8, du côté bâbord.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous vu le feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur ; il y avait deux feux.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À quelle distance ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je dirais à pas plus de 10 milles (env. 16 km).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qu'étaient-ils ; étaient-ce des signaux ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> C'étaient des feux de tête de mât fixes, un à l'avant et un au grand mât. Tout le monde les a vus — toutes les dames dans le canot. Elles ont demandé si nous nous rapprochions du paquebot, mais nous ne semblions faire aucun progrès, et lorsque le jour s'est levé, nous avons vu un autre paquebot arriver, qui s'est révélé être le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> ; alors nous avons fait demi-tour et nous sommes revenus. Nous étions le canot le plus éloigné.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous n'aviez pas ramé vers le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non ; nous avions ramé dans l'autre direction.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vers cet autre feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous dites que vous avez ramé pendant combien de temps ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Jusqu'à ce que nous quittions le navire, parce que les dames nous pressaient de ramer vers le navire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Jusqu'au lever du jour ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et vous ne vous êtes pas rapprochés de ce feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Nous ne semblions faire aucun progrès du tout, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Dites au comité ce que ce feu était selon vous.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je suis certain que c'était un paquebot, car un voilier n'aurait pas deux feux de tête de mât.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À quelle distance du <a href="ship-titanic.html" class="ship-link">Titanic</a> pensez-vous qu'il se trouvait lorsque le commandant vous a dit de ramer vers lui ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Le commandant Smith voyait le feu très nettement, car il a indiqué la direction que nous devions suivre. Nous avons ramé vers le feu et nous n'avons pas pu l'atteindre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous n'êtes jamais revenus le long du navire après l'avoir quitté ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur ; pas après notre départ.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Combien y avait-il de passagers dans le canot n° 8 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je dirais entre 35 et 40.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Combien de femmes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Toutes des femmes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Toutes des femmes à l'exception des quatre hommes que vous avez mentionnés ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Des enfants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Y avait-il une lumière sur le canot de sauvetage n° 8, une lampe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur ; le lampiste a apporté une lumière bien avant que nous ne soyons descendus à l'eau.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Hemming ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous reçu la lampe de lui ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avait-il d'autres lampes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui ; il avait une brassée de lampes et les apportait à tous les canots.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Il avait beaucoup de lampes et les distribuait à tous les canots ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et vous l'avez vu faire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et il vous en a remis une ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Il en a remis une au canot n° 8 ; oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et était-elle en état de brûler ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Nous l'avons allumée et gardée allumée. La mèche ne cessait de retomber, mais nous la remontions et la rallumions. Il y avait beaucoup d'huile dans la lampe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Était-ce le seul canot que vous avez aidé à charger ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non ; j'étais dans le canot n° 5. J'étais là-bas pour aider M. Ismay à dégager les garants après qu'on l'eut amené.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> De quel côté du canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Du côté tribord du n° 5. Je ne suis monté sur le pont qu'au bout d'un bon moment, car l'ordre était de faire évacuer d'abord les passagers.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous vu des feux de côté sur ce navire vers lequel le commandant vous a dit de ramer ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non ; je ne saurais dire que j'ai vu des feux de côté.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous vu davantage de ce feu que ce que vous venez de décrire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non. À l'aube, il a semblé disparaître. Nous avons viré et nous sommes revenus.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous vu des fusées ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur ; beaucoup partaient du <a href="ship-titanic.html" class="ship-link">Titanic</a>, et le code Morse était utilisé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Le code Morse, aussi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous vu des fusées provenant d'un autre navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Après que vous vous êtes éloignés du flanc du <a href="ship-titanic.html" class="ship-link">Titanic</a>, combien de temps s'est-il écoulé avant que ce navire ne coule ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> C'était quelque temps après notre départ ; probablement une heure ou une heure et demie.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Pendant ce temps, ramiez-vous vers ce feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, nous le faisions, et certains disaient de ne pas le faire ; mais nous disions que c'était l'ordre du commandant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous ramiez droit vers ce feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Tout droit vers le feu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et vous n'avez pas fait demi-tour ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Jusqu'à ce que vous viriez pour aller vers le <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, au lever du jour ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> Vous avez vu deux feux de paquebot, M. Crawford, n'est-ce pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Deux feux ; un feu de paquebot ; un paquebot avec deux feux. Un paquebot porte deux feux, un à l'avant et un au grand mât.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> L'un était un peu plus haut que l'autre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur ; le feu arrière était plus haut que le feu avant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> Vous ne pouvez pas vous tromper à ce sujet, n'est-ce pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur ; j'en suis certain. Tout le monde dans les canots en était certain. Nous pensions tous qu'il venait vers nous.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> Semblait-il alors se diriger vers vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non ; il semblait plutôt immobile.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> Vous pensiez qu'il venait vers vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Nous pensions qu'il venait vers nous.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> Pourquoi pensiez-vous qu'il venait vers vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Parfois il semblait se rapprocher ; d'autres fois il semblait s'éloigner de nous.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> Ces feux sont restés visibles jusqu'au lever du jour, n'est-ce pas ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Burton :</span> Vous dites que d'autres dans le canot ont reconnu ces feux ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur ; toutes les dames. La dame à la barre l'a vu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> À quelle distance pouviez-vous voir ces feux ? Avez-vous une expérience qui vous permette de juger à quelle distance ce navire se trouvait de vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je dirais à pas plus de 10 milles (env. 16 km) au maximum ; car, dans un canot bas, on ne peut pas voir comme lorsqu'on est en hauteur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Mais vous pouviez voir les feux très distinctement ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Très distinctement ; oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Comment se fait-il qu'au lever du jour et au lever du soleil, vous ne puissiez voir aucun navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je ne saurais le dire. Nous avons vu l'autre navire venir vers nous et nous avons fait demi-tour pour aller vers lui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Mais vous ne pouviez rien voir qui ressemble à un navire ou une embarcation, ou quoi que ce soit, là où se trouvaient ces feux ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Ne peut-on pas voir un navire à 10 milles (env. 16 km), dans ces conditions ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Nous ne l'avons pas cherché après avoir vu le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> arriver.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Dans quelle direction le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> est-il apparu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Il arrivait par ici (geste), et nous ramions par là.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Savez-vous sur quel cap vous déplaciez votre canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non ; je ne saurais le dire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous ne pourriez pas le dire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Avez-vous vu des aurores boréales ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je n'y ai pas prêté attention.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Savez-vous si vous alliez vers l'ouest ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je ne connais pas le compas et je ne saurais le dire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous ne vous souvenez pas d'avoir observé des aurores boréales ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous ne pouviez pas dire d'après les étoiles dans quelle direction vous alliez ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Alliez-vous dans la direction dans laquelle le <a href="ship-titanic.html" class="ship-link">Titanic</a> se déplaçait lorsqu'il a coulé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non ; nous étions de l'autre côté ; par là (geste).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> De quel côté ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Le <a href="ship-titanic.html" class="ship-link">Titanic</a> allait par ici ; nous étions par là (geste).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Supposons que le <a href="ship-titanic.html" class="ship-link">Titanic</a> allait vers l'ouest ; alors vous êtes allés vers le nord-ouest ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Si le <a href="ship-titanic.html" class="ship-link">Titanic</a> venait par ici, nous sommes passés par là, droit vers le feu.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Si le <a href="ship-titanic.html" class="ship-link">Titanic</a> allait vers l'ouest, vous êtes allés vers le sud-ouest ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Probablement oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vers le feu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Et puis le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> est apparu dans quelle direction ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Il est arrivé juste par là et a commencé à recueillir les canots.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Il venait donc du nord-est par rapport à vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Probablement oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> En supposant que vous soyez allés vers le sud-ouest ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Il est apparu du nord-est. À quelle distance se trouvait le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> lorsque vous l'avez vu ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Avez-vous vu les feux ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Oui.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Le commandant a vu les feux depuis la passerelle.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Je veux dire, à quelle distance se trouvait le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> lorsque vous l'avez vu pour la première fois ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Nous ne savions pas que c'était le <a href="ship-carpathia.html" class="ship-link">Carpathia</a>. Nous avons vu un paquebot arriver, et nous pouvions voir qu'il recueillait les canots. Alors nous avons fait demi-tour et nous nous sommes dirigés vers lui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> À quelle distance était-il ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> À trois ou quatre milles (env. 4,8–6,4 km).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> La première fois que vous l'avez vu, c'était lorsqu'il semblait recueillir les autres canots ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Puis vous avez ramé en arrière ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Nous avons ramé directement en arrière ; oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Combien d'hommes aviez-vous aux avirons ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Quatre, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Qui étaient-ils ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Deux marins, un homme des cuisines et moi-même.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Connaissez-vous les noms des marins ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je ne connais qu'un homme nommé Jones. Les autres, je ne les connais pas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> C'étaient les seuls hommes dans le canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> C'étaient les seuls hommes dans le canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Les autres étaient toutes des femmes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Des enfants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous aviez environ combien de personnes dans ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je dirais entre 35 et 40, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> M. et Mme Straus vous ont-ils reconnu lorsqu'ils sont venus à votre canot de sauvetage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je ne saurais le dire, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Les avez-vous reconnus, vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je les ai reconnus ; oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> C'est tout.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je vous remercie, monsieur.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Le témoin est libéré.)</p></div>
+        <div class="attestation">Fin du témoignage rappel&eacute; de Alfred Crawford &middot; Jour 9 (int&eacute;gral).</div>
+      </div>
+<!-- ESPAÑOL -->
+      <div class="lang-content" data-lang="es">
+        <h2>Testimonio de Alfred Crawford (recomparecencia)</h2>
+        <div class="bio-box">
+          <strong>Nota biográfica</strong>
+          Alfred Crawford sirvió como camarero de primera clase a bordo del RMS Titanic y fue llamado de nuevo a declarar en la novena jornada de audiencias. Tras el impacto despertó a los pasajeros, ayudó a colocar chalecos salvavidas y presenció, durante la carga del bote n.º 8 en el costado de babor, la despedida de Isidor e Ida Straus. Por orden del capitán Smith subió al bote n.º 8, remó durante toda la noche hacia dos supuestas luces de tope (con la condesa de Rothes al timón) y no regresó hasta el amanecer para ser recogido por el Carpathia.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Me gustaría que declarara lo que hizo justo después del impacto en la noche del accidente.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Después de chocar salí y vi el iceberg pasando por el costado de estribor. Luego volví y recorrí todos los camarotes para comprobar que todos los pasajeros estuvieran levantados y los llamé a todos; mientras recorría el pasillo, el Sr. y la Sra. Bishop [Dickinson y Helen] salieron y me preguntaron qué ocurría. Dije que habíamos chocado contra un trozo de hielo. Les indiqué que volvieran a sus camarotes y se vistieran; que se pusieran toda la ropa que pudieran; que no creía que hubiera peligro inmediato. Después bajó un caballero —un Sr. Stewart— y me pidió que le ayudara a vestirse y a atarse los zapatos, y así lo hice. Subió a cubierta y volvió a bajar para decirme que era grave; que habían dicho a los pasajeros que se pusieran chalecos salvavidas. Bajé los chalecos salvavidas y le até uno a él, y también a otros. Se los di a otras señoras y caballeros en cubierta. Después de eso, durante ese tiempo, vi salir de su camarote al Sr. Ismay, y a un camarero de camarotes llamado Clark, y subieron a cubierta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuál era el número del camarote del Sr. Ismay, si lo sabe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Diría que era el B-48 o el 50.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿En qué cubierta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Cubierta B.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Continúe.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Recorrí todos los camarotes y dije a la Sra. Rogers [Elisabeth Robert] y a la Srta. Rogers [Georgette Madill] que se vistieran, y les ayudé a atarse los chalecos salvavidas. Después de ver a todos los pasajeros en la cubierta de botes, subí yo mismo a la cubierta de botes y fui al bote salvavidas n.º 5.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Era ese su puesto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No. El n.º 8 era mi puesto. Fui por el costado de estribor al bote n.º 5. Vi al Sr. Murdoch y al Sr. Ismay ayudando a subir a los pasajeros. Llamaban y ayudaban a todas las mujeres a entrar en el bote. El Sr. Ismay detuvo un poco al Sr. Murdoch para que no arriara el bote porque la popa se estaba enganchando. El Sr. Murdoch gritó al hombre de popa que arriaba la driza que siguiera arriando sin parar, que le iba a golpear, y arriaron el bote al agua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Muy bien. ¿Qué hizo entonces?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Después de oír que estaban arriando los botes de babor, rodeé hasta mi puesto correspondiente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuál era el n.º 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> El n.º 8. El Sr. Wilde, el primer oficial, estaba allí. Llenamos ese bote primero con mujeres. Estaban la Sra. Isidor Straus y su marido, y ella intentó subir al bote en primer lugar. Había acomodado a su doncella en el bote antes de eso. Le entregó a su doncella una manta, retrocedió, se aferró a su marido y dijo: «Hemos estado juntos todos estos años. Adonde tú vayas, iré yo.» Después de eso, el capitán Smith vino al bote y preguntó cuántos hombres había en el bote. Había dos marineros. Me dijo que subiera al bote. Me dio órdenes de colocar las chumaceras y remar hacia una luz. Me señaló una luz allí lejos. Remamos durante unas seis horas, diría yo, y había cuatro hombres en el bote y una dama al timón toda la noche.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Sabe qué dama era esa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Me he enterado después. Era la condesa de Rothes. Era una condesa; no sé exactamente su nombre de pila.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿El capitán le dijo que subiera a ese bote y remara hacia la luz?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí; el capitán me dijo que subiera al bote y remara hacia esa luz. Nos dijo que remáramos hacia la luz, desembarcáramos allí a la gente y volviéramos al barco. Remamos hasta el amanecer y no pudimos alcanzar el barco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Qué bote era ese, el n.º 5?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> El n.º 8, en el costado de babor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Vio la luz?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor; había dos luces.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿A qué distancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Diría que no a más de 10 millas (aprox. 16 km).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Qué eran; eran señales?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Eran luces fijas de tope de mástil, una en el trinquete y otra en el mayor. Todos las vieron, todas las señoras del bote. Preguntaron si nos estábamos acercando al vapor, pero no parecía que avanzáramos, y al amanecer vimos venir otro vapor que resultó ser el <a href="ship-carpathia.html" class="ship-link">Carpathia</a>; entonces dimos la vuelta y regresamos. Éramos el bote más alejado.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿No habían estado remando hacia el <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No; habíamos estado remando en la otra dirección.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Hacia esa otra luz?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Dice que remaron ¿cuánto tiempo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Hasta que dejamos el barco, porque las señoras nos instaban a remar hacia el barco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Hasta la luz del día?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y no se acercaron más a esa luz?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No parecía que avanzáramos en absoluto, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Diga al comité qué cree que era esa luz.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Estoy seguro de que era un vapor, porque un velero no tendría dos luces de tope.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿A qué distancia cree que estaba del <a href="ship-titanic.html" class="ship-link">Titanic</a> cuando el capitán le dijo que remara hacia ella?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> El capitán Smith podía ver la luz con bastante claridad, ya que señaló la dirección hacia la que debíamos dirigirnos. Remamos hacia la luz y no pudimos alcanzarla.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Nunca regresaron al costado del barco después de dejarlo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor; no después de partir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuántos pasajeros había en el bote n.º 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Diría que entre 35 y 40.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuántas mujeres?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Todas mujeres.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Todas mujeres salvo los cuatro hombres a los que se ha referido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Algún niño?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Había alguna luz en el bote salvavidas n.º 8, alguna lámpara?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor; el lamparero trajo una luz mucho antes de que nos arriaran al agua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Hemming?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Recibió usted la lámpara de él?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Tenía otras lámparas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí; tenía un puñado de lámparas, llevándolas a todos los botes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Tenía muchas lámparas y las estaba distribuyendo a todos los botes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y lo vio hacerlo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y le entregó una a usted?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Entregó una al bote n.º 8; sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y estaba en condiciones de arder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> La encendimos y la mantuvimos encendida. La mecha seguía bajando, pero la subíamos y la volvíamos a encender. Había bastante aceite en la lámpara.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Fue ese el único bote que ayudó a cargar?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No; estaba en el bote n.º 5. Estuve allí ayudando al Sr. Ismay a despejar las drizas después de arriarlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿En qué lado del bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> En el costado de estribor del n.º 5. No subí a cubierta hasta bastante rato después, porque la orden era despejar primero a los pasajeros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Vio luces de costado en ese barco hacia el que el capitán le dijo que remara?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No; no podría decir que vi luces de costado.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Vio algo más de esa luz que lo que acaba de describir?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No. Al amanecer pareció desaparecer. Giramos y regresamos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Vio cohetes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor; subieron bastantes desde el <a href="ship-titanic.html" class="ship-link">Titanic</a>, y se utilizó el código Morse.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿El código Morse, también?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Vio cohetes desde algún otro barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Después de separarse del costado del <a href="ship-titanic.html" class="ship-link">Titanic</a>, ¿cuánto tiempo pasó antes de que ese barco se hundiera?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Fue algún tiempo después de que nos alejáramos; probablemente una hora o una hora y media.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Durante ese tiempo estaban remando hacia esa luz?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, lo hacíamos, y algunos decían que no lo hiciéramos; pero decíamos que esa era la orden del capitán.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Remaron directamente hacia esa luz?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Directamente hacia la luz.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y no volvieron atrás?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Hasta que giraron para ir hacia el <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, al amanecer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> Usted vio dos luces de vapor, Sr. Crawford, ¿verdad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Dos luces; una luz de vapor; un vapor con dos luces. Un vapor lleva dos luces, una en el trinquete y otra en el mayor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> ¿Una estaba un poco más alta que la otra?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor; la luz de popa era más alta que la de proa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> No puede equivocarse en eso, ¿verdad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor; estoy seguro. Todos en los botes estaban seguros de ello. Todos creíamos que venía hacia nosotros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> ¿Parecía entonces moverse hacia ustedes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No; parecía más bien estacionaria.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> ¿Creían que venía hacia ustedes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Creíamos que venía hacia nosotros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> ¿Por qué creían que venía hacia ustedes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> A veces parecía acercarse; otras veces parecía alejarse de nosotros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> Esas luces siguieron visibles hasta que se hizo de día, ¿verdad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Burton:</span> Dice que otros en el bote reconocieron esas luces.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor; todas las señoras. La señora del timón las vio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿A qué distancia podían ver esas luces? ¿Ha tenido alguna experiencia que le permita juzgar qué tan lejos estaba ese barco de ustedes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Diría que no a más de 10 millas (aprox. 16 km) como máximo; porque, al estar en un bote bajo, no se puede ver como estando en lo alto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Pero podían ver las luces con mucha claridad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Con mucha claridad; sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Cómo es que, cuando amaneció y salió el sol, no pudieron ver ningún barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No podría decirlo. Vimos venir al otro barco hacia nosotros y viramos para ir hacia él.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Pero no podían ver nada parecido a un barco o embarcación, ni nada, donde estaban esas luces?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿No se puede ver un barco a 10 millas (aprox. 16 km), en esas condiciones?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No lo buscamos después de ver llegar al <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿En qué dirección apareció el <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Venía por aquí (indicando), y nosotros remábamos hacia allá.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Sabe con qué rumbo movían su bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No; no podría decirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿No podría decirlo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Vio la aurora boreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No me fijé.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Sabe si se movían hacia el oeste?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No conozco la brújula y no podría decirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿No recuerda haber observado la aurora boreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿No podía saber por las estrellas en qué dirección se movían?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Se movían en la dirección en que se movía el <a href="ship-titanic.html" class="ship-link">Titanic</a> cuando se hundió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No; íbamos en la otra dirección; hacia allá (indicando).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Hacia qué dirección?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> El <a href="ship-titanic.html" class="ship-link">Titanic</a> se movía hacia aquí; nosotros íbamos hacia allá (indicando).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Suponga que el <a href="ship-titanic.html" class="ship-link">Titanic</a> iba hacia el oeste; ¿entonces ustedes fueron hacia el noroeste?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Si el <a href="ship-titanic.html" class="ship-link">Titanic</a> venía por aquí, fuimos atravesando hacia allá, directo hacia la luz.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Si el <a href="ship-titanic.html" class="ship-link">Titanic</a> se movía hacia el oeste, ¿ustedes se movieron hacia el suroeste?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Probablemente sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Hacia la luz?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Y entonces el <a href="ship-carpathia.html" class="ship-link">Carpathia</a> apareció en qué dirección?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Vino justo por allí y empezó a recoger los botes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Venía entonces desde el noreste respecto a ustedes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Probablemente sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Suponiendo que hubieran ido hacia el suroeste?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Apareció desde el noreste. ¿A qué distancia estaba el <a href="ship-carpathia.html" class="ship-link">Carpathia</a> cuando lo vieron?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> ¿Si vimos las luces?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Sí.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> El capitán vio las luces desde el puente.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Quiero decir, ¿a qué distancia estaba el <a href="ship-carpathia.html" class="ship-link">Carpathia</a> cuando lo vieron por primera vez?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No sabíamos que era el <a href="ship-carpathia.html" class="ship-link">Carpathia</a>. Vimos acercarse un vapor y podíamos ver que estaba recogiendo los botes. Entonces dimos la vuelta y nos dirigimos hacia él.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿A qué distancia estaba?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> A tres o cuatro millas (aprox. 4,8–6,4 km).</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Lo primero que vieron de él fue cuando parecía estar recogiendo los otros botes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Luego remaron de vuelta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Remamos directo de vuelta; sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Cuántos hombres tenían en los remos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Cuatro, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Quiénes eran?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Dos marineros, un hombre de la cocina y yo mismo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Conoce los nombres de los marineros?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Solo conozco a un hombre llamado Jones. A los demás no los conozco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Eran esos los únicos hombres en el bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Eran esos los únicos hombres en el bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Los demás eran todas mujeres?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Algún niño?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Tenían aproximadamente cuántas personas en ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Diría que entre 35 y 40, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Los reconocieron el Sr. y la Sra. Straus cuando llegaron a su bote salvavidas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No podría decirlo, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Los reconoció usted?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Los reconocí; sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Eso es todo.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Le doy las gracias, señor.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (El testigo quedó dispensado.)</p></div>
+        <div class="attestation">Fin del testimonio de recomparecencia de Alfred Crawford &middot; D&iacute;a 9 (completo).</div>
+      </div>
+    </main>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Tag 9 (27. April 1912).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Giorno 9 (27 aprile 1912).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Day 9 (April 27, 1912).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Jour 9 (27 avril 1912).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; D&iacute;a 9 (27 de abril de 1912).</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function syncUrlLang(lang) {
+        try {
+          const url = new URL(window.location.href);
+          if (url.searchParams.get('lang') !== lang) {
+            url.searchParams.set('lang', lang);
+            window.history.replaceState({}, '', url.toString());
+          }
+        } catch (e) {}
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          const isActive = btnLang === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+        syncUrlLang(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const lang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
+      
+      
