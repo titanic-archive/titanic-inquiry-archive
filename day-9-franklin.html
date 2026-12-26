@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philip A. S. Franklin (erneute Vernehmung) – Tag 9 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --bg-question: #132238;
+      --bg-stage: #121e30;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+      --link-color: #7ab4e6;
+      --link-hover: #a6cef0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.68;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active,
+    .lang-btn[aria-pressed="true"] {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+    header.witness-hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 22px;
+    }
+    .witness-portrait {
+      width: 96px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      flex-shrink: 0;
+    }
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--gold);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.75rem; font-weight: 400; margin-bottom: 4px; line-height: 1.25; }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    main.transcript-main {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px 28px;
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .lang-content h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .qa-item { margin-bottom: 10px; }
+    .qa-item p {
+      padding: 10px 14px;
+      border-radius: 6px;
+      border-left: 3px solid transparent;
+    }
+    .qa-item p.question {
+      background: var(--bg-question);
+      border-left-color: var(--gold);
+    }
+    .qa-item p.answer {
+      background: transparent;
+      border-left-color: var(--border);
+    }
+    .qa-item p.stage {
+      background: var(--bg-stage);
+      border-left-color: var(--gold-dim);
+      font-style: italic;
+      color: var(--text-muted);
+    }
+    .speaker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--gold);
+      margin-right: 6px;
+    }
+    a.ship-link {
+      color: var(--link-color);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a.ship-link:hover { color: var(--link-hover); }
+    .attestation {
+      margin-top: 24px;
+      padding: 12px 16px;
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .footer-note {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header.witness-hero { flex-direction: column; text-align: center; }
+      main.transcript-main { padding: 18px 14px; }
+    }
+    @media print {
+      body { background: #ffffff; color: #000000; padding: 0; }
+      .top-bar { display: none !important; }
+      header.witness-hero, main.transcript-main { background: #ffffff; border: none; padding: 0; }
+      .lang-content { display: none !important; }
+      .lang-content.active { display: block !important; }
+      .qa-item p { background: transparent !important; border-left: 2pt solid #666666; }
+      .speaker, .kicker, .lang-content h2 { color: #000000; }
+      a.ship-link { color: #000000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-9.html" class="back-link">&#8592; Tag 9 / Day 9</a>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="de" class="lang-btn active" aria-pressed="true" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" aria-pressed="false" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" aria-pressed="false" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" aria-pressed="false" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" aria-pressed="false" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <img src="Philip Franklin.jpeg" alt="Philip Albright Small Franklin" class="witness-portrait">
+      <div>
+        <div class="lang-content active" data-lang="de">
+          <div class="kicker">Tag 9 &middot; 27. April 1912 &middot; Weitere Vernehmung</div>
+          <h1>Philip A. S. Franklin</h1>
+          <p class="subtitle">Vizepr&auml;sident der International Mercantile Marine Co. &middot; Telegramme &amp; Versicherung</p>
+        </div>
+        <div class="lang-content" data-lang="it">
+          <div class="kicker">Giorno 9 &middot; 27 aprile 1912 &middot; Ulteriore testimonianza</div>
+          <h1>Philip A. S. Franklin</h1>
+          <p class="subtitle">Vicepresidente della International Mercantile Marine Co. &middot; Telegrammi e assicurazione</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <div class="kicker">Day 9 &middot; April 27, 1912 &middot; Further Testimony</div>
+          <h1>Philip A. S. Franklin</h1>
+          <p class="subtitle">Vice President, International Mercantile Marine Co. &middot; Telegrams &amp; Insurance</p>
+        </div>
+        <div class="lang-content" data-lang="fr">
+          <div class="kicker">Jour 9 &middot; 27 avril 1912 &middot; T&eacute;moignage compl&eacute;mentaire</div>
+          <h1>Philip A. S. Franklin</h1>
+          <p class="subtitle">Vice-pr&eacute;sident de l'International Mercantile Marine Co. &middot; T&eacute;l&eacute;grammes et assurance</p>
+        </div>
+        <div class="lang-content" data-lang="es">
+          <div class="kicker">D&iacute;a 9 &middot; 27 de abril de 1912 &middot; Testimonio adicional</div>
+          <h1>Philip A. S. Franklin</h1>
+          <p class="subtitle">Vicepresidente de la International Mercantile Marine Co. &middot; Telegramas y seguros</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="transcript-main">
+      <!-- DEUTSCH -->
+      <div class="lang-content active" data-lang="de">
+        <h2>Weitere Aussage von Herrn P. A. S. Franklin</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Herr Franklin, ich war gestern bei meinen Fragen an Sie etwas beharrlich, was den Zeitpunkt betrifft, zu dem Sie die erste Nachricht über die Kollision zwischen der <a href="ship-titanic.html" class="ship-link">Titanic</a> Ihrer Reederei und dem Eisberg erhielten.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ganz recht, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie waren so freundlich, mir Telegramme, Funkmeldungen, Kabelnachrichten und andere Mitteilungen zwischen Ihren Büros in England und den Offizieren Ihrer Schiffe sowie deren Mitteilungen an Sie einzureichen. Wie wir gestern herausgefunden haben, kam Ihre erste verlässliche Information als Antwort auf ein Telefonat von Ihnen mit Ihrem Büro in Montreal gegen 2:30 Uhr am Montagmorgen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Natürlich waren wir, wie ich bereits sagte, Senator Smith, der Ansicht, dass unsere erste wirklich verlässliche Information von Kapitän Haddock kam. Unser Anruf in Montreal diente dazu, zu fragen, ob Montreal dieses Gerücht bestätigen könne. Unser Vertreter in Montreal antwortete etwa eine Stunde später und sagte, er habe in Montreal eine Bestätigung dieses Gerüchts erhalten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Das führt auf meine Information von der <a href="ship-virginian.html" class="ship-link">Virginian</a> zurück?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Die Information in Montreal soll vom Dampfschiff <a href="ship-virginian.html" class="ship-link">Virginian</a> gekommen sein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und Ihre erste verlässliche Information oder offizielle Information ging gegen 2:30 Uhr am Montagmorgen aus dem Büro in Montreal ein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Wenn Sie das als die offizielle Information betrachten. Meine Aussage war immer – und mein Empfinden war immer –, dass die erste verlässliche Information jene war, die wir von Kapitän Haddock erhielten. Meiner Erinnerung nach lautete die Antwort unseres Vertreters in Montreal sinngemäß, dass dieses Gerücht auch in Montreal umlaufe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich habe gestern ein Zitat aus einer Zeitung in Montreal verlesen, die am Montagmorgen nach der Katastrophe erschien und im Wesentlichen dieselbe Information enthielt, die Sie aus Montreal hatten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ganz recht, Sir; dieselbe Information, die wir vor unserem Anruf in Montreal von den Zeitungen und der Associated Press hatten. Und als wir ins Büro kamen, fanden wir sie dort erneut vor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Was durch die Mitteilung aus Montreal bestätigt wurde?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Das Büro in Montreal teilte mit, dass man dort ähnliche Informationen habe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ihre Information von Kapitän Haddock von der <a href="ship-olympic.html" class="ship-link">Olympic</a> ging am Montagmorgen zwischen 5 und 6 Uhr ein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ich habe dieses Telegramm eingereicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich habe es genau vorliegen; ich möchte nicht, dass Sie raten. Haben Sie die Nachricht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Meiner Erinnerung nach traf die erste Nachricht, die wir von Kapitän Haddock bekamen, gegen 9 Uhr oder zwischen 9 und 10 Uhr ein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Lag das nicht daran, dass sie nicht zugestellt wurde?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Nein, Sir; das glaube ich nicht, denn schon vor dieser Zeit hatten wir alle Telegrafenämter benachrichtigt. Ich möchte die Nachricht genau bestimmen – das heißt, die Nachricht von Kapitän Haddock, in der er sagte, er sei 310 Meilen (ca. 499 km) –</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Von der <a href="ship-titanic.html" class="ship-link">Titanic</a> entfernt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ja; von der <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Soweit Sie feststellen können, war die Information, die Sie am Montag um halb drei über Ihr Büro in Montreal erhielten, zutreffend?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Sie war erstaunlich zutreffend, wie sich herausstellte. Aber bedenken Sie, wir hatten diese Information schon vorher von der Associated Press.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie hatten Gerüchte, wie Sie es beschrieben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Dasselbe wie in Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Nicht ganz, denn das kam über Ihr eigenes Büro, und die <a href="ship-virginian.html" class="ship-link">Virginian</a> gehört einer Reederei in Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Sie gehört den Allens, die in Montreal leben, beziehungsweise einigen von ihnen, die in Montreal leben.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Also war das eigentlich verlässlicher als die Gerüchte, von denen Sie sprechen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Es erschien uns so, da es näher an der Informationsquelle lag als alles andere. So würde ich es ausdrücken.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Das ist der Grund, weshalb Sie sich an diese Quelle gewandt haben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Das ist der Grund, weshalb wir uns dorthin gewandt haben.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich war ziemlich beharrlich, und ich möchte keineswegs unhöflich sein, und ich bin sicher, Sie werden mich davon freisprechen.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Einverstanden, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Aber damit ich keinen wichtigen Grund dafür übersehe, dass die Information, die Sie am Montag um 2 Uhr morgens erhielten, nicht durch eine Mitteilung der White Star Line öffentlich gemacht wurde, und angesichts der Tatsache, dass ich ein mit „White Star Line“ unterzeichnetes Telegramm in der Hand halte, das Sie bereits gesehen haben, datiert auf Montag, den 15. April, 20:27 Uhr, in dem jemand von der White Star Line sagt: „<a href="ship-titanic.html" class="ship-link">Titanic</a> auf dem Weg nach Halifax. Passagiere werden dort wahrscheinlich am Mittwoch an Land gehen. Alle in Sicherheit. (Gezeichnet) WHITE STAR LINE.“ – und angesichts der Tatsache, dass ebendiese Auskunft hier von Ihren Agenten an Menschen gegeben wurde, die sich am Montag nach Angehörigen und Freunden erkundigten, sehe ich mich veranlasst, eine sehr direkte Frage zu stellen: Hat Ihre Gesellschaft zwischen dem Zeitpunkt, zu dem Sie diese Information aus Montreal erhielten, und dem Zeitpunkt, zu dem Sie die Information aus Montreal öffentlich machten, die <a href="ship-titanic.html" class="ship-link">Titanic</a> oder ihre Ladung irgendwo rückversichert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Absolut nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie irgendeinen Versuch unternommen, bei Lloyd's in England rückzuversichern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Keinerlei Versuch.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sprechen Sie jetzt für alle leitenden Angestellten Ihrer Gesellschaft, hier und im Ausland?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ich sage Folgendes: Unsere Versicherungen werden in unserem New Yorker Büro abgewickelt, und ich bin sicher, dass niemand diesbezüglich irgendetwas unternommen oder in irgendeiner Weise damit zu tun gehabt hätte – auf Rechnung unserer Gesellschaft oder irgendeiner mit der Gesellschaft verbundenen Person –, ohne es zuvor mit mir besprochen zu haben.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie hatten Ihr Büro in Liverpool bereits in einer Nachricht, die dort am Montagmorgen um 10 Uhr einging, über den Verlust der <a href="ship-titanic.html" class="ship-link">Titanic</a> informiert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ich habe eine Nachricht gesendet, und der Vermerk auf der Nachricht zeigt, soweit ich mich erinnere, dass sie gegen 6 Uhr abging.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Am Morgen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Am Morgen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Am Montag?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Sie würden diese Nachricht fünf Stunden später nach ihrer Zeit erhalten, abgesehen von der Zeitspanne, die für die Übermittlung je nach Zustand der Leitungen erforderlich war. Diese Nachricht haben Sie bereits gesehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich habe sie hier.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Darin steht klar, dass es sich um ein Zeitungsgerücht handelte. Sie besagt nichts anderes. Ich lese sie Ihnen vor, wenn Sie wünschen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie dort eine Kopie davon?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ja. „Zeitungs-Funkberichte –“</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie lautet die Adresse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> An Liverpool. Sie haben das Original dort, Senator. Auf dem Blatt, das ich habe, steht nur „An Liverpool“. „Zeitungs-Funkberichte melden Kollision <a href="ship-titanic.html" class="ship-link">Titanic</a> Eisberg 41° 46' Nord, 50° 14' West. Frauen werden in Rettungsboote gebracht. Dampfer <a href="ship-virginian.html" class="ship-link">Virginian</a> erwartet <a href="ship-titanic.html" class="ship-link">Titanic</a> Montag 10 Uhr vormittags zu erreichen. <a href="ship-olympic.html" class="ship-link">Olympic</a> und Baltic beide auf dem Weg zur <a href="ship-titanic.html" class="ship-link">Titanic</a>. Wir haben keine direkten Informationen.“ Ich möchte hinzufügen, dass wir den Zeitungsvertretern, die die ganze Zeit dort waren, den ganzen Tag über sagten – wir erhielten unsere ersten Informationen von den Zeitungen, und wir sagten den Zeitungen die ganze Zeit –, dass unsere einzige verlässliche Information von Kapitän Haddock komme und wir sie ihnen weitergäben.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wenn Ihre Mitarbeiter in Liverpool oder London oder sonst irgendwo Ihre Ladung rückversichert hätten, hätten Sie davon erfahren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ich hätte mit Sicherheit Nachricht darüber erhalten. Aber es gab niemanden in England, der in irgendeiner Weise mit der Versicherungsabteilung verbunden war, und niemanden dort, der in Versicherungsangelegenheiten irgendwelche Maßnahmen ergriffen hätte. Ich darf anmerken, dass wir gar keine Versicherung auf die Ladung haben, Senator.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Überhaupt keine?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Wir versichern nur die Frachtgelder; die Versicherung bezieht sich nicht auf die Ladung selbst, sondern auf die Frachtgelder.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Dieses Schiff war für 4.000.000 Dollar versichert?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Dieses Schiff war bei externen Versicherern für rund 5.000.000 Dollar versichert. In Pfund waren es etwa eine Million Pfund. Die Gesellschaft trug den Rest bis zu etwa 600.000 Dollar – zwischen 500.000 und 600.000 Dollar. Das heißt, unser eigener Versicherungsfonds trug den Rest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich fragte Sie gestern, ob mir alle Telegramme, Kabelnachrichten und Funkmeldungen zwischen Ihnen und anderen leitenden Angestellten oder Direktoren der Gesellschaft vorliegen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Nach meinem besten Wissen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ob an Bord eines Schiffes oder in irgendeinem anderen Teil der Welt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Nach bestem Wissen und Gewissen haben Sie alles.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Bezüglich dieses Unglücks?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> An den darauffolgenden Tagen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. FRANKLIN:</span> Ja, Sir; und an den nachfolgenden Tagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Das war es.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Der Zeuge wird entlassen.)</p></div>
+        <div class="attestation">Ende der weiteren Vernehmung von Philip A. S. Franklin &middot; Tag 9 (vollständig).</div>
+      </div>
+
+      <!-- ITALIANO -->
+      <div class="lang-content" data-lang="it">
+        <h2>Ulteriore testimonianza del signor P. A. S. Franklin</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Signor Franklin, ieri sono stato alquanto insistente nelle mie domande riguardo all'ora in cui lei ha ricevuto la prima notizia della collisione tra il <a href="ship-titanic.html" class="ship-link">Titanic</a> della sua compagnia e l'iceberg.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Esatto, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Lei è stato così cortese da consegnarmi telegrammi, marconigrammi, cablogrammi e altre comunicazioni tra i vostri uffici in Inghilterra e gli ufficiali delle vostre navi, nonché le loro comunicazioni con lei. Come abbiamo ricostruito ieri, la sua prima informazione autentica è arrivata in risposta a una telefonata da lei fatta al suo ufficio di Montreal verso le 2:30 di lunedì mattina?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Naturalmente, come ho già detto, senatore Smith, noi consideravamo che la nostra prima informazione davvero autentica provenisse dal comandante Haddock. La nostra telefonata a Montreal era per chiedere se Montreal potesse confermare questa voce. Il nostro rappresentante di Montreal rispose circa un'ora dopo dicendo di avere conferma della voce a Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Questo riporta alla mia informazione proveniente dal <a href="ship-virginian.html" class="ship-link">Virginian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Si riferiva che l'informazione a Montreal provenisse dal piroscafo <a href="ship-virginian.html" class="ship-link">Virginian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E la sua prima informazione autentica, o informazione ufficiale, è stata ricevuta dall'ufficio di Montreal verso le 2:30 di lunedì mattina?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Se lei considera quella come informazione ufficiale. La mia dichiarazione è sempre stata — e la mia convinzione è sempre stata — che la prima informazione autentica sia stata quella ricevuta dal comandante Haddock. Il mio ricordo è che la risposta del nostro rappresentante di Montreal fosse nel senso che quella voce circolava anche a Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ieri ho letto una citazione da un giornale di Montreal, pubblicato lunedì mattina dopo la catastrofe, che riportava sostanzialmente le stesse informazioni che lei aveva avuto da Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Esatto, signore; le stesse informazioni che avevamo avuto dai giornali e dall'Associated Press prima di chiamare Montreal. Inoltre, quando siamo arrivati in ufficio le abbiamo trovate di nuovo lì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Che sono state confermate dalla comunicazione di Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> L'ufficio di Montreal comunicò che avevano informazioni simili lì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> La sua informazione dal comandante Haddock dell'<a href="ship-olympic.html" class="ship-link">Olympic</a> è stata ricevuta tra le 5 e le 6 di lunedì mattina?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Ho consegnato quel telegramma.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ce l'ho con precisione; non voglio che lei tiri a indovinare. Ha il messaggio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Il mio ricordo è che il primo messaggio ricevuto dal comandante Haddock sia arrivato verso le 9, o tra le 9 e le 10.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non fu perché non era stato consegnato?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> No, signore; non credo, perché prima di allora avevamo avvertito tutti gli uffici telegrafici. Vorrei precisare il messaggio — cioè il messaggio del comandante Haddock in cui diceva di essere a 310 miglia (ca. 499 km) —</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dal <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Sì; dal <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Per quanto le risulta, l'informazione che ha ricevuto tramite il suo ufficio di Montreal alle 2:30 di lunedì era esatta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Si è rivelata straordinariamente esatta. Ma ricordi che avevamo già avuto quella informazione dall'Associated Press prima di allora.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Aveva delle voci, come le ha descritte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> La stessa cosa di Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non esattamente, perché quella arrivava tramite il vostro ufficio, e il <a href="ship-virginian.html" class="ship-link">Virginian</a> è di proprietà a Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> È di proprietà degli Allan, che vivono a Montreal, o alcuni dei quali vivono a Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quindi, in realtà, quella era più autentica delle voci di cui parla?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Così ci sembrò, poiché era più vicina alla fonte d'informazione di qualsiasi altra cosa. È così che la metterei.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> È questo il motivo per cui si è rivolto a quella fonte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> È questo il motivo per cui ci siamo rivolti lì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sono stato molto insistente, e non desidero affatto essere impertinente, e sono certo che lei mi assolverà da ciò.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Certamente, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ma affinché io non trascuri alcuna ragione importante per cui l'informazione ricevuta alle 2 di lunedì mattina non sia stata resa pubblica tramite alcun annuncio della White Star Line, e considerando il fatto che tengo in mano un telegramma firmato «White Star Line», che lei ha già visto, datato alle 20:27 di lunedì 15 aprile, in cui un membro della White Star Line dice: «<a href="ship-titanic.html" class="ship-link">Titanic</a> diretto a Halifax. I passeggeri sbarcheranno probabilmente lì mercoledì. Tutti salvi. (Firmato) WHITE STAR LINE.» — e considerando il fatto che quella stessa informazione veniva fornita qui dai vostri agenti alle persone che chiedevano notizie di familiari e amici lunedì, sono indotto a porle una domanda molto diretta: tra il momento in cui avete ricevuto questa informazione da Montreal e il momento in cui avete reso pubblica l'informazione ricevuta da Montreal, la vostra compagnia ha riassicurato il <a href="ship-titanic.html" class="ship-link">Titanic</a> o il suo carico da qualche parte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Assolutamente no.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Avete fatto qualche tentativo di riassicurarvi presso i Lloyd's in Inghilterra?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Nessuno affatto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Parla ora a nome di tutti i dirigenti della sua compagnia, qui e all'estero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Dico questo: la nostra assicurazione è gestita nel nostro ufficio di New York, e sono certo che nessuno avrebbe intrapreso alcuna azione al riguardo, né fatto nulla in relazione a essa, per conto della nostra compagnia o di chiunque collegato alla compagnia in qualsiasi modo, senza averne prima discusso con me.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Avevate già informato il vostro ufficio di Liverpool, in un messaggio ricevuto alle 10 di lunedì mattina, della perdita del <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Ho inviato un messaggio, e l'annotazione sul messaggio mostra che partì verso le 6, a quanto ricordo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Del mattino?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Del mattino.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Di lunedì?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Loro avrebbero ricevuto quel messaggio cinque ore dopo, ora loro, a parte il tempo necessario per trasmetterlo a seconda delle condizioni delle linee. Quel messaggio lei lo ha già visto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ce l'ho qui.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Afferma chiaramente che si trattava di una voce di giornale. Non dice nient'altro. Glielo leggerò se lo desidera.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ne ha una copia lì?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Sì. «Rapporti radiotelegrafici dei giornali —»</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Com'è indirizzato?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> A Liverpool. Lei ha l'originale lì, senatore. Sul foglio che ho io c'è scritto solo «A Liverpool». «Rapporti radiotelegrafici dei giornali riferiscono collisione <a href="ship-titanic.html" class="ship-link">Titanic</a> iceberg 41° 46' nord, 50° 14' ovest. Donne imbarcate sulle lance. Piroscafo <a href="ship-virginian.html" class="ship-link">Virginian</a> prevede raggiungere <a href="ship-titanic.html" class="ship-link">Titanic</a> ore 10 lunedì. <a href="ship-olympic.html" class="ship-link">Olympic</a> e Baltic entrambi diretti verso <a href="ship-titanic.html" class="ship-link">Titanic</a>. Non abbiamo informazioni dirette.» Posso aggiungere che per tutta la giornata abbiamo detto ai rappresentanti dei giornali, che erano sempre lì — avevamo avuto le nostre prime informazioni dai giornali e abbiamo detto ai giornali tutto il tempo — che la nostra unica informazione autentica arrivava dal comandante Haddock e che stavamo dando loro quella.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Se i vostri funzionari a Liverpool o a Londra, o in qualsiasi altro luogo, avessero riassicurato il vostro carico, lei lo avrebbe saputo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Ne avrei certamente avuto notizia. Ma non c'era nessuno in Inghilterra collegato in alcun modo al reparto assicurazioni, e nessuno lì avrebbe intrapreso alcuna azione in materia assicurativa. Posso dire che non abbiamo alcuna assicurazione sul carico, senatore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Nessuna del tutto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Assicuriamo soltanto i noli; l'assicurazione non è sul carico in sé, ma sul denaro del nolo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Questa nave era assicurata per 4.000.000 di dollari?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Questa nave era assicurata presso assicuratori esterni per 5.000.000 di dollari, in cifra tonda. In sterline era circa un milione di sterline. La compagnia copriva il resto, fino a circa 600.000 dollari — tra 500.000 e 600.000 dollari. Cioè, il nostro fondo assicurativo copriva il resto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ieri le ho chiesto se avessi tutti i telegrammi, cablogrammi e marconigrammi tra lei e gli altri dirigenti o amministratori della compagnia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Per quanto a mia conoscenza.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sia a bordo di navi sia in qualsiasi altra parte del mondo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Per quanto a mia conoscenza e convinzione, lei ha tutto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Riguardo a questo incidente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Nei giorni successivi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. FRANKLIN:</span> Sì, signore; e nei giorni seguenti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Questo è tutto.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Il testimone viene congedato.)</p></div>
+        <div class="attestation">Fine dell'ulteriore testimonianza di Philip A. S. Franklin &middot; Giorno 9 (integrale).</div>
+      </div>
+
+      <!-- ENGLISH -->
+      <div class="lang-content" data-lang="en">
+        <h2>Further Testimony of Mr. P. A. S. Franklin</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Mr. Franklin, I was somewhat persistent in my inquiries from you yesterday as to the time when you received the first information regarding the collision between the <a href="ship-titanic.html" class="ship-link">Titanic</a>, of your line, and the iceberg.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Quite right, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You have been kind enough to file with me telegrams, wireless, cable, and otherwise, between your offices in England and the officers of your ships, and their communications with you. As we figured out yesterday, your first authentic information came in answer to a telephone message from you to your office in Montreal about 2.30 Monday morning?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Of course, as I have said before, Senator Smith, we considered that our first really authentic information came from Capt. Haddock. Our telephone message to Montreal was to ask Montreal could confirm this rumor. Our Montreal representative replied about an hour later saying that he had confirmation of the rumor in Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> That comes back to my information from the <a href="ship-virginian.html" class="ship-link">Virginian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> The information in Montreal was reported to have come from the steamship <a href="ship-virginian.html" class="ship-link">Virginian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And your first authentic information, or official information, was received from the Montreal office about 2.30 Monday morning?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> If you consider that the official information. My statement has always been; and my feeling has always been, that the first authentic information was the information which we received from Capt. Haddock. My recollection is that the reply of our Montreal representative was to the effect that that rumor was also in Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I read yesterday a quotation from a Montreal paper, published Monday morning following the catastrophe, giving substantially the same information that you had from Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Quite right, sir; the same information we had from the newspapers and the Associated Press prior to calling up Montreal. Also, when we got to the office we found that there again.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Which was confirmed by the Montreal communication?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> The Montreal office advised that they had similar information there.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Your information from Capt. Haddock, of the <a href="ship-olympic.html" class="ship-link">Olympic</a>, was received between 5 and 6 o'clock on Monday morning?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> I have given that telegram.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I have it accurately; I do not care to have you guess at it. Have you the message?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> My recollection is the first message we got from Capt. Haddock was about 9 o'clock, or between 9 and 10.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was not that because it was not delivered?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> No, sir; I do not think so, because prior to that time we sent word to all telegraph offices. I would like to fix the message - that is, the message from Capt. Haddock that said he was 310 miles (approx. 499 km) -</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> From the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Yes; from the <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> As far as you can find out, the information you received through your Montreal office at half past 2 Monday was accurate?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> It was marvelously correct, as it turned out. But remember, we had that information from the Associated Press before that.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You had rumors, as you described?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> The same thing as Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Not exactly, because that came through your office, and the <a href="ship-virginian.html" class="ship-link">Virginian</a> is owned in Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Owned by the Allen's, living in Montreal, or some of them living in Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> So, really, that was more authentic than the rumors you speak of?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> It seemed so to us, as it was nearer the source of information than anything else. That is the way I put it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> That is the reason you went to that source?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> That is the reason we went there.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I was quite persistent, and I do not desire to be impertinent at all, and I am sure you will acquit me of that.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Correct, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> But that I may not overlook any important reason for the information you received at 2 a. m., Monday not becoming public through any announcement of the White Star Line, and, in view of the fact that I hold in my hand a telegram signed "White Star Line," which you have previously seen, dated at 8.27 p. m., Monday, April 15, in which some member of the White Star Line says: "<a href="ship-titanic.html" class="ship-link">Titanic</a> proceeding to Halifax. Passengers will probably land there Wednesday. All safe. (Signed.) WHITE STAR LINE." And in view of the fact that that same information was given out here by your agents to people who made inquiries for families and friends on Monday, I am prompted to ask a very direct question. Between the time that you received this information from Montreal and the time you made public the information which you received from Montreal, did your company reinsure the <a href="ship-titanic.html" class="ship-link">Titanic</a> or its cargo anywhere?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Absolutely, no.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you make any endeavor to reinsure with the Lloyd's in England?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> None whatever.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Are you speaking now for all the officers of your company, here and abroad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> I say this, that our insurance is handled in our New York office, and I am sure that nobody would have taken any action regarding it, or have done anything in connection with it, for account of our company or anybody connected with the company in any way, without first having taken it up with me.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You had already advised your Liverpool office, in a message which they received at 10 o'clock Monday morning, of the loss of the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> I sent a message, and the memorandum on the message shows it went about 6 o'clock, as I remember it.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> In the morning?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> In the morning.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Monday?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> They would receive that message five hours later, their time, barring the amount of time it would take to get the message through, depending upon the condition of the wires. That message you have already seen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I have it here.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> That clearly states that it was newspaper rumor. It does not say anything else. I will read it off to you if you want me to.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Have you a copy of it there?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> I have. "Newspaper wireless reports -"</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> It is addressed how?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> To Liverpool. You have the original there, Senator. This only says, "To Liverpool," on the sheet I have. "Newspaper wireless reports advise <a href="ship-titanic.html" class="ship-link">Titanic</a> collision iceberg 41° 46' north, 50° 14' west. Women being put lifeboats. Steamer <a href="ship-virginian.html" class="ship-link">Virginian</a> expects reach <a href="ship-titanic.html" class="ship-link">Titanic</a> 10 a. m. Monday. <a href="ship-olympic.html" class="ship-link">Olympic</a> and Baltic both proceeding <a href="ship-titanic.html" class="ship-link">Titanic</a>. We have no direct information." I might say that through the entire day we told the newspaper representatives, who were there all the time - we got our first information from the newspapers, and we told the newspapers all the time - that our only authentic information was coming from Capt. Haddock and we were giving them that.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> If your officials in Liverpool or London, or any place else, had reinsured your cargo would you have known it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> I would certainly have had the advice. But there was nobody in England who was in any way connected with the insurance department and nobody there who would have taken any action in connection with insurance matters. I might say we carry no insurance on the cargo, Senator.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> None at all?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> We only insure the freight money; the insurance is not on the cargo itself, but on the freight money.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> This ship was insured for $4,000,000?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> This ship was insured with outside underwriters for $5,000,000, in round figures. It was, in pounds, about a million pounds. The company carried the remainder, up to about $600,000 - between $500,000 and $600,000. That is, our insurance fund carried the remainder.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I asked you yesterday if I had all telegrams and cable messages and wireless messages between yourself and other officers or directors of the company?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> To the best of my knowledge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Either on shipboard or in any other part of the world?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> To the best of my knowledge and belief, you have everything.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Regarding this accident?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> On the succeeding days?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. FRANKLIN:</span> Yes, sir; and on subsequent days.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> That is it.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (Witness excused.)</p></div>
+        <div class="attestation">End of further testimony of Philip A. S. Franklin &middot; Day 9 (complete).</div>
+      </div>
+
+      <!-- FRANÇAIS -->
+      <div class="lang-content" data-lang="fr">
+        <h2>Témoignage complémentaire de M. P. A. S. Franklin</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Monsieur Franklin, j'ai été quelque peu insistant hier dans mes questions quant à l'heure à laquelle vous avez reçu la première nouvelle de la collision entre le <a href="ship-titanic.html" class="ship-link">Titanic</a>, de votre compagnie, et l'iceberg.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Tout à fait exact, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous avez eu l'obligeance de déposer auprès de moi des télégrammes, radiogrammes, câblogrammes et autres communications entre vos bureaux en Angleterre et les officiers de vos navires, ainsi que leurs communications avec vous. Comme nous l'avons établi hier, votre première information authentique est arrivée en réponse à un appel téléphonique que vous avez passé à votre bureau de Montréal vers 2 h 30 lundi matin ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Bien entendu, comme je l'ai déjà dit, sénateur Smith, nous estimions que notre première information réellement authentique venait du commandant Haddock. Notre appel téléphonique à Montréal visait à demander si Montréal pouvait confirmer cette rumeur. Notre représentant à Montréal a répondu environ une heure plus tard en disant qu'il avait confirmation de la rumeur à Montréal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Cela renvoie à mon information provenant du <a href="ship-virginian.html" class="ship-link">Virginian</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> On a rapporté que l'information à Montréal provenait du vapeur <a href="ship-virginian.html" class="ship-link">Virginian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et votre première information authentique, ou officielle, a été reçue du bureau de Montréal vers 2 h 30 lundi matin ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Si vous considérez cela comme l'information officielle. Ma déclaration a toujours été — et mon sentiment a toujours été — que la première information authentique était celle que nous avons reçue du commandant Haddock. Selon mon souvenir, la réponse de notre représentant à Montréal signifiait que cette rumeur circulait également à Montréal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> J'ai lu hier une citation d'un journal de Montréal, publié lundi matin après la catastrophe, donnant substantiellement les mêmes renseignements que ceux que vous avez eus de Montréal ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Tout à fait exact, monsieur ; les mêmes renseignements que nous avions eus des journaux et de l'Associated Press avant d'appeler Montréal. De plus, lorsque nous sommes arrivés au bureau, nous les y avons retrouvés.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ce qui a été confirmé par la communication de Montréal ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Le bureau de Montréal a indiqué qu'il disposait là-bas d'informations similaires.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Votre information du commandant Haddock, de l'<a href="ship-olympic.html" class="ship-link">Olympic</a>, a été reçue entre 5 heures et 6 heures lundi matin ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> J'ai remis ce télégramme.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je l'ai avec exactitude ; je ne tiens pas à ce que vous deviniez. Avez-vous le message ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Selon mon souvenir, le premier message que nous avons reçu du commandant Haddock est arrivé vers 9 heures, ou entre 9 heures et 10 heures.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> N'était-ce pas parce qu'il n'avait pas été remis ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Non, monsieur ; je ne le pense pas, car avant cette heure nous avions prévenu tous les bureaux télégraphiques. J'aimerais préciser le message — c'est-à-dire le message du commandant Haddock disant qu'il se trouvait à 310 milles (env. 499 km) —</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Du <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Oui ; du <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Pour autant que vous puissiez le vérifier, l'information que vous avez reçue par l'intermédiaire de votre bureau de Montréal à 2 h 30 lundi était exacte ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Elle s'est révélée prodigieusement exacte. Mais souvenez-vous que nous avions eu cette information de l'Associated Press auparavant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous aviez des rumeurs, comme vous les avez qualifiées ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> La même chose que Montréal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Pas tout à fait, car cela venait de votre bureau, et le <a href="ship-virginian.html" class="ship-link">Virginian</a> appartient à une compagnie de Montréal ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Il appartient aux Allan, qui vivent à Montréal, ou dont certains vivent à Montréal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Donc, en réalité, cela était plus authentique que les rumeurs dont vous parlez ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Cela nous a paru tel, car c'était plus proche de la source d'information que tout le reste. C'est ainsi que je le formulerais.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> C'est la raison pour laquelle vous vous êtes adressé à cette source ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> C'est la raison pour laquelle nous nous sommes adressés là.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> J'ai été assez insistant, et je ne désire nullement être impertinent, et je suis sûr que vous m'en acquitterez.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Tout à fait, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Mais afin que je ne néglige aucune raison importante pour laquelle l'information que vous avez reçue à 2 heures du matin lundi n'a pas été rendue publique par une annonce de la White Star Line, et vu le fait que je tiens en main un télégramme signé « White Star Line », que vous avez déjà vu, daté de 20 h 27, lundi 15 avril, dans lequel un membre de la White Star Line déclare : « <a href="ship-titanic.html" class="ship-link">Titanic</a> en route vers Halifax. Les passagers y débarqueront probablement mercredi. Tous sains et saufs. (Signé) WHITE STAR LINE. » — et vu le fait que cette même information a été communiquée ici par vos agents aux personnes qui s'informaient pour leurs familles et amis lundi, je suis amené à poser une question très directe : entre le moment où vous avez reçu cette information de Montréal et le moment où vous avez rendu publique l'information reçue de Montréal, votre compagnie a-t-elle réassuré le <a href="ship-titanic.html" class="ship-link">Titanic</a> ou sa cargaison où que ce soit ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Absolument pas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous fait la moindre tentative de réassurance auprès du Lloyd's en Angleterre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Aucune, quoi qu'il en soit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Parlez-vous maintenant au nom de tous les dirigeants de votre compagnie, ici et à l'étranger ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Voici ce que je dis : notre assurance est gérée dans notre bureau de New York, et je suis certain que personne n'aurait pris la moindre mesure à ce sujet, ni rien fait qui s'y rapporte, pour le compte de notre compagnie ou de quiconque lié à la compagnie de quelque manière que ce soit, sans m'en avoir parlé au préalable.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous aviez déjà informé votre bureau de Liverpool, dans un message qu'il a reçu lundi matin à 10 heures, de la perte du <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> J'ai envoyé un message, et la mention portée sur le message indique qu'il est parti vers 6 heures, autant que je m'en souvienne.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Du matin ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Du matin.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Lundi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Ils devaient recevoir ce message cinq heures plus tard, heure locale, compte non tenu du temps nécessaire à son acheminement selon l'état des lignes. Vous avez déjà vu ce message.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je l'ai ici.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Il indique clairement qu'il s'agissait d'une rumeur de journal. Il ne dit rien d'autre. Je vais vous le lire si vous le souhaitez.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> En avez-vous une copie là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Oui. « Rapports radio de journaux — »</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Comment est-il adressé ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> À Liverpool. Vous avez l'original là, sénateur. Il est seulement écrit « À Liverpool » sur la feuille que j'ai. « Rapports radio de journaux signalent collision <a href="ship-titanic.html" class="ship-link">Titanic</a> iceberg 41° 46' nord, 50° 14' ouest. Femmes embarquées dans canots. Vapeur <a href="ship-virginian.html" class="ship-link">Virginian</a> compte atteindre <a href="ship-titanic.html" class="ship-link">Titanic</a> 10 h lundi. <a href="ship-olympic.html" class="ship-link">Olympic</a> et Baltic font tous deux route vers <a href="ship-titanic.html" class="ship-link">Titanic</a>. N'avons aucune information directe. » Je peux ajouter que durant toute la journée nous avons dit aux représentants des journaux, qui étaient là en permanence — nous avons eu nos premières informations des journaux, et nous avons dit aux journaux tout le temps — que notre seule information authentique venait du commandant Haddock et que nous la leur communiquions.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Si vos responsables à Liverpool ou à Londres, ou ailleurs, avaient réassuré votre cargaison, l'auriez-vous su ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> J'en aurais certainement été avisé. Mais il n'y avait personne en Angleterre qui fût lié de quelque façon que ce soit au service des assurances, et personne là-bas qui eût pris une quelconque initiative en matière d'assurance. Je peux dire que nous n'avons aucune assurance sur la cargaison, sénateur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Aucune du tout ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Nous n'assurons que le fret ; l'assurance ne porte pas sur la cargaison elle-même, mais sur le montant du fret.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ce navire était assuré pour 4 000 000 de dollars ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Ce navire était assuré auprès d'assureurs extérieurs pour 5 000 000 de dollars, en chiffres ronds. En livres, c'était environ un million de livres. La compagnie assumait le reste, jusqu'à environ 600 000 dollars — entre 500 000 et 600 000 dollars. C'est-à-dire que notre fonds d'assurance assumait le reste.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je vous ai demandé hier si j'avais tous les télégrammes, câblogrammes et radiogrammes échangés entre vous et les autres dirigeants ou administrateurs de la compagnie ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> À ma connaissance.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Soit à bord d'un navire, soit dans n'importe quelle autre partie du monde ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> En toute bonne foi et à ma connaissance, vous avez tout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Concernant cet accident ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Les jours suivants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. FRANKLIN :</span> Oui, monsieur ; et les jours ultérieurs.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> C'est tout.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Le témoin est libéré.)</p></div>
+        <div class="attestation">Fin du témoignage complémentaire de Philip A. S. Franklin &middot; Jour 9 (intégral).</div>
+      </div>
+
+      <!-- ESPAÑOL -->
+      <div class="lang-content" data-lang="es">
+        <h2>Testimonio adicional del Sr. P. A. S. Franklin</h2>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Señor Franklin, ayer fui algo insistente en mis preguntas respecto a la hora en que recibió usted la primera información sobre la colisión entre el <a href="ship-titanic.html" class="ship-link">Titanic</a>, de su línea, y el iceberg.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Muy cierto, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Ha tenido la amabilidad de entregarme telegramas, radiogramas, cablegramas y otras comunicaciones entre sus oficinas en Inglaterra y los oficiales de sus barcos, así como sus comunicaciones con usted. Según calculamos ayer, ¿su primera información auténtica llegó en respuesta a una llamada telefónica suya a su oficina de Montreal alrededor de las 2:30 de la madrugada del lunes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Por supuesto, como ya he dicho antes, senador Smith, nosotros considerábamos que nuestra primera información verdaderamente auténtica procedía del capitán Haddock. Nuestra llamada telefónica a Montreal fue para preguntar si Montreal podía confirmar ese rumor. Nuestro representante en Montreal respondió aproximadamente una hora más tarde diciendo que tenía confirmación del rumor en Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Eso se remonta a mi información procedente del <a href="ship-virginian.html" class="ship-link">Virginian</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Se informó de que la información en Montreal procedía del vapor <a href="ship-virginian.html" class="ship-link">Virginian</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y su primera información auténtica, o información oficial, se recibió de la oficina de Montreal hacia las 2:30 de la madrugada del lunes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Si usted considera eso la información oficial. Mi declaración siempre ha sido —y mi sentir siempre ha sido— que la primera información auténtica fue la que recibimos del capitán Haddock. Mi recuerdo es que la respuesta de nuestro representante en Montreal venía a decir que ese rumor también circulaba en Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Ayer leí una cita de un periódico de Montreal, publicado el lunes por la mañana tras la catástrofe, que daba sustancialmente la misma información que usted recibió de Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Muy cierto, señor; la misma información que habíamos recibido de los periódicos y de la Associated Press antes de llamar a Montreal. Además, cuando llegamos a la oficina la encontramos allí de nuevo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿La cual fue confirmada por la comunicación de Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> La oficina de Montreal informó de que tenían información similar allí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Su información del capitán Haddock, del <a href="ship-olympic.html" class="ship-link">Olympic</a>, se recibió entre las 5 y las 6 de la mañana del lunes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> He entregado ese telegrama.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Lo tengo con exactitud; no deseo que usted adivine. ¿Tiene el mensaje?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Mi recuerdo es que el primer mensaje que recibimos del capitán Haddock llegó hacia las 9, o entre las 9 y las 10.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿No fue porque no había sido entregado?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> No, señor; no lo creo, porque antes de esa hora enviamos aviso a todas las oficinas de telégrafos. Me gustaría precisar el mensaje —es decir, el mensaje del capitán Haddock que decía que estaba a 310 millas (aprox. 499 km)—</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Del <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Sí; del <a href="ship-titanic.html" class="ship-link">Titanic</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Hasta donde usted puede averiguar, ¿la información que recibió a través de su oficina de Montreal a las 2:30 del lunes era exacta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Resultó maravillosamente exacta. Pero recuerde que teníamos esa información de la Associated Press antes de eso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Tenía rumores, como usted los describió?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Lo mismo que Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> No exactamente, porque eso vino a través de su oficina, y el <a href="ship-virginian.html" class="ship-link">Virginian</a> pertenece a propietarios de Montreal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Pertenece a los Allan, que viven en Montreal, o algunos de ellos viven en Montreal.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Así que, en realidad, eso era más auténtico que los rumores de los que usted habla?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Así nos pareció, ya que estaba más cerca de la fuente de información que cualquier otra cosa. Así es como lo expreso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Esa es la razón por la que acudió a esa fuente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Esa es la razón por la que acudimos allí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Fui bastante insistente, y no deseo en absoluto ser impertinente, y estoy seguro de que usted me eximirá de ello.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Correcto, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Pero para no pasar por alto ninguna razón importante por la cual la información que recibió a las 2:00 de la madrugada del lunes no se hiciera pública mediante ningún comunicado de la White Star Line, y en vista de que tengo en la mano un telegrama firmado «White Star Line», que usted ha visto anteriormente, fechado a las 20:27 del lunes 15 de abril, en el que algún miembro de la White Star Line dice: «<a href="ship-titanic.html" class="ship-link">Titanic</a> navegando hacia Halifax. Los pasajeros probablemente desembarcarán allí el miércoles. Todos a salvo. (Firmado) WHITE STAR LINE.» —y en vista de que esa misma información fue facilitada aquí por sus agentes a las personas que preguntaban por familiares y amigos el lunes—, me veo impulsado a hacerle una pregunta muy directa: entre el momento en que recibió esta información de Montreal y el momento en que hizo pública la información que recibió de Montreal, ¿reaseguró su compañía el <a href="ship-titanic.html" class="ship-link">Titanic</a> o su carga en algún lugar?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> En absoluto, no.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Hicieron algún intento de reasegurar con Lloyd's en Inglaterra?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Ninguno en absoluto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Habla usted ahora por todos los directivos de su compañía, aquí y en el extranjero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Digo lo siguiente: nuestro seguro se tramita en nuestra oficina de Nueva York, y estoy seguro de que nadie habría tomado ninguna medida al respecto, ni habría hecho nada relacionado con ello, por cuenta de nuestra compañía ni de nadie vinculado a la compañía de ningún modo, sin haberlo tratado antes conmigo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Ya había avisado a su oficina de Liverpool, en un mensaje que recibieron a las 10 de la mañana del lunes, de la pérdida del <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Envié un mensaje, y la anotación en el mensaje muestra que salió hacia las 6, según recuerdo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿De la mañana?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> De la mañana.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Del lunes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Ellos recibirían ese mensaje cinco horas más tarde, según su hora, salvo el tiempo que tardara en transmitirse dependiendo del estado de las líneas. Ese mensaje usted ya lo ha visto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Lo tengo aquí.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Ahí indica claramente que se trataba de un rumor de periódico. No dice nada más. Se lo leeré si lo desea.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Tiene usted ahí una copia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Sí. «Informes de radio de periódicos —»</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cómo está dirigido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> A Liverpool. Usted tiene el original ahí, senador. En la hoja que tengo solo pone «A Liverpool». «Informes de radio de periódicos comunican colisión <a href="ship-titanic.html" class="ship-link">Titanic</a> iceberg 41° 46' norte, 50° 14' oeste. Mujeres siendo embarcadas en botes salvavidas. Vapor <a href="ship-virginian.html" class="ship-link">Virginian</a> espera alcanzar <a href="ship-titanic.html" class="ship-link">Titanic</a> 10 a. m. lunes. <a href="ship-olympic.html" class="ship-link">Olympic</a> y Baltic ambos navegando hacia <a href="ship-titanic.html" class="ship-link">Titanic</a>. No tenemos información directa.» Debo decir que durante todo el día dijimos a los representantes de la prensa, que estuvieron allí todo el tiempo —obtuvimos nuestra primera información de los periódicos, y se lo dijimos a los periódicos todo el tiempo—, que nuestra única información auténtica procedía del capitán Haddock y que se la estábamos entregando.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Si sus funcionarios en Liverpool o Londres, o en cualquier otro lugar, hubieran reasegurado su carga, ¿lo habría sabido usted?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Sin duda habría recibido aviso. Pero no había nadie en Inglaterra vinculado en modo alguno con el departamento de seguros y nadie allí que hubiera tomado ninguna medida en relación con asuntos de seguros. Debo decir que no tenemos ningún seguro sobre la carga, senador.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Ninguno en absoluto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Solo aseguramos el dinero del flete; el seguro no es sobre la carga en sí, sino sobre el dinero del flete.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Este barco estaba asegurado por 4.000.000 de dólares?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Este barco estaba asegurado con aseguradores externos por 5.000.000 de dólares, en cifras redondas. En libras era aproximadamente un millón de libras. La compañía asumía el resto, hasta unos 600.000 dólares —entre 500.000 y 600.000 dólares—. Es decir, nuestro fondo de seguros asumía el resto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Le pregunté ayer si tenía todos los telegramas, cablegramas y radiogramas entre usted y otros directivos o consejeros de la compañía?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Hasta donde alcanza mi conocimiento.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Ya sea a bordo de un barco o en cualquier otra parte del mundo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Según mi leal saber y entender, lo tiene usted todo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Respecto a este accidente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿En los días sucesivos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. FRANKLIN:</span> Sí, señor; y en los días posteriores.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Eso es todo.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (El testigo quedó dispensado.)</p></div>
+        <div class="attestation">Fin del testimonio adicional de Philip A. S. Franklin &middot; D&iacute;a 9 (completo).</div>
+      </div>
+    </main>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Tag 9 (27. April 1912).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Giorno 9 (27 aprile 1912).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Day 9 (April 27, 1912).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Jour 9 (27 avril 1912).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; D&iacute;a 9 (27 de abril de 1912).</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function syncUrlLang(lang) {
+        try {
+          const url = new URL(window.location.href);
+          if (url.searchParams.get('lang') !== lang) {
+            url.searchParams.set('lang', lang);
+            window.history.replaceState({}, '', url.toString());
+          }
+        } catch (e) {}
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          const isActive = btnLang === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+        syncUrlLang(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const lang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
