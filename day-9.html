@@ -22,29 +22,59 @@
       background-color: var(--bg-deep);
       color: var(--text-main);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
+      line-height: 1.55;
       padding: 20px 16px 60px;
     }
     .container { max-width: 820px; margin: 0 auto; }
-    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
     .back-link { color: var(--gold); text-decoration: none; font-size: 0.95rem; border: 1px solid var(--gold-dim); padding: 6px 14px; border-radius: 6px; background: var(--bg-card); }
     .back-link:hover { background: var(--bg-card-hover); }
     .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
     .lang-btn { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
     .lang-btn.active { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
-    header.day-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 10px; padding: 26px 24px; margin-bottom: 22px; }
+    header.day-hero { background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 12px; padding: 22px 24px; margin-bottom: 18px; }
     .kicker { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 6px; }
-    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.95rem; font-weight: 400; margin-bottom: 6px; }
-    .subtitle { color: var(--text-muted); font-size: 0.98rem; }
-    .witness-list { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 8px; }
-    .witness-card { display: flex; justify-content: space-between; align-items: center; gap: 14px; background: var(--bg-card); border: 1px solid var(--gold-dim); border-radius: 8px; padding: 16px 18px; text-decoration: none; color: var(--text-main); transition: background 0.2s ease, transform 0.2s ease; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.85rem; font-weight: 400; margin-bottom: 6px; }
+    .subtitle { color: var(--text-muted); font-size: 0.96rem; }
+    .witness-list { display: flex; flex-direction: column; gap: 14px; }
+    .witness-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 12px;
+      padding: 16px 18px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
     .witness-card.active:hover { background: var(--bg-card-hover); transform: translateY(-1px); }
-    .witness-card.pending { opacity: 0.62; border-style: dashed; pointer-events: none; }
-    .witness-name { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; color: var(--text-main); margin-bottom: 2px; }
-    .witness-role { font-size: 0.9rem; color: var(--text-muted); }
-    .badge { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 5px 10px; border-radius: 5px; white-space: nowrap; }
-    .badge.ready { background: var(--gold); color: var(--bg-deep); }
-    .badge.soon { border: 1px solid var(--border); color: var(--text-muted); }
+    .witness-card.pending { opacity: 0.65; border-style: dashed; pointer-events: none; }
+    .card-thumb {
+      width: 74px;
+      height: 94px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      flex-shrink: 0;
+      background: var(--bg-deep);
+    }
+    .card-thumb.placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+    }
+    .card-body { flex: 1; min-width: 0; }
+    .witness-name { font-family: Georgia, "Times New Roman", serif; font-size: 1.28rem; color: var(--gold); margin-bottom: 4px; line-height: 1.25; }
+    .witness-role { font-size: 0.94rem; color: var(--text-main); margin-bottom: 4px; }
+    .witness-meta { font-size: 0.86rem; color: var(--text-muted); }
+    .card-status { margin-top: 6px; display: inline-block; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 3px 8px; border-radius: 5px; }
+    .card-status.ready { background: rgba(212, 176, 106, 0.16); color: var(--gold); border: 1px solid var(--gold-dim); }
+    .card-status.soon { color: var(--text-muted); border: 1px solid var(--border); }
     .footer-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--border); }
     .lang-content { display: none; }
     .lang-content.active { display: block; }
@@ -66,27 +96,27 @@
     <header class="day-hero">
       <div class="lang-content active" data-lang="de">
         <div class="kicker">US-Senatsuntersuchung &middot; Washington, D.C.</div>
-        <h1>Tag 9 &ndash; Samstag, 27. April 1912</h1>
+        <h1>Tag 9 &ndash; 27. April 1912</h1>
         <p class="subtitle">Zeugen&uuml;bersicht des neunten Verhandlungstages (11 Zeugen &middot; 9 verf&uuml;gbar).</p>
       </div>
       <div class="lang-content" data-lang="it">
         <div class="kicker">Inchiesta del Senato USA &middot; Washington, D.C.</div>
-        <h1>Giorno 9 &ndash; Sabato 27 aprile 1912</h1>
+        <h1>Giorno 9 &ndash; 27 aprile 1912</h1>
         <p class="subtitle">Elenco dei testimoni della nona giornata di udienze (11 testimoni &middot; 9 disponibili).</p>
       </div>
       <div class="lang-content" data-lang="en">
         <div class="kicker">U.S. Senate Inquiry &middot; Washington, D.C.</div>
-        <h1>Day 9 &ndash; Saturday, April 27, 1912</h1>
+        <h1>Day 9 &ndash; April 27, 1912</h1>
         <p class="subtitle">Witness index for the ninth day of hearings (11 witnesses &middot; 9 available).</p>
       </div>
       <div class="lang-content" data-lang="fr">
         <div class="kicker">Enqu&ecirc;te du S&eacute;nat am&eacute;ricain &middot; Washington, D.C.</div>
-        <h1>Jour 9 &ndash; Samedi 27 avril 1912</h1>
+        <h1>Jour 9 &ndash; 27 avril 1912</h1>
         <p class="subtitle">Liste des t&eacute;moins de la neuvi&egrave;me journ&eacute;e d'audience (11 t&eacute;moins &middot; 9 disponibles).</p>
       </div>
       <div class="lang-content" data-lang="es">
         <div class="kicker">Investigaci&oacute;n del Senado de EE. UU. &middot; Washington, D.C.</div>
-        <h1>D&iacute;a 9 &ndash; S&aacute;bado, 27 de abril de 1912</h1>
+        <h1>D&iacute;a 9 &ndash; 27 de abril de 1912</h1>
         <p class="subtitle">&Iacute;ndice de testigos de la novena jornada de audiencias (11 testigos &middot; 9 disponibles).</p>
       </div>
     </header>
@@ -94,382 +124,124 @@
     <div class="lang-content active" data-lang="de">
       <div class="witness-list">
         <a href="day-9-lightoller.html" class="witness-card active">
-          <div>
-            <div class="witness-name">1. Charles H. Lightoller (erneute Vernehmung)</div>
-            <div class="witness-role">Zweiter Offizier der RMS Titanic &middot; &Uuml;berpr&uuml;fung der Besatzungslisten</div>
+          <img src="images/lightoller.jpg" alt="Charles H. Lightoller" class="card-thumb">
+          <div class="card-body">
+            <div class="witness-name">Charles H. Lightoller</div>
+            <div class="witness-role">Zweiter Offizier &middot; RMS Titanic</div>
+            <div class="witness-meta">1. erneute Vernehmung &middot; 27. April 1912 &middot; Besatzungslisten</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-moore.html" class="witness-card active">
-          <div>
-            <div class="witness-name">2. James Henry Moore</div>
-            <div class="witness-role">Kommandant der SS Mount Temple &middot; Funkverkehr, Eisberge &amp; Suchfahrt (Teile 1&ndash;5)</div>
+          <div class="card-thumb placeholder">JM</div>
+          <div class="card-body">
+            <div class="witness-name">James Henry Moore</div>
+            <div class="witness-role">Kommandant &middot; SS Mount Temple</div>
+            <div class="witness-meta">Vernehmung &middot; 27. April 1912 &middot; Funkverkehr, Eisberge &amp; Suchfahrt</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-lightoller-2.html" class="witness-card active">
-          <div>
-            <div class="witness-name">3. Charles H. Lightoller (2. Vernehmung)</div>
-            <div class="witness-role">Zweiter Offizier der RMS Titanic &middot; Sogwirkung, Faltboot &amp; Eisberge</div>
+          <img src="images/lightoller.jpg" alt="Charles H. Lightoller" class="card-thumb">
+          <div class="card-body">
+            <div class="witness-name">Charles H. Lightoller</div>
+            <div class="witness-role">Zweiter Offizier &middot; RMS Titanic</div>
+            <div class="witness-meta">2. erneute Vernehmung &middot; 27. April 1912 &middot; Sogwirkung &amp; Faltboot</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-franklin.html" class="witness-card active">
-          <div>
-            <div class="witness-name">4. Philip A. S. Franklin (weitere Vernehmung)</div>
-            <div class="witness-role">Vizepr&auml;sident der International Mercantile Marine Co. &middot; Telegramme &amp; Versicherung</div>
+          <div class="card-thumb placeholder">PF</div>
+          <div class="card-body">
+            <div class="witness-name">Philip A. S. Franklin</div>
+            <div class="witness-role">Vizepr&auml;sident &middot; International Mercantile Marine Co.</div>
+            <div class="witness-meta">Weitere Vernehmung &middot; 27. April 1912 &middot; Telegramme &amp; Versicherung</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-cunningham.html" class="witness-card active">
-          <div>
-            <div class="witness-name">5. Andrew Cunningham</div>
-            <div class="witness-role">Kabinensteward der RMS Titanic &middot; C-Deck, W. T. Stead &amp; Rettungsboot Nr. 4</div>
+          <div class="card-thumb placeholder">AC</div>
+          <div class="card-body">
+            <div class="witness-name">Andrew Cunningham</div>
+            <div class="witness-role">Kabinensteward &middot; RMS Titanic</div>
+            <div class="witness-meta">Vernehmung &middot; 27. April 1912 &middot; C-Deck, W. T. Stead &amp; Boot Nr. 4</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-ray.html" class="witness-card active">
-          <div>
-            <div class="witness-name">6. Frederick D. Ray</div>
-            <div class="witness-role">Saloonsteward 1. Klasse der RMS Titanic &middot; Speisesaal, Rettungsboot Nr. 9 &amp; E-Deck</div>
+          <img src="images/frederickray.jpg" alt="Frederick D. Ray" class="card-thumb">
+          <div class="card-body">
+            <div class="witness-name">Frederick D. Ray</div>
+            <div class="witness-role">Saloonsteward 1. Klasse &middot; RMS Titanic</div>
+            <div class="witness-meta">Vernehmung &middot; 27. April 1912 &middot; Speisesaal &amp; Boot Nr. 9</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-etches.html" class="witness-card active">
-          <div>
-            <div class="witness-name">7. Henry S. Etches</div>
-            <div class="witness-role">Kabinensteward 1. Klasse der RMS Titanic &middot; Thomas Andrews, B- &amp; A-Deck, Rettungsboot Nr. 5</div>
+          <img src="images/hetches.jpeg" alt="Henry S. Etches" class="card-thumb">
+          <div class="card-body">
+            <div class="witness-name">Henry S. Etches</div>
+            <div class="witness-role">Kabinensteward 1. Klasse &middot; RMS Titanic</div>
+            <div class="witness-meta">Vernehmung &middot; 27. April 1912 &middot; Thomas Andrews &amp; Boot Nr. 5</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-burke.html" class="witness-card active">
-          <div>
-            <div class="witness-name">8. William Burke</div>
-            <div class="witness-role">Speisesaalsteward 1. Klasse der RMS Titanic &middot; Ehepaar Straus, Rettungsboote Nr. 8 &amp; Nr. 10</div>
+          <img src="images/burke.jpeg" alt="William Burke" class="card-thumb">
+          <div class="card-body">
+            <div class="witness-name">William Burke</div>
+            <div class="witness-role">Speisesaalsteward 1. Klasse &middot; RMS Titanic</div>
+            <div class="witness-meta">Vernehmung &middot; 27. April 1912 &middot; Ehepaar Straus &amp; Boote Nr. 8 / 10</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
         <a href="day-9-crawford.html" class="witness-card active">
-          <div>
-            <div class="witness-name">9. Alfred Crawford (erneute Vernehmung)</div>
-            <div class="witness-role">Steward 1. Klasse der RMS Titanic &middot; Ehepaar Straus, Rettungsboot Nr. 8 &amp; Geisterschiff-Lichter</div>
+          <img src="images/Alfed Crawford.jpeg" alt="Alfred Crawford" class="card-thumb">
+          <div class="card-body">
+            <div class="witness-name">Alfred Crawford</div>
+            <div class="witness-role">Steward 1. Klasse &middot; RMS Titanic</div>
+            <div class="witness-meta">Erneute Vernehmung &middot; 27. April 1912 &middot; Boot Nr. 8 &amp; Geisterschiff-Lichter</div>
+            <span class="card-status ready">Verf&uuml;gbar</span>
           </div>
-          <span class="badge ready">Verf&uuml;gbar</span>
         </a>
-        <div class="witness-card pending"><div><div class="witness-name">10. Zeuge 10</div><div class="witness-role">In Vorbereitung</div></div><span class="badge soon">Ausstehend</span></div>
-        <div class="witness-card pending"><div><div class="witness-name">11. Zeuge 11</div><div class="witness-role">In Vorbereitung</div></div><span class="badge soon">Ausstehend</span></div>
-      </div>
-    </div>
-
-    <div class="lang-content" data-lang="it">
-      <div class="witness-list">
-        <a href="day-9-lightoller.html" class="witness-card active">
-          <div>
-            <div class="witness-name">1. Charles H. Lightoller (richiamato)</div>
-            <div class="witness-role">Secondo ufficiale del RMS Titanic &middot; Verifica degli elenchi dell'equipaggio</div>
+        <div class="witness-card pending">
+          <div class="card-thumb placeholder">10</div>
+          <div class="card-body">
+            <div class="witness-name">Zeuge 10</div>
+            <div class="witness-role">In Vorbereitung</div>
+            <span class="card-status soon">Ausstehend</span>
           </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-moore.html" class="witness-card active">
-          <div>
-            <div class="witness-name">2. James Henry Moore</div>
-            <div class="witness-role">Comandante della SS Mount Temple &middot; Radiocomunicazioni, iceberg e ricerche (parti 1&ndash;5)</div>
+        </div>
+        <div class="witness-card pending">
+          <div class="card-thumb placeholder">11</div>
+          <div class="card-body">
+            <div class="witness-name">Zeuge 11</div>
+            <div class="witness-role">In Vorbereitung</div>
+            <span class="card-status soon">Ausstehend</span>
           </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-lightoller-2.html" class="witness-card active">
-          <div>
-            <div class="witness-name">3. Charles H. Lightoller (richiamato)</div>
-            <div class="witness-role">Secondo ufficiale del RMS Titanic &middot; Risucchio, lancia pieghevole e iceberg</div>
-          </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-franklin.html" class="witness-card active">
-          <div>
-            <div class="witness-name">4. Philip A. S. Franklin (ulteriore testimonianza)</div>
-            <div class="witness-role">Vicepresidente della International Mercantile Marine Co. &middot; Telegrammi e assicurazione</div>
-          </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-cunningham.html" class="witness-card active">
-          <div>
-            <div class="witness-name">5. Andrew Cunningham</div>
-            <div class="witness-role">Steward di cabina del RMS Titanic &middot; Ponte C, W. T. Stead e lancia n. 4</div>
-          </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-ray.html" class="witness-card active">
-          <div>
-            <div class="witness-name">6. Frederick D. Ray</div>
-            <div class="witness-role">Steward di sala di prima classe del RMS Titanic &middot; Sala da pranzo, lancia n. 9 e ponte E</div>
-          </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-etches.html" class="witness-card active">
-          <div>
-            <div class="witness-name">7. Henry S. Etches</div>
-            <div class="witness-role">Steward di cabina di prima classe del RMS Titanic &middot; Thomas Andrews, ponti B e A, lancia n. 5</div>
-          </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-burke.html" class="witness-card active">
-          <div>
-            <div class="witness-name">8. William Burke</div>
-            <div class="witness-role">Steward della sala da pranzo di 1&ordf; classe del RMS Titanic &middot; Coniugi Straus, lance n. 8 e n. 10</div>
-          </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <a href="day-9-crawford.html" class="witness-card active">
-          <div>
-            <div class="witness-name">9. Alfred Crawford (richiamato)</div>
-            <div class="witness-role">Steward di 1&ordf; classe del RMS Titanic &middot; Coniugi Straus, lancia n. 8 e luci misteriose</div>
-          </div>
-          <span class="badge ready">Disponibile</span>
-        </a>
-        <div class="witness-card pending"><div><div class="witness-name">10. Testimone 10</div><div class="witness-role">In preparazione</div></div><span class="badge soon">In attesa</span></div>
-        <div class="witness-card pending"><div><div class="witness-name">11. Testimone 11</div><div class="witness-role">In preparazione</div></div><span class="badge soon">In attesa</span></div>
-      </div>
-    </div>
-
-    <div class="lang-content" data-lang="en">
-      <div class="witness-list">
-        <a href="day-9-lightoller.html" class="witness-card active">
-          <div>
-            <div class="witness-name">1. Charles H. Lightoller (Recalled)</div>
-            <div class="witness-role">Second Officer, RMS Titanic &middot; Verification of Crew Lists</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-moore.html" class="witness-card active">
-          <div>
-            <div class="witness-name">2. James Henry Moore</div>
-            <div class="witness-role">Master, SS Mount Temple &middot; Wireless, Icebergs &amp; Search Operations (Parts 1&ndash;5)</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-lightoller-2.html" class="witness-card active">
-          <div>
-            <div class="witness-name">3. Charles H. Lightoller (Recalled)</div>
-            <div class="witness-role">Second Officer, RMS Titanic &middot; Suction, Collapsible Boat &amp; Icebergs</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-franklin.html" class="witness-card active">
-          <div>
-            <div class="witness-name">4. Philip A. S. Franklin (Further Testimony)</div>
-            <div class="witness-role">Vice President, International Mercantile Marine Co. &middot; Telegrams &amp; Insurance</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-cunningham.html" class="witness-card active">
-          <div>
-            <div class="witness-name">5. Andrew Cunningham</div>
-            <div class="witness-role">Stateroom Steward, RMS Titanic &middot; C Deck, W. T. Stead &amp; Lifeboat No. 4</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-ray.html" class="witness-card active">
-          <div>
-            <div class="witness-name">6. Frederick D. Ray</div>
-            <div class="witness-role">First-Class Saloon Steward, RMS Titanic &middot; Dining Saloon, Lifeboat No. 9 &amp; E Deck</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-etches.html" class="witness-card active">
-          <div>
-            <div class="witness-name">7. Henry S. Etches</div>
-            <div class="witness-role">First-Class Bedroom Steward, RMS Titanic &middot; Thomas Andrews, B &amp; A Decks, Lifeboat No. 5</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-burke.html" class="witness-card active">
-          <div>
-            <div class="witness-name">8. William Burke</div>
-            <div class="witness-role">First-Class Dining Room Steward, RMS Titanic &middot; Mr. &amp; Mrs. Straus, Lifeboats No. 8 &amp; No. 10</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <a href="day-9-crawford.html" class="witness-card active">
-          <div>
-            <div class="witness-name">9. Alfred Crawford (Recalled)</div>
-            <div class="witness-role">First-Class Steward, RMS Titanic &middot; Mr. &amp; Mrs. Straus, Lifeboat No. 8 &amp; Mystery Lights</div>
-          </div>
-          <span class="badge ready">Available</span>
-        </a>
-        <div class="witness-card pending"><div><div class="witness-name">10. Witness 10</div><div class="witness-role">In preparation</div></div><span class="badge soon">Pending</span></div>
-        <div class="witness-card pending"><div><div class="witness-name">11. Witness 11</div><div class="witness-role">In preparation</div></div><span class="badge soon">Pending</span></div>
-      </div>
-    </div>
-
-    <div class="lang-content" data-lang="fr">
-      <div class="witness-list">
-        <a href="day-9-lightoller.html" class="witness-card active">
-          <div>
-            <div class="witness-name">1. Charles H. Lightoller (rappel&eacute;)</div>
-            <div class="witness-role">Deuxi&egrave;me officier du RMS Titanic &middot; V&eacute;rification des listes d'&eacute;quipage</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-moore.html" class="witness-card active">
-          <div>
-            <div class="witness-name">2. James Henry Moore</div>
-            <div class="witness-role">Commandant du SS Mount Temple &middot; T.S.F., icebergs et recherches (parties 1&ndash;5)</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-lightoller-2.html" class="witness-card active">
-          <div>
-            <div class="witness-name">3. Charles H. Lightoller (rappel&eacute;)</div>
-            <div class="witness-role">Deuxi&egrave;me officier du RMS Titanic &middot; Succion, canot pliant et icebergs</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-franklin.html" class="witness-card active">
-          <div>
-            <div class="witness-name">4. Philip A. S. Franklin (t&eacute;moignage compl&eacute;mentaire)</div>
-            <div class="witness-role">Vice-pr&eacute;sident de l'International Mercantile Marine Co. &middot; T&eacute;l&eacute;grammes et assurance</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-cunningham.html" class="witness-card active">
-          <div>
-            <div class="witness-name">5. Andrew Cunningham</div>
-            <div class="witness-role">Steward de cabine du RMS Titanic &middot; Pont C, W. T. Stead et canot n&deg; 4</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-ray.html" class="witness-card active">
-          <div>
-            <div class="witness-name">6. Frederick D. Ray</div>
-            <div class="witness-role">Steward de salle de premi&egrave;re classe du RMS Titanic &middot; Salle &agrave; manger, canot n&deg; 9 et pont E</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-etches.html" class="witness-card active">
-          <div>
-            <div class="witness-name">7. Henry S. Etches</div>
-            <div class="witness-role">Steward de cabine de premi&egrave;re classe du RMS Titanic &middot; Thomas Andrews, ponts B et A, canot n&deg; 5</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-burke.html" class="witness-card active">
-          <div>
-            <div class="witness-name">8. William Burke</div>
-            <div class="witness-role">Steward de salle &agrave; manger de 1re classe du RMS Titanic &middot; M. et Mme Straus, canots n&deg; 8 et n&deg; 10</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-crawford.html" class="witness-card active">
-          <div>
-            <div class="witness-name">9. Alfred Crawford (rappel&eacute;)</div>
-            <div class="witness-role">Steward de 1re classe du RMS Titanic &middot; M. et Mme Straus, canot n&deg; 8 et feux myst&eacute;rieux</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <div class="witness-card pending"><div><div class="witness-name">10. T&eacute;moin 10</div><div class="witness-role">En pr&eacute;paration</div></div><span class="badge soon">En attente</span></div>
-        <div class="witness-card pending"><div><div class="witness-name">11. T&eacute;moin 11</div><div class="witness-role">En pr&eacute;paration</div></div><span class="badge soon">En attente</span></div>
-      </div>
-    </div>
-
-    <div class="lang-content" data-lang="es">
-      <div class="witness-list">
-        <a href="day-9-lightoller.html" class="witness-card active">
-          <div>
-            <div class="witness-name">1. Charles H. Lightoller (recomparecencia)</div>
-            <div class="witness-role">Segundo oficial del RMS Titanic &middot; Verificaci&oacute;n de las listas de tripulaci&oacute;n</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-moore.html" class="witness-card active">
-          <div>
-            <div class="witness-name">2. James Henry Moore</div>
-            <div class="witness-role">Capit&aacute;n del SS Mount Temple &middot; Radio, icebergs y b&uacute;squeda (partes 1&ndash;5)</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-lightoller-2.html" class="witness-card active">
-          <div>
-            <div class="witness-name">3. Charles H. Lightoller (recomparecencia)</div>
-            <div class="witness-role">Segundo oficial del RMS Titanic &middot; Succi&oacute;n, bote plegable e icebergs</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-franklin.html" class="witness-card active">
-          <div>
-            <div class="witness-name">4. Philip A. S. Franklin (testimonio adicional)</div>
-            <div class="witness-role">Vicepresidente de la International Mercantile Marine Co. &middot; Telegramas y seguros</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-cunningham.html" class="witness-card active">
-          <div>
-            <div class="witness-name">5. Andrew Cunningham</div>
-            <div class="witness-role">Camarero de camarotes del RMS Titanic &middot; Cubierta C, W. T. Stead y bote n.&ordm; 4</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-ray.html" class="witness-card active">
-          <div>
-            <div class="witness-name">6. Frederick D. Ray</div>
-            <div class="witness-role">Camarero de sal&oacute;n de primera clase del RMS Titanic &middot; Comedor, bote n.&ordm; 9 y cubierta E</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-etches.html" class="witness-card active">
-          <div>
-            <div class="witness-name">7. Henry S. Etches</div>
-            <div class="witness-role">Camarero de camarotes de primera clase del RMS Titanic &middot; Thomas Andrews, cubiertas B y A, bote n.&ordm; 5</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-burke.html" class="witness-card active">
-          <div>
-            <div class="witness-name">8. William Burke</div>
-            <div class="witness-role">Camarero del comedor de 1.&ordf; clase del RMS Titanic &middot; Sr. y Sra. Straus, botes n.&ordm; 8 y n.&ordm; 10</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <a href="day-9-crawford.html" class="witness-card active">
-          <div>
-            <div class="witness-name">9. Alfred Crawford (recomparecencia)</div>
-            <div class="witness-role">Camarero de 1.&ordf; clase del RMS Titanic &middot; Sr. y Sra. Straus, bote n.&ordm; 8 y luces misteriosas</div>
-          </div>
-          <span class="badge ready">Disponible</span>
-        </a>
-        <div class="witness-card pending"><div><div class="witness-name">10. Testigo 10</div><div class="witness-role">En preparaci&oacute;n</div></div><span class="badge soon">Pendiente</span></div>
-        <div class="witness-card pending"><div><div class="witness-name">11. Testigo 11</div><div class="witness-role">En preparaci&oacute;n</div></div><span class="badge soon">Pendiente</span></div>
+        </div>
       </div>
     </div>
 
     <footer class="footer-note">
-      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Tag 9 (27. April 1912).</div>
-      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Giorno 9 (27 aprile 1912).</div>
-      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Day 9 (April 27, 1912).</div>
-      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Jour 9 (27 avril 1912).</div>
-      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; D&iacute;a 9 (27 de abril de 1912).</div>
+      Titanic Inquiry Archive &middot; Tag 9 (27. April 1912).
     </footer>
   </div>
   <script>
     (function () {
       const LANG_KEY = 'titanic_lang';
       const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
-
       function getInitialLang() {
         try {
-          const params = new URLSearchParams(window.location.search);
-          const urlLang = (params.get('lang') || '').toLowerCase();
-          if (SUPPORTED_LANGS.includes(urlLang)) {
-            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
-            return urlLang;
-          }
+          const p = new URLSearchParams(window.location.search).get('lang');
+          if (p && SUPPORTED_LANGS.includes(p.toLowerCase())) return p.toLowerCase();
         } catch (e) {}
         try {
-          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
-          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+          const s = localStorage.getItem(LANG_KEY);
+          if (s && SUPPORTED_LANGS.includes(s.toLowerCase())) return s.toLowerCase();
         } catch (e) {}
         return 'de';
       }
-
       function syncLinks(lang) {
         document.querySelectorAll('a[href]').forEach(link => {
           const href = link.getAttribute('href');
@@ -477,54 +249,25 @@
           const [path, hash] = href.split('#');
           const cleanPath = path.split('?')[0];
           if (!cleanPath.endsWith('.html')) return;
-          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
-          link.setAttribute('href', nextHref);
+          link.setAttribute('href', `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`);
         });
       }
-
       function setLang(lang) {
         if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
         document.documentElement.lang = lang;
         try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
-
         document.querySelectorAll('.lang-btn').forEach(btn => {
-          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
-          const isActive = btnLang === lang;
-          btn.classList.toggle('active', isActive);
-          btn.setAttribute('aria-pressed', String(isActive));
+          const active = btn.getAttribute('data-lang') === lang;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', String(active));
         });
         document.querySelectorAll('.lang-content').forEach(el => {
           el.classList.toggle('active', el.getAttribute('data-lang') === lang);
         });
         syncLinks(lang);
       }
-
       window.setLang = setLang;
-
-      function bindSwitcher() {
-        const switcher = document.querySelector('.lang-switcher');
-        if (!switcher || switcher.dataset.bound === '1') return;
-        switcher.dataset.bound = '1';
-        switcher.addEventListener('click', (ev) => {
-          const btn = ev.target.closest('.lang-btn');
-          if (!btn) return;
-          ev.preventDefault();
-          const m = (btn.getAttribute('onclick') || '').match(/setLang\(['"]([a-z]{2})['"]\)/i);
-          const lang = (btn.getAttribute('data-lang') || (m && m[1]) || btn.textContent || '').trim().toLowerCase();
-          setLang(lang);
-        });
-      }
-
-      function init() {
-        bindSwitcher();
-        setLang(getInitialLang());
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', init);
-      } else {
-        init();
-      }
+      setLang(getInitialLang());
     })();
   </script>
 </body>
