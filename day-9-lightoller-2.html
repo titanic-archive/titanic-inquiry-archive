@@ -1,134 +1,624 @@
-Testimony of Charles Lightoller, recalled
-Senator SMITH.
-Did you hear the testimony of Capt. Moore, commander of the Mount Temple, this morning?
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles H. Lightoller (2. Vernehmung) – Tag 9 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --bg-question: #132238;
+      --bg-stage: #121e30;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+      --link-color: #7ab4e6;
+      --link-hover: #a6cef0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.68;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active,
+    .lang-btn[aria-pressed="true"] {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+    header.witness-hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 22px;
+    }
+    .witness-portrait {
+      width: 96px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      flex-shrink: 0;
+    }
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--gold);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.75rem; font-weight: 400; margin-bottom: 4px; line-height: 1.25; }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    main.transcript-main {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px 28px;
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .lang-content h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .bio-box {
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .bio-box strong {
+      color: var(--gold);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .qa-item { margin-bottom: 10px; }
+    .qa-item p {
+      padding: 10px 14px;
+      border-radius: 6px;
+      border-left: 3px solid transparent;
+    }
+    .qa-item p.question {
+      background: var(--bg-question);
+      border-left-color: var(--gold);
+    }
+    .qa-item p.answer {
+      background: transparent;
+      border-left-color: var(--border);
+    }
+    .qa-item p.stage {
+      background: var(--bg-stage);
+      border-left-color: var(--gold-dim);
+      font-style: italic;
+      color: var(--text-muted);
+    }
+    .speaker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--gold);
+      margin-right: 6px;
+    }
+    a.ship-link {
+      color: var(--link-color);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a.ship-link:hover { color: var(--link-hover); }
+    .attestation {
+      margin-top: 24px;
+      padding: 12px 16px;
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .footer-note {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header.witness-hero { flex-direction: column; text-align: center; }
+      main.transcript-main { padding: 18px 14px; }
+    }
+    @media print {
+      body { background: #ffffff; color: #000000; padding: 0; }
+      .top-bar { display: none !important; }
+      header.witness-hero, main.transcript-main { background: #ffffff; border: none; padding: 0; }
+      .lang-content { display: none !important; }
+      .lang-content.active { display: block !important; }
+      .qa-item p { background: transparent !important; border-left: 2pt solid #666666; }
+      .speaker, .kicker, .lang-content h2, .bio-box strong { color: #000000; }
+      a.ship-link { color: #000000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-9.html" class="back-link">&#8592; Tag 9 / Day 9</a>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="de" class="lang-btn active" aria-pressed="true" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" aria-pressed="false" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" aria-pressed="false" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" aria-pressed="false" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" aria-pressed="false" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
 
-Mr. LIGHTOLLER.
-No, sir.
+    <header class="witness-hero">
+      <img src="image/lightoller.jpg" alt="Charles H. Lightoller" class="witness-portrait">
+      <div>
+        <div class="lang-content active" data-lang="de">
+          <div class="kicker">Tag 9 &middot; 27. April 1912 &middot; Zeuge 3</div>
+          <h1>Charles H. Lightoller (2. Vernehmung)</h1>
+          <p class="subtitle">Zweiter Offizier der RMS Titanic &middot; Sogwirkung, Faltboot &amp; Eisberge</p>
+        </div>
+        <div class="lang-content" data-lang="it">
+          <div class="kicker">Giorno 9 &middot; 27 aprile 1912 &middot; Testimone 3</div>
+          <h1>Charles H. Lightoller (richiamato)</h1>
+          <p class="subtitle">Secondo ufficiale del RMS Titanic &middot; Risucchio, lancia pieghevole e iceberg</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <div class="kicker">Day 9 &middot; April 27, 1912 &middot; Witness 3</div>
+          <h1>Charles H. Lightoller (Recalled)</h1>
+          <p class="subtitle">Second Officer, RMS Titanic &middot; Suction, Collapsible Boat &amp; Icebergs</p>
+        </div>
+        <div class="lang-content" data-lang="fr">
+          <div class="kicker">Jour 9 &middot; 27 avril 1912 &middot; T&eacute;moin 3</div>
+          <h1>Charles H. Lightoller (rappel&eacute;)</h1>
+          <p class="subtitle">Deuxi&egrave;me officier du RMS Titanic &middot; Succion, canot pliant et icebergs</p>
+        </div>
+        <div class="lang-content" data-lang="es">
+          <div class="kicker">D&iacute;a 9 &middot; 27 de abril de 1912 &middot; Testigo 3</div>
+          <h1>Charles H. Lightoller (recomparecencia)</h1>
+          <p class="subtitle">Segundo oficial del RMS Titanic &middot; Succi&oacute;n, bote plegable e icebergs</p>
+        </div>
+      </div>
+    </header>
 
-Senator SMITH.
-As I understood from your testimony in New York, you said there was no suction in the sea at the time and place where the Titanic disappeared, so as you were able to observe?
+    <main class="transcript-main">
+      <!-- DEUTSCH -->
+      <div class="lang-content active" data-lang="de">
+        <h2>Aussage von Charles H. Lightoller (erneut aufgerufen)</h2>
+        <div class="bio-box">
+          <strong>Biografische Notiz</strong>
+          Charles Herbert Lightoller (38 Jahre), Zweiter Offizier der RMS Titanic und ranghöchster überlebender Offizier, wurde am neunten Verhandlungstag erneut in den Zeugenstand gerufen. In dieser kurzen Befragung präzisierte er seine Schilderung zur kaum spürbaren Sogwirkung beim Untergang, zum Einströmen des Wassers durch den Lüftungsschacht (Fiddley), zu seiner Rettung auf dem gekenterten Faltboot, zur Übernahme eines überfüllten Rettungsbootes bei Tagesanbruch sowie zur Beschaffenheit nordatlantischer Eisberge.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie heute Morgen die Aussage von Kapitän Moore, dem Kommandanten der <a href="ship-mount-temple.html" class="ship-link">Mount Temple</a>, gehört?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie ich aus Ihrer Aussage in New York verstand, sagten Sie, es habe zur Zeit und am Ort des Untergangs der <a href="ship-titanic.html" class="ship-link">Titanic</a> keinen Sog im Meer gegeben, soweit Sie es beobachten konnten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Ganz genau. Der Sog war kaum wahrnehmbar.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Als Sie sagten, Sie hätten sich im Wasser zweimal am Gitter des Gebläseschachts wiedergefunden, meinten Sie damit, dass Sie zum Gebläserohr zurückgezogen wurden, oder wurden Sie durch irgendeine Art von Sog dorthin zurückgedrückt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Es war das Wasser, das durch dieses Gebläse, das als Ventilator dient und daher Zugang zum Heizraum bietet, in die Heizräume hinabstürzte – die Kraft des in dieses Gebläse stürzenden Wassers trug mich naturgemäß mit sich zurück und gegen das Gebläse.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Als Sie die <a href="ship-titanic.html" class="ship-link">Titanic</a> zuletzt sahen, sahen Sie zahlreiche Menschen auf den Decks?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Meinen Sie, bevor ich sie verließ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Bevor Sie die Seite der <a href="ship-titanic.html" class="ship-link">Titanic</a> verließen und während Sie im Wasser waren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Während ich im Wasser war, sah ich niemanden.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie konnten die Decks von diesem Punkt aus nicht sehr gut sehen. Sie waren unterhalb der Decks und konnten den oberen Teil des Schiffes nicht sehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Nein, Sir; ich konnte im Wasser überhaupt nichts sehen. Ich meine damit, ich konnte niemanden auf ihren Decks sehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie weit schwammen Sie vom Gebläserohr zu jenem umgekippten Faltboot, auf dem Sie schließlich dem Wrack entkamen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Ich hatte kaum Gelegenheit zu schwimmen. Ich wurde durch einen Luftstoß – oder vielleicht war es Dampf – von diesem Gebläse weggeblasen. Was genau es war, kann ich nicht sagen; aber ich wurde ein beträchtliches Stück von dem Gebläse weggetrieben.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und von dort?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Von dort wurde ich erneut in das hineingesogen, was wir das „Fiddley“ nennen, das, wie ich sagen darf, hinunter in den Heizraum führt. Ich vermute, ich wurde von dort weggeblasen. Ich kann es wirklich nicht genau sagen. Dann tauchte ich längsseits dieses umgekippten Bootes auf.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie lange war das, bevor die <a href="ship-titanic.html" class="ship-link">Titanic</a> verschwand?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Es dürften 10 oder 15 Minuten gewesen sein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und nachdem Sie auf dieses umgekippte Rettungsboot gelangt waren, entfernten Sie sich ein Stück weit von ihm?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Es war die Wucht des stürzenden Schornsteins, die uns ein beträchtliches Stück vom Schiff wegschleuderte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie hatten keine Ruder oder andere Mittel, um jenes Boot fortzubewegen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Nichts von irgendeiner Wirkung. Wir hatten kleine Holzstücke; aber sie waren praktisch wirkungslos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich habe vergessen, ob Sie sagten, dass Sie bei Tagesanbruch um die Wrackstelle kreuzten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Bei Tagesanbruch wurden wir von einem unserer anderen Rettungsboote an Bord genommen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Nr. 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> An die Nummer kann ich mich nicht erinnern.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> War das Mr. Lowes Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Es war kein Offizier in dem Boot, bis ich einstieg.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und dann?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Natürlich übernahm ich das Kommando.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und kreuzten Sie um die Unglücksstelle?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sie hielten dann auf die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> zu?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Nein, Sir; wir hielten unseren Bug gegen den Wind. Das Boot war zu voll; tatsächlich war es gefährlich voll, und ich hatte alle Mühe, das Boot gegen die See zu halten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> So hatte ich Sie verstanden. Was ich besonders wissen wollte, war, ob Sie zu jener Zeit irgendwelche Wrackteile oder treibende Körper, tot oder lebendig, sahen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Ich sah keine.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Um wie viel Uhr kam der Kapitän am Sonntagabend auf die Brücke, während Sie wachhabender Offizier waren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Ich glaube, ich sagte gegen 5 Minuten vor 9, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und er blieb, bis Sie die Wache um 10 Uhr abgaben?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Nein, Sir; ich glaube, ich sagte, er habe uns 20 Minuten nach 9 verlassen. Ungefähr so war es. Etwa 5 Minuten war er bei uns.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich habe bisher von keinem der überlebenden Offiziere der <a href="ship-titanic.html" class="ship-link">Titanic</a> eine Auskunft über die Zusammensetzung eines Eisbergs erhalten. Ich fragte einen Offizier der <a href="ship-titanic.html" class="ship-link">Titanic</a>, und er belehrte mich großzügig, er bestehe aus Eis. Ich möchte Sie fragen, woraus Ihrer Meinung nach ein Eisberg im Nordatlantik besteht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Soweit ich verstehe, bestehen Eisberge größtenteils aus Stücken, die von Gletschern abgebrochen sind. Diese enthalten naturgemäß eine gewisse Menge Erde und Steine, die sie aus den Tälern mit heruntergebracht haben.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ist es unter Seeleuten nicht eine anerkannte Theorie, dass die Küste von Neufundland oder die Grand Banks größtenteils aus den Ablagerungen von Eisbergen entstanden sind?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. LIGHTOLLER:</span> Nun, es gibt unter Seeleuten eine Redensart – ich kann nicht sagen, dass wir irgendeine Autorität dafür hätten –, dass die Eisberge vor Jahrhunderten bis zu einem gewissen Grad zur Bildung der Grand Banks beigetragen haben, indem sie Erde und diese Steine herabbrachten, auf die warme Strömung trafen und sie dort ablagerten.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Der Zeuge wird entlassen.)</p></div>
+        <div class="attestation">Ende der 2. Vernehmung von Charles H. Lightoller &middot; Tag 9 (vollständig).</div>
+      </div>
 
-Mr. LIGHTOLLER.
-Exactly. The suction was hardly noticeable.
+      <!-- ITALIANO -->
+      <div class="lang-content" data-lang="it">
+        <h2>Testimonianza di Charles H. Lightoller (richiamato)</h2>
+        <div class="bio-box">
+          <strong>Nota biografica</strong>
+          Charles Herbert Lightoller (38 anni), secondo ufficiale del RMS Titanic e ufficiale sopravvissuto più alto in grado, fu richiamato a deporre nel nono giorno di udienze. In questo breve interrogatorio chiarì le circostanze del risucchio quasi impercettibile all'affondamento, dell'acqua che si riversava attraverso il condotto di ventilazione (fiddley), del salvataggio sulla lancia pieghevole capovolta, del comando assunto su una lancia sovraffollata all'alba e della composizione degli iceberg del Nord Atlantico.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ha ascoltato stamattina la testimonianza del capitano Moore, comandante della <a href="ship-mount-temple.html" class="ship-link">Mount Temple</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Da quanto ho compreso dalla sua testimonianza a New York, lei ha detto che non vi era risucchio in mare nel momento e nel luogo in cui il <a href="ship-titanic.html" class="ship-link">Titanic</a> scomparve, per quanto poté osservare?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Esattamente. Il risucchio era appena percettibile.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quando ha detto di essersi trovato due volte contro la grata del condotto del ventilatore mentre era in acqua, intendeva che veniva attirato verso il condotto o spinto indietro da una qualche forma di risucchio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Era l'acqua che si riversava nei locali caldaie attraverso questo condotto, che funge da ventilatore e dà quindi accesso al locale caldaie; la forza dell'acqua che scendeva in quel condotto mi trascinava naturalmente indietro contro di esso.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quando vide il <a href="ship-titanic.html" class="ship-link">Titanic</a> per l'ultima volta, vide molte persone sui ponti?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Intende prima che lo lasciassi?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Prima di lasciare la fiancata del <a href="ship-titanic.html" class="ship-link">Titanic</a> e mentre era in acqua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non vidi nessuno mentre ero in acqua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non riusciva a vedere bene i ponti da quel punto. Era sotto il livello dei ponti e non poteva vedere la parte superiore della nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No, signore; non riuscivo a vedere nulla mentre ero in acqua. Voglio dire, non potevo vedere nessuno sui suoi ponti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanto ha nuotato dal condotto fino a quella lancia pieghevole capovolta sulla quale alla fine si salvò dal naufragio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non ebbi quasi modo di nuotare. Fui spinto via da quel condotto da un getto d'aria, o forse era vapore. Che cosa fosse esattamente non saprei dirlo; ma fui spinto a una distanza considerevole dal condotto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E da lì?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Da lì fui risucchiato di nuovo verso quello che chiamiamo il «fiddley», che conduce giù nel locale caldaie, per così dire. Presumo di essere stato spinto via anche da lì. Davvero non saprei dirlo con precisione. Poi riemersi accanto a questa lancia capovolta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanto tempo prima che il <a href="ship-titanic.html" class="ship-link">Titanic</a> scomparisse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Potrebbero essere stati 10 o 15 minuti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E dopo essere salito su questa lancia capovolta, vi allontanaste a una certa distanza dalla nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Fu la caduta del fumaiolo a spingerci a una distanza considerevole dalla nave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non avevate remi né altri mezzi per spingere quella lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Nulla di efficace. Avevamo piccoli pezzi di legno, ma erano praticamente inutili.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ho dimenticato se ha detto che all'alba avete perlustrato il luogo del naufragio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> All'alba fummo presi a bordo da una delle nostre altre lance di salvataggio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> La n. 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Il numero non riesco a ricordarlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era la lancia del signor Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non c'era alcun ufficiale nella lancia finché non salii io.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E poi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Naturalmente ne assunsi il comando.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E avete perlustrato il luogo del naufragio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Vi siete quindi diretti verso il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No, signore; tenemmo la prua al vento. La lancia era troppo carica; anzi, era pericolosamente piena, ed era già tutto ciò che potevo fare governarla contro il mare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ho capito che aveva detto questo. Ciò che desideravo sapere in particolare era se in quel momento vide rottami o corpi galleggianti, vivi o morti?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Non vidi nulla.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> A che ora venne il comandante sul ponte domenica sera mentre lei era l'ufficiale di guardia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Credo di aver detto verso le 9 meno 5, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E rimase finché lei lasciò la guardia alle 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> No, signore; credo di aver detto che ci lasciò alle 9 e 20. Era circa quell'ora. Rimase con noi circa 5 minuti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Finora non ho ancora ricevuto informazioni da alcuno degli ufficiali sopravvissuti del <a href="ship-titanic.html" class="ship-link">Titanic</a> sulla composizione di un iceberg. L'ho chiesto a un ufficiale del <a href="ship-titanic.html" class="ship-link">Titanic</a>, che mi ha generosamente informato che è fatto di ghiaccio. Vorrei chiederle di che cosa, a suo parere, è composto un iceberg nel Nord Atlantico?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Per quanto ne so, gli iceberg consistono in gran parte di pezzi staccatisi dai ghiacciai. Questi contengono naturalmente una certa quantità di terra e pietre trascinate giù dalle valli.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non è una teoria ben accettata tra i navigatori che la costa di Terranova, o i Grandi Banchi, si siano formati in gran parte dai depositi degli iceberg?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. LIGHTOLLER:</span> Beh, è un detto tra i marinai — non posso dire che abbiamo alcuna autorità per affermarlo — che gli iceberg abbiano, in una certa misura, contribuito alla formazione dei Grandi Banchi, secoli fa, portando giù terra e queste pietre e depositandole all'incontro con la corrente calda.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Il testimone viene congedato.)</p></div>
+        <div class="attestation">Fine della 2&ordf; testimonianza di Charles H. Lightoller &middot; Giorno 9 (integrale).</div>
+      </div>
 
-Senator SMITH.
-When you said that you twice found yourself against the grating at the blower, when in the water, did you mean that you gravitated back toward the blowpipe, or were you pushed back to it by suction of any kind?
+      <!-- ENGLISH -->
+      <div class="lang-content" data-lang="en">
+        <h2>Testimony of Charles H. Lightoller (Recalled)</h2>
+        <div class="bio-box">
+          <strong>Biographical Note</strong>
+          Charles Herbert Lightoller (age 38), Second Officer of the RMS Titanic and the most senior surviving officer, was recalled to the stand on the ninth day of hearings. In this brief examination he clarified his earlier statements regarding the negligible suction as the ship sank, the rush of water down the ventilator shaft (fiddley), his escape onto the overturned collapsible boat, taking charge of an overcrowded lifeboat at daybreak, and the composition of North Atlantic icebergs.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you hear the testimony of Capt. Moore, commander of the <a href="ship-mount-temple.html" class="ship-link">Mount Temple</a>, this morning?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> As I understood from your testimony in New York, you said there was no suction in the sea at the time and place where the <a href="ship-titanic.html" class="ship-link">Titanic</a> disappeared, so as you were able to observe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Exactly. The suction was hardly noticeable.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> When you said that you twice found yourself against the grating at the blower, when in the water, did you mean that you gravitated back toward the blowpipe, or were you pushed back to it by suction of any kind?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> It was the water rushing down the stokeholes through this blower, which acts as a ventilator, and therefore gives access to the stokehole, the force of the water rushing down this blower which naturally carried me back with it, and against the blower.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> When you last saw the <a href="ship-titanic.html" class="ship-link">Titanic</a> did you see numerous people on the decks?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Do you mean before I left it?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Before you left the side of the <a href="ship-titanic.html" class="ship-link">Titanic</a>, and while you were in the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I saw no one while I was in the water.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You could not see the decks very well from that point. You were below the decks, and could not see the upper part of the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> No, sir; I could not see anything when I was in the water, at all. I mean to say, I could not see anyone on her decks.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How far did you swim from the blowpipe to this overturned collapsible lifeboat upon which you finally escaped from the wreck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I hardly had any opportunity to swim. I was blown away from this blower by a rush of air, or it may have been steam. What it was, exactly, I can not say; but I was blown a considerable distance away from the blower.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And from that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> From there I was sucked in again to what we call the "fiddley," which leads down to the stokehole, I may say. I presume I was blown away from there. I really can not say exactly. Then I came up alongside of this overturned boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How long was that before the <a href="ship-titanic.html" class="ship-link">Titanic</a> disappeared?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> It might be 10 or 15 minutes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And after getting aboard of this overturned lifeboat, you went out some distance from it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> It was the action of the funnel falling that threw us out a considerable distance away from the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You had no oars or other means of propelling that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Nothing of any effect. We had little bits of wood; but they were practically ineffective.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I have forgotten whether you said that at daybreak you cruised around the place of the wreck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> At daybreak we were taken on board by one of our other lifeboats.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> No. 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> The number I can not remember.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was that Mr. Lowe's boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> There was not any officer in the boat until I got in.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And then?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Of course, I took charge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And did you cruise around the scene of the wreck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> You then bore toward the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> No, sir; we held our bow on to the wind. The boat was too full; in fact, she was dangerously full, and it was all I could do to nurse the boat up to the sea.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I understood you to say that. What I particularly desired to know was whether at that time you saw any of the wreckage or floating bodies, dead or alive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I saw none.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What time did the captain come to the bridge on Sunday night while you were officer of the watch?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> I think I said about 5 minutes to 9, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And he remained until you left the watch at 10 o'clock?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> No, sir; I think it was 20 minutes past 9 I said he left us. It was about that. About 5 minutes he was with us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I have not as yet received any information from any of the surviving officers of the <a href="ship-titanic.html" class="ship-link">Titanic</a> as to the composition of an iceberg. I asked one officer of the <a href="ship-titanic.html" class="ship-link">Titanic</a>, and he generously advised me that it was ice. I would like to ask you what, in your opinion, composes an iceberg in the North Atlantic?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> As far as I understand, icebergs greatly consist of pieces broken away from glaciers. These naturally contain a certain quantity of earth and stones that they have brought down the valleys with them.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Is it not a well accepted theory among navigators that the coast of Newfoundland, or the Grand Banks, have been largely made from the deposits of icebergs?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. LIGHTOLLER:</span> Well, it is a saying among sailors - I can not say that we have any authority for saying so - that the icebergs have, to a certain extent, assisted in the formation of the Grand Banks, centuries gone by, owing to them bringing down earth and these stones, and meeting the warm current and depositing them.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (Witness Excused.)</p></div>
+        <div class="attestation">End of 2nd testimony of Charles H. Lightoller &middot; Day 9 (complete).</div>
+      </div>
 
-Mr. LIGHTOLLER.
-It was the water rushing down the stokeholes through this blower, which acts as a ventilator, and therefore gives access to the stokehole, the force of the water rushing down this blower which naturally carried me back with it, and against the blower.
+      <!-- FRANÇAIS -->
+      <div class="lang-content" data-lang="fr">
+        <h2>Témoignage de Charles H. Lightoller (rappelé)</h2>
+        <div class="bio-box">
+          <strong>Notice biographique</strong>
+          Charles Herbert Lightoller (38 ans), deuxième officier du RMS Titanic et officier survivant le plus élevé en grade, fut rappelé à la barre lors de la neuvième journée d'audience. Dans ce bref interrogatoire, il précisa ses déclarations sur la succion à peine perceptible lors du naufrage, sur l'eau s'engouffrant par la manche de ventilation (fiddley), sur son sauvetage sur le canot pliant retourné, sur la prise de commandement d'un canot surchargé à l'aube ainsi que sur la composition des icebergs de l'Atlantique Nord.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous entendu ce matin le témoignage du capitaine Moore, commandant du <a href="ship-mount-temple.html" class="ship-link">Mount Temple</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Si j'ai bien compris votre témoignage à New York, vous avez dit qu'il n'y avait aucune succion en mer au moment et à l'endroit où le <a href="ship-titanic.html" class="ship-link">Titanic</a> a disparu, pour autant que vous ayez pu l'observer ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Exactement. La succion était à peine perceptible.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Lorsque vous avez dit vous être retrouvé deux fois contre la grille du ventilateur dans l'eau, vouliez-vous dire que vous étiez attiré vers le conduit ou repoussé contre lui par une quelconque succion ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> C'était l'eau qui s'engouffrait dans les chaufferies par ce conduit, qui sert de ventilateur et donne donc accès à la chaufferie ; c'est la force de l'eau s'engouffrant dans ce conduit qui m'a naturellement entraîné avec elle contre le ventilateur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Lorsque vous avez vu le <a href="ship-titanic.html" class="ship-link">Titanic</a> pour la dernière fois, avez-vous vu de nombreuses personnes sur les ponts ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Voulez-vous dire avant que je ne le quitte ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avant que vous ne quittiez le flanc du <a href="ship-titanic.html" class="ship-link">Titanic</a>, et pendant que vous étiez dans l'eau ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je n'ai vu personne pendant que j'étais dans l'eau.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous ne pouviez pas très bien voir les ponts de cet endroit. Vous étiez en dessous des ponts et ne pouviez pas voir la partie supérieure du navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non, monsieur ; je ne pouvais absolument rien voir quand j'étais dans l'eau. Je veux dire que je ne pouvais voir personne sur ses ponts.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quelle distance avez-vous nagée depuis le conduit jusqu'à ce canot pliant retourné sur lequel vous avez finalement échappé au naufrage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je n'ai guère eu l'occasion de nager. J'ai été projeté loin de ce ventilateur par un souffle d'air, ou peut-être de vapeur. Ce que c'était exactement, je ne saurais le dire ; mais j'ai été projeté à une distance considérable du ventilateur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et ensuite ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> De là, j'ai de nouveau été aspiré vers ce que nous appelons le « fiddley », qui mène à la chaufferie, pour ainsi dire. Je présume que j'en ai été repoussé. Je ne peux vraiment pas le dire exactement. Puis je suis remonté le long de ce canot retourné.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Combien de temps était-ce avant que le <a href="ship-titanic.html" class="ship-link">Titanic</a> ne disparaisse ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Peut-être 10 ou 15 minutes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et après être monté sur ce canot retourné, vous vous êtes éloignés à une certaine distance du navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> C'est la chute de la cheminée qui nous a projetés à une distance considérable du navire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous n'aviez ni avirons ni autre moyen de propulser ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Rien d'efficace. Nous avions de petits morceaux de bois, mais ils étaient pratiquement inutiles.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> J'ai oublié si vous avez dit qu'à l'aube vous aviez croisé autour du lieu du naufrage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> À l'aube, nous avons été recueillis à bord d'un de nos autres canots de sauvetage.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Le n° 14 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je ne me souviens pas du numéro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Était-ce le canot de M. Lowe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Il n'y avait aucun officier dans le canot avant que je n'y monte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et ensuite ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Bien entendu, j'en ai pris le commandement.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et avez-vous croisé autour du lieu du naufrage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Vous vous êtes alors dirigés vers le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non, monsieur ; nous avons maintenu l'étrave face au vent. Le canot était trop plein ; en fait, il était dangereusement plein, et j'avais déjà bien assez à faire pour le maintenir face à la mer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> J'avais bien compris cela. Ce que je souhaitais particulièrement savoir, c'est si à ce moment-là vous avez vu des débris ou des corps flottants, morts ou vivants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je n'en ai vu aucun.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À quelle heure le commandant est-il venu sur la passerelle dimanche soir pendant que vous étiez officier de quart ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Je crois avoir dit vers 9 heures moins 5, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et il est resté jusqu'à ce que vous quittiez le quart à 10 heures ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Non, monsieur ; je crois avoir dit qu'il nous avait quittés à 9 heures 20. C'était à peu près cela. Il est resté environ 5 minutes avec nous.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je n'ai encore reçu d'aucun des officiers survivants du <a href="ship-titanic.html" class="ship-link">Titanic</a> d'information sur la composition d'un iceberg. J'ai posé la question à un officier du <a href="ship-titanic.html" class="ship-link">Titanic</a>, qui m'a généreusement appris qu'il était fait de glace. J'aimerais vous demander ce qui, selon vous, compose un iceberg dans l'Atlantique Nord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Pour autant que je le sache, les icebergs sont en grande partie constitués de morceaux détachés des glaciers. Ceux-ci contiennent naturellement une certaine quantité de terre et de pierres qu'ils ont entraînées en descendant des vallées.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> N'est-ce pas une théorie bien admise parmi les navigateurs que la côte de Terre-Neuve, ou les Grands Bancs, se soit largement formée à partir des dépôts des icebergs ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. LIGHTOLLER :</span> Eh bien, c'est un dicton parmi les marins — je ne peux pas dire que nous ayons une quelconque autorité pour l'affirmer — que les icebergs ont, dans une certaine mesure, contribué à la formation des Grands Bancs, il y a des siècles, en apportant de la terre et ces pierres, puis en les déposant au contact du courant chaud.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Le témoin est libéré.)</p></div>
+        <div class="attestation">Fin du 2e t&eacute;moignage de Charles H. Lightoller &middot; Jour 9 (int&eacute;gral).</div>
+      </div>
 
-Senator SMITH.
-When you last saw the Titanic did you see numerous people on the decks?
+      <!-- ESPAÑOL -->
+      <div class="lang-content" data-lang="es">
+        <h2>Testimonio de Charles H. Lightoller (recomparecencia)</h2>
+        <div class="bio-box">
+          <strong>Nota biográfica</strong>
+          Charles Herbert Lightoller (38 años), segundo oficial del RMS Titanic y oficial superviviente de mayor rango, fue llamado de nuevo a declarar en la novena jornada de audiencias. En este breve interrogatorio precisó sus declaraciones sobre la succión apenas perceptible durante el hundimiento, la entrada de agua por el conducto de ventilación (fiddley), su salvamento sobre el bote plegable volcado, el mando que asumió en un bote sobrecargado al amanecer y la composición de los icebergs del Atlántico Norte.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Escuchó usted esta mañana el testimonio del capitán Moore, comandante del <a href="ship-mount-temple.html" class="ship-link">Mount Temple</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Según entendí de su testimonio en Nueva York, usted dijo que no hubo succión en el mar en el momento y lugar en que desapareció el <a href="ship-titanic.html" class="ship-link">Titanic</a>, hasta donde pudo observar.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Exactamente. La succión era apenas perceptible.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Cuando dijo que se encontró dos veces contra la rejilla del ventilador estando en el agua, ¿quiso decir que fue atraído hacia el conducto o empujado hacia él por algún tipo de succión?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Era el agua que se precipitaba hacia las salas de calderas por ese conducto, que actúa como ventilador y da acceso a la sala de calderas; la fuerza del agua que bajaba por ese conducto me arrastró naturalmente de vuelta contra el ventilador.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Cuando vio el <a href="ship-titanic.html" class="ship-link">Titanic</a> por última vez, ¿vio a numerosas personas en las cubiertas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> ¿Se refiere a antes de que yo lo dejara?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Antes de separarse del costado del <a href="ship-titanic.html" class="ship-link">Titanic</a> y mientras estaba en el agua.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No vi a nadie mientras estuve en el agua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> No podía ver muy bien las cubiertas desde ese punto. Estaba por debajo de las cubiertas y no podía ver la parte superior del barco.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No, señor; no podía ver nada en absoluto cuando estaba en el agua. Quiero decir que no podía ver a nadie en sus cubiertas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Qué distancia nadó desde el conducto hasta ese bote plegable volcado en el que finalmente escapó del naufragio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Apenas tuve oportunidad de nadar. Fui impulsado lejos de ese ventilador por una ráfaga de aire, o tal vez fue vapor. Qué fue exactamente no sabría decirlo; pero fui arrojado a una distancia considerable del ventilador.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y después de eso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Desde allí fui absorbido de nuevo hacia lo que llamamos el «fiddley», que conduce hacia la sala de calderas, por así decirlo. Supongo que fui expulsado de allí. Realmente no sabría decirlo con exactitud. Luego salí a flote junto a este bote volcado.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuánto tiempo fue eso antes de que desapareciera el <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Pudieron ser 10 o 15 minutos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Y tras subir a ese bote salvavidas volcado, ¿se alejaron cierta distancia del barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Fue la caída de la chimenea lo que nos lanzó a una distancia considerable del barco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿No tenían remos ni otros medios para impulsar ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Nada que sirviera de algo. Teníamos pequeños trozos de madera, pero eran prácticamente inútiles.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> He olvidado si dijo que al amanecer recorrieron el lugar del naufragio.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Al amanecer fuimos recogidos a bordo por uno de nuestros otros botes salvavidas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿El n.º 14?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No logro recordar el número.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Era el bote del Sr. Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No había ningún oficial en el bote hasta que subí yo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y entonces?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Por supuesto, asumí el mando.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y recorrieron el lugar del naufragio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Se dirigieron entonces hacia el <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No, señor; mantuvimos la proa contra el viento. El bote iba demasiado lleno; de hecho, estaba peligrosamente lleno, y bastante tenía con mantenerlo a flote frente al oleaje.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Así se lo entendí. Lo que deseaba saber en particular era si en ese momento vio restos del naufragio o cuerpos flotando, vivos o muertos.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No vi ninguno.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿A qué hora subió el capitán al puente el domingo por la noche mientras usted era el oficial de guardia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Creo que dije hacia las 9 menos 5, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y permaneció hasta que usted dejó la guardia a las 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> No, señor; creo que dije que nos dejó a las 9 y 20. Fue más o menos a esa hora. Estuvo unos 5 minutos con nosotros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Todavía no he recibido información de ninguno de los oficiales supervivientes del <a href="ship-titanic.html" class="ship-link">Titanic</a> sobre la composición de un iceberg. Le pregunté a un oficial del <a href="ship-titanic.html" class="ship-link">Titanic</a> y generosamente me informó de que estaba hecho de hielo. Me gustaría preguntarle de qué se compone, en su opinión, un iceberg en el Atlántico Norte.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Por lo que entiendo, los icebergs consisten en gran medida en bloques desprendidos de glaciares. Estos contienen naturalmente cierta cantidad de tierra y piedras que han arrastrado consigo al bajar por los valles.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿No es una teoría bien aceptada entre los navegantes que la costa de Terranova, o los Grandes Bancos, se formaron en gran parte a partir de los depósitos de los icebergs?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. LIGHTOLLER:</span> Bueno, es un dicho entre marineros —no puedo decir que tengamos autoridad alguna para afirmarlo— que los icebergs han contribuido, hasta cierto punto, a la formación de los Grandes Bancos, hace siglos, al arrastrar tierra y esas piedras y depositarlas al encontrarse con la corriente cálida.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (El testigo quedó dispensado.)</p></div>
+        <div class="attestation">Fin del 2.&ordm; testimonio de Charles H. Lightoller &middot; D&iacute;a 9 (completo).</div>
+      </div>
+    </main>
 
-Mr. LIGHTOLLER.
-Do you mean before I left it?
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Tag 9 (27. April 1912).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Giorno 9 (27 aprile 1912).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Day 9 (April 27, 1912).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Jour 9 (27 avril 1912).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; D&iacute;a 9 (27 de abril de 1912).</div>
+    </footer>
+  </div>
 
-Senator SMITH.
-Before you left the side of the Titanic, and while you were in the water?
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
 
-Mr. LIGHTOLLER.
-I saw no one while I was in the water.
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
 
-Senator SMITH.
-You could not see the decks very well from that point. You were below the decks, and could not see the upper part of the ship?
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
 
-Mr. LIGHTOLLER.
-No, sir; I could not see anything when I was in the water, at all. I mean to say, I could not see anyone on her decks.
+      function syncUrlLang(lang) {
+        try {
+          const url = new URL(window.location.href);
+          if (url.searchParams.get('lang') !== lang) {
+            url.searchParams.set('lang', lang);
+            window.history.replaceState({}, '', url.toString());
+          }
+        } catch (e) {}
+      }
 
-Senator SMITH.
-How far did you swim from the blowpipe to this overturned collapsible lifeboat upon which you finally escaped from the wreck?
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
 
-Mr. LIGHTOLLER.
-I hardly had any opportunity to swim. I was blown away from this blower by a rush of air, or it may have been steam. What it was, exactly, I can not say; but I was blown a considerable distance away from the blower.
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          const isActive = btnLang === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+        syncUrlLang(lang);
+      }
 
-Senator SMITH.
-And from that?
+      window.setLang = setLang;
 
-Mr. LIGHTOLLER.
-From there I was sucked in again to what we call the "fiddley," which leads down to the stokehole, I may say. I presume I was blown away from there. I really can not say exactly. Then I came up alongside of this overturned boat.
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const lang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
 
-Senator SMITH.
-How long was that before the Titanic disappeared?
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
 
-Mr. LIGHTOLLER.
-It might be 10 or 15 minutes.
-
-Senator SMITH.
-And after getting aboard of this overturned lifeboat, you went out some distance from it?
-
-Mr. LIGHTOLLER.
-It was the action of the funnel falling that threw us out a considerable distance away from the boat.
-
-Senator SMITH.
-You had no oars or other means of propelling that boat?
-
-Mr. LIGHTOLLER.
-Nothing of any effect. We had little bits of wood; but they were practically ineffective.
-
-Senator SMITH.
-I have forgotten whether you said that at daybreak you cruised around the place of the wreck?
-
-Mr. LIGHTOLLER.
-At daybreak we were taken on board by one of our other lifeboats.
-
-Senator SMITH.
-No. 14?
-
-Mr. LIGHTOLLER.
-The number I can not remember.
-
-Senator SMITH.
-Was that Mr. Lowe's boat?
-
-Mr. LIGHTOLLER.
-There was not any officer in the boat until I got in.
-
-Senator SMITH.
-And then?
-
-Mr. LIGHTOLLER.
-Of course, I took charge.
-
-Senator SMITH.
-And did you cruise around the scene of the wreck?
-
-Mr. LIGHTOLLER.
-No. sir.
-
-Senator SMITH.
-You then bore toward the Carpathia?
-
-Mr. LIGHTOLLER.
-No, sir; we held our bow on to the wind. The boat was too full; in fact, she was dangerously full, and it was all I could do to nurse the boat up to the sea.
-
-Senator SMITH.
-I understood you to say that. What I particularly desired to know was whether at that time you saw any of the wreckage or floating bodies, dead or alive?
-
-Mr. LIGHTOLLER.
-I saw none.
-
-Senator SMITH.
-What time did the captain come to the bridge on Sunday night while you were officer of the watch?
-
-Mr. LIGHTOLLER.
-I think I said about 5 minutes to 9, sir.
-
-Senator SMITH.
-And he remained until you left the watch at 10 o'clock?
-
-Mr. LIGHTOLLER.
-No, sir; I think it was 20 minutes past 9 I said he left us. It was about that. About 5 minutes he was with us.
-
-Senator SMITH.
-I have not as yet received any information from any of the surviving officers of the Titanic as to the composition of an iceberg. I asked one officer of the Titanic, and he generously advised me that it was ice. I would like to ask you what, in your opinion, composes an iceberg in the North Atlantic?
-
-Mr. LIGHTOLLER.
-As far as I understand, icebergs greatly consist of pieces broken away from glaciers. These naturally contain a certain quantity of earth and stones that they have brought down the valleys with them.
-
-Senator SMITH.
-Is it not a well accepted theory among navigators that the coast of Newfoundland, or the Grand Banks, have been largely made from the deposits of icebergs?
-
-Mr. LIGHTOLLER.
-Well, it is a saying among sailors - I can not say that we have any authority for saying so - that the icebergs have, to a certain extent, assisted in the formation of the Grand Banks, centuries gone by, owing to them bringing down earth and these stones, and meeting the warm current and depositing them.
-
-(Witness Excused.)
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
