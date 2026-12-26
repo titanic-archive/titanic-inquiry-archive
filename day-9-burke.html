@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>William Burke – Tag 9 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --bg-question: #132238;
+      --bg-stage: #121e30;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+      --link-color: #7ab4e6;
+      --link-hover: #a6cef0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.68;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active,
+    .lang-btn[aria-pressed="true"] {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+    header.witness-hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 22px;
+    }
+    .witness-portrait {
+      width: 96px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      flex-shrink: 0;
+    }
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--gold);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.75rem; font-weight: 400; margin-bottom: 4px; line-height: 1.25; }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    main.transcript-main {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px 28px;
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .lang-content h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .bio-box {
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .bio-box strong {
+      color: var(--gold);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .qa-item { margin-bottom: 10px; }
+    .qa-item p {
+      padding: 10px 14px;
+      border-radius: 6px;
+      border-left: 3px solid transparent;
+    }
+    .qa-item p.question {
+      background: var(--bg-question);
+      border-left-color: var(--gold);
+    }
+    .qa-item p.answer {
+      background: transparent;
+      border-left-color: var(--border);
+    }
+    .qa-item p.stage {
+      background: var(--bg-stage);
+      border-left-color: var(--gold-dim);
+      font-style: italic;
+      color: var(--text-muted);
+    }
+    .speaker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--gold);
+      margin-right: 6px;
+    }
+    a.ship-link {
+      color: var(--link-color);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a.ship-link:hover { color: var(--link-hover); }
+    .attestation {
+      margin-top: 24px;
+      padding: 12px 16px;
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .footer-note {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header.witness-hero { flex-direction: column; text-align: center; }
+      main.transcript-main { padding: 18px 14px; }
+    }
+    @media print {
+      body { background: #ffffff; color: #000000; padding: 0; }
+      .top-bar { display: none !important; }
+      header.witness-hero, main.transcript-main { background: #ffffff; border: none; padding: 0; }
+      .lang-content { display: none !important; }
+      .lang-content.active { display: block !important; }
+      .qa-item p { background: transparent !important; border-left: 2pt solid #666666; }
+      .speaker, .kicker, .lang-content h2, .bio-box strong { color: #000000; }
+      a.ship-link { color: #000000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-9.html" class="back-link">&#8592; Tag 9 / Day 9</a>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="de" class="lang-btn active" aria-pressed="true" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" aria-pressed="false" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" aria-pressed="false" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" aria-pressed="false" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" aria-pressed="false" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <img src="images/burke.jpeg" alt="William Burke" class="witness-portrait">
+      <div>
+        <div class="lang-content active" data-lang="de">
+          <div class="kicker">Tag 9 &middot; 27. April 1912 &middot; Zeuge 8</div>
+          <h1>William Burke</h1>
+          <p class="subtitle">Speisesaalsteward 1. Klasse der RMS Titanic &middot; Ehepaar Straus, Rettungsboote Nr. 8 &amp; Nr. 10</p>
+        </div>
+        <div class="lang-content" data-lang="it">
+          <div class="kicker">Giorno 9 &middot; 27 aprile 1912 &middot; Testimone 8</div>
+          <h1>William Burke</h1>
+          <p class="subtitle">Steward della sala da pranzo di 1&ordf; classe del RMS Titanic &middot; Coniugi Straus, lance n. 8 e n. 10</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <div class="kicker">Day 9 &middot; April 27, 1912 &middot; Witness 8</div>
+          <h1>William Burke</h1>
+          <p class="subtitle">First-Class Dining Room Steward, RMS Titanic &middot; Mr. &amp; Mrs. Straus, Lifeboats No. 8 &amp; No. 10</p>
+        </div>
+        <div class="lang-content" data-lang="fr">
+          <div class="kicker">Jour 9 &middot; 27 avril 1912 &middot; T&eacute;moin 8</div>
+          <h1>William Burke</h1>
+          <p class="subtitle">Steward de salle &agrave; manger de 1re classe du RMS Titanic &middot; M. et Mme Straus, canots n&deg; 8 et n&deg; 10</p>
+        </div>
+        <div class="lang-content" data-lang="es">
+          <div class="kicker">D&iacute;a 9 &middot; 27 de abril de 1912 &middot; Testigo 8</div>
+          <h1>William Burke</h1>
+          <p class="subtitle">Camarero del comedor de 1.&ordf; clase del RMS Titanic &middot; Sr. y Sra. Straus, botes n.&ordm; 8 y n.&ordm; 10</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="transcript-main">
+      <!-- DEUTSCH -->
+      <div class="lang-content active" data-lang="de">
+        <h2>Aussage von William Burke</h2>
+        <div class="bio-box">
+          <strong>Biografische Notiz</strong>
+          William Burke (30 Jahre, wohnhaft in 15 Dodge Street, Southampton) diente als Speisesaalsteward der Ersten Klasse auf der RMS Titanic und war im vorderen Steuerbordbereich speziell für den Tisch von Isidor und Ida Straus zuständig. In der Unglücksnacht stellte er fest, dass sein zugeteiltes Boot Nr. 1 bereits ausgesetzt war, half beim Beladen mehrerer Boote einschließlich Nr. 8 auf der Backbordseite und wurde schließlich vom Leitenden Offizier als Ruderer in Rettungsboot Nr. 10 beordert. In dem bis an die Grenze besetzten Boot (rund 60 Personen und vier Kinder) übernahm er nach der Abgabe der beiden Seeleute an Offizier Lowe die Organisation am Ruder, setzte zwei am Bootsboden versteckte Männer ein und erreichte mit allen Insassen lebend die Carpathia.
+        </div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Der Zeuge wurde von Senator Smith vereidigt.)</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie lautet Ihr vollständiger Name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> William Burke.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wo ist Ihr Wohnort?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> 15 Dodge Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie alt sind Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Dreißig.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Und Ihr Beruf?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Speisesaalsteward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Waren Sie Speisesaalsteward auf der <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> In welchem Speisesaal?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Im Speisesaal der Ersten Klasse.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hatten Sie am Sonntag, dem Tag des Unfalls, Dienst im Speisesaal der Ersten Klasse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Zu welchen Zeiten hatten Sie Dienst?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Während aller Essenszeiten sowie etwa eine Stunde vor und eine Stunde nach den Essenszeiten; Frühstück, Mittagessen und Abendessen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Welchen Tisch hatten Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Sie meinen die Passagiere?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich meine, welche Seite des Schiffes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich war auf der Steuerbordseite vorn.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Welchen Passagieren waren Sie besonders zugeteilt?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Mr. und Mrs. Straus. [Isidor und Ida Straus]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Nur Mr. und Mrs. Straus?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Um wie viel Uhr speisten sie am Sonntagabend?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Es dürfte etwa Viertel nach sieben gewesen sein, als sie in den Speisesaal kamen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Haben Sie sie danach jemals wiedergesehen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein; nachdem sie den Speisesaal verlassen hatten, habe ich sie nicht mehr gesehen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Speisten sie allein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir; sie hatten einen Tisch für sich allein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sahen Sie den Kapitän an jenem Abend speisen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Kannten Sie Mr. Ismay?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Sahen Sie ihn an jenem Abend speisen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wo waren Sie, als der Aufprall erfolgte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich war in meiner Koje – im Bett.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Schliefen Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie viele Leute waren in Ihrem Raum?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich glaube, es waren 28.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Alles Tischstewards?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir; alles Tischstewards mit Ausnahme von einem. Einer war an Deck, Hilfs-Decksteward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Mr. Burke, ich möchte, dass Sie in Ihren eigenen Worten genau schildern, was Sie vom Zeitpunkt jenes Aufpralls an bis zum Betreten der <a href="ship-carpathia.html" class="ship-link">Carpathia</a> taten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Als ich den Aufprall zuerst spürte, wusste ich nicht genau, was ich davon halten sollte. Ich dachte, sie habe vielleicht ihre Schraube verloren oder etwas Ähnliches. Ich stand nicht sofort auf. Ich wartete wahrscheinlich eine Viertelstunde. Etwa eine Viertelstunde oder 20 Minuten später kam der Befehl für die Rettungswesten. Es kam der Befehl, die Rettungswesten hervorzuholen, hinauf an Deck zu gehen und unsere Mäntel mitzunehmen. Es wurde erwähnt, dass es sehr kalt sei. Ich stand sofort mit allen anderen auf. Jeder nahm eine Rettungsweste. Ich kümmerte mich zu dem Zeitpunkt nicht um eine Rettungsweste. Ich zog meinen Mantel an und kleidete mich ganz normal an. Als wir hinausgingen, sagte einer der letzten Männer: „Neben meiner Koje liegt eine Rettungsweste, wenn du eine willst.“ Ich ging zurück, holte diese Rettungsweste, trug sie hinaus und nahm sie mit hinauf an Deck. Ich ging auf das Bootsdeck auf der Steuerbordseite.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Zu Ihrer Station?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich ging von dort zu meiner Station und stellte fest, dass mein Boot schon weg war.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Welche Nummer war das?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nr. 1. Ich dachte, das Nächstbeste sei, bei irgendeinem anderen Boot zu helfen. Ich drehte mich um und half bei zwei Booten auf jener Seite des Decks, und der Kapitän gab den Matrosen, die mit mir arbeiteten, den Befehl, nach achtern zu gehen und bei dem letzten Boot zu helfen, von dem ich dachte, dass es auf jener Seite zu Wasser gelassen werden sollte. Die Matrosen rannten dorthin, um bei diesem Boot zu helfen, und ich ging nicht mit. Ich ging von dort auf die Backbordseite. Ich half bei Boot Nr. 8. Ich sah, wie es hinabgelassen wurde, voller Frauen, und ging sofort weiter zum nächsten Boot, das war Nr. 10. Als ich zu Boot Nr. 10 kam, war der Leitende Offizier dort. Ich hörte ihn gerade sagen: „Wie viele Seeleute sind in diesem Boot?“ Die Antwort kam zurück: „Zwei, Sir.“ Er wandte sich an irgendeinen Mann, der dort stand, und sagte: „Ist hier irgendein Mann, der rudern kann?“ Niemand antwortete, aber ein Mann, der mir wie ein Ausländer vorkam, trat nahe an ihn heran, und ich hörte nicht, was er sagte, aber er schob ihn einfach beiseite und sagte: „Sie nützen mir nichts.“ Ich ging zu ihm und sagte ihm, ich könne rudern, dränge mich aber nicht auf, es sei denn, er wolle, dass ich gehe. Er sagte: „Steigen Sie sofort da hinein“, und schob mich zum Boot, und ich stieg einfach in das Boot hinein.<br><br>Nachdem ich im Boot angekommen war, schien sich ein weiterer Offizier zum Leitenden Offizier zu gesellen, und sie riefen über die Decks, schafften Platz, drängten die Männer weg und reichten die Frauen durch. Jede einzelne wurde, wie sie durchgereicht wurde, ins Boot gesetzt. Ich blieb dort, wo ich im Boot gelandet war, und half, sie hineinzuheben. Zur gleichen Zeit wurden auch etwa drei Kinder hineingereicht.<br><br>Als keine weiteren Frauen mehr auf dem Deck zu finden waren, gab der Leitende Offizier den Befehl, das Boot hinabzulassen. Ich möchte erwähnen, dass ungefähr die letzte Frau, die hineingereicht werden sollte, ausrutschte und im Begriff war, zwischen Schiff und Boot hinabzustürzen, als ich sie auffing. Ich rettete sie gerade noch vor dem Absturz. Ihr Kopf geriet in Richtung des nächsten Decks darunter. Ein Passagier packte sie an den Schultern und zwang mich loszulassen. Es war meine Absicht, sie zurück ins Boot zu ziehen. Er wollte die Frau nicht loslassen, sondern zog sie direkt auf das Schiff.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wissen Sie, wer die Frau war?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir; ich kannte sie nicht.<br><br>Das Boot wurde dann ins Wasser hinabgelassen. Einer der Matrosen nahm ein Ruder, ich nahm ein Ruder, und das einzige andere Besatzungsmitglied, ein Heizer, bekam ein Ruder. Der Matrose steuerte das Boot, und wir ruderten vom Schiff weg. Wir kamen wahrscheinlich etwa eine Viertelmeile (ca. 400 m) weg und blieben dort. Wir sahen ziemlich genau das Ende des Schiffes – der <a href="ship-titanic.html" class="ship-link">Titanic</a>.<br><br>Wir trieben praktisch die ganze Nacht umher. Eine Zeit lang waren wir mit drei Booten zusammengebunden, bis ich selbst in jenem Boot den Befehl gab, uns loszumachen, damit wir zu einem Faltboot fahren könnten, das in Not war. Als sie unser Boot losmachten, stellte ich fest, dass ein Offizier in einem anderen Boot diesem Faltboot zu Hilfe gekommen war, sodass wir einige Stunden dort blieben und umhertrieben. Bei Tagesanbruch machten wir an dem Boot eines anderen Offiziers fest, und wir erreichten längsseits die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> mit diesen beiden zusammengebundenen Booten.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wer war der kommandierende Offizier des Bootes?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> In diesem Boot war kein Offizier, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wer hatte das Kommando über Boot Nr. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Als das Boot zuerst zu Wasser gelassen wurde, waren zwei Seeleute darin.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Welcher andere Mann?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Der einzige andere Mann, den ich zu jener Zeit erkannte, war der Heizer, ein Besatzungsmitglied namens Rice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Waren noch andere Männer darin?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja; aber ich erkannte jene Leute nicht.<br><br>Nachdem die beiden Seeleute das Boot verlassen hatten, sagten einige der Frauen im vorderen Teil zu mir: „Hier unten auf dem Boden des Bootes liegen zwei Männer.“<br><br>Ich sagte: „Tatsächlich?“ Ich beugte mich hinunter auf den Boden des Bootes, packte diese beiden Männer und zog einen heraus. Ich stellte fest, dass er offenbar ein Japaner war und kein Englisch sprechen konnte. Ich erklärte es ihm und setzte ihn an ein Ruder. Der andere Mann erschien mir wie ein Italiener, etwa 18 Stone (ca. 114 kg) schwer. Ich versuchte, auf Italienisch mit ihm zu sprechen, und er sagte: „Armenier.“ Das war alles, was er sagen konnte. Auch ihn setzte ich an ein Ruder.<br><br>Wir taten in der Zwischenzeit mit dem Boot, was wir konnten, und machten später am Boot eines Offiziers fest.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Am Boot welches Offiziers?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich könnte nicht sagen, welches Offiziers Boot es war. Ich glaube, es war Mr. Lowes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein; es dürfte der Zweite Offizier gewesen sein; ich glaube, Mr. Lightoller. Ich glaube, es war sein Boot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie viele Menschen waren insgesamt in Rettungsboot Nr. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich habe die Leute nicht gezählt, Sir, aber das Boot war bis zur äußersten Kapazität vollgepackt. Ich würde sagen, es dürften nahe an 60 Menschen und etwa vier Kinder gewesen sein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Vier Kinder?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir; wenn ich die Zahl überhaupt schätzen soll.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Kannten Sie irgendeine der Frauen in jenem Boot beim Namen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich kannte sie nicht beim Namen. Ich kannte ihre Gesichter und bekam später an Bord der <a href="ship-carpathia.html" class="ship-link">Carpathia</a> ihre Namen und Adressen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Können Sie uns die Namen und Adressen der Frauen in jenem Boot nennen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Miss Andrews und G. Longley.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Nennen Sie die Adresse.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Beide dieselbe Adresse: 751 First Street, Hudson, N.Y.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ist das alles, was Sie angeben können?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Das ist alles. Wir kamen an Bord der <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, und alles war in bester Ordnung.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Das sind die einzigen Namen, die Sie von irgendwelchen Frauen oder Männern an Bord nennen konnten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Die ich wiedererkennen konnte; ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Kannten Sie Frauen oder Männer in Rettungsboot Nr. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich kannte den Steward, der in Nr. 8 davonkam; das ist alles.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Nr. 1 war abgefahren, bevor Sie ankamen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Stieg jemand in Ihr Boot ein, nachdem Sie die <a href="ship-titanic.html" class="ship-link">Titanic</a> verlassen hatten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich würde sagen, etwa 12 Männer und drei oder vier Kinder.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ihnen wurde hineingeholfen von den –</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ihnen wurde von den Offizieren hineingeholfen; und ich stand an der Seite des Bootes und nahm sie von den Offizieren entgegen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wie kam es, dass sie hineingesetzt wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Sie wurden an Deck aufgerufen, und wie sie einer nach dem anderen herankamen, wurden sie von mir ins Boot weitergereicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Ich glaube, Sie verstehen mich nicht. Ich meine, nachdem Sie die <a href="ship-titanic.html" class="ship-link">Titanic</a> verlassen hatten und bevor Sie die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> erreichten, stieg da jemand in Ihr Boot ein?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Wer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Es waren mehrere Passagiere. Das Boot eines Offiziers kam in der Nacht längsseits und übergab uns etwa 12 oder 15 Passagiere. Er nahm unsere beiden Seeleute mit, in der Absicht, wie ich vermute, zur Wrackstelle zurückzukehren.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> War das Mr. Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Das war Mr. Lowe, glaube ich. Ich meinte, seine Stimme zu erkennen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Hat Ihres Wissens jemand versucht, in Ihr Boot einzusteigen, nachdem Sie die Bordwand der <a href="ship-titanic.html" class="ship-link">Titanic</a> verlassen hatten und bevor Sie die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> erreichten, dem es nicht gelang einzusteigen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir; nicht meines Wissens.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Oder auszusteigen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir; nur jene beiden Matrosen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Nur jene beiden Matrosen, die in Boot Nr. 15 übergesetzt wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir. Ich weiß die Nummer des Bootes nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Es war Mr. Lowes Boot? [Lowes Boot war Nr. 14]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Erreichten alle Passagiere in Rettungsboot Nr. 10 die <a href="ship-carpathia.html" class="ship-link">Carpathia</a> lebend?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Was die Frau betrifft, von der Sie sagten, sie sei gestürzt und auf Deck A hineingezogen worden – kam sie zurück und stieg ins Boot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir; das Boot befand sich gerade im Hinablassen und wurde in jenem Augenblick hinabgelassen, und wir fuhren einfach weiter hinunter. Dieser Passagier zog die Frau hinein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wissen Sie, ob es ihr gelang, in ein anderes Boot zu kommen oder nicht?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Das könnte ich nicht sagen. Ich nahm an, sie kam in ein anderes Boot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Weil Sie dachten, Nr. 10 sei eines der letzten Boote, das hinabgelassen wurde?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Auf jener Seite des Schiffes gab es noch Nr. 12, Nr. 14 und Nr. 16. Wurden diese nach Nr. 10 hinabgelassen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Das könnte ich nicht sagen. Ich sah das nächste Boot hinabgelassen werden – wahrscheinlich Nr. 12. Ich glaube, das kam etwa zur selben Zeit weg. Das war das einzige Boot, das ich noch übrig sah.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie sahen nicht, wie Nr. 14 und Nr. 16 hinabgelassen wurden?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein; ich sah nicht, wie sie hinabgelassen wurden.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Oder sahen Sie sie, nachdem sie ins Wasser gelangt waren?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wie viele Menschen waren in Nr. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Das könnte ich nicht sagen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Welcher Anteil war männlich und welcher Anteil weiblich?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> In meinem Boot?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> In Nr. 8? Sie halfen beim Beladen von Nr. 8 und auch von Nr. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir; ich sah die meisten Frauen in Nr. 8. Ich sah keine Männer.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Waren noch Frauen an Deck, als Nr. 10 hinabgelassen wurde?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nicht nachdem der Offizier fertig war, mir jene Frauen weiterzureichen, die ich eben erwähnt habe. Ich sah keine mehr.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie hatten nichts damit zu tun, die Passagiere auf dem Schiff zu wecken?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Diese Boote, bei deren Beladung Sie halfen, und dasjenige, mit dem Sie davonkamen, waren alles Rettungsboote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Keine Faltboote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Smith:</span> Oder Notboote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nein, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Gab es nicht ein Notboot längsseits von oder nahe bei Nr. 1 oder unter Nr. 1?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Nr. 1, glaube ich, war ein Notboot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Nr. 1 selbst war ein Notboot?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ich glaube ja.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Und das war weg, als Sie das Deck erreichten?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. BURKE:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Der Zeuge wird entlassen.)</p></div>
+        <div class="attestation">Ende der Aussage von William Burke &middot; Tag 9 (vollständig).</div>
+      </div>
+
+      <!-- ITALIANO -->
+      <div class="lang-content" data-lang="it">
+        <h2>Testimonianza di William Burke</h2>
+        <div class="bio-box">
+          <strong>Nota biografica</strong>
+          William Burke (30 anni, residente al 15 di Dodge Street, Southampton) prestava servizio come steward della sala da pranzo di prima classe sul RMS Titanic ed era assegnato nel settore prodiero di dritta in particolare al tavolo di Isidor e Ida Straus. Nella notte del naufragio trovò la propria lancia n. 1 già partita, aiutò al caricamento di varie lance tra cui la n. 8 sul lato di sinistra e fu infine comandato dal primo ufficiale a salire come vogatore sulla lancia n. 10. Nella lancia gremita fino al limite (circa 60 persone e quattro bambini), dopo il trasferimento dei due marinai sulla lancia dell'ufficiale Lowe, mise ai remi due uomini nascosti sul fondo della barca e raggiunse vivo il Carpathia con tutti gli occupanti.
+        </div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Il testimone ha prestato giuramento davanti al senatore Smith.)</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Qual è il suo nome completo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> William Burke.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Qual è il suo luogo di residenza?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> 15 Dodge Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quanti anni ha?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Trenta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> E la sua occupazione?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Steward di sala da pranzo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era steward di sala da pranzo sul <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> In quale sala da pranzo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Nella sala da pranzo di prima classe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era in servizio nella sala da pranzo di prima classe domenica, il giorno dell'incidente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> In quali orari era in servizio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Durante tutti gli orari dei pasti e circa un'ora prima e un'ora dopo; colazione, pranzo e cena.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Che tavolo aveva?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Intende i passeggeri?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Intendo su quale lato della nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Ero sul lato di dritta, a prua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> A quali passeggeri era assegnato in particolare?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Il signor e la signora Straus. [Isidor e Ida Straus]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Solo il signor e la signora Straus?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> A che ora hanno cenato domenica sera?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Saranno state circa le sette e un quarto quando entrarono in sala da pranzo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Li ha mai più rivisti dopo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No; dopo che lasciarono la sala da pranzo non li ho più visti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Hanno cenato soli?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore; avevano un tavolo tutto per loro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Ha visto cenare il comandante quella sera?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Conosceva il signor Ismay?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> L'ha visto cenare quella sera?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dov'era quando avvenne l'impatto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Ero nella mia cuccetta — a letto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Dormiva?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quante persone c'erano nella sua stanza?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Credo fossimo 28.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Tutti steward di tavola?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore; tutti steward di tavola tranne uno. Uno era sul ponte, aiuto steward di ponte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Signor Burke, vorrei che raccontasse a modo suo esattamente tutto ciò che fece dal momento dell'impatto fino a quando salì a bordo del <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Quando avvertii l'impatto per la prima volta non seppi esattamente cosa pensare. Pensai che avesse forse perso un'elica o qualcosa del genere. Non mi alzai subito. Aspettai probabilmente un quarto d'ora. Circa un quarto d'ora o 20 minuti più tardi arrivò l'ordine dei giubbotti di salvataggio. Arrivò l'ordine di prendere i giubbotti, salire sul ponte e prendere i cappotti. Fu fatto presente che faceva molto freddo. Mi alzai subito insieme a tutti gli altri. Tutti prendevano un giubbotto di salvataggio. In quel momento non mi preoccupai di un giubbotto. Misi il cappotto e mi vestii normalmente. Mentre uscivamo uno degli ultimi uomini disse: «C'è un giubbotto di salvataggio vicino alla mia cuccetta, se ne vuoi uno.» Tornai indietro, presi quel giubbotto e lo portai fuori con me salendo sul ponte. Andai sul ponte lance sul lato di dritta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Alla sua stazione?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Da lì andai alla mia stazione e trovai che la mia lancia era già partita.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Qual era il numero?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> La n. 1. Pensai che la cosa migliore da fare fosse aiutare con qualche altra lancia. Mi voltai e aiutai con due lance su quel lato del ponte, poi il comandante ordinò ai marinai che lavoravano con me di andare a poppa ad aiutare con l'ultima lancia che pensavo sarebbe stata varata su quel lato. I marinai corsero laggiù ad aiutare con quella lancia, ma io non andai. Da lì passai sul lato di sinistra. Aiutai con la lancia n. 8. La vidi ammainare, piena di donne, e passai subito alla lancia successiva, che era la n. 10. Quando arrivai alla lancia n. 10 c'era il primo ufficiale. Lo sentii proprio dire: «Quanti marinai ci sono in quella lancia?» Arrivò la risposta: «Due, signore.» Si voltò verso un uomo che era lì e disse: «C'è qui qualche uomo che sappia vogare?» Nessuno rispose, ma un uomo che mi sembrò uno straniero gli si avvicinò; non sentii cosa disse, ma lui lo spinse semplicemente da parte dicendo: «Non mi servi a niente.» Andai da lui e gli dissi che sapevo vogare ma non avevo fretta di salire a meno che non volesse lui. Disse: «Sali subito lì dentro», mi spinse verso la lancia e io vi entrai.<br><br>Dopo che fui salito nella lancia, il primo ufficiale sembrò raggiunto da un altro ufficiale, e gridavano lungo i ponti, facendosi spazio, allontanando gli uomini e facendo passare avanti le donne. Ognuna, man mano che veniva passata, veniva sistemata nella lancia. Io rimasi dov'ero sceso nella lancia e aiutai a farle salire. Furono passati dentro nello stesso momento anche circa tre bambini.<br><br>Quando non ci furono più donne sul ponte, il primo ufficiale diede l'ordine di ammainare la lancia. Devo dire che all'incirca l'ultima donna che stava per essere passata dentro scivolò e stava per cadere tra la nave e la lancia quando la presi al volo. La salvai appena in tempo dalla caduta. La sua testa scivolò verso il ponte sottostante. Un passeggero la afferrò per le spalle e mi costrinse a lasciarla andare. Era mia intenzione tirarla di nuovo nella lancia. Lui non volle lasciare la donna, ma la tirò direttamente dentro la nave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sa chi fosse quella donna?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore; non la conoscevo.<br><br>La lancia fu poi ammainata in acqua. Uno dei marinai prese un remo, io presi un remo e l'unico altro membro dell'equipaggio, un fuochista, prese un remo. Il marinaio governava la lancia e vogammo lontano dalla nave. Ci allontanammo probabilmente di circa un quarto di miglio (ca. 400 m) e restammo lì. Vedemmo abbastanza bene la fine della nave — il <a href="ship-titanic.html" class="ship-link">Titanic</a>.<br><br>Restammo alla deriva praticamente tutta la notte. A un certo punto fummo legati insieme con tre lance, finché non diedi io stesso l'ordine in quella lancia di sciogliere le cime per poter andare verso una lancia pieghevole in difficoltà. Quando ci sciolsero vidi che un ufficiale in un'altra lancia era accorso in aiuto di quella lancia pieghevole, così restammo lì per alcune ore alla deriva. All'alba ci legammo alla lancia di un altro ufficiale e arrivammo sottobordo al <a href="ship-carpathia.html" class="ship-link">Carpathia</a> con queste due lance legate insieme.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Chi era l'ufficiale al comando della lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non c'era alcun ufficiale in quella lancia, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Chi era al comando della lancia n. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Quando la lancia fu varata all'inizio c'erano due marinai.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quale altro uomo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> L'unico altro uomo che riconobbi in quel momento era il fuochista, un membro dell'equipaggio di nome Rice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> C'erano altri uomini a bordo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì; ma non riconobbi quelle persone.<br><br>Dopo che i due marinai ebbero lasciato quella lancia, alcune delle donne a prua mi dissero: «Ci sono due uomini qui sotto sul fondo della lancia.»<br><br>Dissi: «Davvero?» Mi chinai sul fondo della lancia, afferrai quei due uomini e ne tirai fuori uno. Scoprii che era, a quanto pare, un giapponese e non sapeva parlare inglese. Gli spiegai a gesti e lo misi a un remo. L'altro uomo mi sembrava un italiano, di circa 18 stone (ca. 114 kg). Provai a parlargli in italiano e lui disse: «Armeno.» Era tutto ciò che sapeva dire. Misi al remo anche lui.<br><br>Facemmo del nostro meglio con la lancia nel frattempo e più tardi ci legammo alla lancia di un ufficiale.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> La lancia di quale ufficiale?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non saprei dire di quale ufficiale fosse. Credo fosse del signor Lowe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No; dovrebbe essere il secondo ufficiale; credo il signor Lightoller. Credo fosse la sua lancia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quante persone c'erano in tutto nella lancia n. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non ho contato le persone, signore, ma la lancia era gremita fino al limite massimo. Direi che ci fossero quasi 60 persone e circa quattro bambini.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Quattro bambini?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore; se dovessi fare una stima del numero.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Conosceva per nome qualcuna delle donne in quella lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non le conoscevo per nome. Conoscevo i loro volti e in seguito ebbi i loro nomi e indirizzi a bordo del <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Può fornirci i nomi e gli indirizzi delle donne su quella lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Miss Andrews e G. Longley.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Indichi l'indirizzo.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Entrambe allo stesso indirizzo: 751 First Street, Hudson, N.Y.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> È tutto quello che può fornire?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> È tutto. Salimmo a bordo del <a href="ship-carpathia.html" class="ship-link">Carpathia</a> e tutto era in perfetto ordine.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Sono gli unici nomi che è riuscito a ottenere di donne o uomini a bordo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Che riuscissi a riconoscere; sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Conosceva donne o uomini nella lancia n. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Conoscevo lo steward che si salvò sulla n. 8; tutto qui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> La n. 1 era partita prima che lei arrivasse?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Qualcuno salì sulla sua lancia dopo che avevate lasciato il <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Chi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Direi circa 12 uomini e tre o quattro bambini.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Furono aiutati a salire dai...</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Furono aiutati a salire dagli ufficiali; e io stavo sul fianco della lancia a riceverli dagli ufficiali.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Come mai furono fatti salire?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Furono chiamati sul ponte e, man mano che arrivavano uno dopo l'altro, io li facevo salire nella lancia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Credo che non mi abbia capito. Intendo: dopo che avevate lasciato il <a href="ship-titanic.html" class="ship-link">Titanic</a> e prima di raggiungere il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, qualcuno salì sulla sua lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Chi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Diversi passeggeri. Durante la notte si affiancò la lancia di un ufficiale che ci passò circa 12 o 15 passeggeri. Si portò via i nostri due marinai, con l'intenzione, suppongo, di tornare sul luogo del naufragio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era il signor Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Era il signor Lowe, credo. Mi sembrò di riconoscere la sua voce.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> A sua conoscenza, qualcuno tentò di salire sulla sua lancia dopo aver lasciato la fiancata del <a href="ship-titanic.html" class="ship-link">Titanic</a> e prima di raggiungere il <a href="ship-carpathia.html" class="ship-link">Carpathia</a> senza riuscirvi?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore; non a mia conoscenza.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> O di scenderne?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore; soltanto quei due marinai.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Soltanto quei due marinai trasferiti sulla lancia n. 15?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore. Non conosco il numero della lancia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Era la lancia del signor Lowe? [La lancia di Lowe era la n. 14]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Tutti i passeggeri della lancia n. 10 raggiunsero vivi il <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Riguardo alla donna che lei dice essere caduta ed essere stata tirata dentro al ponte A, tornò poi a salire sulla lancia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore; la lancia era proprio in fase di ammaino in quel momento e continuammo a scendere. Quel passeggero tirò dentro la donna.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Sa se sia riuscita a salire su un'altra lancia oppure no?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non saprei dirlo. Ho supposto che sia salita su un'altra lancia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Perché pensava che la n. 10 fosse una delle ultime lance ammainate?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Su quel lato della nave c'erano ancora la n. 12, la n. 14 e la n. 16. Furono ammainate dopo la n. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non saprei dirlo. Vidi ammainare la lancia successiva — probabilmente la n. 12. Credo sia partita più o meno nello stesso momento. Fu l'unica lancia che vidi rimasta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Non ha visto ammainare la n. 14 e la n. 16?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No; non le ho viste ammainare.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Né le ha viste dopo che furono in acqua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quante persone c'erano nella n. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non saprei dirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Quale proporzione di uomini e quale di donne?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Nella mia lancia?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Nella n. 8? Lei ha aiutato a caricare la n. 8 e anche la n. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore; vidi quasi solo donne nella n. 8. Non vidi alcun uomo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> C'erano altre donne sul ponte quando la n. 10 fu ammainata?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Non dopo che l'ufficiale ebbe finito di passarmi quelle donne che ho appena menzionato. Non ne vidi altre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Lei non ebbe nulla a che fare con lo svegliare i passeggeri sulla nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Queste lance che ha aiutato a caricare e quella su cui si è salvato erano tutte lance di salvataggio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> Non lance pieghevoli?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Smith:</span> O lance d'emergenza?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> No, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Non c'era una lancia d'emergenza accanto o vicino alla n. 1, o sotto la n. 1?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> La n. 1, credo, era una lancia d'emergenza.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> La n. 1 stessa era una lancia d'emergenza?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Credo di sì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Ed era già partita quando lei raggiunse il ponte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. BURKE:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Il testimone viene congedato.)</p></div>
+        <div class="attestation">Fine della testimonianza di William Burke &middot; Giorno 9 (integrale).</div>
+      </div>
+<!-- ENGLISH -->
+      <div class="lang-content" data-lang="en">
+        <h2>Testimony of William Burke</h2>
+        <div class="bio-box">
+          <strong>Biographical Note</strong>
+          William Burke (age 30, of 15 Dodge Street, Southampton) served as a First-Class dining room steward aboard the RMS Titanic, assigned to the forward starboard section specifically attending the table of Isidor and Ida Straus. On the night of the disaster he found his assigned boat, No. 1, already gone, assisted in loading several boats including No. 8 on the port side, and was ordered by the Chief Officer to take an oar in Lifeboat No. 10. In the boat packed to capacity (roughly 60 people and four children), after the two seamen transferred to Officer Lowe's boat, he put two men found hiding in the bottom of the boat to the oars and safely reached the Carpathia with all occupants alive.
+        </div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (The witness was sworn by Senator Smith.)</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What is your full name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> William Burke.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What is your place of residence?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Fifteen Dodge Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What is your age?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Thirty.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> And your occupation?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Dining room steward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Were you dining room steward on the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> In what dining room?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> First class dining room.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Were you on duty in the first class dining room on Sunday, the day of the accident?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> During what hours were you on duty?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> During all meal hours and about an hour before the meal hours and an hour after; breakfast, lunch, and dinner.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What table did you have?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> You mean the passengers?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I mean which side of the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I was on the starboard side forward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What passengers were you specially assigned to?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Mr. and Mrs. Straus. [Isidor and Ida Straus]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Mr. and Mrs. Straus alone?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What time did they dine on Sunday night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> It would be about a quarter past 7 when they came into the dining room.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you ever see them again after that?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No; not after they left the dining room, I didn't see them.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did they dine alone?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir; they had a table to themselves.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you see the captain dine that night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you know Mr. Ismay?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you see him dine that night?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Where were you when the impact came?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I was in my bunk - in bed.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Were you asleep?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How many people were in your room?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I believe there were 28.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> All table stewards?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir; all table stewards with the exception of one. One was on deck, assistant deck steward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Mr. Burke, I wish you would tell, in your own way just what you did from the time that impact occurred until you went aboard the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> When I first felt the impact I did not know exactly what to make of it. I thought probably she had dropped her propeller, or something. I did not get up right away. I waited for probably a quarter of an hour. About a quarter of an hour or 20 minutes later the order came for lifebelts. The order came to get out lifebelts and get up on deck and take our overcoats. Mention was made of the fact that it was very cold. I immediately got up with everybody else. Everybody was taking a lifebelt. I did not at that time bother about a lifebelt. I put on my coat and dressed in the ordinary way. As we were going out one of the last men said, "There is a lifebelt near my bunk, if you want one." I went back and got this lifebelt, and carried it out and took it up on deck. I went to the boat deck on the starboard side.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> To your station?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I went to my station from there and found my boat had gone.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What was the number?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No. 1. I thought the next best thing to do was to assist with some other boat. I turned around, and I assisted in two boats on that side of the deck, and the captain gave the order to the sailors that were working with me to go aft and assist about the last boat which I thought was going to be launched on that side. The sailors ran down there to assist at this boat, and I did not go. I went to the port side from there. I assisted with No. 8 boat. I saw her lowered down, full of women, and I immediately passed down to the next boat, which was No. 10. As I got to No. 10 boat, the chief officer was there. I just heard him say, "How many seamen are in that boat?" The answer came back, "Two, sir." He turned to some man standing there and said, "Is there any man here can pull an oar?" Nobody answered, but a man who seemed to me like a foreigner got close to him, and I didn't hear what he said, but he simply pushed him aside, and he said "You are of no use to me." I went to him and told him I could pull an oar but was not anxious to go unless he wanted me to go. He said, "Get right in there," and he pushed me toward the boat, and I simply stepped in the boat and got in.<br><br>After I arrived in the boat the chief officer seemed to be joined by another officer, and they were shouting the decks, and as they came along they made room, cleared the men away, and passed the women along. Each one, as they were passed along, was put in the boat. I remained where I landed in the boat and helped to pass them in. There were also about three children passed in at the same time.<br><br>When there were no more women to be had around the deck the chief officer gave the order for the boat to be lowered. I might say that about the last woman that was about to be passed in slipped, and was about to fall between the ship and the boat when I caught her. I just saved her from falling. Her head passed toward the next deck below. A passenger caught her by the shoulders and forced me to leave go. It was my intention to pull her back in the boat. He would not let go of the woman, but pulled her right on the ship.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Do you know who the woman was?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No sir; I did not know her.<br><br>The boat was lowered then into the water. One of the sailors took an oar, and I took an oar, and the only other member of the crew, a fireman, got an oar. The sailor steered the boat, and we rowed away from the ship. We got probably about a quarter of a mile (approx. 400 m) away, and remained there. We saw pretty well the last of the ship - the <a href="ship-titanic.html" class="ship-link">Titanic</a>.<br><br>We remained drifting about practically all night. At one time we were tied up with three boats together, until I gave the order myself in that boat to cut us adrift that we might go to a collapsible boat that was in distress. When they cut our boat adrift I found an officer in another boat had come to the aid of this collapsible boat, so we remained there for some hours, drifting about. At daybreak, we made fast to another officer's boat, and we arrived alongside of the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> with these two boats tied together.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Who was the officer in charge of boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> There was no officer in that boat, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Who was in charge of boat No. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> When the boat was first launched there were two seamen.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What other man?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> The only other man I recognized at that time was the fireman, a member of the crew named Rice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Were there any other men on her?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes; but I did not recognize those people.<br><br>After the two seamen left that boat some of the women in the forward end said to me: "There are two men down here in the bottom of the boat."<br><br>I said "Are there so?" I made down in the bottom of the boat and got hold of those two men and pulled one out. I found he was, apparently, a Japanese and could not speak any English. I explained to him and put him on an oar. The other man appeared to me to be an Italian, about 18 stone (approx. 114 kg). I tried to speak to him in Italian and he said, "Armenian." That was all he could say. I also put him on an oar.<br><br>We done what we could with the boat in the meantime and made fast to an officer's boat later on.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> What officer's boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I could not say what officer's boat. I think it was Mr. Lowe's.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No; it would be the second officer; I think Mr. Lightoller. I think it was his boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How many people were in lifeboat No. 10, all together?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I did not count the people, sir, but the boat was packed to the utmost capacity. I should say there would be close to 60 people and about four children.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Four children?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir; if I were to guess the number at all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you know any of the women that were in that boat by name?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I did not know them by name. I knew their faces, and afterwards had their names and addresses on board the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Can you give us the names and addresses of the women on that boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Miss Andrews and G. Longley.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Give the address.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Both the same address 751 First Street, Hudson, N.Y.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Is that all you can give?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> That is all. We got aboard the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> and everything was in perfect order.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> That is the only name that you could get of any women on board, or of men?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> That I could recognize; yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did you know any women or men in lifeboat No. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I knew the steward that got away in No. 8; that is all.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> No. 1 departed before you arrived?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did anyone get into your boat after you had left the <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Who?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I should say about 12 men and three or four children.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> They were helped in from the -</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> They were helped in by the officers; and I was in the side of the boat taking them from the officers.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> How did they happen to be put in?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> They were called for on the deck and as they came along, one by one, they were passed into the boat by me.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> I guess you do not understand me. I mean after you left the <a href="ship-titanic.html" class="ship-link">Titanic</a>, and before you reached the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, did anyone get into your boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Who?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> There were several passengers. An officer's boat came alongside during the night and gave us about 12 or 15 passengers. He took our two seamen away, with the intention, I presume, to go back to the wreckage.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Was that Mr. Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> That was Mr. Lowe, I believe. I thought I recognized his voice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did anyone try to get into your boat after you left the side of the <a href="ship-titanic.html" class="ship-link">Titanic</a>, and before you reached the <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, that did not succeed in getting in, to your knowledge?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir; not to my knowledge.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Or getting out of it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir; only those two sailors.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Only those two sailors that were transferred to boat No. 15?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes sir. I do not know the number of the boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> It was Mr. Lowe's boat? [Lowe's boat was No. 14]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Did all the passengers in lifeboat No. 10 reach the <a href="ship-carpathia.html" class="ship-link">Carpathia</a> alive?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> With reference to the woman who you say fell and was taken in at deck A, did she come back and get in the boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir; the boat was in the act of lowering then, and was being lowered at that time, and we kept right along. This passenger pulled the woman in.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Do you know whether she succeeded in getting into another boat or not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I could not say. I supposed she got into another boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Because you thought No. 10 was one of the last boats lowered?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> There were No. 12, No. 14, and No. 16 yet on that side of the ship. Were they lowered after No. 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I could not say. I saw the boat next lowered - probably No. 12. I think that got away about the same time. That was the only boat I saw left.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You did not see No. 14 and No. 16 lowered?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No; I did not see them lowered.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Or see them after they got into the water?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> How many people were there in No. 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I could not say.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> What proportion were male and what proportion female?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> In my boat?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> In No. 8? You helped to load No. 8, and No. 10, also?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir; I saw most of the women in No. 8. I did not see any men.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Were there any women on the deck when No. 10 was lowered?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Not after the officer had finished passing those women to me I have just mentioned. I saw no more.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You had not anything to do with arousing the passengers on the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> These boats that you assisted in loading, and the one you got away in, were all lifeboats?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Not collapsible boats?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator SMITH:</span> Or emergency boats?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> There was an emergency boat alongside of or near No. 1, or under No. 1, was there not?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> No. 1, I believe, was an emergency boat.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> No. 1, itself, was an emergency boat?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> I believe so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> And that had gone when you reached the deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. BURKE:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (Witness excused.)</p></div>
+        <div class="attestation">End of testimony of William Burke &middot; Day 9 (complete).</div>
+      </div>
+
+      <!-- FRANÇAIS -->
+      <div class="lang-content" data-lang="fr">
+        <h2>Témoignage de William Burke</h2>
+        <div class="bio-box">
+          <strong>Notice biographique</strong>
+          William Burke (30 ans, résidant au 15 Dodge Street, Southampton) servait comme steward de salle à manger de première classe à bord du RMS Titanic et était affecté à l'avant tribord, spécialement au service de la table d'Isidor et Ida Straus. La nuit du naufrage, il constata que son canot attitré, le n° 1, était déjà parti, participa au chargement de plusieurs embarcations dont le n° 8 à bâbord, puis reçut l'ordre du commandant en second de prendre un aviron dans le canot n° 10. Dans cette embarcation remplie à l'extrême (près de 60 personnes et quatre enfants), après le transfert des deux marins dans le canot de l'officier Lowe, il mit aux avirons deux hommes découverts cachés au fond du canot et atteignit vivant le Carpathia avec tous les occupants.
+        </div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Le témoin a prêté serment devant le sénateur Smith.)</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel est votre nom complet ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> William Burke.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel est votre lieu de résidence ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> 15 Dodge Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel est votre âge ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Trente ans.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Et votre profession ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Steward de salle à manger.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Étiez-vous steward de salle à manger sur le <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Dans quelle salle à manger ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> La salle à manger de première classe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Étiez-vous de service dans la salle à manger de première classe dimanche, le jour de l'accident ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Pendant quelles heures étiez-vous de service ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Pendant toutes les heures de repas, et environ une heure avant et une heure après ; petit-déjeuner, déjeuner et dîner.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quelle table aviez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Vous voulez dire les passagers ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je veux dire de quel côté du navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> J'étais du côté tribord, à l'avant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À quels passagers étiez-vous spécialement affecté ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> M. et Mme Straus. [Isidor et Ida Straus]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> M. et Mme Straus seuls ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À quelle heure ont-ils dîné dimanche soir ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Il devait être environ sept heures et quart lorsqu'ils sont entrés dans la salle à manger.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Les avez-vous revus après cela ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non ; après qu'ils eurent quitté la salle à manger, je ne les ai plus vus.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ont-ils dîné seuls ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur ; ils avaient une table pour eux seuls.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Avez-vous vu le commandant dîner ce soir-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Connaissiez-vous M. Ismay ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> L'avez-vous vu dîner ce soir-là ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Où étiez-vous lorsque le choc s'est produit ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> J'étais dans ma couchette — au lit.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Dormiez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Combien de personnes y avait-il dans votre chambre ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je crois que nous étions 28.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Tous des stewards de table ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur ; tous des stewards de table à l'exception d'un seul. Un était sur le pont, aide-steward de pont.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> M. Burke, je voudrais que vous racontiez à votre manière exactement ce que vous avez fait depuis le moment du choc jusqu'à votre arrivée à bord du <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Lorsque j'ai senti le choc pour la première fois, je ne savais pas exactement quoi en penser. J'ai pensé qu'il avait peut-être perdu son hélice ou quelque chose de ce genre. Je ne me suis pas levé tout de suite. J'ai attendu probablement un quart d'heure. Environ un quart d'heure ou 20 minutes plus tard, l'ordre est venu pour les gilets de sauvetage. L'ordre est venu de sortir les gilets, de monter sur le pont et de prendre nos pardessus. Il a été mentionné qu'il faisait très froid. Je me suis levé immédiatement avec tout le monde. Tout le monde prenait un gilet de sauvetage. À ce moment-là, je ne me suis pas occupé d'un gilet. J'ai mis mon manteau et je me suis habillé normalement. Comme nous sortions, l'un des derniers hommes a dit : « Il y a un gilet de sauvetage près de ma couchette, si tu en veux un. » Je suis retourné prendre ce gilet, je l'ai emporté dehors et je l'ai monté sur le pont. Je suis allé sur le pont des embarcations, côté tribord.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À votre poste ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je suis allé à mon poste et j'ai constaté que mon canot était déjà parti.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel en était le numéro ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Le n° 1. J'ai pensé que ce que j'avais de mieux à faire était d'aider à un autre canot. Je me suis retourné et j'ai aidé à deux canots de ce côté du pont, puis le commandant a donné l'ordre aux marins qui travaillaient avec moi d'aller à l'arrière aider au dernier canot que je pensais devoir être mis à l'eau de ce côté. Les marins y ont couru pour aider à ce canot, mais je n'y suis pas allé. De là, je suis passé côté bâbord. J'ai aidé au canot n° 8. Je l'ai vu descendre, plein de femmes, et je suis immédiatement passé au canot suivant, qui était le n° 10. En arrivant au canot n° 10, le commandant en second était là. Je l'ai justement entendu dire : « Combien de marins y a-t-il dans ce canot ? » La réponse est venue : « Deux, monsieur. » Il s'est tourné vers un homme qui se tenait là et a dit : « Y a-t-il ici un homme qui sache ramer ? » Personne n'a répondu, mais un homme qui m'a semblé étranger s'est approché de lui ; je n'ai pas entendu ce qu'il a dit, mais l'officier l'a simplement écarté en disant : « Vous ne m'êtes d'aucune utilité. » Je suis allé vers lui et lui ai dit que je savais ramer, mais que je ne tenais pas à partir à moins qu'il ne le veuille. Il a dit : « Montez tout de suite là-dedans », m'a poussé vers le canot, et je suis simplement monté dedans.<br><br>Une fois dans le canot, un autre officier a semblé rejoindre le commandant en second, et ils criaient le long des ponts ; en avançant ils faisaient de la place, écartaient les hommes et faisaient passer les femmes. Chacune, à mesure qu'elle était passée, était installée dans le canot. Je suis resté là où j'étais monté dans le canot et j'ai aidé à les faire passer. Environ trois enfants ont également été passés au même moment.<br><br>Lorsqu'il n'y eut plus de femmes sur le pont, le commandant en second a donné l'ordre d'amener le canot. Je dois dire que la dernière femme ou presque qu'on allait faire passer a glissé et allait tomber entre le navire et le canot quand je l'ai rattrapée. Je l'ai sauvée de justesse de la chute. Sa tête est passée vers le pont inférieur. Un passager l'a saisie par les épaules et m'a obligé à lâcher prise. Mon intention était de la ramener dans le canot. Il n'a pas voulu lâcher la femme et l'a tirée directement sur le navire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Savez-vous qui était cette femme ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur ; je ne la connaissais pas.<br><br>Le canot a alors été descendu à l'eau. L'un des marins a pris un aviron, j'ai pris un aviron, et le seul autre membre d'équipage, un chauffeur, a pris un aviron. Le marin barrait le canot, et nous nous sommes éloignés du navire à la rame. Nous nous sommes éloignés probablement d'environ un quart de mille (env. 400 m) et nous sommes restés là. Nous avons assez bien vu la fin du navire — le <a href="ship-titanic.html" class="ship-link">Titanic</a>.<br><br>Nous sommes restés à dériver pratiquement toute la nuit. À un moment donné, nous étions amarrés à trois canots ensemble, jusqu'à ce que je donne moi-même l'ordre dans ce canot de nous détacher afin d'aller vers un canot pliant en détresse. Lorsqu'ils nous ont détachés, j'ai constaté qu'un officier dans un autre canot était venu au secours de ce canot pliant, de sorte que nous sommes restés là quelques heures à dériver. À l'aube, nous nous sommes amarrés au canot d'un autre officier, et nous sommes arrivés le long du <a href="ship-carpathia.html" class="ship-link">Carpathia</a> avec ces deux canots attachés ensemble.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qui était l'officier commandant le canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Il n'y avait aucun officier dans ce canot, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qui commandait le canot n° 10 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Lorsque le canot a été mis à l'eau au début, il y avait deux marins.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quel autre homme ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Le seul autre homme que j'ai reconnu à ce moment-là était le chauffeur, un membre d'équipage nommé Rice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Y avait-il d'autres hommes à bord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui ; mais je n'ai pas reconnu ces personnes.<br><br>Après que les deux marins eurent quitté ce canot, quelques-unes des femmes à l'avant m'ont dit : « Il y a deux hommes ici, au fond du canot. »<br><br>J'ai dit : « Vraiment ? » Je me suis penché au fond du canot, j'ai saisi ces deux hommes et j'en ai tiré un. J'ai constaté qu'il était apparemment Japonais et ne parlait pas un mot d'anglais. Je lui ai expliqué par gestes et je l'ai mis à un aviron. L'autre homme m'a paru être un Italien, pesant environ 18 stone (env. 114 kg). J'ai essayé de lui parler en italien et il a dit : « Arménien. » C'était tout ce qu'il pouvait dire. Je l'ai aussi mis à un aviron.<br><br>Nous avons fait de notre mieux avec le canot entre-temps, et nous nous sommes amarrés plus tard au canot d'un officier.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Le canot de quel officier ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je ne saurais dire de quel officier il s'agissait. Je pense que c'était celui de M. Lowe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Lowe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non ; ce devait être le deuxième officier ; je pense M. Lightoller. Je pense que c'était son canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Combien de personnes y avait-il en tout dans le canot de sauvetage n° 10 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je n'ai pas compté les gens, monsieur, mais le canot était rempli à sa capacité maximale. Je dirais qu'il y avait près de 60 personnes et environ quatre enfants.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quatre enfants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur ; si je dois estimer le nombre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Connaissiez-vous par leur nom certaines des femmes qui étaient dans ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je ne les connaissais pas par leur nom. Je connaissais leurs visages, et j'ai eu ensuite leurs noms et adresses à bord du <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Pouvez-vous nous donner les noms et adresses des femmes de ce canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Miss Andrews et G. Longley.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Donnez l'adresse.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Toutes deux la même adresse : 751 First Street, Hudson, N.Y.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Est-ce tout ce que vous pouvez donner ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> C'est tout. Nous sommes montés à bord du <a href="ship-carpathia.html" class="ship-link">Carpathia</a> et tout était en ordre parfait.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ce sont les seuls noms que vous avez pu obtenir de femmes ou d'hommes à bord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Que j'aie pu reconnaître ; oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Connaissiez-vous des femmes ou des hommes dans le canot de sauvetage n° 8 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je connaissais le steward qui s'est sauvé dans le n° 8 ; c'est tout.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Le n° 1 était parti avant votre arrivée ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Quelqu'un est-il monté dans votre canot après que vous eûtes quitté le <a href="ship-titanic.html" class="ship-link">Titanic</a> ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qui ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je dirais environ 12 hommes et trois ou quatre enfants.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ils ont été aidés à monter par les —</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Ils ont été aidés par les officiers ; et j'étais sur le bord du canot à les recevoir des officiers.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Comment se fait-il qu'on les ait fait monter ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> On les a appelés sur le pont et, à mesure qu'ils arrivaient un par un, je les faisais passer dans le canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Je crois que vous ne me comprenez pas. Je veux dire : après que vous eûtes quitté le <a href="ship-titanic.html" class="ship-link">Titanic</a> et avant d'atteindre le <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, quelqu'un est-il monté dans votre canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Qui ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Plusieurs passagers. Le canot d'un officier est venu nous accoster pendant la nuit et nous a donné environ 12 ou 15 passagers. Il a emmené nos deux marins, avec l'intention, je présume, de retourner sur les lieux du naufrage.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Était-ce M. Lowe ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> C'était M. Lowe, je crois. J'ai cru reconnaître sa voix.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> À votre connaissance, quelqu'un a-t-il essayé de monter dans votre canot après avoir quitté le flanc du <a href="ship-titanic.html" class="ship-link">Titanic</a> et avant d'atteindre le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> sans y réussir ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur ; pas à ma connaissance.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ou d'en sortir ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur ; seulement ces deux marins.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Seulement ces deux marins qui ont été transférés dans le canot n° 15 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur. Je ne connais pas le numéro du canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> C'était le canot de M. Lowe ? [Le canot de Lowe était le n° 14]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Tous les passagers du canot de sauvetage n° 10 ont-ils atteint le <a href="ship-carpathia.html" class="ship-link">Carpathia</a> vivants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> À propos de la femme dont vous dites qu'elle est tombée et a été tirée à l'intérieur au pont A, est-elle revenue monter dans le canot ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur ; le canot était justement en train d'être amené à ce moment-là, et nous avons continué à descendre. Ce passager a tiré la femme à l'intérieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Savez-vous si elle a réussi à monter dans un autre canot ou non ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je ne saurais le dire. J'ai supposé qu'elle était montée dans un autre canot.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Parce que vous pensiez que le n° 10 était l'un des derniers canots amenés ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Il y avait encore les n° 12, n° 14 et n° 16 de ce côté du navire. Ont-ils été amenés après le n° 10 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je ne saurais le dire. J'ai vu le canot suivant être amené — probablement le n° 12. Je crois qu'il est parti à peu près au même moment. C'était le seul canot que j'ai vu rester.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous n'avez pas vu les n° 14 et n° 16 être amenés ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non ; je ne les ai pas vus être amenés.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Ni vus après qu'ils furent à l'eau ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Combien de personnes y avait-il dans le n° 8 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je ne saurais le dire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Quelle proportion d'hommes et quelle proportion de femmes ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Dans mon canot ?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Dans le n° 8 ? Vous avez aidé à charger le n° 8, et le n° 10 aussi ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur ; j'ai vu surtout des femmes dans le n° 8. Je n'ai vu aucun homme.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Y avait-il encore des femmes sur le pont lorsque le n° 10 a été amené ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Pas après que l'officier eut fini de me passer les femmes que je viens de mentionner. Je n'en ai plus vu aucune.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous n'aviez rien à voir avec le réveil des passagers sur le navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Ces embarcations que vous avez aidé à charger, et celle dans laquelle vous êtes parti, étaient toutes des canots de sauvetage ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Pas des canots pliants ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Smith :</span> Ou des canots de secours ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Non, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> N'y avait-il pas un canot de secours à côté ou près du n° 1, ou sous le n° 1 ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Le n° 1, je crois, était un canot de secours.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Le n° 1 lui-même était un canot de secours ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Je crois que oui.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Et il était déjà parti lorsque vous êtes arrivé sur le pont ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. BURKE :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Le témoin est libéré.)</p></div>
+        <div class="attestation">Fin du témoignage de William Burke &middot; Jour 9 (intégral).</div>
+      </div>
+      <!-- ESPAÑOL -->
+      <div class="lang-content" data-lang="es">
+        <h2>Testimonio de William Burke</h2>
+        <div class="bio-box">
+          <strong>Nota biográfica</strong>
+          William Burke (30 años, residente en 15 Dodge Street, Southampton) servía como camarero del comedor de primera clase a bordo del RMS Titanic y estaba asignado en el sector de proa, costado de estribor, atendiendo especialmente la mesa de Isidor e Ida Straus. La noche del naufragio comprobó que su bote asignado, el n.º 1, ya había partido, colaboró en la carga de varios botes —entre ellos el n.º 8 en el costado de babor— y recibió orden del primer oficial de tomar un remo en el bote n.º 10. En el bote repleto al máximo (cerca de 60 personas y cuatro niños), tras el traslado de los dos marineros al bote del oficial Lowe, puso a remar a dos hombres ocultos en el fondo del bote y llegó vivo al Carpathia con todos los ocupantes.
+        </div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (El testigo prestó juramento ante el senador Smith.)</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuál es su nombre completo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> William Burke.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuál es su lugar de residencia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> 15 Dodge Street, Southampton.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Qué edad tiene?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Treinta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Y su ocupación?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Camarero de comedor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Fue camarero de comedor en el <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿En qué comedor?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> En el comedor de primera clase.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Estuvo de servicio en el comedor de primera clase el domingo, día del accidente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Durante qué horas estuvo de servicio?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Durante todas las horas de comida y aproximadamente una hora antes y una hora después; desayuno, almuerzo y cena.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Qué mesa tenía?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> ¿Se refiere a los pasajeros?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Me refiero a qué lado del barco.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Estaba en el costado de estribor, a proa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿A qué pasajeros estaba asignado especialmente?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Al Sr. y la Sra. Straus. [Isidor e Ida Straus]</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Solo al Sr. y la Sra. Straus?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿A qué hora cenaron el domingo por la noche?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Serían cerca de las siete y cuarto cuando entraron en el comedor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Volvió a verlos después de eso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No; después de que salieron del comedor no los volví a ver.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cenaron solos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor; tenían una mesa para ellos solos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Vio cenar al capitán aquella noche?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Conocía al Sr. Ismay?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Lo vio cenar aquella noche?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Dónde estaba usted cuando se produjo el impacto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Estaba en mi litera, en la cama.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Estaba dormido?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuántas personas había en su camarote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Creo que éramos 28.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Todos camareros de mesa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor; todos camareros de mesa salvo uno. Uno estaba en cubierta, ayudante de camarero de cubierta.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Sr. Burke, me gustaría que contara a su manera exactamente lo que hizo desde el momento en que ocurrió el impacto hasta que subió a bordo del <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Cuando sentí el impacto por primera vez no supe exactamente qué pensar. Creí que tal vez había perdido una hélice o algo parecido. No me levanté de inmediato. Esperé probablemente un cuarto de hora. Un cuarto de hora o 20 minutos después llegó la orden de los chalecos salvavidas. Llegó la orden de sacar los chalecos salvavidas, subir a cubierta y llevar nuestros abrigos. Se comentó que hacía mucho frío. Me levanté de inmediato con todos los demás. Todos tomaban un chaleco salvavidas. En ese momento no me preocupé por un chaleco. Me puse el abrigo y me vestí de la forma habitual. Cuando salíamos, uno de los últimos hombres dijo: «Hay un chaleco salvavidas cerca de mi litera, si quieres uno.» Volví atrás, cogí ese chaleco, lo saqué y lo subí a cubierta. Fui a la cubierta de botes, en el costado de estribor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿A su puesto?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Desde allí fui a mi puesto y comprobé que mi bote ya se había ido.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuál era el número?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> El n.º 1. Pensé que lo mejor que podía hacer era ayudar con algún otro bote. Me di la vuelta y ayudé en dos botes de ese lado de la cubierta, y el capitán dio la orden a los marineros que trabajaban conmigo de ir a popa para ayudar con el último bote que creí que se iba a botar por ese lado. Los marineros corrieron hacia allí para ayudar en ese bote, pero yo no fui. Desde allí pasé al costado de babor. Ayudé con el bote n.º 8. Lo vi arriar, lleno de mujeres, y pasé de inmediato al siguiente bote, que era el n.º 10. Cuando llegué al bote n.º 10, el primer oficial estaba allí. Justo lo oí decir: «¿Cuántos marineros hay en ese bote?» La respuesta fue: «Dos, señor.» Se volvió hacia un hombre que estaba allí y dijo: «¿Hay algún hombre aquí que pueda remar?» Nadie respondió, pero un hombre que me pareció extranjero se acercó a él; no oí lo que dijo, pero simplemente lo apartó a un lado y dijo: «No me sirve de nada.» Fui hacia él y le dije que podía remar, pero que no tenía prisa por ir a menos que él quisiera que fuera. Dijo: «Suba ahí mismo», me empujó hacia el bote y simplemente entré y subí.<br><br>Después de llegar al bote, al primer oficial pareció unírsele otro oficial, e iban gritando por las cubiertas; a su paso abrían hueco, apartaban a los hombres y pasaban a las mujeres. Cada una, conforme la pasaban, era colocada en el bote. Permanecí donde caí en el bote y ayudé a pasarlas. También pasaron unos tres niños al mismo tiempo.<br><br>Cuando no había más mujeres en la cubierta, el primer oficial dio la orden de arriar el bote. Debo decir que la última mujer o casi la última que iban a pasar resbaló y estaba a punto de caer entre el barco y el bote cuando la atrapé. La salvé por los pelos de caer. Su cabeza pasó hacia la cubierta inferior. Un pasajero la sujetó por los hombros y me obligó a soltarla. Mi intención era tirarla de nuevo hacia el bote. Él no quiso soltar a la mujer, sino que la tiró directamente hacia el barco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Sabe quién era esa mujer?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor; no la conocía.<br><br>El bote fue entonces arriado al agua. Uno de los marineros tomó un remo, yo tomé un remo y el único otro tripulante, un fogonero, cogió un remo. El marinero gobernaba el bote y remamos lejos del barco. Nos alejamos probablemente un cuarto de milla (aprox. 400 m) y permanecimos allí. Vimos bastante bien el final del barco, el <a href="ship-titanic.html" class="ship-link">Titanic</a>.<br><br>Permanecimos a la deriva prácticamente toda la noche. En un momento dado estuvimos atados tres botes juntos, hasta que yo mismo di la orden en ese bote de soltarnos para poder ir hacia un bote plegable que estaba en apuros. Cuando soltaron nuestro bote, vi que un oficial en otro bote había acudido en auxilio de ese bote plegable, así que nos quedamos allí unas horas a la deriva. Al amanecer nos amarramos al bote de otro oficial y llegamos al costado del <a href="ship-carpathia.html" class="ship-link">Carpathia</a> con estos dos botes atados juntos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Quién era el oficial al mando del bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No había ningún oficial en ese bote, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Quién estaba al mando del bote n.º 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Cuando el bote fue botado al principio había dos marineros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Qué otro hombre?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> El único otro hombre que reconocí en ese momento era el fogonero, un tripulante llamado Rice.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Había otros hombres en él?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí; pero no reconocí a esas personas.<br><br>Después de que los dos marineros dejaran ese bote, algunas de las mujeres de proa me dijeron: «Hay dos hombres aquí abajo, en el fondo del bote.»<br><br>Dije: «¿De veras?» Bajé al fondo del bote, agarré a esos dos hombres y saqué a uno. Descubrí que era, al parecer, japonés y no hablaba nada de inglés. Se lo expliqué y lo puse a un remo. El otro hombre me pareció italiano, de unos 18 stone (aprox. 114 kg). Intenté hablarle en italiano y dijo: «Armenio.» Eso fue todo lo que pudo decir. También lo puse a un remo.<br><br>Hicimos lo que pudimos con el bote entretanto y más tarde nos amarramos al bote de un oficial.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿El bote de qué oficial?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No podría decir de qué oficial era. Creo que era el del Sr. Lowe.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No; sería el segundo oficial; creo que el Sr. Lightoller. Creo que era su bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuántas personas había en total en el bote salvavidas n.º 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No conté a la gente, señor, pero el bote iba abarrotado al máximo. Diría que habría cerca de 60 personas y unos cuatro niños.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cuatro niños?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor; si tuviera que calcular el número.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Conocía por su nombre a alguna de las mujeres de ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No las conocía por su nombre. Conocía sus rostros y después tuve sus nombres y direcciones a bordo del <a href="ship-carpathia.html" class="ship-link">Carpathia</a>.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Puede darnos los nombres y direcciones de las mujeres de ese bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Miss Andrews y G. Longley.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Dé la dirección.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Ambas la misma dirección: 751 First Street, Hudson, N.Y.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Es todo lo que puede dar?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Eso es todo. Subimos a bordo del <a href="ship-carpathia.html" class="ship-link">Carpathia</a> y todo estaba en perfecto orden.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Son esos los únicos nombres que pudo obtener de mujeres o de hombres a bordo?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Que pudiera reconocer; sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Conocía a alguna mujer o algún hombre del bote salvavidas n.º 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Conocía al camarero que se marchó en el n.º 8; eso es todo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿El n.º 1 partió antes de que usted llegara?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Subió alguien a su bote después de dejar el <a href="ship-titanic.html" class="ship-link">Titanic</a>?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Quién?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Diría que unos 12 hombres y tres o cuatro niños.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Les ayudaron a subir desde el...</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Les ayudaron a subir los oficiales; y yo estaba en el costado del bote recibiéndolos de los oficiales.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Cómo se hizo para subirlos?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Los llamaban en cubierta y, conforme venían uno por uno, yo los pasaba al bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> Supongo que no me entiende. Me refiero a si, después de dejar el <a href="ship-titanic.html" class="ship-link">Titanic</a> y antes de llegar al <a href="ship-carpathia.html" class="ship-link">Carpathia</a>, subió alguien a su bote.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Quién?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Varios pasajeros. El bote de un oficial se abarloó durante la noche y nos entregó unos 12 o 15 pasajeros. Se llevó a nuestros dos marineros, con la intención, supongo, de volver al lugar del naufragio.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Era el Sr. Lowe?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Era el Sr. Lowe, creo. Me pareció reconocer su voz.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Intentó alguien subir a su bote después de dejar el costado del <a href="ship-titanic.html" class="ship-link">Titanic</a> y antes de llegar al <a href="ship-carpathia.html" class="ship-link">Carpathia</a> sin lograrlo, que usted sepa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor; que yo sepa, no.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿O bajarse de él?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor; solo esos dos marineros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Solo esos dos marineros que fueron trasladados al bote n.º 15?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor. No sé el número del bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Era el bote del Sr. Lowe? [El bote de Lowe era el n.º 14]</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿Llegaron vivos al <a href="ship-carpathia.html" class="ship-link">Carpathia</a> todos los pasajeros del bote salvavidas n.º 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> En relación con la mujer que usted dice que cayó y fue recogida en la cubierta A, ¿volvió y subió al bote?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor; el bote estaba siendo arriado en ese momento, y seguimos bajando. Ese pasajero tiró de la mujer hacia dentro.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Sabe si logró subir a otro bote o no?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No podría decirlo. Supuse que subió a otro bote.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Porque pensaba que el n.º 10 era uno de los últimos botes arriados?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Quedaban el n.º 12, el n.º 14 y el n.º 16 en ese lado del barco. ¿Fueron arriados después del n.º 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No podría decirlo. Vi arriar el siguiente bote, probablemente el n.º 12. Creo que partió más o menos al mismo tiempo. Fue el único bote que vi que quedaba.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿No vio arriar el n.º 14 y el n.º 16?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No; no los vi arriar.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Ni los vio después de llegar al agua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Cuántas personas había en el n.º 8?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No podría decirlo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Qué proporción había de hombres y qué proporción de mujeres?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> ¿En mi bote?</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿En el n.º 8? ¿Ayudó a cargar el n.º 8 y también el n.º 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor; vi a la mayoría de las mujeres en el n.º 8. No vi a ningún hombre.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Había mujeres en cubierta cuando se arrió el n.º 10?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No después de que el oficial terminara de pasarme a esas mujeres que acabo de mencionar. No vi más.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿No tuvo nada que ver con despertar a los pasajeros en el barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Esos botes que ayudó a cargar, y aquel en el que partió, eran todos botes salvavidas?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿No botes plegables?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Smith:</span> ¿O botes de emergencia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> No, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿No había un bote de emergencia junto o cerca del n.º 1, o debajo del n.º 1?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> El n.º 1, creo, era un bote de emergencia.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿El n.º 1 en sí era un bote de emergencia?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Creo que sí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Y ya se había ido cuando llegó a cubierta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. BURKE:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (El testigo quedó dispensado.)</p></div>
+        <div class="attestation">Fin del testimonio de William Burke &middot; D&iacute;a 9 (completo).</div>
+      </div>
+    </main>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Tag 9 (27. April 1912).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Giorno 9 (27 aprile 1912).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Day 9 (April 27, 1912).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Jour 9 (27 avril 1912).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; D&iacute;a 9 (27 de abril de 1912).</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function syncUrlLang(lang) {
+        try {
+          const url = new URL(window.location.href);
+          if (url.searchParams.get('lang') !== lang) {
+            url.searchParams.set('lang', lang);
+            window.history.replaceState({}, '', url.toString());
+          }
+        } catch (e) {}
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          const isActive = btnLang === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+        syncUrlLang(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const lang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
