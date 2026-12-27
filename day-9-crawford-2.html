@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfred Crawford (2. Vernehmung) – Tag 9 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #09111e;
+      --bg-card: #101c2e;
+      --bg-card-hover: #15243b;
+      --bg-question: #132238;
+      --bg-stage: #121e30;
+      --gold: #d4b06a;
+      --gold-dim: rgba(212, 176, 106, 0.35);
+      --text-main: #e6ecf5;
+      --text-muted: #93a4bd;
+      --border: #1e2f47;
+      --link-color: #7ab4e6;
+      --link-hover: #a6cef0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.68;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+    }
+    .back-link:hover { background: var(--bg-card-hover); }
+    .lang-switcher { display: flex; gap: 6px; flex-wrap: wrap; }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .lang-btn.active,
+    .lang-btn[aria-pressed="true"] {
+      background: var(--gold);
+      color: var(--bg-deep);
+      border-color: var(--gold);
+    }
+    header.witness-hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 22px;
+    }
+    .witness-portrait {
+      width: 96px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      flex-shrink: 0;
+    }
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--gold);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 1.75rem; font-weight: 400; margin-bottom: 4px; line-height: 1.25; }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    main.transcript-main {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px 28px;
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    .lang-content h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .bio-box {
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .bio-box strong {
+      color: var(--gold);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .qa-item { margin-bottom: 10px; }
+    .qa-item p {
+      padding: 10px 14px;
+      border-radius: 6px;
+      border-left: 3px solid transparent;
+    }
+    .qa-item p.question {
+      background: var(--bg-question);
+      border-left-color: var(--gold);
+    }
+    .qa-item p.answer {
+      background: transparent;
+      border-left-color: var(--border);
+    }
+    .qa-item p.stage {
+      background: var(--bg-stage);
+      border-left-color: var(--gold-dim);
+      font-style: italic;
+      color: var(--text-muted);
+    }
+    .speaker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--gold);
+      margin-right: 6px;
+    }
+    a.ship-link {
+      color: var(--link-color);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a.ship-link:hover { color: var(--link-hover); }
+    .attestation {
+      margin-top: 24px;
+      padding: 12px 16px;
+      background: var(--bg-stage);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    .footer-note {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header.witness-hero { flex-direction: column; text-align: center; }
+      main.transcript-main { padding: 18px 14px; }
+    }
+    @media print {
+      body { background: #ffffff; color: #000000; padding: 0; }
+      .top-bar { display: none !important; }
+      header.witness-hero, main.transcript-main { background: #ffffff; border: none; padding: 0; }
+      .lang-content { display: none !important; }
+      .lang-content.active { display: block !important; }
+      .qa-item p { background: transparent !important; border-left: 2pt solid #666666; }
+      .speaker, .kicker, .lang-content h2, .bio-box strong { color: #000000; }
+      a.ship-link { color: #000000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-9.html" class="back-link">&#8592; Tag 9 / Day 9</a>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="de" class="lang-btn active" aria-pressed="true" onclick="setLang('de')">DE</button>
+        <button type="button" data-lang="it" class="lang-btn" aria-pressed="false" onclick="setLang('it')">IT</button>
+        <button type="button" data-lang="en" class="lang-btn" aria-pressed="false" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn" aria-pressed="false" onclick="setLang('fr')">FR</button>
+        <button type="button" data-lang="es" class="lang-btn" aria-pressed="false" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-hero">
+      <img src="images/Alfred Crawford.jpeg" alt="Alfred Crawford" class="witness-portrait">
+      <div>
+        <div class="lang-content active" data-lang="de">
+          <div class="kicker">Tag 9 &middot; 27. April 1912 &middot; Zeuge 11</div>
+          <h1>Alfred Crawford (2. Vernehmung)</h1>
+          <p class="subtitle">Steward 1. Klasse der RMS Titanic &middot; Beobachtung des Eisbergs auf dem B-Deck</p>
+        </div>
+        <div class="lang-content" data-lang="it">
+          <div class="kicker">Giorno 9 &middot; 27 aprile 1912 &middot; Testimone 11</div>
+          <h1>Alfred Crawford (2&ordf; testimonianza)</h1>
+          <p class="subtitle">Steward di 1&ordf; classe del RMS Titanic &middot; Avvistamento dell'iceberg dal ponte B</p>
+        </div>
+        <div class="lang-content" data-lang="en">
+          <div class="kicker">Day 9 &middot; April 27, 1912 &middot; Witness 11</div>
+          <h1>Alfred Crawford (Recalled)</h1>
+          <p class="subtitle">First-Class Steward, RMS Titanic &middot; Sighting of the Iceberg from B Deck</p>
+        </div>
+        <div class="lang-content" data-lang="fr">
+          <div class="kicker">Jour 9 &middot; 27 avril 1912 &middot; T&eacute;moin 11</div>
+          <h1>Alfred Crawford (rappel&eacute;)</h1>
+          <p class="subtitle">Steward de 1re classe du RMS Titanic &middot; Observation de l'iceberg depuis le pont B</p>
+        </div>
+        <div class="lang-content" data-lang="es">
+          <div class="kicker">D&iacute;a 9 &middot; 27 de abril de 1912 &middot; Testigo 11</div>
+          <h1>Alfred Crawford (2.&ordf; recomparecencia)</h1>
+          <p class="subtitle">Camarero de 1.&ordf; clase del RMS Titanic &middot; Avistamiento del iceberg desde la cubierta B</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="transcript-main">
+      <!-- DEUTSCH -->
+      <div class="lang-content active" data-lang="de">
+        <h2>Aussage von Alfred Crawford (erneut aufgerufen)</h2>
+        <div class="bio-box">
+          <strong>Biografische Notiz</strong>
+          In dieser kurzen zweiten Befragung am neunten Verhandlungstag befragt Senator Fletcher den Steward 1. Klasse Alfred Crawford gezielt zu seiner Beobachtung des Eisbergs unmittelbar nach der Kollision. Crawford beschreibt, wie er vom vorderen B-Deck auf die Promenade hinaustrat und das dunkle, weit über das B-Deck hinausragende Objekt an der Steuerbordseite vorbeigleiten sah.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie haben hinsichtlich jenes Eisbergs ausgesagt. Sie sagten, wenn ich mich recht erinnere, dass Sie einen Eisberg an der Steuerbordseite vorbeiziehen sahen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja; nach der Kollision.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Wo waren Sie?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich war auf dem B-Deck. Ich ging vom B-Deck hinaus auf die dortige Promenade.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Das war achtern?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir; vorne.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Sie waren vorne?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ja, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Auf dem B-Deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Auf dem B-Deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Und Sie sahen den Eisberg, den Eisberg, der das Schiff rammte?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich sah den Eisberg an der Steuerbordseite entlanggleiten, Sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Beschreiben Sie bitte diesen Eisberg.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Er sah aus wie ein großes schwarzes Objekt, das längsseits des Schiffes vorbeizog.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Könnten Sie uns etwas über die Größe sagen?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich konnte die Spitze nicht sehen, weil sich ein Deck über uns befand.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Er war höher als das B-Deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Oh, ja; viel höher.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Und wie nahe war die Schiffsseite daran?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Er schien nicht sehr weit entfernt zu sein.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Könnten Sie irgendetwas über seine Ausmaße sagen, was Länge oder Breite betrifft?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Nein, Sir; das könnte ich nicht. Ich sah nur, wie das Objekt an der Schiffsseite entlangschrammte.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Kam es mit der Schiffsseite in Berührung?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Hr. CRAWFORD:</span> Ich glaube nicht.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator Fletcher:</span> Das ist alles.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROTOKOLL:</span> (Der Zeuge wird entlassen.)</p></div>
+        <div class="attestation">Ende der 2. Vernehmung von Alfred Crawford &middot; Tag 9 (vollständig).</div>
+      </div>
+
+      <!-- ITALIANO -->
+      <div class="lang-content" data-lang="it">
+        <h2>Testimonianza di Alfred Crawford (richiamato)</h2>
+        <div class="bio-box">
+          <strong>Nota biografica</strong>
+          In questo breve secondo interrogatorio della nona giornata di udienze, il senatore Fletcher chiede allo steward di prima classe Alfred Crawford dettagli precisi sull'avvistamento dell'iceberg subito dopo la collisione. Crawford descrive di essere uscito dalla passeggiata anteriore del ponte B e di aver visto un grande oggetto nero, molto più alto del ponte B, scorrere lungo il lato di dritta.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Lei ha testimoniato riguardo a quell'iceberg. Ha detto, se ben ricordo, di aver visto un iceberg passare sul lato di dritta?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì; dopo la collisione.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Dov'era?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Ero sul ponte B. Uscii dal ponte B sulla passeggiata lì.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Era a poppa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore; a prua.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Era a prua?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sì, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Sul ponte B?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sul ponte B.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> E vide l'iceberg, l'iceberg che urtò la nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Vidi l'iceberg scorrere lungo il lato di dritta, signore.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Descriva quell'iceberg, per favore.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Sembrava un grande oggetto nero che passava lungo il fianco della nave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Saprebbe dirci qualcosa sulle dimensioni?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non potevo vederne la sommità perché c'era un ponte sopra di noi.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Era più alto del ponte B?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Oh, sì; molto più alto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> E quanto era vicino il fianco della nave ad esso?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non sembrava molto lontano.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Saprebbe dire qualcosa sulle sue dimensioni, quanto a lunghezza o larghezza?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> No, signore; non saprei. Ho solo visto l'oggetto strisciare lungo il fianco della nave.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> Venne a contatto con il fianco della nave?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sig. CRAWFORD:</span> Non credo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senatore Fletcher:</span> È tutto.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">VERBALE:</span> (Il testimone viene congedato.)</p></div>
+        <div class="attestation">Fine della 2&ordf; testimonianza di Alfred Crawford &middot; Giorno 9 (integrale).</div>
+      </div>
+
+      <!-- ENGLISH -->
+      <div class="lang-content" data-lang="en">
+        <h2>Testimony of Alfred Crawford, Recalled</h2>
+        <div class="bio-box">
+          <strong>Biographical Note</strong>
+          In this brief second recall on the ninth day of hearings, Senator Fletcher questions First-Class Steward Alfred Crawford specifically about his sighting of the iceberg immediately after the collision. Crawford describes stepping out onto the forward B-deck promenade and watching a large black object, rising well above B deck, pass close along the starboard side.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You testified regarding that iceberg. You said, as I recall, that you saw an iceberg passing on the starboard side?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes; after the collision.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Where were you?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I was on B deck. I went out from B deck, out to the promenade there.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> That was aft?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir; forward.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> You were forward?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Yes, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> On B deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> On B deck.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> And you saw the iceberg, the iceberg that struck the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I saw the iceberg going along the starboard side, sir.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Just describe that iceberg, please.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> It looked like a large black object going alongside the ship.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Could you tell us about the size?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I could not see the top because there was a deck above us.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> It was higher than B deck?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> Oh, yes; much higher.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> And how close was the side of the ship to it?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> It did not seem very far away.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Could you tell anything about the dimensions of it, as to the length or the width?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> No, sir; I could not. I just saw the object scrape alongside the ship.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> Did it come in contact with the side of the ship?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Mr. CRAWFORD:</span> I do not think so.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senator FLETCHER:</span> That is all.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">RECORD:</span> (Witness Excused.)</p></div>
+        <div class="attestation">End of recall testimony of Alfred Crawford &middot; Day 9 (complete).</div>
+      </div>
+
+      <!-- FRANÇAIS -->
+      <div class="lang-content" data-lang="fr">
+        <h2>Témoignage d'Alfred Crawford (rappelé)</h2>
+        <div class="bio-box">
+          <strong>Notice biographique</strong>
+          Lors de ce bref second rappel de la neuvième journée d'audience, le sénateur Fletcher interroge précisément le steward de première classe Alfred Crawford au sujet de son observation de l'iceberg juste après la collision. Crawford raconte être sorti sur la promenade avant du pont B et avoir vu un grand objet noir, s'élevant bien au-dessus du pont B, longer le flanc tribord.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous avez témoigné au sujet de cet iceberg. Vous avez dit, si je me souviens bien, que vous aviez vu un iceberg passer du côté tribord ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui ; après la collision.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Où étiez-vous ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> J'étais sur le pont B. Je suis sorti du pont B sur la promenade qui s'y trouve.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> C'était à l'arrière ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur ; à l'avant.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Vous étiez à l'avant ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oui, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Sur le pont B ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Sur le pont B.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Et vous avez vu l'iceberg, l'iceberg qui a heurté le navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> J'ai vu l'iceberg longer le côté tribord, monsieur.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Décrivez cet iceberg, s'il vous plaît.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Cela ressemblait à un grand objet noir qui passait le long du navire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Pourriez-vous nous parler de sa taille ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je ne pouvais pas en voir le sommet parce qu'il y avait un pont au-dessus de nous.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Il était plus haut que le pont B ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Oh, oui ; beaucoup plus haut.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Et à quelle distance se trouvait le flanc du navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Il ne semblait pas très éloigné.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Pourriez-vous dire quelque chose de ses dimensions, quant à sa longueur ou sa largeur ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Non, monsieur ; je ne saurais le dire. J'ai seulement vu l'objet frôler le flanc du navire.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> Est-il entré en contact avec le flanc du navire ?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">M. CRAWFORD :</span> Je ne crois pas.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Sénateur Fletcher :</span> C'est tout.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">PROCÈS-VERBAL :</span> (Le témoin est libéré.)</p></div>
+        <div class="attestation">Fin du second témoignage d'Alfred Crawford &middot; Jour 9 (int&eacute;gral).</div>
+      </div>
+
+      <!-- ESPAÑOL -->
+      <div class="lang-content" data-lang="es">
+        <h2>Testimonio de Alfred Crawford (recomparecencia)</h2>
+        <div class="bio-box">
+          <strong>Nota biográfica</strong>
+          En esta breve segunda recomparecencia de la novena jornada de audiencias, el senador Fletcher interroga específicamente al camarero de primera clase Alfred Crawford sobre su avistamiento del iceberg justo después de la colisión. Crawford describe haber salido al paseo delantero de la cubierta B y haber visto un gran objeto negro, mucho más alto que la cubierta B, pasar junto al costado de estribor.
+        </div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Usted declaró respecto a aquel iceberg. Dijo, según recuerdo, que vio pasar un iceberg por el costado de estribor, ¿verdad?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí; después de la colisión.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Dónde estaba usted?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Estaba en la cubierta B. Salí desde la cubierta B hacia el paseo que hay allí.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Eso era a popa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor; a proa.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Estaba a proa?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Sí, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿En la cubierta B?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> En la cubierta B.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Y vio el iceberg, el iceberg que golpeó al barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Vi el iceberg pasar a lo largo del costado de estribor, señor.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Describa ese iceberg, por favor.</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Parecía un gran objeto negro pasando junto al costado del barco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Podría decirnos algo sobre el tamaño?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No podía ver la parte superior porque había una cubierta encima de nosotros.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Era más alto que la cubierta B?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> Oh, sí; mucho más alto.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Y qué tan cerca estaba de él el costado del barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No parecía estar muy lejos.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Podría decir algo sobre sus dimensiones, en cuanto a longitud o anchura?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No, señor; no podría. Solo vi el objeto rozar a lo largo del costado del barco.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> ¿Entró en contacto con el costado del barco?</p></div>
+        <div class="qa-item"><p class="answer"><span class="speaker">Sr. CRAWFORD:</span> No lo creo.</p></div>
+        <div class="qa-item"><p class="question"><span class="speaker">Senador Fletcher:</span> Eso es todo.</p></div>
+        <div class="qa-item"><p class="stage"><span class="speaker">ACTA:</span> (El testigo quedó dispensado.)</p></div>
+        <div class="attestation">Fin de la 2.&ordf; recomparecencia de Alfred Crawford &middot; D&iacute;a 9 (completo).</div>
+      </div>
+    </main>
+
+    <footer class="footer-note">
+      <div class="lang-content active" data-lang="de">Titanic Inquiry Archive &middot; Tag 9 (27. April 1912).</div>
+      <div class="lang-content" data-lang="it">Titanic Inquiry Archive &middot; Giorno 9 (27 aprile 1912).</div>
+      <div class="lang-content" data-lang="en">Titanic Inquiry Archive &middot; Day 9 (April 27, 1912).</div>
+      <div class="lang-content" data-lang="fr">Titanic Inquiry Archive &middot; Jour 9 (27 avril 1912).</div>
+      <div class="lang-content" data-lang="es">Titanic Inquiry Archive &middot; D&iacute;a 9 (27 de abril de 1912).</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const LANG_KEY = 'titanic_lang';
+      const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+      function getInitialLang() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(urlLang)) {
+            try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+            return urlLang;
+          }
+        } catch (e) {}
+        try {
+          const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+          if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+        } catch (e) {}
+        return 'de';
+      }
+
+      function syncLinks(lang) {
+        document.querySelectorAll('a[href]').forEach(link => {
+          const href = link.getAttribute('href');
+          if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:')) return;
+          const [path, hash] = href.split('#');
+          const cleanPath = path.split('?')[0];
+          if (!cleanPath.endsWith('.html')) return;
+          const nextHref = `${cleanPath}?lang=${lang}${hash ? '#' + hash : ''}`;
+          link.setAttribute('href', nextHref);
+        });
+      }
+
+      function syncUrlLang(lang) {
+        try {
+          const url = new URL(window.location.href);
+          if (url.searchParams.get('lang') !== lang) {
+            url.searchParams.set('lang', lang);
+            window.history.replaceState({}, '', url.toString());
+          }
+        } catch (e) {}
+      }
+
+      function setLang(lang) {
+        if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+        document.documentElement.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          const btnLang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          const isActive = btnLang === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', String(isActive));
+        });
+        document.querySelectorAll('.lang-content').forEach(el => {
+          el.classList.toggle('active', el.getAttribute('data-lang') === lang);
+        });
+        syncLinks(lang);
+        syncUrlLang(lang);
+      }
+
+      window.setLang = setLang;
+
+      function bindSwitcher() {
+        const switcher = document.querySelector('.lang-switcher');
+        if (!switcher || switcher.dataset.bound === '1') return;
+        switcher.dataset.bound = '1';
+        switcher.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.lang-btn');
+          if (!btn) return;
+          ev.preventDefault();
+          const lang = (btn.getAttribute('data-lang') || btn.textContent || '').trim().toLowerCase();
+          setLang(lang);
+        });
+      }
+
+      function init() {
+        bindSwitcher();
+        setLang(getInitialLang());
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
