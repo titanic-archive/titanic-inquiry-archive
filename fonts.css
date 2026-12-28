@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,400;0,8..144,600;0,8..144,700;1,8..144,400&display=swap');
+
+:root {
+  --font-main: 'Roboto Serif', Georgia, "Times New Roman", serif;
+}
+
+body,
+h1, h2, h3, h4,
+p, a, button, span, div,
+.kicker,
+.subtitle,
+.section-title,
+.witness-name,
+.witness-role,
+.witness-meta,
+.speaker,
+.bio-box,
+.day-num,
+.day-date,
+.day-witnesses,
+.badge,
+.card-status,
+.senator-name,
+.senator-meta,
+.top-bar,
+.footer-note,
+footer {
+  font-family: var(--font-main) !important;
+}
