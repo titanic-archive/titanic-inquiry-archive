@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles H. Morgan – Tag 11 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #060d19;
+      --bg-card: #0d1b30;
+      --bg-card-hover: #132542;
+      --gold: #c9a66b;
+      --gold-soft: rgba(201, 166, 107, 0.28);
+      --text-main: #e8edf5;
+      --text-muted: #93a3bc;
+      --border: #1d3252;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #0f213d 0%, var(--bg-deep) 70%);
+      color: var(--text-main);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3.5rem;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover { text-decoration: underline; }
+
+    .lang-switcher {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: rgba(6, 13, 25, 0.65);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.7rem;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover, .lang-btn.active {
+      color: var(--bg-deep);
+      background: var(--gold);
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+
+    .witness-header {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .witness-portrait {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 8px;
+      border: 1px solid var(--gold-soft);
+      filter: grayscale(100%) contrast(1.06);
+      flex-shrink: 0;
+    }
+
+    .witness-info { flex: 1; min-width: 240px; }
+
+    .kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+      font-weight: 400;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    .witness-role {
+      font-size: 0.95rem;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .bio-box {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+
+    .transcript-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .qa-item {
+      margin-bottom: 1.15rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(29, 50, 82, 0.55);
+    }
+
+    .qa-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.25rem;
+    }
+
+    .qa-item p {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      margin-bottom: 0.55rem;
+    }
+
+    .qa-item p:last-child { margin-bottom: 0; }
+
+    .quote-block {
+      margin: 0.65rem 0;
+      padding: 0.85rem 1.1rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(6, 13, 25, 0.45);
+      border-radius: 0 6px 6px 0;
+      font-style: italic;
+    }
+
+    .stage-note {
+      text-align: center;
+      color: var(--gold);
+      font-style: italic;
+      margin: 1rem 0;
+      padding: 0.65rem 0;
+      border-top: 1px solid var(--gold-soft);
+      border-bottom: 1px solid var(--gold-soft);
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      .witness-header { flex-direction: column; text-align: center; }
+      .transcript-box { padding: 1.15rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="fonts.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-11.html" class="back-link" id="backLink">← Zurück zu Tag 11</a>
+      <div class="lang-switcher">
+        <button type="button" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-header">
+      <img src="images/morgan.jpeg" alt="Charles H. Morgan" class="witness-portrait">
+      <div class="witness-info">
+        <div class="kicker" id="kicker">US-Senatsuntersuchung · Tag 11 · Dienstag, 30. April 1912</div>
+        <h1 id="witnessName">Charles H. Morgan</h1>
+        <div class="witness-role" id="witnessRole">Stellvertretender US-Marshal (Deputy United States Marshal), Cleveland, Ohio</div>
+        <div class="bio-box" id="witnessBio"></div>
+      </div>
+    </header>
+
+    <main class="transcript-box" id="transcriptBox"></main>
+
+    <footer id="footerNote">
+      Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen &amp; Gestaltung © Titanic Inquiry Archive.
+    </footer>
+  </div>
+
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    const content = {
+      de: {
+        back: "← Zurück zu Tag 11",
+        kicker: "US-Senatsuntersuchung · Tag 11 · Dienstag, 30. April 1912",
+        name: "Charles H. Morgan",
+        role: "Stellvertretender US-Marshal (Deputy United States Marshal), Cleveland, Ohio",
+        bio: "Charles H. Morgan diente als stellvertretender US-Marshal (Deputy United States Marshal) in Cleveland, Ohio. In seiner kurzen Vernehmung am 30. April 1912 (Tag 11) berichtete er über den Zeugen Luis Klein, den er von Cleveland nach Washington, D.C. begleitet hatte. Klein hatte zuvor schriftlich auf eine förmliche Vorladung verzichtet, war jedoch am Morgen der geplanten Anhörung um 7:00 Uhr unter Zurücklassung seiner Habseligkeiten spurlos aus dem gemeinsamen Hotel verschwunden.",
+        footer: "Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen & Gestaltung © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Der Zeuge wurde vom Vorsitzenden vereidigt.)</div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wie lautet Ihr vollständiger Name?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Charles H. Morgan.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wo wohnen Sie?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Cleveland, Ohio.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Welche Stellung bekleiden Sie?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Stellvertretender US-Marshal (Deputy United States Marshal).</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Haben Sie in dieser Eigenschaft als stellvertretender Marshal Luis Klein von Cleveland nach Washington gebracht?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>War er hier in Ihrem Gewahrsam?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Nun, ich war bei ihm – ich versuchte bei ihm zu bleiben –, ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Hat er dieses Schriftstück unterzeichnet? <em>(reicht dem Zeugen ein Dokument)</em></p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Ich habe es nicht persönlich gesehen, aber ich weiß, dass er es getan hat, weil es aus dem Büro kam.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Infolgedessen wurde ihm keine förmliche Vorladung zugestellt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Ich glaube nicht; nein, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Ich möchte dies zu Protokoll nehmen, damit das Protokoll diesen Zeugen ordnungsgemäß erfasst.</p></div>
+          <div class="stage-note">(Senator Smith verlas das genannte Schriftstück im vollen Wortlaut:)</div>
+          <div class="qa-item">
+            <div class="quote-block">
+              <p><strong>Büro des US-Staatsanwalts,</strong><br>NÖRDLICHER BEZIRK VON OHIO,<br>Cleveland, Ohio, 22. April 1912</p>
+              <p>An den US-Staatsanwalt und<br>den US-Marshal,<br>Cleveland, Ohio.</p>
+              <p>Sehr geehrte Herren: Ich verzichte hiermit auf die Ausstellung und Zustellung einer gerichtlichen Verfügung sowie einer Vorladung (Subpoena) in der Angelegenheit der Untersuchung des sogenannten Titanic-Unglücks vor dem Unterausschuss des US-Senats und willige freiwillig ein, vom US-Marshal von Cleveland, Ohio, nach Washington, D.C., gebracht zu werden, um meine Aussage vor dem genannten Ausschuss abzugeben.</p>
+              <p><em>Luis Klein.</em></p>
+            </div>
+          </div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wissen Sie, was aus diesem Zeugen geworden ist?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Nein.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wissen Sie, wann er seine vorübergehende Unterkunft hier verlassen hat?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Wir kamen am Dienstagmorgen hier an, und ich sah ihn bis Dienstagabend um 23 Uhr und sollte ihn hierher bringen. Ich sollte ihn wecken und ihm helfen – ihn um 8 Uhr aus dem Bett holen; aber wie es scheint, verließ er das Hotel um 7 Uhr und ließ die wenigen Sachen zurück, die er bei sich hatte. Er ging ohne Kragen und Krawatte hinaus.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Und er wurde seitdem nicht mehr gesehen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Nein, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Haben Sie sich bemüht, ihn zu finden?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Ja, Sir, ich habe sofort die Leute hier benachrichtigt und die Anweisungen befolgt, um den Mann ausfindig zu machen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Es ist Ihnen nicht gelungen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Nein, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator FLETCHER.</div><p>Hatte ihn während der Nacht irgendjemand gesehen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Niemand; nein, Sir – jedenfalls nach Aussage aller im Hotel; und ich weiß, dass ihn bis 23 Uhr abends niemand gesehen hat.</p></div>
+          <div class="qa-item"><div class="speaker">Senator FLETCHER.</div><p>Sind Sie im selben Hotel mit ihm abgestiegen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Ja, Sir; und der Nachtportier und die Hotelpagen und alle sagten, es sei niemand bei ihm gewesen – zumindest nach ihrem besten Wissen. Ich bin sehr sicher, dass dem nicht so war.</p></div>
+          <div class="qa-item"><div class="speaker">Senator FLETCHER.</div><p>Das ist alles.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Das ist alles. Sie sind entlassen und müssen nicht länger unter dem Befehl des Ausschusses bleiben.</p></div>
+          <div class="stage-note">(Zeuge entlassen.)</div>
+        `
+      },
+      it: {
+        back: "← Torna al Giorno 11",
+        kicker: "Inchiesta del Senato USA · Giorno 11 · Martedì 30 aprile 1912",
+        name: "Charles H. Morgan",
+        role: "Vice-marshal degli Stati Uniti (Deputy United States Marshal), Cleveland, Ohio",
+        bio: "Charles H. Morgan prestava servizio come vice-marshal degli Stati Uniti (Deputy United States Marshal) a Cleveland, Ohio. Nella sua breve deposizione del 30 aprile 1912 (Giorno 11) riferì in merito al testimone Luis Klein, che aveva accompagnato da Cleveland a Washington, D.C. Klein aveva in precedenza rinunciato per iscritto alla notifica formale della citazione, ma alle 7:00 del mattino dell'udienza era scomparso dall'albergo lasciando indietro i suoi pochi effetti personali.",
+        footer: "Verbali originali del 1912: Pubblico Dominio. Traduzioni e design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Il testimone ha prestato giuramento davanti al presidente.)</div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Qual è il suo nome completo?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Charles H. Morgan.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Dove abita?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>A Cleveland, Ohio.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Che carica ricopre?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Vice-marshal degli Stati Uniti (Deputy United States Marshal).</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>In tale qualità di vice-marshal, ha condotto Luis Klein da Cleveland a Washington?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Sì, signore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Era sotto la sua custodia mentre si trovava qui?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Beh, ero con lui — cercavo di stare con lui — sì, signore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Ha firmato questo documento? <em>(porge il documento al testimone)</em></p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Non l'ho visto personalmente, ma so che l'ha fatto perché è uscito dall'ufficio.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Di conseguenza, non gli è stata notificata alcuna citazione?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Credo di no; no, signore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Desidero leggere questo agli atti, affinché il verbale disponga adeguatamente di questo testimone.</p></div>
+          <div class="stage-note">(Il senatore Smith ha letto integralmente il documento citato, come segue:)</div>
+          <div class="qa-item">
+            <div class="quote-block">
+              <p><strong>Ufficio del Procuratore degli Stati Uniti,</strong><br>DISTRETTO SETTENTRIONALE DELL'OHIO,<br>Cleveland, Ohio, 22 aprile 1912</p>
+              <p>Al Procuratore degli Stati Uniti, e<br>al Marshal degli Stati Uniti,<br>Cleveland, Ohio.</p>
+              <p>Signori: Con la presente rinuncio all'emissione e alla notifica di atti e mandati di comparizione nei miei confronti in merito all'inchiesta sul cosiddetto disastro del Titanic dinanzi alla sottocommissione del Senato degli Stati Uniti, e acconsento volontariamente ad essere condotto dal marshal degli Stati Uniti da Cleveland, Ohio, a Washington, D.C., allo scopo di rendere la mia testimonianza davanti alla suddetta commissione.</p>
+              <p><em>Luis Klein.</em></p>
+            </div>
+          </div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Sa che fine abbia fatto questo testimone?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>No.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Sa quando ha lasciato il suo alloggio temporaneo qui?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Siamo arrivati qui martedì mattina, l'ho visto fino alle 23 di martedì sera e avrei dovuto portarlo qui. Dovevo svegliarlo e aiutarlo — tirarlo giù dal letto alle 8 — ma a quanto pare ha lasciato l'albergo alle 7, lasciando le poche cose che aveva. È uscito senza colletto e cravatta.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>E da allora non è più stato visto?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>No, signore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Si è adoperato per trovarlo?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Sì, signore, ho avvisato immediatamente le persone qui presenti e ho seguito le istruzioni cercando di rintracciare l'uomo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Non ci è riuscito?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>No, signore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore FLETCHER.</div><p>Qualcuno lo aveva visto durante la notte?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Nessuno; no, signore — cioè, secondo tutti quelli dell'albergo; e so che nessuno lo ha visto fino alle 23 di sera.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore FLETCHER.</div><p>Ha alloggiato nello stesso albergo con lui?</p></div>
+          <div class="qa-item"><div class="speaker">Signor MORGAN.</div><p>Sì, signore; e il portiere di notte, i fattorini e tutti hanno detto che non c'era nessuno con lui — almeno per quanto ne sapevano. Sono molto sicuro che non ci fosse nessuno.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore FLETCHER.</div><p>È tutto.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>È tutto. Può essere congedato e non occorre che resti più oltre agli ordini della commissione.</p></div>
+          <div class="stage-note">(Testimone congedato.)</div>
+        `
+      },
+      en: {
+        back: "← Back to Day 11",
+        kicker: "US Senate Inquiry · Day 11 · Tuesday, April 30, 1912",
+        name: "Charles H. Morgan",
+        role: "Deputy United States Marshal, Cleveland, Ohio",
+        bio: "Charles H. Morgan served as a Deputy United States Marshal in Cleveland, Ohio. In his brief testimony on April 30, 1912 (Day 11), he reported on witness Luis Klein, whom he had escorted from Cleveland to Washington, D.C. Although Klein had signed a written waiver of subpoena, he vanished from their hotel at 7:00 a.m. on the morning of the hearing, leaving behind his few belongings as well as his collar and necktie.",
+        footer: "Original 1912 transcripts: Public Domain. Translations & design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(The witness was sworn by the chairman.)</div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>What is your full name?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Charles H. Morgan.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Where do you live?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Cleveland, Ohio.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>What position do you hold?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Deputy United States Marshal.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>As such deputy marshal, did you bring Luis Klein from Cleveland to Washington?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Yes, sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Was he in your custody while here?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Well, I was with him — trying to be with him — yes, sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Did he sign this paper? <em>(handing witness paper)</em></p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>I did not see him personally, but I know that he did, because it came out from the office.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>In consequence of that, no process was served on him?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>I think not; no, sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>I want to read this in the record, in order that the record may dispose of this witness properly.</p></div>
+          <div class="stage-note">(Senator Smith read the paper referred to in full, as follows:)</div>
+          <div class="qa-item">
+            <div class="quote-block">
+              <p><strong>Office of the United States Attorney,</strong><br>NORTHERN DISTRICT OF OHIO,<br>Cleveland, Ohio, April 22, 1912</p>
+              <p>The United States Attorney, and<br>The United States Marshal,<br>Cleveland, Ohio.</p>
+              <p>Gentlemen: I hereby waive issuance and service of process and subpoena on me in the matter of the investigation of the so-called Titanic disaster, before the United States Senate subcommittee, and voluntarily consent to be taken by the United States marshal from Cleveland, Ohio, to Washington, D. C., for the purpose of giving my testimony before said committee.</p>
+              <p><em>Luis Klein.</em></p>
+            </div>
+          </div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Do you know what has become of this witness?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>No.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Do you know when he departed from his temporary abode here?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>We got here Tuesday morning, and I saw him up to 11 o'clock Tuesday night, and was to bring him up here. I was to get him up and help him — get him out of bed at 8 o'clock; but it seems he left the hotel at 7 o'clock, leaving what few things he had. He went out without his collar and necktie.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>And he has not been seen since?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>No, sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Have you endeavored to find him?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Yes, sir, I immediately notified the people here, and have been following instructions, trying to locate the man.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>You have not succeeded?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>No, sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator FLETCHER.</div><p>Had anybody seen him during the night?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>Nobody did; no, sir — that is, according to everybody at the hotel; and I know that no one saw him up to 11 o'clock at night.</p></div>
+          <div class="qa-item"><div class="speaker">Senator FLETCHER.</div><p>Did you stop at the same hotel with him?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. MORGAN.</div><p>I did, yes, sir; and the night clerk and the bell boys and all said there was not anyone with him — at least to the best of their knowledge. I am very positive they did not.</p></div>
+          <div class="qa-item"><div class="speaker">Senator FLETCHER.</div><p>That is all.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>That is all. You may be excused, and you need not remain any longer under the orders of the committee.</p></div>
+          <div class="stage-note">(Witness excused.)</div>
+        `
+      },
+      fr: {
+        back: "← Retour au Jour 11",
+        kicker: "Enquête du Sénat américain · Jour 11 · Mardi 30 avril 1912",
+        name: "Charles H. Morgan",
+        role: "Marshal adjoint des États-Unis (Deputy United States Marshal), Cleveland, Ohio",
+        bio: "Charles H. Morgan servait comme marshal adjoint des États-Unis (Deputy United States Marshal) à Cleveland, Ohio. Lors de sa brève déposition le 30 avril 1912 (Jour 11), il rendit compte de la disparition du témoin Luis Klein, qu'il avait escorté de Cleveland à Washington, D.C. Bien que Klein eût signé une renonciation écrite à toute assignation formelle, il avait quitté l'hôtel à 7 heures du matin en y laissant ses quelques affaires personnelles.",
+        footer: "Transcriptions originales de 1912 : Domaine public. Traductions et design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Le témoin a prêté serment devant le président.)</div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Quel est votre nom complet ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Charles H. Morgan.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Où habitez-vous ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>À Cleveland, Ohio.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Quelle fonction occupez-vous ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Marshal adjoint des États-Unis (Deputy United States Marshal).</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>En cette qualité de marshal adjoint, avez-vous amené Luis Klein de Cleveland à Washington ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Oui, monsieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Était-il sous votre garde pendant qu'il était ici ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Eh bien, j'étais avec lui — j'essayais d'être avec lui — oui, monsieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>A-t-il signé ce document ? <em>(tendant le document au témoin)</em></p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Je ne l'ai pas vu personnellement, mais je sais qu'il l'a fait, parce que cela est sorti du bureau.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>En conséquence, aucune assignation ne lui a été signifiée ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Je ne crois pas ; non, monsieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Je souhaite lire ceci pour le procès-verbal, afin que le registre règle convenablement le cas de ce témoin.</p></div>
+          <div class="stage-note">(Le sénateur Smith a lu intégralement le document mentionné, comme suit :)</div>
+          <div class="qa-item">
+            <div class="quote-block">
+              <p><strong>Bureau du Procureur des États-Unis,</strong><br>DISTRICT NORD DE L'OHIO,<br>Cleveland, Ohio, 22 avril 1912</p>
+              <p>Au Procureur des États-Unis, et<br>au Marshal des États-Unis,<br>Cleveland, Ohio.</p>
+              <p>Messieurs : Je renonce par la présente à la délivrance et à la signification de tout acte et de toute assignation à comparaître me concernant dans l'affaire de l'enquête sur la prétendue catastrophe du Titanic devant la sous-commission du Sénat des États-Unis, et je consens volontairement à être emmené par le marshal des États-Unis de Cleveland, Ohio, à Washington, D.C., afin de rendre mon témoignage devant ladite commission.</p>
+              <p><em>Luis Klein.</em></p>
+            </div>
+          </div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Savez-vous ce qu'est devenu ce témoin ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Non.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Savez-vous quand il a quitté sa demeure temporaire ici ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Nous sommes arrivés ici mardi matin, je l'ai vu jusqu'à 23 heures mardi soir et je devais l'amener ici. Je devais le réveiller et l'aider — le faire sortir du lit à 8 heures ; mais il semble qu'il ait quitté l'hôtel à 7 heures, en laissant les quelques affaires qu'il avait. Il est sorti sans faux col ni cravate.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Et il n'a plus été revu depuis ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Non, monsieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Avez-vous essayé de le retrouver ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Oui, monsieur, j'ai immédiatement prévenu les personnes ici présentes et j'ai suivi les instructions en essayant de localiser l'homme.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>Vous n'y êtes pas parvenu ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Non, monsieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur FLETCHER.</div><p>Quelqu'un l'avait-il vu pendant la nuit ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Personne ; non, monsieur — c'est-à-dire d'après tout le monde à l'hôtel ; et je sais que personne ne l'a vu jusqu'à 23 heures.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur FLETCHER.</div><p>Descendiez-vous dans le même hôtel que lui ?</p></div>
+          <div class="qa-item"><div class="speaker">M. MORGAN.</div><p>Oui, monsieur ; et le réceptionniste de nuit, les chasseurs et tous ont dit qu'il n'y avait personne avec lui — du moins à leur connaissance. Je suis tout à fait certain que personne ne l'était.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur FLETCHER.</div><p>C'est tout.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>C'est tout. Vous pouvez disposer, et vous n'avez plus besoin de rester aux ordres de la commission.</p></div>
+          <div class="stage-note">(Témoin excusé.)</div>
+        `
+      },
+      es: {
+        back: "← Volver al Día 11",
+        kicker: "Investigación del Senado de EE. UU. · Día 11 · Martes, 30 de abril de 1912",
+        name: "Charles H. Morgan",
+        role: "Alguacil adjunto de los EE. UU. (Deputy United States Marshal), Cleveland, Ohio",
+        bio: "Charles H. Morgan prestó servicio como alguacil adjunto de los Estados Unidos (Deputy United States Marshal) en Cleveland, Ohio. En su breve declaración del 30 de abril de 1912 (Día 11) informó sobre la desaparición del testigo Luis Klein, a quien había escoltado desde Cleveland hasta Washington, D.C. Aunque Klein había firmado una renuncia por escrito a la citación formal, desapareció del hotel a las 7:00 de la mañana dejando atrás sus escasas pertenencias.",
+        footer: "Actas originales de 1912: Dominio público. Traducciones y diseño © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(El testigo prestó juramento ante el presidente.)</div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Cuál es su nombre completo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Charles H. Morgan.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Dónde vive?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>En Cleveland, Ohio.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Qué cargo ocupa?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Alguacil adjunto de los Estados Unidos (Deputy United States Marshal).</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>En su calidad de alguacil adjunto, ¿trajo usted a Luis Klein desde Cleveland a Washington?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Sí, señor.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Estuvo bajo su custodia mientras permaneció aquí?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Bueno, yo estuve con él —tratando de estar con él— sí, señor.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Firmó él este documento? <em>(entregándole el documento al testigo)</em></p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>No lo vi personalmente, pero sé que lo hizo porque salió de la oficina.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>En consecuencia, ¿no se le notificó ninguna citación judicial?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Creo que no; no, señor.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>Quiero leer esto para que conste en acta, a fin de que el registro resuelva debidamente lo relativo a este testigo.</p></div>
+          <div class="stage-note">(El senador Smith leyó el documento referido en su totalidad, como sigue:)</div>
+          <div class="qa-item">
+            <div class="quote-block">
+              <p><strong>Oficina del Fiscal de los Estados Unidos,</strong><br>DISTRITO NORTE DE OHIO,<br>Cleveland, Ohio, 22 de abril de 1912</p>
+              <p>Al Fiscal de los Estados Unidos, y<br>al Marshal de los Estados Unidos,<br>Cleveland, Ohio.</p>
+              <p>Caballeros: Por la presente renuncio a la emisión y notificación de cualquier orden judicial y citación (subpoena) sobre mi persona en el asunto de la investigación del llamado desastre del Titanic ante el subcomité del Senado de los Estados Unidos, y consiento voluntariamente en ser trasladado por el marshal de los Estados Unidos desde Cleveland, Ohio, a Washington, D.C., con el propósito de prestar declaración ante dicho comité.</p>
+              <p><em>Luis Klein.</em></p>
+            </div>
+          </div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Sabe qué ha sido de este testigo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>No.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Sabe cuándo abandonó su alojamiento temporal aquí?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Llegamos aquí el martes por la mañana, y lo vi hasta las 23 del martes por la noche, e iba a traerlo aquí. Tenía que levantarlo y ayudarlo —sacarlo de la cama a las 8—; pero al parecer salió del hotel a las 7, dejando las pocas cosas que tenía. Salió sin cuello ni corbata.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Y no ha sido visto desde entonces?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>No, señor.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿Ha intentado encontrarlo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Sí, señor, notifiqué de inmediato a la gente de aquí y he estado siguiendo las instrucciones, tratando de localizar al hombre.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>¿No ha tenido éxito?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>No, señor.</p></div>
+          <div class="qa-item"><div class="speaker">Senador FLETCHER.</div><p>¿Alguien lo había visto durante la noche?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Nadie; no, señor —es decir, según todo el mundo en el hotel—; y yo sé que nadie lo vio hasta las 23 de la noche.</p></div>
+          <div class="qa-item"><div class="speaker">Senador FLETCHER.</div><p>¿Se hospedaba usted en el mismo hotel que él?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. MORGAN.</div><p>Sí, señor; y el recepcionista nocturno, los botones y todos dijeron que no había nadie con él —al menos según su leal saber y entender—. Estoy muy seguro de que no lo había.</p></div>
+          <div class="qa-item"><div class="speaker">Senador FLETCHER.</div><p>Eso es todo.</p></div>
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>Eso es todo. Puede retirarse y no necesita permanecer por más tiempo bajo las órdenes del comité.</p></div>
+          <div class="stage-note">(Testigo excusado.)</div>
+        `
+      }
+    };
+
+    function getInitialLang() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const urlLang = (params.get('lang') || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(urlLang)) {
+          try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+          return urlLang;
+        }
+      } catch (e) {}
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      const c = content[lang];
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      const backLink = document.getElementById('backLink');
+      backLink.textContent = c.back;
+      backLink.href = `day-11.html?lang=${lang}`;
+
+      document.getElementById('kicker').textContent = c.kicker;
+      document.getElementById('witnessName').textContent = c.name;
+      document.getElementById('witnessRole').textContent = c.role;
+      document.getElementById('witnessBio').textContent = c.bio;
+      document.getElementById('transcriptBox').innerHTML = c.transcript;
+      document.getElementById('footerNote').textContent = c.footer;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+    }
+
+    setLang(getInitialLang());
+  </script>
+</body>
+</html>
