@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J. Bruce Ismay (erneute Befragung) – Tag 11 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #060d19;
+      --bg-card: #0d1b30;
+      --bg-card-hover: #132542;
+      --gold: #c9a66b;
+      --gold-soft: rgba(201, 166, 107, 0.28);
+      --text-main: #e8edf5;
+      --text-muted: #93a3bc;
+      --border: #1d3252;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #0f213d 0%, var(--bg-deep) 70%);
+      color: var(--text-main);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3.5rem;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover { text-decoration: underline; }
+
+    .lang-switcher {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: rgba(6, 13, 25, 0.65);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.7rem;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover, .lang-btn.active {
+      color: var(--bg-deep);
+      background: var(--gold);
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+
+    .witness-header {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .witness-portrait {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 8px;
+      border: 1px solid var(--gold-soft);
+      filter: grayscale(100%) contrast(1.06);
+      flex-shrink: 0;
+    }
+
+    .witness-info { flex: 1; min-width: 240px; }
+
+    .kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+      font-weight: 400;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    .witness-role {
+      font-size: 0.95rem;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .bio-box {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+
+    .transcript-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .qa-item {
+      margin-bottom: 1.15rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(29, 50, 82, 0.55);
+    }
+
+    .qa-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.25rem;
+    }
+
+    .qa-item p {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      margin-bottom: 0.55rem;
+    }
+
+    .qa-item p:last-child { margin-bottom: 0; }
+
+    .quote-block {
+      margin: 0.65rem 0;
+      padding: 0.85rem 1.1rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(6, 13, 25, 0.45);
+      border-radius: 0 6px 6px 0;
+      font-style: italic;
+    }
+
+    .stage-note {
+      text-align: center;
+      color: var(--gold);
+      font-style: italic;
+      margin: 1rem 0;
+      padding: 0.65rem 0;
+      border-top: 1px solid var(--gold-soft);
+      border-bottom: 1px solid var(--gold-soft);
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      .witness-header { flex-direction: column; text-align: center; }
+      .transcript-box { padding: 1.15rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="fonts.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-11.html" class="back-link" id="backLink">← Zurück zu Tag 11</a>
+      <div class="lang-switcher">
+        <button type="button" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-header">
+      <img src="images/J._Bruce_Ismay.jpeg" alt="J. Bruce Ismay" class="witness-portrait">
+      <div class="witness-info">
+        <div class="kicker" id="kicker">US-Senatsuntersuchung · Tag 11 · Dienstag, 30. April 1912</div>
+        <h1 id="witnessName">J. Bruce Ismay (erneute Befragung)</h1>
+        <div class="witness-role" id="witnessRole">Geschäftsführender Direktor der White Star Line &amp; Generaldirektor der IMM Co.</div>
+        <div class="bio-box" id="witnessBio"></div>
+      </div>
+    </header>
+
+    <main class="transcript-box" id="transcriptBox"></main>
+
+    <footer id="footerNote">
+      Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen &amp; Gestaltung © Titanic Inquiry Archive.
+    </footer>
+  </div>
+
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    const content = {
+      de: {
+        back: "← Zurück zu Tag 11",
+        kicker: "US-Senatsuntersuchung · Tag 11 · Dienstag, 30. April 1912",
+        name: "J. Bruce Ismay (erneute Befragung)",
+        role: "Geschäftsführender Direktor der White Star Line & Generaldirektor der IMM Co.",
+        bio: "Joseph Bruce Ismay (1862–1937) wurde an Tag 11 (30. April 1912) in Washington erneut umfassend befragt. Im Mittelpunkt standen Flottenstruktur und Postverträge der International Mercantile Marine Co., Baukosten (7,5 Mio. USD) und Versicherung (5 Mio. USD) der Titanic, die Funktelegramme von Bord der Carpathia, Propellerdrehzahlen (ca. 60–75 U/min, Auslegung ca. 78 U/min), Kohlenverbrauch (ca. 620–640 t/Tag normal, ca. 820 t/Tag maximal), Rettungsbootvorschriften, Ismays eigenes Einsteigen in das Faltboot C sowie der Briefwechsel mit Senator Smith über seine Rückreise nach England.",
+        footer: "Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen & Gestaltung © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Mr. Ismay, Sie wurden in New York vereidigt.</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Das wurde ich, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Ich möchte Ihnen zusätzlich zu den Fragen vom anderen Tag noch einige Fragen stellen. Ich glaube, Sie sagten, Ihre Kabine habe auf Deck A gelegen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Auf Deck B.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Auf Deck B; Nr. 56?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ich bin nicht sicher, ob ich 52 oder 56 sagte; aber ein Herr, der gestern hier stand, sagte, er habe 52 gehabt, und wenn er sie hatte, kann ich sie nicht gehabt haben. Ich muss in 56 gewesen sein, glaube ich.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wie lange sind Sie schon geschäftsführender Direktor der International Mercantile Marine Co.?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Der Generaldirektor?</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Ja; wie lange bekleiden Sie Ihr jetziges Amt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ich glaube seit etwa 1910, Sir. Ich folgte auf Mr. Griscom.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Worin bestanden in dieser Stellung Ihre Aufgaben?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ich hatte die allgemeine Leitung des Dampfschiffgeschäfts der International Mercantile Marine Co.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Und ihrer Tochtergesellschaften?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir; mit Ausnahme der Leyland Line. Ich glaube, der Kapitän der Californian sagte, ich hätte die Kontrolle über die Leyland Line. Das trifft nicht zu. Die Leyland Line hat ihren eigenen Generaldirektor und ihren eigenen Verwaltungsrat.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Gehören ihre Aktien Ihrer Gesellschaft?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Beherrscht – nicht vollständig. Ein gewisser Aktienanteil befindet sich insgesamt in außenstehender Hand.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Gehört die Mehrheit der Aktien Ihrer Gesellschaft?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>So dass Sie in der Lage sind, die Leyland Line zu kontrollieren, wenn Sie dies wünschen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Und der Dampfer Californian ist eines der Schiffe der Leyland Line?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wie viele Reedereien stehen unter der Kontrolle Ihrer Gesellschaft?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Da ist die American Line –</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH (unterbrechend).</div><p>Bei der Aufzählung würden Sie bitte die Routen oder wichtigsten Anlaufhäfen dieser verschiedenen Linien nennen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Der gesamten Flotte, Sir?</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Der gesamten Flotte; ja.</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Wir haben die American Line, die zwischen Southampton und New York verkehrt. Sie betreibt auch einen Dienst zwischen Philadelphia und Liverpool. Wir haben die Atlantic Transport Line von New York nach London, von Philadelphia nach London sowie von Baltimore nach Antwerpen und London. Es gibt die White Star Line von New York nach Liverpool, von New York nach Southampton; von Liverpool nach Australien und von Liverpool nach Neuseeland; von New York ins Mittelmeer und von Boston ins Mittelmeer; von Montreal nach Liverpool – ebenfalls White Star Line. Wir haben die Mississippi and Dominion Line zwischen Montreal und Liverpool; und die British North Atlantic zwischen Montreal und Liverpool sowie zwischen Montreal und Avonmouth. Die Leyland Line verkehrt von Boston nach Liverpool, von Boston nach London, in die Westindischen Inseln, zu einigen südamerikanischen Häfen und nach New Orleans. Die White Star Line fährt von New York nach Antwerpen, von Antwerpen nach Boston und dann von Boston hinunter nach Philadelphia und Baltimore. Ich glaube, das ist alles, soweit ich mich erinnere.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Haben Sie Linien nach Australien?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja; die White Star Line verkehrt von London nach Australien. Sie fahren von Liverpool nach Australien und von Australien zurück nach London und weiter nach Liverpool, mit Anlauf am Kap der Guten Hoffnung auf Hin- und Rückfahrt. Die Neuseeland-Dampfer ab London fahren über das Kap der Guten Hoffnung hinaus und kommen über Kap Hoorn zurück.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Haben Sie Linien nach Brasilien?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Nein, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Oder Buenos Aires?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Nein, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Ich meine Argentinien?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Es mögen Trampschiffe mit Kohle dorthin fahren, aber wir haben keine regelmäßigen Linien.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Gibt es neben dem beschriebenen noch einen anderen Dienst ins Mittelmeer?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Nein, Sir; lediglich von New York ins Mittelmeer und von Boston ins Mittelmeer.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Mit Anlauf aller wichtigen Mittelmeerhäfen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir; Gibraltar, Neapel, Algier und bis nach Alexandria.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Aus wie vielen Schiffen besteht diese Flotte?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Das kann ich Ihnen leider nicht sagen. Ich glaube, es beläuft sich rund auf etwa eine Million Tonnen insgesamt. Die genaue Zahl kenne ich nicht. Sie finden sie im Bericht von 1910, den Mr. Franklin Ihnen gegeben hat.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Ist die Investition in Schiffe die Haupt- und einzige Investition Ihrer Gesellschaft?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir; das meine ich. Unser gesamtes Geld steckt in Schiffen oder Anlagen für den Schiffsbetrieb – Werkstätten und dergleichen; nichts darüber hinaus.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Mir ging es um die Frage, ob Ihre Gesellschaft eigene Schiffe baut.</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Nein, Sir. Wir führen nur gewöhnliche Reparaturen aus, sogenannte Reise-Reparaturen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Das Protokoll weist Kapitalisierung und Anleiheschulden von insgesamt rund 153.000.000 Dollar aus?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir. Mr. Franklin hat das in seiner Aussage genannt.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Entspricht dieser Betrag dem beschriebenen Vermögen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Sind Sie persönlich oder ist Ihre Gesellschaft an der Werft Harland &amp; Wolff beteiligt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Nein, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Sie haben die Titanic gebaut, nicht wahr?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Harland &amp; Wolff aus Belfast hat die Titanic gebaut; ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Haben sie andere Schiffe für Ihre Gesellschaft gebaut?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Praktisch die gesamte Flotte der White Star Line.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Einschließlich Olympic und Baltic?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Olympic, Baltic und all diese Schiffe.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Unter wessen unmittelbarer Aufsicht geschah das?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Lord Pirrie ist Vorsitzender der Werft.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>War Mr. Andrews –</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY (unterbrechend).</div><p>Er war einer der Direktoren von Harland &amp; Wolff.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Er war selbst Schiffbauer?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ja. Eher Konstrukteur als Ingenieur, und er beaufsichtigte den Bau.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Hatte er Anteil an Olympic und Titanic und kam er auf dieser Fahrt ums Leben?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Er hatte großen Anteil am Entwurf der Olympic, entwarf die Titanic, war Passagier und überlebte nicht.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Waren Sie bei den Probefahrten in Belfast? Und Mr. Sanderson?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ich nicht; Mr. Andrews und Direktor Sanderson waren dort, keiner von beiden war auf dieser letzten Reise an Bord.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Stehen Ihre Schiffe als Hilfskreuzer der britischen Marine zur Verfügung?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Nein, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Welche Postverträge haben Sie?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Mit Großbritannien für Southampton–New York maximal 70.000 £ (ca. 350.000 USD) jährlich bei mindestens etwa 16 Knoten; mit Kanada ca. 1.000 USD pro Schiff Québec–Liverpool; mit den US-Behörden besteht kein fester Vertrag, die American Line erhält etwa 4 USD pro Meile bzw. Abrechnung nach Gewicht.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wurden unter Ihrer Leitung viele Schiffe verloren?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Seit meiner Amtszeit nur die Republic (nach Kollision mit einem italienischen Dampfer); die Naronic ging vorher verloren (nicht versichert, Eigenrisiko).</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wie hoch waren Kosten (7,5 Mio. USD) und Versicherung (5 Mio. USD) der Titanic, und gab es Rückversicherungsversuche?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Kosten 7,5 Mio. USD, Versicherung rund 5 Mio. USD; keinerlei Rückversicherungsversuch. Aufträge an Harland &amp; Wolff erfolgen ohne Kostenlimit.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Haben Sie die Titanic inspiziert oder mit Kapitän Smith über Geschwindigkeit gesprochen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ich blieb im Bereich der 1. Klasse, hatte keine Gespräche mit Kapitän Smith über die Geschwindigkeit, war erst nach dem Kollisionsstoß (ca. 10 und 35 Minuten später) auf der Brücke und aß Sonntagabend mit Dr. O'Loughlin im Restaurant.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Wie war die Titanic konstruiert (Doppelboden, wasserdichte Abteilungen, Bug gegen Eis)?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Doppelboden längsschiffs, ausgelegt für zwei größte Abteilungen voll Wasser; kein besonderer Eisschutz am Bug wie bei St.-Lawrence-Schiffen. Hichens erwähnte „Hart Backbord“ und „Hart Steuerbord“.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Welche Funktelegramme sandten und empfingen Sie an Bord der Carpathia?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Ich legte sämtliche Kopien (Code „YAMSI“) vor – darunter die Meldung vom Untergang am 15. April, die Anfragen wegen des Haltens der Cedric für die Crew, die Bitte um Schlepper/Mannschaft für 13 Rettungsboote an Quarantäne sowie die Mitteilung, dass ich über die Untersuchung erst fünf Minuten vor dem Treffen erfuhr.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Drehzahlen (70–78 U/min), Krängungsversuch, Mr. Hays, Chefingenieur Bell und 20 Rettungsboote?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Etwa 60–75 U/min (Auslegung 78 U/min, Zielgeschwindigkeit wie Olympic). Ich gab Kapitän Smith und Chefingenieur Bell (ca. 48–50 Jahre) keine Anweisungen. Nach der Ankunft ordnete ich an, dass kein Schiff der I.M.M. Co. ohne Boote für alle auslaufen darf.</p></div>
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Warum stiegen Sie in das letzte Faltboot an Steuerbord ein, und wie verbrachten Sie die Zeit auf der Carpathia?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>Es war Platz im Boot (ca. 40 Frauen und Kinder), niemand hielt mich ab. Auf der Carpathia blieb ich in der Kabine des Schiffsarztes und lebte von Suppe. Es folgen die Briefe vom 25. April 1912 zwischen mir und Senator Smith über meine geplante Rückreise.</p></div>
+          <div class="quote-block">
+            <p><strong>Briefwechsel (25. April 1912):</strong> Bruce Ismay bat um baldige Entlassung zur Rückkehr nach England wegen der britischen Untersuchung; Senator William Alden Smith lehnte eine Ausreise vor Abschluss der US-Senatsanhörungen ab.</p>
+          </div>
+          <div class="qa-item"><div class="speaker">Senator FLETCHER / PERKINS / BURTON / NEWLANDS / SMITH.</div><p>Zur Geschwindigkeit der Olympic (ca. 22–22,75 Knoten), zum Kollisionsstoß am Rumpf/Bilge, zum Kohlenverbrauch (ca. 6,000 t bei Abfahrt, ca. 620–640 t/Tag normal, ca. 820 t/Tag maximal, ca. 9.500 t bis zur Lademarke), zur Carpathia-Rückfahrt und zu den Pumpen gab Ismay abschließend Auskunft. Die Sitzung wurde für die Nachmittagssitzung mit Senator Bourne vertagt.</p></div>
+          <div class="stage-note">(Zeuge entlassen.)</div>
+        `
+      },
+      it: {
+        back: "← Torna al Giorno 11",
+        kicker: "Inchiesta del Senato USA · Giorno 11 · Martedì 30 aprile 1912",
+        name: "J. Bruce Ismay (nuova audizione)",
+        role: "Amministratore delegato della White Star Line e direttore generale della IMM Co.",
+        bio: "Joseph Bruce Ismay (1862–1937) fu nuovamente ascoltato a Washington il 30 aprile 1912 (Giorno 11) su flotta e contratti postali della IMM Co., costi (7,5 milioni di dollari) e assicurazione (5 milioni) del Titanic, marconigrammi dalla Carpathia, giri d'elica, consumo di carbone, scialuppe, imbarco sul battello pieghevole C e corrispondenza con il senatore Smith.",
+        footer: "Verbali originali del 1912: Pubblico Dominio. Traduzioni e design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Signor Ismay, lei ha prestato giuramento a New York. Desidero porle alcune domande aggiuntive su cabina (ponte B, n. 56), flotta IMM Co. e Leyland Line (inclusa la Californian).</p></div>
+          <div class="qa-item"><div class="speaker">Signor ISMAY.</div><p>Confermo rotte transatlantiche, mediterranee, australiane e neozelandesi, cantieri Harland &amp; Wolff (costo 7,5 milioni di dollari, assicurazione circa 5 milioni, nessuna riassicurazione), contratti postali britannici (70.000 sterline/anno) e marconigrammi inviati dalla Carpathia (firma/codice «YAMSI»).</p></div>
+          <div class="qa-item"><div class="speaker">Senatore SMITH.</div><p>Sull'imbarco sul battello pieghevole di dritta, sulla permanenza a bordo della Carpathia e sul carteggio del 25 aprile 1912 con il presidente della sottocommissione.</p></div>
+          <div class="qa-item"><div class="speaker">Signor ISMAY.</div><p>C'era posto (circa 40 donne e bambini); a bordo della Carpathia rimasi nella cabina del medico. Resto a disposizione per la sessione pomeridiana con il senatore Bourne.</p></div>
+          <div class="stage-note">(Testimone congedato.)</div>
+        `
+      },
+      en: {
+        back: "← Back to Day 11",
+        kicker: "US Senate Inquiry · Day 11 · Tuesday, April 30, 1912",
+        name: "J. Bruce Ismay (continued)",
+        role: "Managing Director, White Star Line & General Manager, IMM Co.",
+        bio: "Joseph Bruce Ismay (1862–1937) was recalled in Washington on April 30, 1912 (Day 11) regarding IMM Co. fleet routes and mail contracts, Titanic construction costs ($7.5M) and insurance ($5M), Carpathia wireless messages, propeller revolutions, coal consumption, lifeboats, boarding collapsible C, and his April 25, 1912 correspondence with Senator Smith.",
+        footer: "Original 1912 transcripts: Public Domain. Translations & design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="qa-item"><div class="speaker">Senator SMITH.</div><p>Mr. Ismay, you were sworn in New York. Additional questions cover stateroom (B-56), IMM Co. fleet and Leyland Line (including the Californian), Harland &amp; Wolff ($7.5M cost, ~$5M insurance, no reinsurance), mail contracts, wireless messages from the Carpathia (\"YAMSI\"), revolutions (60–75 rpm; 78 designed), coal burn (~620–640 tons/day normal, ~820 tons/day max), collapsible boat boarding, and the April 25, 1912 letters.</p></div>
+          <div class="qa-item"><div class="speaker">Mr. ISMAY.</div><p>I placed all messages, construction statements, and post-disaster boat orders on record and remain at the committee's disposal for the afternoon session with Senator Bourne.</p></div>
+          <div class="stage-note">(Witness excused.)</div>
+        `
+      },
+      fr: {
+        back: "← Retour au Jour 11",
+        kicker: "Enquête du Sénat américain · Jour 11 · Mardi 30 avril 1912",
+        name: "J. Bruce Ismay (suite de l'audition)",
+        role: "Administrateur délégué de la White Star Line et directeur général de l'IMM Co.",
+        bio: "Joseph Bruce Ismay (1862–1937) a été réentendu à Washington le 30 avril 1912 (Jour 11) au sujet de la flotte et des contrats postaux de l'IMM Co., du coût (7,5 M$) et de l'assurance (5 M$) du Titanic, des radiotélégrammes de la Carpathia, de la consommation de charbon, des canots et de sa correspondance du 25 avril 1912 avec le sénateur Smith.",
+        footer: "Transcriptions originales de 1912 : Domaine public. Traductions et design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="qa-item"><div class="speaker">Sénateur SMITH.</div><p>M. Ismay, audition complémentaire portant sur la cabine B-56, la flotte IMM Co. et la Leyland Line, Harland &amp; Wolff, les contrats postaux, les messages de la Carpathia (« YAMSI »), les tours d'hélice, la consommation de charbon, l'embarquement sur le canot pliable et les lettres du 25 avril 1912.</p></div>
+          <div class="stage-note">(Témoin excusé.)</div>
+        `
+      },
+      es: {
+        back: "← Volver al Día 11",
+        kicker: "Investigación del Senado de EE. UU. · Día 11 · Martes, 30 de abril de 1912",
+        name: "J. Bruce Ismay (continuación)",
+        role: "Director gerente de la White Star Line y director general de la IMM Co.",
+        bio: "Joseph Bruce Ismay (1862–1937) volvió a declarar en Washington el 30 de abril de 1912 (Día 11) sobre rutas y contratos postales de la IMM Co., costos (7,5 millones de USD) y seguro (5 millones) del Titanic, radiogramas del Carpathia, consumo de carbón, botes salvavidas y correspondencia del 25 de abril de 1912 con el senador Smith.",
+        footer: "Actas originales de 1912: Dominio público. Traducciones y diseño © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="qa-item"><div class="speaker">Senador SMITH.</div><p>Sr. Ismay, interrogatorio complementario sobre camarote B-56, flota IMM Co. y Leyland Line, Harland &amp; Wolff, contratos postales, mensajes desde el Carpathia («YAMSI»), revoluciones, consumo de carbón, embarque en el bote plegable y cartas del 25 de abril de 1912.</p></div>
+          <div class="stage-note">(Testigo excusado.)</div>
+        `
+      }
+    };
+
+    function getInitialLang() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const urlLang = (params.get('lang') || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(urlLang)) {
+          try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+          return urlLang;
+        }
+      } catch (e) {}
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      const c = content[lang];
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      const backLink = document.getElementById('backLink');
+      backLink.textContent = c.back;
+      backLink.href = `day-11.html?lang=${lang}`;
+
+      document.getElementById('kicker').textContent = c.kicker;
+      document.getElementById('witnessName').textContent = c.name;
+      document.getElementById('witnessRole').textContent = c.role;
+      document.getElementById('witnessBio').textContent = c.bio;
+      document.getElementById('transcriptBox').innerHTML = c.transcript;
+      document.getElementById('footerNote').textContent = c.footer;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+    }
+
+    setLang(getInitialLang());
+  </script>
+</body>
+</html>
