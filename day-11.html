@@ -234,7 +234,7 @@
     <header class="day-header">
       <div class="kicker" id="kicker">US-Senatsuntersuchung · Tag 11</div>
       <h1 id="pageTitle">Dienstag, 30. April 1912</h1>
-      <p class="subtitle" id="subtitle">Vernehmungsprotokolle des elften Verhandlungstages in Washington, D.C.</p>
+      <p class="subtitle" id="subtitle">Vernehmungsprotokolle des elften Verhandlungstages in Washington, D.C. (10 Zeugen).</p>
     </header>
 
     <main class="witnesses-grid" id="witnessesGrid"></main>
@@ -253,7 +253,7 @@
         back: "← Zurück zum Archiv",
         kicker: "US-Senatsuntersuchung · Tag 11",
         title: "Dienstag, 30. April 1912",
-        subtitle: "Vernehmungsprotokolle des elften Verhandlungstages in Washington, D.C.",
+        subtitle: "Vernehmungsprotokolle des elften Verhandlungstages in Washington, D.C. (10 Zeugen).",
         witnessLabel: "Zeuge",
         ready: "Protokoll lesen →",
         soon: "In Vorbereitung",
@@ -263,7 +263,7 @@
         back: "← Torna all'Archivio",
         kicker: "Inchiesta del Senato USA · Giorno 11",
         title: "Martedì 30 aprile 1912",
-        subtitle: "Verbali delle deposizioni dell'undicesimo giorno d'udienza a Washington, D.C.",
+        subtitle: "Verbali delle deposizioni dell'undicesimo giorno d'udienza a Washington, D.C. (10 testimoni).",
         witnessLabel: "Testimone",
         ready: "Leggi verbale →",
         soon: "In preparazione",
@@ -273,7 +273,7 @@
         back: "← Back to Archive",
         kicker: "US Senate Inquiry · Day 11",
         title: "Tuesday, April 30, 1912",
-        subtitle: "Testimony transcripts from the eleventh day of hearings in Washington, D.C.",
+        subtitle: "Testimony transcripts from the eleventh day of hearings in Washington, D.C. (10 witnesses).",
         witnessLabel: "Witness",
         ready: "Read transcript →",
         soon: "In preparation",
@@ -283,7 +283,7 @@
         back: "← Retour aux Archives",
         kicker: "Enquête du Sénat américain · Jour 11",
         title: "Mardi 30 avril 1912",
-        subtitle: "Transcriptions des dépositions du onzième jour d'audiences à Washington, D.C.",
+        subtitle: "Transcriptions des dépositions du onzième jour d'audiences à Washington, D.C. (10 témoins).",
         witnessLabel: "Témoin",
         ready: "Lire le procès-verbal →",
         soon: "En préparation",
@@ -293,7 +293,7 @@
         back: "← Volver al Archivo",
         kicker: "Investigación del Senado de EE. UU. · Día 11",
         title: "Martes, 30 de abril de 1912",
-        subtitle: "Actas de las declaraciones del undécimo día de audiencias en Washington, D.C.",
+        subtitle: "Actas de las declaraciones del undécimo día de audiencias en Washington, D.C. (10 testigos).",
         witnessLabel: "Testigo",
         ready: "Leer acta →",
         soon: "En preparación",
@@ -301,7 +301,14 @@
       }
     };
 
-    const witnesses = [];
+    const witnesses = [
+      {
+        file: "day-11-dunn.html",
+        img: null,
+        name: { de: "Edward J. Dunn", it: "Edward J. Dunn", en: "Edward J. Dunn", fr: "Edward J. Dunn", es: "Edward J. Dunn" },
+        role: { de: "Handelsvertreter (Tapetenimport)", it: "Rappresentante di commercio", en: "Salesman (Wallpaper Importing)", fr: "Représentant de commerce", es: "Agente comercial" }
+      }
+    ];
 
     function getInitialLang() {
       try {
