@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph G. Boxhall (Rückbefragung) – Tag 10 | Titanic Inquiry Archive</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <style>
+    :root {
+      --bg-deep: #060d19;
+      --bg-card: #0d1b30;
+      --bg-card-hover: #132542;
+      --gold: #c9a66b;
+      --gold-soft: rgba(201, 166, 107, 0.28);
+      --text-main: #e8edf5;
+      --text-muted: #93a3bc;
+      --border: #1d3252;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #0f213d 0%, var(--bg-deep) 70%);
+      color: var(--text-main);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3.5rem;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .back-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover { text-decoration: underline; }
+
+    .lang-switcher {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      background: rgba(6, 13, 25, 0.65);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.7rem;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover, .lang-btn.active {
+      color: var(--bg-deep);
+      background: var(--gold);
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+
+    .witness-header {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .witness-portrait {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 8px;
+      border: 1px solid var(--gold-soft);
+      filter: grayscale(100%) contrast(1.06);
+      flex-shrink: 0;
+    }
+
+    .witness-info { flex: 1; min-width: 240px; }
+
+    .kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+      font-weight: 400;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    .witness-role {
+      font-size: 0.95rem;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .bio-box {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+
+    .transcript-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .qa-item {
+      margin-bottom: 1.15rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(29, 50, 82, 0.55);
+    }
+
+    .qa-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .speaker {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.25rem;
+    }
+
+    .qa-item p {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      margin-bottom: 0.55rem;
+    }
+
+    .qa-item p:last-child { margin-bottom: 0; }
+
+    .stage-note {
+      text-align: center;
+      color: var(--gold);
+      font-style: italic;
+      margin: 1rem 0;
+      padding: 0.65rem 0;
+      border-top: 1px solid var(--gold-soft);
+      border-bottom: 1px solid var(--gold-soft);
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      .witness-header { flex-direction: column; text-align: center; }
+      .transcript-box { padding: 1.15rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="fonts.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <a href="day-10.html" class="back-link" id="backLink">← Zurück zu Tag 10</a>
+      <div class="lang-switcher">
+        <button type="button" class="lang-btn active" onclick="setLang('de')">DE</button>
+        <button type="button" class="lang-btn" onclick="setLang('it')">IT</button>
+        <button type="button" class="lang-btn" onclick="setLang('en')">EN</button>
+        <button type="button" class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button type="button" class="lang-btn" onclick="setLang('es')">ES</button>
+      </div>
+    </div>
+
+    <header class="witness-header">
+      <img src="images/Joseph Boxhall.jpeg" alt="Joseph G. Boxhall" class="witness-portrait">
+      <div class="witness-info">
+        <div class="kicker" id="kicker">US-Senatsuntersuchung · Tag 10 · Montag, 29. April 1912</div>
+        <h1 id="witnessName">Joseph G. Boxhall (Rückbefragung)</h1>
+        <div class="witness-role" id="witnessRole">Vierter Offizier (RMS Titanic) · Gesonderte Vernehmung vor Senator Burton</div>
+        <div class="bio-box" id="witnessBio"></div>
+      </div>
+    </header>
+
+    <main class="transcript-box" id="transcriptBox"></main>
+
+    <footer id="footerNote">
+      Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen &amp; Gestaltung © Titanic Inquiry Archive.
+    </footer>
+  </div>
+
+  <script>
+    const LANG_KEY = 'titanic_lang';
+    const SUPPORTED_LANGS = ['de', 'it', 'en', 'fr', 'es'];
+
+    const content = {
+      de: {
+        back: "← Zurück zu Tag 10",
+        kicker: "US-Senatsuntersuchung · Tag 10 · Montag, 29. April 1912",
+        name: "Joseph G. Boxhall (Rückbefragung)",
+        role: "Vierter Offizier (RMS Titanic) · Gesonderte Vernehmung vor Senator Burton",
+        bio: "Joseph Groves Boxhall (1884–1967), britischer Vierter Offizier der RMS Titanic, war für die astronomische Standortberechnung und das Eintragen von Eiswarnungen in die Seekarten zuständig und kommandierte Rettungsboot Nr. 2. In dieser gesonderten Vernehmung vor Senator Burton am 29. April 1912 (Tag 10) erläuterte er seine Wachzeiten, die Eismeldung der La Touraine, die anhand von Sternenbeobachtungen Charles Lightollers berechnete Notrufposition (41° 46', 50° 14'), den Tiefgang des Schiffes, die Lage der Funkstation sowie seine Beobachtungen und Morse-Signale an den in der Nähe gesichteten Dampfer.",
+        footer: "Originalprotokolle von 1912: Public Domain (Gemeinfrei). Übersetzungen & Gestaltung © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Aussage gesondert aufgenommen vor Senator Burton am Montag, 29. April 1912.)</div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wie ich verstehe, haben Sie vor dem gesamten Ausschuss über die Funksprüche bezüglich Eis ausgesagt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja, Sir. Ich habe heute Nachmittag oben, beziehungsweise in Gegenwart von Senator Smith, angegeben, dass ich am Tag des Unglücks von keinen Eismeldungen gehört habe.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Ihnen wurden keine gemeldet?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich habe keine gehört. Mir wurden keine gemeldet. Ich glaube nicht, dass während meiner Wache an Deck welche gemeldet wurden, sonst hätte ich es gehört.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wann hatten Sie Wache an Deck?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich war am Sonntagmorgen von 8 Uhr bis mittags (12 Uhr) an Deck, dann wieder von 16 bis 18 Uhr und danach erneut von 20 Uhr bis zum Zeitpunkt des Unglücks.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie haben eine Eintragung in der Seekarte über Eis gemacht, über das Sie Informationen erhalten hatten, nicht wahr?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wann war das?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich kann den Tag nicht genau nennen, aber es war wohl ein paar Tage vorher, als wir einen Funkspruch vom Kapitän der La Touraine erhielten, in dem er seine Position um 7 Uhr Greenwich-Zeit angab; und ich berechnete unsere Position um 7 Uhr Greenwich-Zeit und schrieb die Uhrzeit für Kapt. Smith auf.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie haben das in die Seekarte eingetragen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja; und zeigte dem Kapitän die Position, die der Kapitän der La Touraine uns durchgegeben hatte.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Erinnern Sie sich, welche Position das war?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Nein, Sir; aber ich erinnere mich noch an so viel – wie ich gegenüber Kapt. Smith bemerkte –, dass diese Positionen für uns nutzlos waren, weil sie eindeutig nördlich unserer Route lagen. Sie müssen verstehen, dass diese französischen Schiffe nicht die anerkannten Routen einhalten, die wir fahren. Französische Schiffe sind immer weiter nördlich anzutreffen. Deshalb trug ich all diese Positionen ein. Er hatte uns die Position eines treibenden Wracks oder Ähnlichem durchgegeben, und als ich dieses treibende Wrack und diese verschiedenen Eisberge, die er gesehen hatte, eintrug, konnte ich mir fast ein Bild von der Route machen, die er genommen hatte, und sagte: „Sie liegen außerhalb unseres Weges.“</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Ungefähr wie weit nördlich Ihrer Route?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Das kann ich nicht sagen; aber erheblich nördlich. Er war direkt über die Neufundlandbank gefahren.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Zwanzig oder dreißig Meilen (ca. 37–56 km)?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich möchte mich nicht auf eine bestimmte Entfernung festlegen. Er war über die Bank gefahren, und wir kamen überhaupt nicht auf die Bank.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie haben das nach dem Eintragen dieser Stelle nicht mit besonderer Sorgfalt überprüft, weil Sie es für außerhalb Ihres Kurses hielten?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Es wurde genauso sorgfältig eingetragen, wie ich es eingetragen hätte, wenn es auf unserem Kurs gelegen hätte. Ich wusste nicht genau, wo sie sich befand, bis ich die tatsächliche Position auf der Seekarte sah. Der Kapitän sah mich, und er stand neben mir, während ich die Positionen eintrug – jedenfalls kurz nachdem ich sie eingetragen hatte –, er las das Telegramm und schaute es sich an, und diese Positionen stellten ihn zufrieden.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Haben Sie irgendwelche Nachrichten erhalten, die Sie über Eis auf Ihrer Route informierten?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Nicht meines Wissens.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Nicht während Sie Wache hatten?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Nein, Sir; und ich glaube auch nicht, dass überhaupt welche über Eis auf unserer Route empfangen wurden, sonst wäre das sofort herumgesprochen worden; jeder hätte es gewusst. Sobald solche Nachrichten über Eis eintreffen, trägt einer der jüngeren Wachoffiziere die Positionen in die Seekarte ein.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wie ist die Gepflogenheit bei den astronomischen Beobachtungen? Führt dieselbe Person die Beobachtungen durch, die auch die Berechnungen über Ihren Standort anstellt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Manchmal. Das hängt einfach von der Wetterlage ab und stark vom Kapitän. Manche Kapitäne erlauben ihren älteren Offizieren nicht, ins Kartenhaus zu gehen und diese Beobachtungen auszurechnen, während sie den jüngeren Offizier auf der Brücke lassen. Andere tun es.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wie war es auf der Titanic?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>In diesem Fall war es meines Erachtens freigestellt; natürlich unter angemessener Berücksichtigung des Wetters. Manchmal gingen die Offiziere hinein, und manchmal nicht.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Der Kapitän der Mount Temple behauptet, die im Notsignal übermittelte Position sei falsch gewesen; die Titanic sei tatsächlich acht Meilen (ca. 15 km) von der angegebenen Stelle entfernt gewesen. Was sagen Sie dazu?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich weiß nicht, was ich dazu sagen soll. Ich kenne unsere Position, weil ich sie selbst berechnet habe, und ich weiß, dass sie stimmt. Eines der ersten Dinge, die Kapt. Rostron sagte, nachdem ich ihm begegnet war, lautete: „Was für eine großartige Position Sie uns da gegeben haben.“</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Welche Position haben Sie ihnen gegeben?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>41° 46' und 50° 14'.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und Sie sind überzeugt, dass sie richtig war?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Vollkommen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie haben sie selbst berechnet, nicht wahr?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich habe sie selbst berechnet, und zwar anhand von Sternenbeobachtungen, die Mr. Lightoller am selben Abend vorgenommen hatte; und es waren ganz ausgezeichnete Beobachtungen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wer hat die Berechnungen dazu angestellt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich. Sie fragten mich, ob der Offizier, der die Beobachtungen vornahm, und derjenige, der die Berechnungen anstellte, ihre Ergebnisse verglichen hätten?</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Ja.</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich sehe nicht, was es da zu vergleichen gibt. Der Offizier, der die Beobachtungen durchführt, ist immer der dienstältere Offizier.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Er schreibt sie auf, nicht wahr?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Er macht einfach die Beobachtungen mit seinem Sextanten. Der jüngere Offizier nimmt die Zeit mit dem Chronometer ab und erhält dann den Auftrag, sie auszurechnen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Das heißt, eine andere Person rechnet sie aus?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja. Wenn er meint, diese Werte stimmten nicht, weist er einen an, sie noch einmal nachzurechnen, und dann muss man das tun.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Bestünde nicht eine gewisse Gefahr, dass Sie eine Zahl oder Ähnliches falsch lesen, die von einer anderen Person aufgeschrieben wurde?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Wenn man Sterne anpeilt, bemüht man sich immer – so wie sie es in jener Nacht taten –, eine Gruppe von Sternen zu nehmen. Eine Position überprüft die andere. Man nimmt zwei Sterne für die Breite und zwei für die Länge – einen Stern im Norden und einen im Süden, einen Stern im Osten und einen im Westen. Wenn man einen großen Unterschied zwischen dem östlichen und dem westlichen Stern feststellt, weiß man, dass irgendwo ein Fehler liegt. Wenn ein Unterschied zwischen den beiden Breitensternen besteht, weiß man, dass irgendwo ein Fehler liegt. Aber wie es der Zufall wollte, habe ich, glaube ich, drei Sterne für die Breite und drei Sterne für die Länge ausgerechnet.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und sie stimmten alle überein?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Sie stimmten alle überein.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Um wie viel Uhr haben Sie das gemacht?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich weiß wirklich nicht, wie spät es war. Ich habe diese Sachen nach 20 Uhr ausgerechnet, und Mr. Lightoller hatte die Messungen vor 20 Uhr genommen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Ungefähr wie lange war das vor der Kollision?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Die Kollision war um 23:43 Uhr, glaube ich.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und wie lange vor der Kollision haben Sie diese Berechnung angestellt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich nehme an, gegen 22 Uhr. Ja; ich war vor 22 Uhr fertig, denn ich gab Mr. Lightoller die Ergebnisse, als ich fertig war.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und das Ergebnis über die Position des Schiffes wurde ermittelt, indem Sie Ihre Geschwindigkeit nach 22 Uhr bis zum Zeitpunkt der Kollision hochrechneten?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie sind sich sehr sicher, dass es stimmte, und Kapt. Rostron sagte das ebenfalls?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Kapt. Rostron sagte, es sei eine sehr, sehr gute Position gewesen. Nachdem ich diese Beobachtungen von Mr. Lightoller ausgerechnet hatte, nahm ich für mich selbst Sternpeilungen zur Bestimmung der Kompassmissweisung und rechnete diese aus. Das war es, was mich die meiste Zeit im Kartenhaus beschäftigte. Ich war die meiste Zeit mit Berechnungen beschäftigt.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Haben Sie diese Nachrichten über Eis selbst entgegengenommen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich habe diejenigen erhalten, die ich abgeschrieben habe.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Was meinte Murdoch mit dem Ausdruck „Ich wollte Backbord herumgehen“ („I intended to port around it“)? Was bedeutet dieser Ausdruck?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Das lässt sich leichter aufzeichnen als erklären. <em>(Mr. Boxhall erläuterte die Bedeutung des genannten Begriffs anhand einer Skizze.)</em></p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wie nah lag die Funkstation an der Brücke?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Die Funkstation befand sich im hinteren Teil der Offiziersquartiere, zwischen dem zweiten und dritten Schornstein.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und wem haben Sie die Längen- und Breitenangaben gegeben?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich schrieb sie auf einen Zettel, und der Funker hatte die Kopfhörer auf den Ohren. Wenn ich ein Marconi-Büro betrete und die Funker gerade beschäftigt sind mit Zuhören, ist es üblich, sie nicht zu unterbrechen. Was immer ich zu sagen habe, schreibe ich auf.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie haben es aufgeschrieben und ihm gereicht?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und er hat es sofort gesendet, nicht wahr?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich nehme es an.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wie viel Tiefgang hatte die Titanic zu jener Zeit?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich konnte nicht sagen, wie hoch der Tiefgang war, als wir Southampton verließen; wahrscheinlich 33 Fuß (ca. 10,1 m).</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie sind sich ganz sicher, dass Sie jenes Schiff voraus an Backbord gesehen haben, nicht wahr?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja, Sir, ganz sicher.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sahen Sie das grüne oder das rote Licht?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja; ich sah die Seitenlichter mit bloßem Auge.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wann haben Sie sie gesehen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Von unserem Schiff aus, bevor ich das Schiff verließ. Ich sah das Hecklicht dieses Dampfers, bevor ich in mein Boot stieg, was darauf hindeutete, dass das Schiff gewendet hatte. Ich sah ein weißes Licht und konnte keines der Topplichter sehen, die ich zuvor gesehen hatte, und hielt es für ein Hecklicht.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Welches Licht sahen Sie zuerst?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich sah zuerst die Topplichter, die beiden Dampferlichter; und dann, als er näher kam, sah ich seine Seitenlichter durch mein Fernglas, und schließlich sah ich das rote Licht. Ich hatte das grüne gesehen, aber das rote sah ich die meiste Zeit. Ich sah das rote Licht mit bloßem Auge.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Hat er sich von Ihnen entfernt?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich weiß nicht, wann er wendete; ich kann nicht sagen, wann ich die Lichter aus den Augen verlor, weil ich die Brücke verließ, um weitere jener Notraketen abzufeuern und andere Aufgaben zu erledigen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Ihre Vorstellung ist also, dass er an der Backbordseite auf Sie zukam?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Weil Sie das rote Licht und die Topplichter sahen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Danach sahen Sie das grüne Licht, was zeigte, dass er gewendet hatte?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich glaube, ich habe das grüne Licht tatsächlich vor dem roten Licht gesehen. Aber das Schiff kam uns entgegen. Ich fasse das Ganze zusammen, indem ich sage, dass das Schiff uns entgegenkam.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Ihr Eindruck ist, dass es abdrehte oder auf einen anderen Kurs drehte?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Das ist mein Eindruck.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Zu einem späteren Zeitpunkt, als Sie im Boot saßen, nachdem es abgefiert worden war – welches Licht sahen Sie da?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich sah dieses einzelne Licht, das ich für sein Hecklicht hielt, kurz bevor ich im Boot ablegte, so genau ich es sagen kann.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Wie lange sahen Sie dieses Hecklicht?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich sah es, bis ich um das Heck des Schiffes herumruderte. Ich hatte eine Weile auf der Backbordseite gelegen, auf der ich abgefiert worden war, und ruderte dann später um das Heck des Schiffes herum, und da verlor ich das Licht natürlich und sah es nie wieder.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sein Kurs hätte sich, als er näher kam, Ihrem Kurs genähert; das heißt, Ihr Kurs führte nach vorn, und er kam auf Ihren Kurs zu?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja, Sir; er kreuzte ihn offenbar leicht. Ich nehme an, er drehte langsam um.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Ist es Ihre Ansicht, dass er abdrehte?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Das ist meine Ansicht, Sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Hielt er einen allgemeinen Kurs nach Osten und drehte dann von Ihnen weg, oder was?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich glaube nicht, dass er viel Fahrt machte. Ich glaube nicht, dass das Schiff viel Fahrt machte, denn als ich die Topplichter zuerst sah, muss es noch Fahrt gemacht haben, aber zu der Zeit, als ich sein rotes Licht mit bloßem Auge sah, machte es nicht mehr viel Fahrt. Es war also wahrscheinlich ins Eis geraten und hatte gewendet.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Was glauben Sie, geschah, nachdem es gewendet hatte? Glauben Sie, es fuhr weg, um dem Eis auszuweichen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich weiß nicht, ob es die ganze Nacht dort blieb oder was es tat. Ich verlor das Licht. Ich sah es nicht mehr, nachdem wir zur Steuerbordseite der Titanic gerudert waren.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Dann verloren Sie es aus den Augen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ja.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und Sie sahen es danach nie wieder?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Nein, Sir. Tatsächlich stand Kapt. Smith an meiner Seite, und wir kamen beide zu dem Schluss, dass es nah genug war, um mit der Morselampe angefunkt zu werden. Also blinkte ich es an. Ich rief es an und erhielt keine Antwort. Der Kapitän sagte: „Sagen Sie ihm, er soll sofort kommen, wir sinken.“ Also sendete ich jenes Signal hinaus: „Sofort kommen, wir sinken.“</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Und Sie feuerten weiter diese Raketen ab?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Dann setzte ich ab und feuerte Raketen ab. Es standen eine Menge Stewards und Männer um die Brücke und auf dem Bootsdeck herum. Natürlich interessierten sich recht viele von ihnen sehr für dieses Schiff und schauten von der Brücke hinüber, und einige sagten, es habe ein Licht als Antwort gezeigt, aber ich habe es nie gesehen. Ich ließ sogar den Rudergänger, der mit mir zusammenarbeitete – ich weiß nicht, wer es war –, das Notsignal abfeuern, und ich ließ ihn auch mit der Morselampe signalisieren – das ist einfach eine Reihe von Punkten mit kurzen Lichtintervallen –, während ich mit einem Fernglas beobachtete, ob dieser Mann antwortete, wie einige Leute behauptet hatten.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Vom Schiffsrumpf haben Sie nichts gesehen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Oh nein; es war zu dunkel. Ich habe auf eine Frage hin bereits dargelegt, wie weit dieses Schiff von uns entfernt war: Ich schätzte, es war etwa 5 Meilen (ca. 9 km), und darauf kam ich folgendermaßen: Die Topplichter eines Dampfers müssen nach den Vorschriften des Board of Trade auf 5 Meilen (ca. 9 km) sichtbar sein, und die Signallichter auf 2 Meilen (ca. 3,7 km).</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Konnten Sie in einer solchen Nacht wie jener diese Entfernung weit sehen?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich konnte ganz klar sehen.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sind Sie ganz sicher, dass Sie sich beim Anblick dieser Lichter nicht getäuscht haben?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Keineswegs.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Sie sahen nicht nur das Topplicht, sondern auch die Seitenlichter?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Ich sah die Seitenlichter. Welches Schiff es auch war, es hatte wunderschöne Lichter. Ich glaube, wir konnten seine Lichter weiter als die vorgeschriebene Entfernung sehen, aber ich glaube nicht, dass wir sie 14 Meilen (ca. 23–26 km) weit sehen konnten.</p></div>
+          <div class="stage-note">(Zeuge entlassen.)</div>
+        `
+      },
+      it: {
+        back: "← Torna al Giorno 10",
+        kicker: "Inchiesta del Senato USA · Giorno 10 · Lunedì 29 aprile 1912",
+        name: "Joseph G. Boxhall (Richiamato)",
+        role: "Quarto ufficiale (RMS Titanic) · Deposizione separata dinanzi al senatore Burton",
+        bio: "Joseph Groves Boxhall (1884–1967), quarto ufficiale britannico dell'RMS Titanic, era responsabile del calcolo astronomico della posizione e della trascrizione degli avvisi sui ghiacci sulle carte nautiche, e assunse il comando della scialuppa n. 2. In questa deposizione separata resa dinanzi al senatore Burton il 29 aprile 1912 (Giorno 10), chiarì i suoi turni di guardia, l'avviso di ghiaccio della La Touraine, la posizione di soccorso calcolata in base alle osservazioni stellari di Charles Lightoller (41° 46', 50° 14'), il pescaggio della nave, l'ubicazione della stazione radio nonché le sue osservazioni e i segnali Morse inviati al piroscafo avvistato nelle vicinanze.",
+        footer: "Verbali originali del 1912: Pubblico Dominio. Traduzioni e design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Deposizione raccolta separatamente dinanzi al senatore Burton lunedì 29 aprile 1912.)</div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Da quanto ho capito, lei ha deposto davanti all'intera commissione in merito ai radiotelegrammi relativi al ghiaccio?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì, signore. Ho dichiarato al piano superiore, ossia alla presenza del senatore Smith, questo pomeriggio che non ho sentito parlare di alcuna segnalazione di ghiaccio il giorno dell'incidente.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Non gliene è stata riferita nessuna?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non ne ho sentita nessuna. Non me ne è stata riferita nessuna. Non credo che ne sia stata segnalata alcuna durante il mio turno di guardia in coperta, altrimenti l'avrei saputo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Quando era il suo turno di guardia in coperta?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Ero in coperta domenica mattina dalle 8 a mezzogiorno (12), poi di nuovo dalle 16 alle 18, e infine ancora dalle 20 fino al momento dell'incidente.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Lei ha effettuato un'annotazione sulla carta nautica riguardo al ghiaccio di cui aveva ricevuto notizia, vero?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Quando è avvenuto?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non riesco a ricordare il giorno esatto, ma fu probabilmente un paio di giorni prima, quando ricevemmo un radiotelegramma dal comandante della La Touraine che indicava la sua posizione alle 7 ora di Greenwich; io calcolai la nostra posizione alle 7 ora di Greenwich e annotai l'orario per il com. Smith.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Ha riportato tale dato sulla carta nautica?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì; e mostrai al comandante la posizione che il comandante della La Touraine ci aveva comunicato.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Ricorda quale fosse quella posizione?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>No, signore; ricordo però questo, come feci osservare al com. Smith, cioè che quelle posizioni non ci erano di alcuna utilità perché si trovavano nettamente a nord della nostra rotta. Deve comprendere che queste navi francesi non seguono le rotte riconosciute che seguiamo noi. Le navi francesi si trovano sempre più a nord. Pertanto riportai sulla carta tutte quelle posizioni. Ci aveva dato la posizione di un relitto alla deriva, o qualcosa del genere, e quando riportai questo relitto e i vari iceberg che aveva avvistato potei quasi farmi un'idea della rotta che aveva seguito, e dissi: «Sono fuori dalla nostra strada».</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>A che distanza circa a nord della vostra rotta?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non saprei dirlo; ma considerevolmente a nord. Aveva attraversato direttamente i Banchi di Terranova.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Venti o trenta miglia (circa 37–56 km)?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non vorrei indicare alcuna distanza. Aveva attraversato i Banchi, mentre noi sui Banchi non ci siamo passati affatto.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Non ha controllato quel punto con particolare cura dopo averlo segnato, perché lo riteneva fuori dalla vostra rotta?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>È stato segnato con la stessa identica cura con cui l'avrei segnato se fosse stato sulla nostra rotta. Non sapevo esattamente dove si trovasse finché non vidi la posizione effettiva sulla carta. Il comandante mi vide, ed era lì accanto a me mentre segnavo le posizioni — o comunque poco dopo che le ebbi segnate —, lesse il telegramma, lo esaminò e quelle posizioni lo soddisfecero.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Ha ricevuto messaggi che vi informassero della presenza di ghiaccio sulla vostra rotta?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non per quanto ne so.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Neanche mentre era di guardia?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>No, signore; e non credo ne siano stati ricevuti affatto riguardo a ghiaccio sulla nostra rotta, altrimenti la voce si sarebbe diffusa immediatamente; tutti l'avrebbero saputo. Appena vengono ricevuti questi messaggi in cui si segnala ghiaccio, uno degli ufficiali inferiori di guardia riporta le posizioni sulla carta nautica.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Qual è la consuetudine per l'esecuzione delle osservazioni? È la stessa persona a prendere le osservazioni e a eseguire i calcoli per stabilire dove vi trovate?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>A volte. Dipende semplicemente dalle condizioni meteorologiche, e molto dal comandante. Alcuni comandanti non permettono ai loro ufficiali superiori di entrare nella sala nautica a sviluppare tali osservazioni, lasciando l'ufficiale inferiore sul ponte. Altri sì.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Come funzionava sul Titanic?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>In questo caso credo fosse facoltativo; naturalmente tenendo in debita considerazione il tempo. A volte gli ufficiali entravano, e a volte no.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Il comandante del Mount Temple sostiene che la posizione trasmessa con il segnale di soccorso fosse errata; che il Titanic si trovasse in realtà a otto miglia (circa 15 km) dal punto indicato. Cosa risponde al riguardo?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non so cosa dire. Conosco la nostra posizione, perché l'ho calcolata io stesso, e so che è corretta. Una delle prime cose che il com. Rostron disse dopo che lo incontrai fu: «Che splendida posizione ci avete dato».</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Che posizione avete dato loro?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>41° 46' e 50° 14'.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Ed è sicuro che fosse esatta?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Perfettamente.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>L'ha calcolata lei stesso, vero?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>L'ho calcolata io stesso, e l'ho calcolata tramite osservazioni stellari effettuate dal signor Lightoller quella stessa sera; ed erano osservazioni splendide.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Chi ha eseguito i relativi calcoli?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Io. Mi ha chiesto se l'ufficiale che ha preso le osservazioni e quello che ha eseguito i calcoli abbiano confrontato i loro risultati?</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Sì.</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non vedo cosa ci sia da confrontare. L'ufficiale che prende le osservazioni è sempre l'ufficiale superiore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>È lui ad annotarle, vero?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Lui prende semplicemente le osservazioni con il sestante. L'ufficiale inferiore rileva l'ora al cronometro, e poi riceve l'incarico di sviluppare i calcoli.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Cioè è un'altra persona a svilupparli?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì. Se lui non ritiene che quei valori siano corretti, ti dice di rifare i calcoli, e devi farlo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Non ci sarebbe qualche rischio di sbagliare a leggere una cifra, o qualcosa del genere, scritta da un'altra persona?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Quando si rilevano le stelle si cerca sempre, come fecero quella notte, di prendere una serie di stelle. Una posizione verifica l'altra. Si prendono due stelle per la latitudine e due per la longitudine: una stella a nord e una a sud, una stella a est e una a ovest. Se si trova una grande differenza tra le stelle a est e quelle a ovest, si sa che c'è un errore da qualche parte. Se c'è una differenza tra le due stelle di latitudine, si sa che c'è un errore da qualche parte. Ma, come andò quella volta, credo di aver sviluppato tre stelle per la latitudine e credo di aver sviluppato tre stelle per la longitudine.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>E concordavano tutte?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Concordavano tutte.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>A che ora lo ha fatto?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non so davvero che ora fosse. Stavo sviluppando questi calcoli dopo le 20, e il signor Lightoller aveva effettuato le rilevazioni prima delle 20.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Quanto tempo prima della collisione circa?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>La collisione fu alle 23:43, credo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>E quanto tempo prima della collisione ha effettuato questo calcolo?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Suppongo verso le 22. Sì; avevo finito prima delle 22, perché diedi i risultati al signor Lightoller quando terminai.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>E il risultato relativo alla posizione della nave è stato ottenuto calcolando la vostra velocità dopo le 22 fino al momento della collisione?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Lei è molto sicuro che fosse corretto, e lo ha detto anche il com. Rostron?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Il com. Rostron disse che era una posizione molto, molto buona. Dopo aver sviluppato queste osservazioni del signor Lightoller, effettuai per conto mio dei rilevamenti stellari per l'errore della bussola e li stavo calcolando. È stato questo a tenermi nella sala nautica per la maggior parte del tempo. Ero impegnato a fare calcoli per la maggior parte del tempo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Ha ricevuto lei personalmente questi messaggi relativi al ghiaccio?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Ho ricevuto quelli che ho copiato.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Cosa intendeva Murdoch con l'espressione «Avevo intenzione di aggirarlo con barra a sinistra» («I intended to port around it»)? Qual è il significato di tale espressione?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>È più facile da descrivere graficamente che da spiegare. <em>(Il signor Boxhall ha illustrato su uno schizzo il significato del termine in questione.)</em></p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Quanto era vicina la stazione radio al ponte di comando?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>La stazione radio si trovava nella parte poppiera degli alloggi degli ufficiali, tra il secondo e il terzo fumaiolo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>E a chi ha consegnato la longitudine e la latitudine?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Le annotai su un foglio di carta, e il marconista aveva le cuffie alle orecchie. È la prassi abituale, ogni volta che entro in un ufficio Marconi e gli operatori sono impegnati ad ascoltare, non interromperli. Qualsiasi cosa abbia da dire, la scrivo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Le ha scritte e gliele ha passate?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>E lui le ha trasmesse immediatamente, vero?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Ritengo di sì.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Qual era il pescaggio del Titanic in quel momento?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non saprei dire quale fosse il pescaggio quando lasciammo Southampton; probabilmente 33 piedi (circa 10,1 m).</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Lei è assolutamente sicuro di aver visto quella nave davanti al mascone di sinistra, vero?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì, signore, assolutamente sicuro.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Ha visto la luce verde o quella rossa?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì; ho visto i fanali laterali a occhio nudo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Quando li ha visti?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Dalla nostra nave, prima che lasciassi la nave. Vidi il fanale di poppa di quel piroscafo prima di salire nella mia scialuppa, il che indicava che la nave aveva invertito la rotta. Vidi una luce bianca, non riuscii più a vedere nessuno dei fanali di testa d'albero che avevo visto prima, e la presi per un fanale di poppa.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Quale luce ha visto per prima?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Ho visto prima i fanali di testa d'albero, le due luci di navigazione a vapore; poi, mentre si avvicinava, vidi i suoi fanali laterali col binocolo, e alla fine vidi la luce rossa. Avevo visto la verde, ma vidi la rossa per la maggior parte del tempo. Vidi la luce rossa a occhio nudo.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Si è allontanata da voi?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non so quando abbia virato; non so dire quando ho perso di vista le luci, perché stavo lasciando il ponte per andare a sparare altri razzi di soccorso e sbrigare altri compiti.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>La sua idea, quindi, è che stesse venendo verso di voi sul lato sinistro?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Perché vedeva la luce rossa e i fanali di testa d'albero?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì, signore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>In seguito vide la luce verde, che dimostrava che aveva virato?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Credo di aver visto la luce verde prima di quella rossa, in effetti. Ma la nave ci stava venendo incontro. Riassumo il tutto dicendo che la nave ci veniva incontro.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>La sua impressione è che si sia allontanata o abbia virato su una rotta diversa?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Questa è la mia impressione.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>In un secondo momento, quando era nella scialuppa dopo che era stata ammainata, quale luce vide?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Vidi quest'unica luce, che presi per il suo fanale di poppa, proprio prima di allontanarmi con la scialuppa, per quanto posso dire.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Per quanto tempo ha visto questo fanale di poppa?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Lo vidi finché non remai intorno alla poppa della nave. Mi ero trattenuto un po' sul lato sinistro, su cui ero stato ammainato, e poi remai intorno alla poppa della nave e, naturalmente, allora persi la luce e non la vidi mai più.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>La sua rotta, avvicinandosi, si sarebbe approssimata alla vostra; cioè la vostra rotta era davanti e lei stava procedendo verso la vostra rotta?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì, signore; la stava leggermente incrociando, evidentemente. Suppongo stesse invertendo la rotta lentamente.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>È sua opinione che si sia allontanata?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Questa è la mia opinione, signore.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Mantenendo una rotta generale verso est e poi scostandosi da voi, o cosa?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non credo stesse procedendo a grande velocità. Non credo che la nave facesse molto abbrivio, perché quando vidi per la prima volta i fanali di testa d'albero doveva ancora essere in movimento, ma quando vidi la sua luce rossa a occhio nudo non stava procedendo molto velocemente. Quindi probabilmente era entrata nel ghiaccio e aveva invertito la rotta.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Cosa pensa sia successo dopo che ha invertito la rotta? Crede che si sia allontanata per evitare il ghiaccio?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Non so se sia rimasta lì tutta la notte o cosa abbia fatto. Ho perso la luce. Non la vidi più dopo che remammo verso il lato di dritta del Titanic.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Quindi ne avete perso le tracce?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Sì.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>E non l'ha più vista dopo?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>No, signore. Di fatto il com. Smith era al mio fianco, ed entrambi giungemmo alla conclusione che fosse abbastanza vicina per essere contattata con la lampada Morse. Così le feci dei segnali. La chiamai e non ottenni risposta. Il comandante disse: «Digli di venire subito, stiamo affondando». Così inviai quel segnale: «Venite subito, stiamo affondando».</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>E avete continuato a lanciare quei razzi?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Poi smisi un attimo e lanciai razzi. C'erano molti steward e uomini sul ponte di comando e intorno al ponte lance. Naturalmente parecchi di loro erano molto interessati a quella nave, la guardavano dal ponte di comando, e alcuni dissero che aveva mostrato una luce in risposta, ma io non la vidi mai. Feci persino sparare il segnale di soccorso dal quartiermastro che lavorava con me — non so chi fosse —, e gli feci anche segnalare con la lampada Morse — che è semplicemente una serie di punti con brevi intervalli di luce — mentre io osservavo col binocolo per vedere se quell'uomo rispondesse, come alcuni sostenevano avesse fatto.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Non ha visto nulla dello scafo della nave?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Oh no; era troppo buio. Ho già dichiarato, rispondendo a una domanda, quanto quella nave fosse lontana da noi: pensavo fosse a circa 5 miglia (circa 9 km), e sono giunto a questa stima in questo modo. I fanali di testa d'albero di un piroscafo, per regolamento del Board of Trade, devono essere visibili a 5 miglia (circa 9 km), e le luci di segnalazione devono essere visibili a 2 miglia (circa 3,7 km).</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Riusciva a vedere a quella distanza in una notte come quella?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Riuscivo a vedere molto chiaramente.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>È del tutto sicuro di non essersi ingannato nel vedere quelle luci?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Per niente.</p></div>
+          <div class="qa-item"><div class="speaker">Senatore BURTON.</div><p>Ha visto non solo la luce d'albero ma anche i fanali laterali?</p></div>
+          <div class="qa-item"><div class="speaker">Signor BOXHALL.</div><p>Ho visto i fanali laterali. Qualunque nave fosse, aveva delle luci splendide. Credo che potessimo vedere le sue luci oltre la distanza regolamentare, ma non credo che potessimo vederle a 14 miglia (circa 23–26 km).</p></div>
+          <div class="stage-note">(Testimone congedato.)</div>
+        `
+      },
+      en: {
+        back: "← Back to Day 10",
+        kicker: "US Senate Inquiry · Day 10 · Monday, April 29, 1912",
+        name: "Joseph G. Boxhall (Recalled)",
+        role: "Fourth Officer (RMS Titanic) · Separate Examination Before Senator Burton",
+        bio: "Joseph Groves Boxhall (1884–1967), British Fourth Officer aboard RMS Titanic, was responsible for astronomical navigation and plotting ice warnings on the charts, and commanded Lifeboat No. 2. In this separate examination before Senator Burton on April 29, 1912 (Day 10), he discussed his watch hours, the ice warning from La Touraine, the distress position calculated from Charles Lightoller's star observations (41° 46', 50° 14'), the ship's draft, the location of the wireless room, and his sightings and Morse lamp signals to the steamer nearby.",
+        footer: "Original 1912 transcripts: Public Domain. Translations & design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Testimony taken separately before Senator Burton on Monday, April 29, 1912.)</div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>I understand you have testified before the full committee about the radiograms relating to ice?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes, sir. I have stated upstairs, or in Senator Smith's presence, this afternoon that I did not hear of any ice reports the day of the accident.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>None were reported to you?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I did not hear any. There were none reported to me. I do not think any were reported during my watch on deck, or I should have heard it.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>When was your watch on deck?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I was on deck on Sunday morning from 8 o'clock until noon, and I was on again from 4 until 6, and then I was on again from 8 until the time of the accident.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You made an entry on the chart as to ice of which you had received information, did you not?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>When was that?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I can not get the day, but it was probably a couple of days before, when we had a radiogram from the captain of La Touraine, giving his position at 7 o'clock Greenwich time, and I worked out our position at 7 o'clock Greenwich time and wrote out the time for Capt. Smith.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You made an entry of that on the chart?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes; and showed the captain the position the captain of La Touraine had given us.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Do you recall what that position was?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>No, sir; but I recall this much, as I remarked to Capt. Smith, that those positions were of no use to us because they were absolutely north of our track. You will understand these French boats do not keep the recognized tracks we do. French boats are always to be found to the northward. Therefore I plotted all these positions out. He had given us the position of a derelict, or something, and when I plotted this derelict and these various icebergs he had seen I could almost form an opinion of this track he had taken, and I said, "They are out of our way."</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>About how far north of your track?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I could not say; but considerably north. He had gone right across the Banks.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Twenty or thirty miles?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I would not like to say any distance. He had gone across the Banks, and we did not get on the Banks, at all.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You did not check that up with any special care after you had put that location down, because you thought it out of your course?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>It was put down just as carefully as I should have put it down if it had been on our course. I did not know exactly where she was until I saw the actual position on the chart. The captain saw me, and he was there alongside of me where I was putting the positions down, or shortly after I put them down, anyhow, he read the telegram and looked at it, and these positions satisfied him.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Did you receive any messages that informed you of ice in your track?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Not to my knowledge.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Not when you were on watch?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>No, sir; and I do not think there were any received at all of ice on our track, or the word would have been passed around right away; everybody would have known it. As soon as these messages are received, where there is ice, one of the junior officers of the watch plots the positions on the chart.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>What is the custom as to making observations? Does the same person take the observations who also makes the computations as to where you are?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Sometimes. It just depends on the state of the weather, and it depends a lot on the captain. Some captains will not allow their senior officers to go inside of the chart room and work these observations out, leaving the junior officer on the bridge. Others do.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>What was the case on the Titanic?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>In this case I think it was optional; of course, with a fair amount of regard for the weather. Sometimes the officers went inside, and sometimes they did not.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>The captain of the Mount Temple maintains that the course as conveyed by the distress signal was wrong; that the Titanic was actually eight miles distant from the place indicated. What do you say as to that?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I do not know what to say. I know our position, because I worked the position out, and I know that it is correct. One of the first things that Capt. Rostron said after I met him was, "What a splendid position that was you gave us."</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You gave them what position?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>41° 46', and 50° 14'.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And you are satisfied that was correct?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Perfectly.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You computed it yourself, did you?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I computed it myself, and computed it by star observations that had been taken by Mr. Lightoller that same evening; and they were beautiful observations.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Who made the computations on them?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I did. You asked me if the officer who took the observations and the one who made the computations compared their results?</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Yes.</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I do not see what there is to compare. The officer who takes the observations always is the senior officer.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>He writes those down, does he?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>He simply takes the observations with his sextant. The junior officer takes the time with the chronometer, and then is told to work them out.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>That is, another person works them out?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes. If he does not think these things are correct, he tells you to work them over, and you have to do it.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Would there not be some danger of your mistaking a figure, or something of that kind, that is written down by another person?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>When you take stars you always endeavor, as they did that night, to take a set of stars. One position checks another. You take two stars for latitude, and two for longitude, one star north and one star south, one star east and one star west. If you find a big difference between eastern and western stars, you know there is a mistake somewhere. If there is a difference between these two latitude stars you know there is a mistake somewhere. But, as it happened, I think I worked out three stars for latitude and I think I worked out three stars for longitude.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And they all agreed?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>They all agreed.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>What time did you do that?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I really do not know what time it was. I was working these things out after 8 o'clock, and Mr. Lightoller took them before 8 o'clock.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>About how long was that before the collision?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>The collision was at 11.43, I think.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And how long before the collision did you make this computation?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I suppose about 10 o'clock. Yes; I finished before 10 o'clock, because I gave Mr. Lightoller the results when I finished.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And the result as to the position of the ship was arrived at by computing your speed after 10 o'clock to the time of the collision?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You are very sure it was right, and Capt. Rostron said it was?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Capt. Rostron said it was a very, very good position. After I had worked these observations of Mr. Lightoller's I was taking star bearings for compass error for myself, and was working those out. That is what kept me in the chart room most of the time. I was making computations most of the time.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Did you yourself receive these messages relating to ice?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I received those I copied.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>What did Murdoch mean by the expression "I intended to port around it?" What is the meaning of that expression?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>That is easier described than explained. <em>(Mr. Boxhall explained on a diagram the meaning of the term referred to.)</em></p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>How near was the wireless station to the bridge?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>The wireless station was in the after part of the officers' quarters, between the second and third funnels.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And to whom did you give the longitude and latitude?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I took it down on a piece of paper, and the wireless operator had the receivers on his ears. It is the usual thing, whenever I go into a Marconi office, and the operators are busy listening, not to interrupt them. Whatever I have to say I write down.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You wrote it down and handed it to him?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And he sent it immediately, did he?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I judge so.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>How much did the Titanic draw at that time?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I could not say what the draft was when we left Southampton; probably 33 feet.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You are very positive you saw that ship ahead on the port bow, are you?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes, sir, quite positive.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Did you see the green or red light?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes; I saw the side lights with my naked eye.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>When did you see them?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>From our ship, before I left the ship. I saw this steamer's stern light before I went into my boat, which indicated that the ship had turned around. I saw a white light, and I could not see any of the masthead lights that I had seen previously and I took it for a stern light.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Which light did you see first?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I saw the masthead lights first, the two steaming lights; and then, as she drew up closer, I saw her side lights through my glasses, and eventually I saw the red light. I had seen the green, but I saw the red most of the time. I saw the red light with my naked eye.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Did she pull away from you?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I do not know when she turned; I can not say when I missed the lights, because I was leaving the bridge to go and fire off some more of those distress rockets and attend to other duties.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Then your idea is that she was coming toward you on the port side?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Because you saw the red light and the masthead lights?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes, sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Afterward you saw the green light, which showed that she had turned?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I think I saw the green light before I saw the red light, as a matter of fact. But the ship was meeting us. I am covering the whole thing by saying the ship was meeting us.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Your impression is she turned away, or turned on a different course?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>That is my impression.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>At a later time, when you were in the boat after it had been lowered, what light did you see?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I saw this single light, which I took to be her stern light, just before I went away in the boat, as near as I can say.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>How long did you see this stern light?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I saw it until I pulled around the ship's stern. I had laid off a little while on the port side, on which side I was lowered, and then I afterwards pulled around the ship's stern, and, of course, then I lost the light, and I never saw it anymore.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Her course, as she came on, would have been nearer to your course; that is, your course was ahead, there, and she was coming in toward your course?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes, sir; she was slightly crossing it, evidently. I suppose she was turning around slowly.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Is it your idea that she turned away?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>That is my idea, sir.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>She kept on a general course toward the east, and then bore away from you, or what?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I do not think she was doing much steaming. I do not think the ship was steaming very much, because after I first saw the masthead lights she must have been still steaming, but by the time I saw her red light with my naked eye she was not steaming very much. So she had probably gotten into the ice, and turned around.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>What do you think happened after she turned around? Do you think she went away to avoid the ice?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I do not know whether she stayed there all night, or what she did. I lost the light. I did not see her after we pulled around to the starboard side of the Titanic.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>Then you lost track of her?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Yes.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And you saw her no more after that?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>No, sir. As a matter of fact, Capt. Smith was standing by my side, and we both came to the conclusion that she was close enough to be signaled by the Morse lamp. So I signaled to her. I called her up, and got no answer. The captain said, "Tell him to come at once, we are sinking." So I sent that signal out, "Come at once, we are sinking."</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>And you kept firing up those rockets?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Then leaving off and firing rockets. There were a lot of stewards and men standing around the bridge and around the boat deck. Of course, there were quite a lot of them quite interested in this ship, looking from the bridge, and some said she had shown a light in reply, but I never saw it. I even got the quartermaster who was working around with me — I do not know who he was — to fire off the distress signal, and I got him to also signal with the Morse lamp — that is just a series of dots with short intervals of light — whilst I watched with a pair of glasses to see whether this man did answer, as some people said he had replied.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You saw nothing of the hull of the boat?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Oh, no; it was too dark. I have already stated, in answer to a question, how far this ship was away from us, that I thought she was about 5 miles, and I arrived at it in this way. The masthead lights of a steamer are required by the board of trade regulations to show for 5 miles, and the signals are required to show for 2 miles.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You could see that distance on such a night as this?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I could see quite clearly.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You are very sure you are not deceived about seeing these lights?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>Not at all.</p></div>
+          <div class="qa-item"><div class="speaker">Senator BURTON.</div><p>You saw not only the mast light but the side lights?</p></div>
+          <div class="qa-item"><div class="speaker">Mr. BOXHALL.</div><p>I saw the side lights. Whatever ship she was had beautiful lights. I think we could see her lights more than the regulation distance, but I do not think we could see them 14 miles.</p></div>
+          <div class="stage-note">(Witness excused.)</div>
+        `
+      },
+     fr: {
+        back: "← Retour au Jour 10",
+        kicker: "Enquête du Sénat américain · Jour 10 · Lundi 29 avril 1912",
+        name: "Joseph G. Boxhall (Rappelé)",
+        role: "Quatrième officier (RMS Titanic) · Audition séparée devant le sénateur Burton",
+        bio: "Joseph Groves Boxhall (1884–1967), quatrième officier britannique à bord du RMS Titanic, était chargé du calcul astronomique de la position et du report des avis de glaces sur les cartes marines, et commandait le canot n° 2. Lors de cette audition séparée devant le sénateur Burton le 29 avril 1912 (Jour 10), il précisa ses heures de quart, l'avis de glaces de La Touraine, la position de détresse calculée à partir des observations stellaires de Charles Lightoller (41° 46', 50° 14'), le tirant d'eau du navire, l'emplacement du poste radio ainsi que ses observations et signaux Morse adressés au vapeur aperçu à proximité.",
+        footer: "Transcriptions originales de 1912 : Domaine public. Traductions et design © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Déposition recueillie séparément devant le sénateur Burton le lundi 29 avril 1912.)</div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Si je comprends bien, vous avez témoigné devant la commission plénière au sujet des radiotélégrammes relatifs aux glaces ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui, monsieur. J'ai déclaré à l'étage supérieur, c'est-à-dire en présence du sénateur Smith, cet après-midi que je n'avais entendu parler d'aucun signalement de glaces le jour de l'accident.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Aucun ne vous a été signalé ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je n'en ai entendu aucun. Aucun ne m'a été signalé. Je ne pense pas qu'il en ait été signalé pendant mon quart sur le pont, sinon je l'aurais su.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quand étiez-vous de quart sur le pont ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>J'étais sur le pont le dimanche matin de 8 heures à midi, puis de nouveau de 16 h à 18 h, et ensuite encore à partir de 20 h jusqu'au moment de l'accident.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous avez porté une mention sur la carte au sujet de glaces dont vous aviez reçu l'information, n'est-ce pas ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quand était-ce ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne peux pas préciser le jour, mais c'était probablement deux jours auparavant, lorsque nous avons reçu un radiotélégramme du capitaine de La Touraine, indiquant sa position à 7 heures, heure de Greenwich ; j'ai alors calculé notre position à 7 heures, heure de Greenwich, et j'ai noté l'heure pour le capt. Smith.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous avez porté cela sur la carte ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui ; et j'ai montré au capitaine la position que le capitaine de La Touraine nous avait communiquée.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous souvenez-vous de quelle position il s'agissait ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Non, monsieur ; mais je me rappelle ceci, comme je l'ai fait remarquer au capt. Smith, que ces positions ne nous étaient d'aucune utilité parce qu'elles se trouvaient nettement au nord de notre route. Vous comprendrez que ces navires français ne suivent pas les routes reconnues que nous suivons. Les navires français se trouvent toujours plus au nord. Par conséquent, j'ai reporté toutes ces positions. Il nous avait donné la position d'une épave flottante, ou de quelque chose de ce genre, et lorsque j'ai reporté cette épave et les divers icebergs qu'il avait vus, j'ai presque pu me faire une idée de la route qu'il avait suivie, et j'ai dit : « Ils sont hors de notre chemin. »</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>À quelle distance environ au nord de votre route ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne saurais le dire ; mais considérablement au nord. Il avait traversé directement les Bancs de Terre-Neuve.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vingt ou trente milles (env. 37–56 km) ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne voudrais pas avancer de distance. Il avait traversé les Bancs, et nous ne sommes pas du tout passés sur les Bancs.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous n'avez pas vérifié cela avec un soin particulier après avoir noté cet emplacement, parce que vous le jugiez hors de votre route ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Cela a été reporté tout aussi soigneusement que je l'aurais fait si ç'avait été sur notre route. Je ne savais pas exactement où il se trouvait avant de voir la position réelle sur la carte. Le capitaine m'a vu, il était là à côté de moi pendant que je reportais les positions — ou en tout cas peu après que je les ai reportées —, il a lu le télégramme, l'a examiné, et ces positions l'ont satisfait.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Avez-vous reçu des messages vous informant de la présence de glaces sur votre route ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Pas à ma connaissance.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Pas pendant que vous étiez de quart ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Non, monsieur ; et je ne pense pas qu'il en ait été reçu du tout concernant des glaces sur notre route, sinon le mot aurait circulé aussitôt ; tout le monde l'aurait su. Dès que ces messages signalant des glaces sont reçus, l'un des officiers subalternes de quart reporte les positions sur la carte.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quelle est la coutume en matière d'observations astronomiques ? Est-ce la même personne qui prend les observations et qui effectue aussi les calculs pour déterminer votre position ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Parfois. Cela dépend simplement de l'état de la mer et du temps, et beaucoup du capitaine. Certains capitaines ne permettent pas à leurs officiers supérieurs d'entrer dans la chambre des cartes pour exploiter ces observations en laissant l'officier subalterne sur la passerelle. D'autres le permettent.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quel était le cas sur le Titanic ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Dans ce cas, je crois que c'était facultatif ; naturellement, en tenant raisonnablement compte du temps. Parfois les officiers entraient, et parfois non.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Le capitaine du Mount Temple soutient que la position transmise par le signal de détresse était erronée ; que le Titanic se trouvait en réalité à huit milles (env. 15 km) de l'endroit indiqué. Qu'avez-vous à dire à ce sujet ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne sais que dire. Je connais notre position, parce que je l'ai calculée moi-même, et je sais qu'elle est exacte. L'une des premières choses que le capt. Rostron a dites lorsque je l'ai rencontré fut : « Quelle magnifique position vous nous avez donnée là. »</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quelle position leur avez-vous donnée ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>41° 46' et 50° 14'.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et vous êtes convaincu qu'elle était exacte ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Parfaitement.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous l'avez calculée vous-même, n'est-ce pas ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je l'ai calculée moi-même, et je l'ai calculée d'après des observations stellaires qui avaient été prises par M. Lightoller le soir même ; et c'étaient de superbes observations.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Qui a effectué les calculs à partir de celles-ci ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Moi. Vous m'avez demandé si l'officier qui avait pris les observations et celui qui avait effectué les calculs avaient comparé leurs résultats ?</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Oui.</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne vois pas ce qu'il y a à comparer. L'officier qui prend les observations est toujours l'officier supérieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Il les note, n'est-ce pas ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Il prend simplement les observations avec son sextant. L'officier subalterne relève l'heure au chronomètre, et on lui dit ensuite de faire les calculs.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>C'est-à-dire qu'une autre personne effectue les calculs ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui. S'il estime que ces résultats ne sont pas corrects, il vous dit de les refaire, et vous devez le faire.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>N'y aurait-il pas un risque que vous fassiez une erreur sur un chiffre, ou quelque chose de ce genre, inscrit par une autre personne ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Lorsque l'on vise des étoiles, on s'efforce toujours, comme ils l'ont fait cette nuit-là, de prendre une série d'étoiles. Une position vérifie l'autre. On prend deux étoiles pour la latitude et deux pour la longitude : une étoile au nord et une étoile au sud, une étoile à l'est et une étoile à l'ouest. Si l'on trouve un grand écart entre les étoiles de l'est et de l'ouest, on sait qu'il y a une erreur quelque part. S'il y a un écart entre les deux étoiles de latitude, on sait qu'il y a une erreur quelque part. Mais, en l'occurrence, je crois avoir calculé trois étoiles pour la latitude et je crois avoir calculé trois étoiles pour la longitude.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et elles concordaient toutes ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Elles concordaient toutes.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>À quelle heure avez-vous fait cela ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne sais vraiment pas quelle heure il était. Je faisais ces calculs après 20 heures, et M. Lightoller avait pris les mesures avant 20 heures.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Combien de temps environ était-ce avant la collision ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>La collision a eu lieu à 23 h 43, je crois.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et combien de temps avant la collision avez-vous fait ce calcul ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je suppose vers 22 heures. Oui ; j'avais fini avant 22 heures, car j'ai remis les résultats à M. Lightoller lorsque j'ai eu terminé.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et le résultat concernant la position du navire a été obtenu en calculant votre vitesse depuis 22 heures jusqu'au moment de la collision ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous êtes très sûr qu'elle était exacte, et le capt. Rostron l'a dit aussi ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Le capt. Rostron a dit que c'était une très, très bonne position. Après avoir exploité ces observations de M. Lightoller, je prenais pour moi-même des relèvements stellaires afin de déterminer la variation du compas, et je les calculais. C'est ce qui m'a retenu dans la chambre des cartes la majeure partie du temps. Je faisais des calculs la plupart du temps.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Avez-vous reçu vous-même ces messages relatifs aux glaces ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>J'ai reçu ceux que j'ai recopiés.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Que voulait dire Murdoch par l'expression « J'avais l'intention de mettre la barre à bâbord pour le contourner » (« I intended to port around it ») ? Quel est le sens de cette expression ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>C'est plus facile à montrer qu'à expliquer. <em>(M. Boxhall a expliqué sur un croquis le sens du terme en question.)</em></p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>À quelle proximité de la passerelle se trouvait le poste radio ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Le poste radio se trouvait dans la partie arrière des quartiers des officiers, entre la deuxième et la troisième cheminée.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et à qui avez-vous remis la longitude et la latitude ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je les ai inscrites sur un morceau de papier, et l'opérateur radio avait les écouteurs sur les oreilles. C'est l'usage habituel, chaque fois que j'entre dans une cabine Marconi et que les opérateurs sont occupés à écouter, de ne pas les interrompre. Tout ce que j'ai à dire, je l'écris.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous les avez écrites et vous les lui avez tendues ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et il les a transmises immédiatement, n'est-ce pas ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je le suppose.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quel était le tirant d'eau du Titanic à ce moment-là ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne saurais dire quel était le tirant d'eau lorsque nous avons quitté Southampton ; probablement 33 pieds (env. 10,1 m).</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous êtes tout à fait affirmatif quant au fait d'avoir vu ce navire devant, par le bossoir bâbord, n'est-ce pas ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui, monsieur, tout à fait affirmatif.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Avez-vous vu le feu vert ou le feu rouge ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui ; j'ai vu les feux de côté à l'œil nu.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quand les avez-vous vus ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Depuis notre navire, avant que je ne le quitte. J'ai vu le feu de poupe de ce vapeur avant d'embarquer dans mon canot, ce qui indiquait que le navire avait fait demi-tour. J'ai vu un feu blanc, je ne pouvais voir aucun des feux de tête de mât que j'avais aperçus auparavant, et je l'ai pris pour un feu de poupe.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Quel feu avez-vous vu en premier ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>J'ai vu d'abord les feux de tête de mât, les deux feux de route à vapeur ; puis, à mesure qu'il se rapprochait, j'ai vu ses feux de côté avec mes jumelles, et finalement j'ai vu le feu rouge. J'avais vu le vert, mais j'ai vu le rouge la plupart du temps. J'ai vu le feu rouge à l'œil nu.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>S'est-il éloigné de vous ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne sais pas quand il a viré ; je ne peux pas dire quand j'ai perdu ses feux de vue, parce que je quittais la passerelle pour aller tirer d'autres fusées de détresse et m'occuper d'autres tâches.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Votre idée est donc qu'il venait vers vous du côté bâbord ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Parce que vous voyiez le feu rouge et les feux de tête de mât ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui, monsieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Par la suite vous avez vu le feu vert, ce qui montrait qu'il avait viré ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je crois que j'ai vu le feu vert avant de voir le feu rouge, en fait. Mais le navire venait à notre rencontre. Je résume le tout en disant que le navire venait à notre rencontre.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Votre impression est qu'il s'est détourné, ou qu'il a viré sur une autre route ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>C'est mon impression.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Plus tard, lorsque vous étiez dans le canot après qu'il eut été affalé, quel feu avez-vous vu ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>J'ai vu cet unique feu, que j'ai pris pour son feu de poupe, juste avant de m'éloigner dans le canot, autant que je puisse dire.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Combien de temps avez-vous vu ce feu de poupe ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je l'ai vu jusqu'à ce que je contourne la poupe du navire à la rame. J'étais resté un moment au large du côté bâbord, du côté où j'avais été affalé, puis j'ai contourné la poupe du navire à la rame et, bien sûr, j'ai alors perdu le feu et je ne l'ai plus jamais revu.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Sa route, en s'approchant, se serait rapprochée de la vôtre ; c'est-à-dire que votre route était droit devant, et qu'il se dirigeait vers votre route ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui, monsieur ; il la croisait légèrement, de toute évidence. Je suppose qu'il faisait lentement demi-tour.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Pensez-vous qu'il se soit éloigné ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>C'est mon avis, monsieur.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Maintenait-il un cap général vers l'est avant de s'écarter de vous, ou quoi ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je ne pense pas qu'il faisait grande route. Je ne pense pas que le navire avançait très vite, car lorsque j'ai vu les feux de tête de mât pour la première fois il devait encore avoir de l'erre, mais au moment où j'ai vu son feu rouge à l'œil nu il n'avançait plus guère. Il s'était donc probablement engagé dans les glaces et avait fait demi-tour.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Que pensez-vous qu'il soit arrivé après qu'il eut fait demi-tour ? Pensez-vous qu'il se soit éloigné pour éviter les glaces ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>J'ignore s'il est resté là toute la nuit ou ce qu'il a fait. J'ai perdu le feu. Je ne l'ai plus vu après que nous avons ramé vers le côté tribord du Titanic.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous avez donc perdu sa trace ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oui.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et vous ne l'avez plus revu par la suite ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Non, monsieur. En fait, le capt. Smith se tenait à mes côtés, et nous en sommes tous deux arrivés à la conclusion qu'il était assez proche pour qu'on lui fasse signe avec la lampe Morse. Je lui ai donc envoyé des signaux. Je l'ai appelé et n'ai reçu aucune réponse. Le capitaine a dit : « Dites-lui de venir tout de suite, nous coulons. » J'ai donc transmis ce signal : « Venez tout de suite, nous coulons. »</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Et vous avez continué à tirer ces fusées ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Puis je m'arrêtais et je tirais des fusées. Il y avait beaucoup de stewards et d'hommes autour de la passerelle et du pont des embarcations. Bien sûr, un bon nombre d'entre eux s'intéressaient beaucoup à ce navire et le regardaient depuis la passerelle, et certains ont dit qu'il avait montré un feu en réponse, mais je ne l'ai jamais vu. J'ai même demandé au quartier-maître qui travaillait avec moi — j'ignore qui c'était — de tirer le signal de détresse, et je lui ai aussi demandé de faire des signaux avec la lampe Morse — il s'agit simplement d'une série de points avec de courts intervalles de lumière — pendant que j'observais avec une paire de jumelles pour voir si cet homme répondait, comme certains affirmaient qu'il l'avait fait.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous n'avez rien vu de la coque du navire ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Oh non ; il faisait trop sombre. J'ai déjà indiqué, en réponse à une question, à quelle distance ce navire se trouvait de nous : je pensais qu'il était à environ 5 milles (env. 9 km), et je suis parvenu à cette estimation de la manière suivante. Les feux de tête de mât d'un vapeur doivent, selon les règlements du Board of Trade, être visibles à 5 milles (env. 9 km), et les feux de signalisation doivent être visibles à 2 milles (env. 3,7 km).</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Pouviez-vous voir à cette distance par une nuit pareille ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Je pouvais voir très clairement.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous êtes tout à fait certain de ne pas vous être mépris en voyant ces feux ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>Pas du tout.</p></div>
+          <div class="qa-item"><div class="speaker">Sénateur BURTON.</div><p>Vous avez vu non seulement le feu de mât, mais aussi les feux de côté ?</p></div>
+          <div class="qa-item"><div class="speaker">M. BOXHALL.</div><p>J'ai vu les feux de côté. Quel que fût ce navire, il avait de très beaux feux. Je crois que nous pouvions voir ses feux au-delà de la distance réglementaire, mais je ne pense pas que nous pouvions les voir à 14 milles (env. 23–26 km).</p></div>
+          <div class="stage-note">(Témoin excusé.)</div>
+        `
+      },
+      es: {
+        back: "← Volver al Día 10",
+        kicker: "Investigación del Senado de EE. UU. · Día 10 · Lunes, 29 de abril de 1912",
+        name: "Joseph G. Boxhall (Recomparecencia)",
+        role: "Cuarto oficial (RMS Titanic) · Declaración separada ante el senador Burton",
+        bio: "Joseph Groves Boxhall (1884–1967), cuarto oficial británico del RMS Titanic, era el encargado del cálculo astronómico de la posición y de trazar los avisos de hielo en las cartas náuticas, y estuvo al mando del bote salvavidas n.º 2. En esta declaración separada prestada ante el senador Burton el 29 de abril de 1912 (Día 10), detalló sus turnos de guardia, el aviso de hielo del La Touraine, la posición de socorro calculada a partir de las observaciones estelares de Charles Lightoller (41° 46', 50° 14'), el calado del barco, la ubicación de la estación de radio y sus observaciones y señales Morse dirigidas al vapor avistado en las cercanías.",
+        footer: "Actas originales de 1912: Dominio público. Traducciones y diseño © Titanic Inquiry Archive.",
+        transcript: `
+          <div class="stage-note">(Declaración tomada por separado ante el senador Burton el lunes 29 de abril de 1912.)</div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Según tengo entendido, ¿ha declarado usted ante el comité en pleno sobre los radiogramas relativos al hielo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí, señor. He declarado arriba, o sea en presencia del senador Smith, esta tarde que no tuve noticia de ningún parte de hielo el día del accidente.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿No se le informó de ninguno?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No oí ninguno. No se me informó de ninguno. No creo que se informara de ninguno durante mi guardia en cubierta, pues de lo contrario lo habría oído.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Cuándo fue su guardia en cubierta?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Estuve en cubierta el domingo por la mañana desde las 8 hasta el mediodía (12), luego otra vez de 16 a 18 y después de nuevo desde las 20 hasta el momento del accidente.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Hizo usted una anotación en la carta sobre hielo del que había recibido información, ¿no es así?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Cuándo fue eso?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No puedo precisar el día, pero probablemente fue un par de días antes, cuando recibimos un radiograma del capitán del La Touraine indicando su posición a las 7 hora de Greenwich; yo calculé nuestra posición a las 7 hora de Greenwich y le anoté la hora al cap. Smith.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Hizo una anotación de eso en la carta?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí; y le mostré al capitán la posición que el capitán del La Touraine nos había dado.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Recuerda cuál era esa posición?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No, señor; pero recuerdo al menos esto, como le comenté al cap. Smith: que aquellas posiciones no nos servían de nada porque estaban totalmente al norte de nuestra derrota. Comprenderá que estos barcos franceses no siguen las derrotas reconocidas que seguimos nosotros. A los barcos franceses siempre hay que buscarlos más al norte. Por lo tanto, tracé todas esas posiciones. Nos había dado la posición de un pecio a la deriva, o algo parecido, y cuando tracé ese pecio y los distintos icebergs que había visto pude casi formarme una idea de la derrota que había seguido, y dije: «Están fuera de nuestro camino».</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿A qué distancia aproximada al norte de su derrota?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No sabría decirlo; pero considerablemente al norte. Había cruzado directamente por encima de los Bancos de Terranova.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Veinte o treinta millas (aprox. 37–56 km)?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No quisiera decir ninguna distancia. Había cruzado por los Bancos, y nosotros no entramos en los Bancos en absoluto.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿No comprobó eso con especial cuidado después de anotar esa ubicación, porque pensó que estaba fuera de su rumbo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Se anotó con tanto cuidado como lo habría anotado si hubiera estado en nuestro rumbo. Yo no sabía exactamente dónde estaba ella hasta que vi la posición real en la carta. El capitán me vio, y estuvo allí junto a mí mientras yo anotaba las posiciones —o en todo caso poco después de que las anotara—, leyó el telegrama, lo miró y esas posiciones lo dejaron satisfecho.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Recibió usted algún mensaje que le informara de hielo en su derrota?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Que yo sepa, no.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Ni mientras estaba de guardia?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No, señor; y tampoco creo que se recibiera ninguno de hielo en nuestra derrota, pues de lo contrario se habría corrido la voz de inmediato; todo el mundo lo habría sabido. En cuanto se reciben estos mensajes donde se indica hielo, uno de los oficiales subalternos de guardia traza las posiciones en la carta.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Cuál es la costumbre respecto a realizar las observaciones? ¿La misma persona que toma las observaciones es también la que hace los cálculos para saber dónde están?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>A veces. Depende simplemente del estado del tiempo y depende mucho del capitán. Algunos capitanes no permiten a sus oficiales superiores entrar en la caseta de derrota a calcular esas observaciones dejando al oficial subalterno en el puente. Otros sí.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Cuál era el caso en el Titanic?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>En este caso creo que era opcional; por supuesto, teniendo debidamente en cuenta el tiempo. A veces los oficiales entraban y a veces no.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>El capitán del Mount Temple sostiene que la posición transmitida por la señal de socorro era errónea; que el Titanic estaba en realidad a ocho millas (aprox. 15 km) del lugar indicado. ¿Qué dice usted al respecto?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No sé qué decir. Conozco nuestra posición porque yo la calculé, y sé que es correcta. Una de las primeras cosas que dijo el cap. Rostron cuando lo conocí fue: «Qué posición tan espléndida nos dieron».</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Qué posición les dio usted?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>41° 46' y 50° 14'.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y está seguro de que era correcta?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Perfectamente.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿La calculó usted mismo, verdad?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>La calculé yo mismo, y la calculé mediante observaciones estelares que había tomado el Sr. Lightoller esa misma tarde; y fueron unas observaciones magníficas.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Quién hizo los cálculos a partir de ellas?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Yo. ¿Me preguntó si el oficial que tomó las observaciones y el que hizo los cálculos compararon sus resultados?</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Sí.</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No veo qué hay que comparar. El oficial que toma las observaciones es siempre el oficial superior.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Él las anota, ¿verdad?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Simplemente toma las observaciones con su sextante. El oficial subalterno toma la hora con el cronómetro y luego se le ordena calcularlas.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Es decir, ¿otra persona realiza los cálculos?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí. Si él no cree que estén correctos, te dice que los repitas, y tienes que hacerlo.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿No habría cierto peligro de confundir alguna cifra, o algo parecido, que haya sido escrita por otra persona?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Cuando se toman estrellas siempre se procura, como hicieron esa noche, tomar un conjunto de estrellas. Una posición comprueba la otra. Se toman dos estrellas para la latitud y dos para la longitud: una estrella al norte y otra al sur, una estrella al este y otra al oeste. Si se encuentra una gran diferencia entre las estrellas del este y del oeste, se sabe que hay un error en alguna parte. Si hay una diferencia entre esas dos estrellas de latitud, se sabe que hay un error en alguna parte. Pero, en este caso, creo que calculé tres estrellas para la latitud y creo que calculé tres estrellas para la longitud.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y todas coincidían?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Todas coincidían.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿A qué hora hizo usted eso?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>La verdad es que no sé qué hora era. Estuve calculando esas cosas después de las 20, y el Sr. Lightoller las había tomado antes de las 20.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Aproximadamente cuánto tiempo antes de la colisión fue eso?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>La colisión fue a las 23:43, creo.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y cuánto tiempo antes de la colisión hizo usted este cálculo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Supongo que sobre las 22. Sí; terminé antes de las 22, porque le di los resultados al Sr. Lightoller cuando terminé.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y el resultado sobre la posición del barco se obtuvo calculando su velocidad después de las 22 hasta el momento de la colisión?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Está muy seguro de que era correcta, y el cap. Rostron también lo dijo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>El cap. Rostron dijo que era una posición muy, muy buena. Después de calcular esas observaciones del Sr. Lightoller, estuve tomando marcaciones de estrellas para comprobar el error del compás por mi cuenta y calculándolas. Eso es lo que me mantuvo en la caseta de derrota la mayor parte del tiempo. Estuve haciendo cálculos casi todo el tiempo.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Recibió usted mismo estos mensajes relativos al hielo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Recibí los que copié.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Qué quiso decir Murdoch con la expresión «tenía la intención de rodearlo por babor» («I intended to port around it»)? ¿Cuál es el significado de esa expresión?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Eso es más fácil de mostrar que de explicar. <em>(El Sr. Boxhall explicó en un diagrama el significado del término mencionado.)</em></p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Qué tan cerca estaba la estación de radio del puente?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>La estación de radio estaba en la parte de popa de los camarotes de los oficiales, entre la segunda y la tercera chimenea.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y a quién le dio la longitud y la latitud?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Las anoté en un trozo de papel, y el operador de radio tenía los auriculares puestos en los oídos. Es lo habitual, cada vez que entro en una oficina Marconi y los operadores están ocupados escuchando, no interrumpirlos. Cualquier cosa que tenga que decir, la escribo.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Lo escribió y se lo entregó?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y él lo envió de inmediato?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Eso supongo.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Cuánto calaba el Titanic en aquel momento?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No sabría decir cuál era el calado cuando salimos de Southampton; probablemente 33 pies (aprox. 10,1 m).</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Está usted muy seguro de haber visto ese barco por delante, en la amura de babor?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí, señor, completamente seguro.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Vio la luz verde o la roja?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí; vi las luces de costado a simple vista.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Cuándo las vio?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Desde nuestro barco, antes de abandonarlo. Vi la luz de alcance (popa) de este vapor antes de subir a mi bote, lo que indicaba que el barco había dado la vuelta. Vi una luz blanca, no pude ver ninguna de las luces de tope que había visto anteriormente y la tomé por una luz de popa.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Qué luz vio primero?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Primero vi las luces de tope, las dos luces de navegación a vapor; y luego, al acercarse más, vi sus luces de costado con mis prismáticos, y finalmente vi la luz roja. Había visto la verde, pero vi la roja la mayor parte del tiempo. Vi la luz roja a simple vista.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Se alejó de ustedes?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No sé cuándo viró; no puedo decir cuándo perdí de vista las luces, porque estaba saliendo del puente para ir a disparar más de aquellos cohetes de socorro y atender otros deberes.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Entonces, ¿su idea es que venía hacia ustedes por el costado de babor?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Porque vio la luz roja y las luces de tope?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí, señor.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Después vio la luz verde, lo que demostraba que había virado?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Creo que vi la luz verde antes de ver la roja, en realidad. Pero el barco se encontraba con nosotros. Lo resumo todo diciendo que el barco venía a nuestro encuentro.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Su impresión es que se apartó o viró hacia un rumbo distinto?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Esa es mi impresión.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Más tarde, cuando estaba en el bote después de haber sido arriado, ¿qué luz vio?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Vi esta única luz, que tomé por su luz de popa, justo antes de alejarme en el bote, por lo que puedo precisar.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Cuánto tiempo vio esa luz de popa?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>La vi hasta que rodeé a remo la popa del barco. Había permanecido un rato a la espera en el costado de babor, por el que fui arriado, y después rodeé a remo la popa del barco y, naturalmente, entonces perdí la luz y no la volví a ver nunca más.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Su rumbo, a medida que se acercaba, habría estado más próximo al suyo; es decir, el rumbo de ustedes iba hacia adelante, y ella se iba acercando hacia su derrota.</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí, señor; la cruzaba ligeramente, por lo visto. Supongo que estaba dando la vuelta despacio.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Es su idea que se alejó?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Esa es mi idea, señor.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Mantuvo un rumbo general hacia el este y luego se apartó de ustedes, o qué?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No creo que llevase mucha arrancada. No creo que el barco navegase muy deprisa, porque cuando vi por primera vez las luces de tope todavía debía de estar navegando, pero para cuando vi su luz roja a simple vista ya no llevaba mucha velocidad. Así que probablemente se había metido en el hielo y había dado la vuelta.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Qué cree que pasó después de que dio la vuelta? ¿Cree que se marchó para evitar el hielo?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No sé si se quedó allí toda la noche o qué hizo. Perdí la luz. No la vi después de que remamos hasta el costado de estribor del Titanic.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>Entonces le perdió la pista.</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Sí.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y no la vio más después de aquello?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>No, señor. De hecho, el cap. Smith estaba a mi lado y ambos llegamos a la conclusión de que estaba lo bastante cerca como para hacerle señales con la lámpara Morse. Así que le hice señales. La llamé y no obtuve respuesta. El capitán dijo: «Dígale que venga de inmediato, nos estamos hundiendo». Así que envié aquella señal: «Vengan de inmediato, nos estamos hundiendo».</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Y ustedes siguieron disparando esos cohetes?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Luego paraba y disparaba cohetes. Había muchos camareros y hombres de pie alrededor del puente y por la cubierta de botes. Por supuesto, bastantes de ellos estaban muy interesados en ese barco, mirando desde el puente, y algunos decían que había mostrado una luz en respuesta, pero yo nunca la vi. Incluso hice que el timonel que trabajaba conmigo —no sé quién era— disparara la señal de socorro, y le pedí que hiciera también señales con la lámpara Morse —que es simplemente una serie de puntos con breves intervalos de luz— mientras yo observaba con unos prismáticos para ver si aquel hombre respondía, como algunas personas habían dicho.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿No vio nada del casco del barco?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Oh, no; estaba demasiado oscuro. Ya he declarado, en respuesta a una pregunta, a qué distancia se hallaba ese barco de nosotros: pensaba que estaba a unas 5 millas (aprox. 9 km), y llegué a ello de este modo. Según el reglamento del Board of Trade, las luces de tope de un vapor deben ser visibles a 5 millas (aprox. 9 km), y las luces de señalización deben ser visibles a 2 millas (aprox. 3,7 km).</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Podía ver esa distancia en una noche como aquella?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Podía ver con total claridad.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Está muy seguro de no haber sufrido un engaño al ver esas luces?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>En absoluto.</p></div>
+          <div class="qa-item"><div class="speaker">Senador BURTON.</div><p>¿Vio no solo la luz de tope sino también las luces de costado?</p></div>
+          <div class="qa-item"><div class="speaker">Sr. BOXHALL.</div><p>Vi las luces de costado. Fuese el barco que fuese, tenía unas luces estupendas. Creo que podíamos ver sus luces más allá de la distancia reglamentaria, pero no creo que pudiéramos verlas a 14 millas (aprox. 23–26 km).</p></div>
+          <div class="stage-note">(Testigo excusado.)</div>
+        `
+      }
+    };
+    function getInitialLang() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const urlLang = (params.get('lang') || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(urlLang)) {
+          try { localStorage.setItem(LANG_KEY, urlLang); } catch (e) {}
+          return urlLang;
+        }
+      } catch (e) {}
+      try {
+        const savedLang = (localStorage.getItem(LANG_KEY) || '').toLowerCase();
+        if (SUPPORTED_LANGS.includes(savedLang)) return savedLang;
+      } catch (e) {}
+      return 'de';
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+      const c = content[lang];
+      document.documentElement.lang = lang;
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+
+      const backLink = document.getElementById('backLink');
+      backLink.textContent = c.back;
+      backLink.href = `day-10.html?lang=${lang}`;
+
+      document.getElementById('kicker').textContent = c.kicker;
+      document.getElementById('witnessName').textContent = c.name;
+      document.getElementById('witnessRole').textContent = c.role;
+      document.getElementById('witnessBio').textContent = c.bio;
+      document.getElementById('transcriptBox').innerHTML = c.transcript;
+      document.getElementById('footerNote').textContent = c.footer;
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+      });
+    }
+
+    setLang(getInitialLang());
+  </script>
+</body>
+</html>
